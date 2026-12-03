@@ -1,0 +1,7 @@
+{
+  "command": "check-expert",
+  "output": "var/diagnostics/three_slot_flow_seeds_layout23_24/expert",
+  "layouts": 2,
+  "offset": 23,
+  "image_size": 512
+}

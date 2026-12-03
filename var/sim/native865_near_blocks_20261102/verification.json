@@ -1,0 +1,72 @@
+{
+  "frames_decoded": 900,
+  "fps": 30.0,
+  "rows": 900,
+  "calls": 26,
+  "scene_hash_matches575": true,
+  "config_hash_matches575": true,
+  "continuity": true,
+  "query_states_match": true,
+  "unique_top": 26,
+  "blocks": {
+    "red": {
+      "max_xy_displacement_cm": 2.224054604544883,
+      "min_center_z_cm": 0.9460870778505768,
+      "max_center_z_cm": 1.1176714157574117,
+      "final_xyz_cm": [
+        21.20051031858091,
+        -15.68882667642498,
+        0.9938798431985378
+      ]
+    },
+    "yellow": {
+      "max_xy_displacement_cm": 4.233952946310589e-12,
+      "min_center_z_cm": 0.9775457783844591,
+      "max_center_z_cm": 0.9938798431985384,
+      "final_xyz_cm": [
+        18.999999999999996,
+        -7.999999999999993,
+        0.9938798431985384
+      ]
+    },
+    "wood": {
+      "max_xy_displacement_cm": 4.241053042685498e-12,
+      "min_center_z_cm": 0.9775457783844591,
+      "max_center_z_cm": 0.9938798431985382,
+      "final_xyz_cm": [
+        18.999999999999993,
+        2.6208823384989883e-14,
+        0.9938798431985382
+      ]
+    },
+    "green": {
+      "max_xy_displacement_cm": 4.234365727522976e-12,
+      "min_center_z_cm": 0.9775457783844591,
+      "max_center_z_cm": 0.9938798431985384,
+      "final_xyz_cm": [
+        18.999999999999996,
+        8.000000000000009,
+        0.9938798431985384
+      ]
+    },
+    "blue": {
+      "max_xy_displacement_cm": 4.675743678785289e-12,
+      "min_center_z_cm": 0.9775457783844591,
+      "max_center_z_cm": 0.9938798431985384,
+      "final_xyz_cm": [
+        18.99999999999999,
+        16.000000000000007,
+        0.9938798431985384
+      ]
+    }
+  },
+  "joint_tracking_rmse_deg": [
+    0.40596084476739647,
+    0.687353117702494,
+    0.7053737468176756,
+    0.3912966271357706,
+    0.4297434326388622
+  ],
+  "observed_outcome": "Red contacted/rotated/pushed about2.224cm; no sustained lift or placement in30s. Other four blocks untouched.",
+  "interpretation": "Draft simulation pickup failure only; no physical policy ranking or downstream descent-slot-bias comparison. Each model uses its own checkpoint-native processor."
+}

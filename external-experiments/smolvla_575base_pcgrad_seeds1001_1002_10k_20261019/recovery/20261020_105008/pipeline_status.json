@@ -1,0 +1,17 @@
+{
+  "pid": 722495,
+  "output": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019",
+  "seeds": [
+    1001,
+    1002
+  ],
+  "completed_training_runs": 1,
+  "total_training_runs": 4,
+  "state": "failed",
+  "updated": "2026-10-20T02:53:58+0900",
+  "seed": 1001,
+  "arm": "OFF",
+  "child_pid": 1069522,
+  "log": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/OFF_evaluation.log",
+  "error": "RuntimeError('Stage failed with exit1; see /mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/OFF_evaluation.log')"
+}

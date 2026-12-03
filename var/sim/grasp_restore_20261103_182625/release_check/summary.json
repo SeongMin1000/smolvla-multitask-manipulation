@@ -1,0 +1,180 @@
+{
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "task": 2,
+  "refresh": 35,
+  "chunk": 50,
+  "config": "var/sim/grasp_restore_20261103_182625/scene/config.json",
+  "rows": [
+    {
+      "seed": 1030,
+      "seconds": 180,
+      "wall_seconds": 27.458011857932433,
+      "calls": 155,
+      "opening_tracking_rmse_native_units": 0.22625954449176788,
+      "previous60s_command_prefix_maxdiff": 0.0,
+      "colors": [
+        {
+          "color": "red",
+          "first_stable_lift_s": 6.5,
+          "first_goal_held_above4cm_s": 8.7,
+          "first_open_command_after_lift_s": 48.0,
+          "first_ground_after_lift_s": 26.833333333333332,
+          "first_goal_release_proxy_s": null,
+          "max_height_cm": 8.996738066012167,
+          "final_xyz": [
+            0.3222398880803071,
+            -0.018233541754763553,
+            0.009938798431985375
+          ],
+          "final_goal_center_distance_cm": 5.417870968042657
+        },
+        {
+          "color": "yellow",
+          "first_stable_lift_s": null,
+          "first_goal_held_above4cm_s": null,
+          "first_open_command_after_lift_s": null,
+          "first_ground_after_lift_s": null,
+          "first_goal_release_proxy_s": null,
+          "max_height_cm": 0.9938798431985382,
+          "final_xyz": [
+            0.1635628092951842,
+            -0.08000000000000003,
+            0.009938798431985382
+          ],
+          "final_goal_center_distance_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_stable_lift_s": null,
+          "first_goal_held_above4cm_s": null,
+          "first_open_command_after_lift_s": null,
+          "first_ground_after_lift_s": null,
+          "first_goal_release_proxy_s": null,
+          "max_height_cm": 0.9938798431985382,
+          "final_xyz": [
+            0.1635628092951842,
+            1.6691144079803966e-15,
+            0.009938798431985382
+          ],
+          "final_goal_center_distance_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_stable_lift_s": null,
+          "first_goal_held_above4cm_s": null,
+          "first_open_command_after_lift_s": null,
+          "first_ground_after_lift_s": null,
+          "first_goal_release_proxy_s": null,
+          "max_height_cm": 0.9938798431985385,
+          "final_xyz": [
+            0.16356280929518416,
+            0.08000000000000008,
+            0.009938798431985385
+          ],
+          "final_goal_center_distance_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_stable_lift_s": null,
+          "first_goal_held_above4cm_s": null,
+          "first_open_command_after_lift_s": null,
+          "first_ground_after_lift_s": null,
+          "first_goal_release_proxy_s": null,
+          "max_height_cm": 0.9938798431985384,
+          "final_xyz": [
+            0.16356280929518419,
+            0.16000000000000014,
+            0.009938798431985384
+          ],
+          "final_goal_center_distance_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "seed": 1031,
+      "seconds": 180,
+      "wall_seconds": 27.613313057925552,
+      "calls": 155,
+      "opening_tracking_rmse_native_units": 0.4795112907886505,
+      "previous60s_command_prefix_maxdiff": 0.0,
+      "colors": [
+        {
+          "color": "red",
+          "first_stable_lift_s": 6.733333333333333,
+          "first_goal_held_above4cm_s": 8.966666666666667,
+          "first_open_command_after_lift_s": 40.0,
+          "first_ground_after_lift_s": 33.8,
+          "first_goal_release_proxy_s": 33.8,
+          "max_height_cm": 11.91053105929111,
+          "final_xyz": [
+            0.280943698354504,
+            -0.04621586869020061,
+            0.021310234240770273
+          ],
+          "final_goal_center_distance_cm": 4.248005972243614
+        },
+        {
+          "color": "yellow",
+          "first_stable_lift_s": null,
+          "first_goal_held_above4cm_s": null,
+          "first_open_command_after_lift_s": null,
+          "first_ground_after_lift_s": null,
+          "first_goal_release_proxy_s": null,
+          "max_height_cm": 0.9938798431985382,
+          "final_xyz": [
+            0.1635628092951842,
+            -0.08000000000000003,
+            0.009938798431985382
+          ],
+          "final_goal_center_distance_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_stable_lift_s": null,
+          "first_goal_held_above4cm_s": null,
+          "first_open_command_after_lift_s": null,
+          "first_ground_after_lift_s": null,
+          "first_goal_release_proxy_s": null,
+          "max_height_cm": 0.9938798431985382,
+          "final_xyz": [
+            0.1635628092951842,
+            1.696686722552969e-15,
+            0.009938798431985382
+          ],
+          "final_goal_center_distance_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_stable_lift_s": null,
+          "first_goal_held_above4cm_s": null,
+          "first_open_command_after_lift_s": null,
+          "first_ground_after_lift_s": null,
+          "first_goal_release_proxy_s": null,
+          "max_height_cm": 0.9938798431985384,
+          "final_xyz": [
+            0.16356280929518416,
+            0.08000000000000008,
+            0.009938798431985384
+          ],
+          "final_goal_center_distance_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_stable_lift_s": null,
+          "first_goal_held_above4cm_s": null,
+          "first_open_command_after_lift_s": null,
+          "first_ground_after_lift_s": null,
+          "first_goal_release_proxy_s": null,
+          "max_height_cm": 0.9938798431985384,
+          "final_xyz": [
+            0.16356280929518419,
+            0.16000000000000014,
+            0.009938798431985384
+          ],
+          "final_goal_center_distance_cm": 19.637997586231364
+        }
+      ]
+    }
+  ],
+  "scope": "Native180s x2noise seeds; no attachment, scripted release or GT observations. Goal-release is geometry proxy, not completed task/stack. Synchronous inference, not historical asynchronous mixing."
+}

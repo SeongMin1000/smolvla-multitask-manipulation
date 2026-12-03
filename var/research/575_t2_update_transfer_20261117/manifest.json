@@ -1,0 +1,1450 @@
+{
+  "checkpoint": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+  "checkpoint_hashes": {
+    "model.safetensors": "b8db29ccdad218723b3e32fc10b17849e75b6312b4634f9e1b9dede5d21bc5cd",
+    "train_config.json": "8fedef60297b20f2268567403c700e79081813f57850853065bd7c78f5588837",
+    "policy_preprocessor.json": "922072d52b24a67f894ef692eb71f9f4b8c3c57cabbf3b1c71725b310d5bc335",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "6c8c05125997af344a6ffb879dfcf26e78ece87d5274762b24a682512722e3fb",
+    "config.json": "7ac26e2268effce1c9fe8e7298f550a5674341bacb04a6026cbb8ab5fec4878c",
+    "policy_postprocessor.json": "2b78bb742065288df2ec63b0ee35f97a1f6950171cf2272f7e34b1fe3873b17b",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": "6c8c05125997af344a6ffb879dfcf26e78ece87d5274762b24a682512722e3fb"
+  },
+  "data_root": "/home/eslab/lerobot/eslab1234/smolvla_rwfm_general_masked575_topgrasp_755ep_v1",
+  "args": {
+    "output": "/home/eslab/lerobot/var/research/575_t2_update_transfer_20261117",
+    "eval_episodes": 8,
+    "update_batch": 8,
+    "repeats": 2,
+    "draws": 2,
+    "colors": [
+      "Red",
+      "Yellow",
+      "Wood",
+      "Green",
+      "Blue"
+    ],
+    "lrs": [
+      2e-08,
+      2e-07
+    ],
+    "seed": 20261120
+  },
+  "evaluation_episodes": {
+    "Task1": [
+      44,
+      73,
+      175,
+      188,
+      229,
+      270,
+      271,
+      300
+    ],
+    "Task2": [
+      364,
+      395,
+      424,
+      434,
+      438,
+      452,
+      502,
+      560
+    ]
+  },
+  "plans": [
+    {
+      "color": "Red",
+      "repeat": 0,
+      "updates": [
+        {
+          "episode": 549,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 257,
+          "release": 304,
+          "index": 884667
+        },
+        {
+          "episode": 535,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 248,
+          "release": 295,
+          "index": 858489
+        },
+        {
+          "episode": 418,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 303,
+          "release": 350,
+          "index": 626504
+        },
+        {
+          "episode": 554,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 216,
+          "release": 263,
+          "index": 893823
+        },
+        {
+          "episode": 525,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 232,
+          "release": 279,
+          "index": 839982
+        },
+        {
+          "episode": 531,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 232,
+          "release": 279,
+          "index": 851251
+        },
+        {
+          "episode": 354,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 235,
+          "release": 282,
+          "index": 498842
+        },
+        {
+          "episode": 500,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 246,
+          "release": 293,
+          "index": 792486
+        }
+      ]
+    },
+    {
+      "color": "Red",
+      "repeat": 1,
+      "updates": [
+        {
+          "episode": 504,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 253,
+          "release": 300,
+          "index": 800262
+        },
+        {
+          "episode": 392,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 285,
+          "release": 332,
+          "index": 573237
+        },
+        {
+          "episode": 409,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 279,
+          "release": 326,
+          "index": 608068
+        },
+        {
+          "episode": 384,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 269,
+          "release": 316,
+          "index": 556966
+        },
+        {
+          "episode": 441,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 256,
+          "release": 303,
+          "index": 672916
+        },
+        {
+          "episode": 524,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 247,
+          "release": 294,
+          "index": 838175
+        },
+        {
+          "episode": 563,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 224,
+          "release": 271,
+          "index": 910436
+        },
+        {
+          "episode": 389,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 266,
+          "release": 313,
+          "index": 567071
+        }
+      ]
+    },
+    {
+      "color": "Yellow",
+      "repeat": 0,
+      "updates": [
+        {
+          "episode": 432,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 634,
+          "release": 681,
+          "index": 656031
+        },
+        {
+          "episode": 521,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 618,
+          "release": 665,
+          "index": 833012
+        },
+        {
+          "episode": 415,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 684,
+          "release": 731,
+          "index": 620663
+        },
+        {
+          "episode": 457,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 721,
+          "release": 768,
+          "index": 705436
+        },
+        {
+          "episode": 563,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 605,
+          "release": 652,
+          "index": 910817
+        },
+        {
+          "episode": 371,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 627,
+          "release": 674,
+          "index": 531738
+        },
+        {
+          "episode": 512,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 617,
+          "release": 664,
+          "index": 815660
+        },
+        {
+          "episode": 543,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 645,
+          "release": 692,
+          "index": 873846
+        }
+      ]
+    },
+    {
+      "color": "Yellow",
+      "repeat": 1,
+      "updates": [
+        {
+          "episode": 414,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 714,
+          "release": 761,
+          "index": 618694
+        },
+        {
+          "episode": 458,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 754,
+          "release": 801,
+          "index": 707582
+        },
+        {
+          "episode": 377,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 656,
+          "release": 703,
+          "index": 543304
+        },
+        {
+          "episode": 489,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 662,
+          "release": 709,
+          "index": 770981
+        },
+        {
+          "episode": 465,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 716,
+          "release": 763,
+          "index": 722309
+        },
+        {
+          "episode": 403,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 685,
+          "release": 732,
+          "index": 596109
+        },
+        {
+          "episode": 393,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 720,
+          "release": 767,
+          "index": 575695
+        },
+        {
+          "episode": 474,
+          "color": "Yellow",
+          "task": "Task2",
+          "frame": 692,
+          "release": 739,
+          "index": 740550
+        }
+      ]
+    },
+    {
+      "color": "Wood",
+      "repeat": 0,
+      "updates": [
+        {
+          "episode": 526,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 937,
+          "release": 984,
+          "index": 842479
+        },
+        {
+          "episode": 525,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 939,
+          "release": 986,
+          "index": 840689
+        },
+        {
+          "episode": 366,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 967,
+          "release": 1014,
+          "index": 522342
+        },
+        {
+          "episode": 375,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1063,
+          "release": 1110,
+          "index": 539823
+        },
+        {
+          "episode": 498,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1044,
+          "release": 1091,
+          "index": 789332
+        },
+        {
+          "episode": 548,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 976,
+          "release": 1023,
+          "index": 883590
+        },
+        {
+          "episode": 568,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1029,
+          "release": 1076,
+          "index": 920922
+        },
+        {
+          "episode": 505,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1107,
+          "release": 1154,
+          "index": 803064
+        }
+      ]
+    },
+    {
+      "color": "Wood",
+      "repeat": 1,
+      "updates": [
+        {
+          "episode": 492,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1041,
+          "release": 1088,
+          "index": 777400
+        },
+        {
+          "episode": 537,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1069,
+          "release": 1116,
+          "index": 862992
+        },
+        {
+          "episode": 474,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1085,
+          "release": 1132,
+          "index": 740943
+        },
+        {
+          "episode": 437,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 975,
+          "release": 1022,
+          "index": 666106
+        },
+        {
+          "episode": 496,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1035,
+          "release": 1082,
+          "index": 785537
+        },
+        {
+          "episode": 444,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1024,
+          "release": 1071,
+          "index": 679470
+        },
+        {
+          "episode": 447,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1002,
+          "release": 1049,
+          "index": 685158
+        },
+        {
+          "episode": 384,
+          "color": "Wood",
+          "task": "Task2",
+          "frame": 1050,
+          "release": 1097,
+          "index": 557747
+        }
+      ]
+    },
+    {
+      "color": "Green",
+      "repeat": 0,
+      "updates": [
+        {
+          "episode": 530,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1383,
+          "release": 1430,
+          "index": 850514
+        },
+        {
+          "episode": 474,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1496,
+          "release": 1543,
+          "index": 741354
+        },
+        {
+          "episode": 439,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1488,
+          "release": 1535,
+          "index": 670327
+        },
+        {
+          "episode": 431,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1492,
+          "release": 1539,
+          "index": 654896
+        },
+        {
+          "episode": 448,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1697,
+          "release": 1744,
+          "index": 687713
+        },
+        {
+          "episode": 405,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1504,
+          "release": 1551,
+          "index": 601128
+        },
+        {
+          "episode": 442,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1386,
+          "release": 1433,
+          "index": 676022
+        },
+        {
+          "episode": 526,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1342,
+          "release": 1389,
+          "index": 842884
+        }
+      ]
+    },
+    {
+      "color": "Green",
+      "repeat": 1,
+      "updates": [
+        {
+          "episode": 490,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1445,
+          "release": 1492,
+          "index": 773731
+        },
+        {
+          "episode": 407,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1485,
+          "release": 1532,
+          "index": 605198
+        },
+        {
+          "episode": 471,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1476,
+          "release": 1523,
+          "index": 735220
+        },
+        {
+          "episode": 478,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1508,
+          "release": 1555,
+          "index": 749176
+        },
+        {
+          "episode": 396,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1491,
+          "release": 1538,
+          "index": 582488
+        },
+        {
+          "episode": 386,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1602,
+          "release": 1649,
+          "index": 562166
+        },
+        {
+          "episode": 457,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1576,
+          "release": 1623,
+          "index": 706291
+        },
+        {
+          "episode": 414,
+          "color": "Green",
+          "task": "Task2",
+          "frame": 1537,
+          "release": 1584,
+          "index": 619517
+        }
+      ]
+    },
+    {
+      "color": "Blue",
+      "repeat": 0,
+      "updates": [
+        {
+          "episode": 498,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1857,
+          "release": 1904,
+          "index": 790145
+        },
+        {
+          "episode": 489,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1837,
+          "release": 1884,
+          "index": 772156
+        },
+        {
+          "episode": 455,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1965,
+          "release": 2012,
+          "index": 702585
+        },
+        {
+          "episode": 356,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1749,
+          "release": 1796,
+          "index": 504138
+        },
+        {
+          "episode": 458,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 2068,
+          "release": 2115,
+          "index": 708896
+        },
+        {
+          "episode": 393,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1988,
+          "release": 2035,
+          "index": 576963
+        },
+        {
+          "episode": 468,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1806,
+          "release": 1853,
+          "index": 729491
+        },
+        {
+          "episode": 554,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1615,
+          "release": 1662,
+          "index": 895222
+        }
+      ]
+    },
+    {
+      "color": "Blue",
+      "repeat": 1,
+      "updates": [
+        {
+          "episode": 462,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1957,
+          "release": 2004,
+          "index": 717302
+        },
+        {
+          "episode": 497,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1742,
+          "release": 1789,
+          "index": 788159
+        },
+        {
+          "episode": 435,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1758,
+          "release": 1805,
+          "index": 663091
+        },
+        {
+          "episode": 552,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1875,
+          "release": 1922,
+          "index": 891682
+        },
+        {
+          "episode": 357,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1816,
+          "release": 1863,
+          "index": 506089
+        },
+        {
+          "episode": 401,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1947,
+          "release": 1994,
+          "index": 593197
+        },
+        {
+          "episode": 522,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1753,
+          "release": 1800,
+          "index": 835987
+        },
+        {
+          "episode": 444,
+          "color": "Blue",
+          "task": "Task2",
+          "frame": 1725,
+          "release": 1772,
+          "index": 680171
+        }
+      ]
+    }
+  ],
+  "geometry": {
+    "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+    "rotation_determinants_one": true,
+    "gripper_command_does_not_change_frame": true,
+    "pan_analytical_jacobian_check": true,
+    "urdf": "/mnt/sda1/smolvla_rl/SO-ARM100/Simulation/SO101/so101_new_calib.urdf",
+    "urdf_sha256": "3a65d2d35e68a8d2f0c2cc176d19b884506543c93ba72980145b80abe276022c",
+    "chain": [
+      "shoulder_pan",
+      "shoulder_lift",
+      "elbow_flex",
+      "wrist_flex",
+      "wrist_roll",
+      "gripper_frame_joint"
+    ],
+    "table_plane_normal": [
+      -0.1167995025441052,
+      -0.0074878990130993195,
+      0.993127286692808
+    ],
+    "models": [
+      "865",
+      "822",
+      "initial_PCGrad",
+      "725",
+      "755_ON",
+      "755_OFF",
+      "initial_PCGrad_OFF",
+      "FP32_ON",
+      "FP32_OFF"
+    ],
+    "segments_per_model": 227,
+    "contexts_per_model": 4122,
+    "definition": "Positive dot product of planar FK(prediction)-FK(demonstration) with direction from Task2 demonstration release to same-color Task1 median release position.",
+    "uncertainty": "Episode bootstrap, fixed models and one noise seed per context. Does not cover Task1 slot-reference estimation, calibration, training seed or hardware uncertainty.",
+    "limitations": [
+      "URDF candidate found on this machine; its exact identity with the historical robot-PC URDF has not been established.",
+      "Uses gripper_frame_link; +/-20mm local Z offsets and base XY plane are sensitivity checks, not measured block geometry.",
+      "Direction undefined where Task1/Task2 reference positions are separated by at most 5mm; these rows retain planar magnitude but omit directional scores.",
+      "Recorded observations refreshed every five frames; no predicted actions propagated to the next observation.",
+      "Direction alignment is not proof of cross-task interference or physical block displacement."
+    ],
+    "source_sha256": "793f4b2fbb2ae44df4e2696c2236987de8993d60557dc7576bef325dd6d184cd"
+  },
+  "evaluation_contexts": [
+    {
+      "episode": 44,
+      "color": "Red",
+      "task": "Task1",
+      "frame": 168,
+      "release": 215,
+      "index": 62932
+    },
+    {
+      "episode": 44,
+      "color": "Yellow",
+      "task": "Task1",
+      "frame": 427,
+      "release": 474,
+      "index": 63191
+    },
+    {
+      "episode": 44,
+      "color": "Wood",
+      "task": "Task1",
+      "frame": 688,
+      "release": 735,
+      "index": 63452
+    },
+    {
+      "episode": 44,
+      "color": "Green",
+      "task": "Task1",
+      "frame": 949,
+      "release": 996,
+      "index": 63713
+    },
+    {
+      "episode": 44,
+      "color": "Blue",
+      "task": "Task1",
+      "frame": 1210,
+      "release": 1257,
+      "index": 63974
+    },
+    {
+      "episode": 73,
+      "color": "Red",
+      "task": "Task1",
+      "frame": 170,
+      "release": 217,
+      "index": 102340
+    },
+    {
+      "episode": 73,
+      "color": "Yellow",
+      "task": "Task1",
+      "frame": 428,
+      "release": 475,
+      "index": 102598
+    },
+    {
+      "episode": 73,
+      "color": "Wood",
+      "task": "Task1",
+      "frame": 697,
+      "release": 744,
+      "index": 102867
+    },
+    {
+      "episode": 73,
+      "color": "Green",
+      "task": "Task1",
+      "frame": 988,
+      "release": 1035,
+      "index": 103158
+    },
+    {
+      "episode": 73,
+      "color": "Blue",
+      "task": "Task1",
+      "frame": 1254,
+      "release": 1301,
+      "index": 103424
+    },
+    {
+      "episode": 175,
+      "color": "Red",
+      "task": "Task1",
+      "frame": 131,
+      "release": 178,
+      "index": 241182
+    },
+    {
+      "episode": 175,
+      "color": "Yellow",
+      "task": "Task1",
+      "frame": 408,
+      "release": 455,
+      "index": 241459
+    },
+    {
+      "episode": 175,
+      "color": "Wood",
+      "task": "Task1",
+      "frame": 665,
+      "release": 712,
+      "index": 241716
+    },
+    {
+      "episode": 175,
+      "color": "Green",
+      "task": "Task1",
+      "frame": 937,
+      "release": 984,
+      "index": 241988
+    },
+    {
+      "episode": 175,
+      "color": "Blue",
+      "task": "Task1",
+      "frame": 1201,
+      "release": 1248,
+      "index": 242252
+    },
+    {
+      "episode": 188,
+      "color": "Red",
+      "task": "Task1",
+      "frame": 181,
+      "release": 228,
+      "index": 258114
+    },
+    {
+      "episode": 188,
+      "color": "Yellow",
+      "task": "Task1",
+      "frame": 433,
+      "release": 480,
+      "index": 258366
+    },
+    {
+      "episode": 188,
+      "color": "Wood",
+      "task": "Task1",
+      "frame": 700,
+      "release": 747,
+      "index": 258633
+    },
+    {
+      "episode": 188,
+      "color": "Green",
+      "task": "Task1",
+      "frame": 971,
+      "release": 1018,
+      "index": 258904
+    },
+    {
+      "episode": 188,
+      "color": "Blue",
+      "task": "Task1",
+      "frame": 1223,
+      "release": 1270,
+      "index": 259156
+    },
+    {
+      "episode": 229,
+      "color": "Red",
+      "task": "Task1",
+      "frame": 126,
+      "release": 173,
+      "index": 313013
+    },
+    {
+      "episode": 229,
+      "color": "Yellow",
+      "task": "Task1",
+      "frame": 422,
+      "release": 469,
+      "index": 313309
+    },
+    {
+      "episode": 229,
+      "color": "Wood",
+      "task": "Task1",
+      "frame": 683,
+      "release": 730,
+      "index": 313570
+    },
+    {
+      "episode": 229,
+      "color": "Green",
+      "task": "Task1",
+      "frame": 948,
+      "release": 995,
+      "index": 313835
+    },
+    {
+      "episode": 229,
+      "color": "Blue",
+      "task": "Task1",
+      "frame": 1219,
+      "release": 1266,
+      "index": 314106
+    },
+    {
+      "episode": 270,
+      "color": "Red",
+      "task": "Task1",
+      "frame": 126,
+      "release": 173,
+      "index": 371358
+    },
+    {
+      "episode": 270,
+      "color": "Yellow",
+      "task": "Task1",
+      "frame": 389,
+      "release": 436,
+      "index": 371621
+    },
+    {
+      "episode": 270,
+      "color": "Wood",
+      "task": "Task1",
+      "frame": 655,
+      "release": 702,
+      "index": 371887
+    },
+    {
+      "episode": 270,
+      "color": "Green",
+      "task": "Task1",
+      "frame": 912,
+      "release": 959,
+      "index": 372144
+    },
+    {
+      "episode": 270,
+      "color": "Blue",
+      "task": "Task1",
+      "frame": 1177,
+      "release": 1224,
+      "index": 372409
+    },
+    {
+      "episode": 271,
+      "color": "Red",
+      "task": "Task1",
+      "frame": 145,
+      "release": 192,
+      "index": 372670
+    },
+    {
+      "episode": 271,
+      "color": "Yellow",
+      "task": "Task1",
+      "frame": 390,
+      "release": 437,
+      "index": 372915
+    },
+    {
+      "episode": 271,
+      "color": "Wood",
+      "task": "Task1",
+      "frame": 647,
+      "release": 694,
+      "index": 373172
+    },
+    {
+      "episode": 271,
+      "color": "Green",
+      "task": "Task1",
+      "frame": 928,
+      "release": 975,
+      "index": 373453
+    },
+    {
+      "episode": 271,
+      "color": "Blue",
+      "task": "Task1",
+      "frame": 1169,
+      "release": 1216,
+      "index": 373694
+    },
+    {
+      "episode": 300,
+      "color": "Red",
+      "task": "Task1",
+      "frame": 209,
+      "release": 256,
+      "index": 418035
+    },
+    {
+      "episode": 300,
+      "color": "Yellow",
+      "task": "Task1",
+      "frame": 596,
+      "release": 643,
+      "index": 418422
+    },
+    {
+      "episode": 300,
+      "color": "Wood",
+      "task": "Task1",
+      "frame": 976,
+      "release": 1023,
+      "index": 418802
+    },
+    {
+      "episode": 300,
+      "color": "Green",
+      "task": "Task1",
+      "frame": 1375,
+      "release": 1422,
+      "index": 419201
+    },
+    {
+      "episode": 300,
+      "color": "Blue",
+      "task": "Task1",
+      "frame": 1782,
+      "release": 1829,
+      "index": 419608
+    },
+    {
+      "episode": 364,
+      "color": "Red",
+      "task": "Task2",
+      "frame": 217,
+      "release": 264,
+      "index": 517929
+    },
+    {
+      "episode": 364,
+      "color": "Yellow",
+      "task": "Task2",
+      "frame": 560,
+      "release": 607,
+      "index": 518272
+    },
+    {
+      "episode": 364,
+      "color": "Wood",
+      "task": "Task2",
+      "frame": 918,
+      "release": 965,
+      "index": 518630
+    },
+    {
+      "episode": 364,
+      "color": "Green",
+      "task": "Task2",
+      "frame": 1295,
+      "release": 1342,
+      "index": 519007
+    },
+    {
+      "episode": 364,
+      "color": "Blue",
+      "task": "Task2",
+      "frame": 1669,
+      "release": 1716,
+      "index": 519381
+    },
+    {
+      "episode": 395,
+      "color": "Red",
+      "task": "Task2",
+      "frame": 253,
+      "release": 300,
+      "index": 579257
+    },
+    {
+      "episode": 395,
+      "color": "Yellow",
+      "task": "Task2",
+      "frame": 627,
+      "release": 674,
+      "index": 579631
+    },
+    {
+      "episode": 395,
+      "color": "Wood",
+      "task": "Task2",
+      "frame": 1028,
+      "release": 1075,
+      "index": 580032
+    },
+    {
+      "episode": 395,
+      "color": "Green",
+      "task": "Task2",
+      "frame": 1418,
+      "release": 1465,
+      "index": 580422
+    },
+    {
+      "episode": 395,
+      "color": "Blue",
+      "task": "Task2",
+      "frame": 1862,
+      "release": 1909,
+      "index": 580866
+    },
+    {
+      "episode": 424,
+      "color": "Red",
+      "task": "Task2",
+      "frame": 275,
+      "release": 322,
+      "index": 639266
+    },
+    {
+      "episode": 424,
+      "color": "Yellow",
+      "task": "Task2",
+      "frame": 698,
+      "release": 745,
+      "index": 639689
+    },
+    {
+      "episode": 424,
+      "color": "Wood",
+      "task": "Task2",
+      "frame": 1256,
+      "release": 1303,
+      "index": 640247
+    },
+    {
+      "episode": 424,
+      "color": "Green",
+      "task": "Task2",
+      "frame": 1701,
+      "release": 1748,
+      "index": 640692
+    },
+    {
+      "episode": 424,
+      "color": "Blue",
+      "task": "Task2",
+      "frame": 2067,
+      "release": 2114,
+      "index": 641058
+    },
+    {
+      "episode": 434,
+      "color": "Red",
+      "task": "Task2",
+      "frame": 243,
+      "release": 290,
+      "index": 659695
+    },
+    {
+      "episode": 434,
+      "color": "Yellow",
+      "task": "Task2",
+      "frame": 592,
+      "release": 639,
+      "index": 660044
+    },
+    {
+      "episode": 434,
+      "color": "Wood",
+      "task": "Task2",
+      "frame": 970,
+      "release": 1017,
+      "index": 660422
+    },
+    {
+      "episode": 434,
+      "color": "Green",
+      "task": "Task2",
+      "frame": 1362,
+      "release": 1409,
+      "index": 660814
+    },
+    {
+      "episode": 434,
+      "color": "Blue",
+      "task": "Task2",
+      "frame": 1753,
+      "release": 1800,
+      "index": 661205
+    },
+    {
+      "episode": 438,
+      "color": "Red",
+      "task": "Task2",
+      "frame": 229,
+      "release": 276,
+      "index": 667234
+    },
+    {
+      "episode": 438,
+      "color": "Yellow",
+      "task": "Task2",
+      "frame": 598,
+      "release": 645,
+      "index": 667603
+    },
+    {
+      "episode": 438,
+      "color": "Wood",
+      "task": "Task2",
+      "frame": 977,
+      "release": 1024,
+      "index": 667982
+    },
+    {
+      "episode": 438,
+      "color": "Green",
+      "task": "Task2",
+      "frame": 1344,
+      "release": 1391,
+      "index": 668349
+    },
+    {
+      "episode": 438,
+      "color": "Blue",
+      "task": "Task2",
+      "frame": 1705,
+      "release": 1752,
+      "index": 668710
+    },
+    {
+      "episode": 452,
+      "color": "Red",
+      "task": "Task2",
+      "frame": 296,
+      "release": 343,
+      "index": 694797
+    },
+    {
+      "episode": 452,
+      "color": "Yellow",
+      "task": "Task2",
+      "frame": 729,
+      "release": 776,
+      "index": 695230
+    },
+    {
+      "episode": 452,
+      "color": "Wood",
+      "task": "Task2",
+      "frame": 1086,
+      "release": 1133,
+      "index": 695587
+    },
+    {
+      "episode": 452,
+      "color": "Green",
+      "task": "Task2",
+      "frame": 1498,
+      "release": 1545,
+      "index": 695999
+    },
+    {
+      "episode": 452,
+      "color": "Blue",
+      "task": "Task2",
+      "frame": 1881,
+      "release": 1928,
+      "index": 696382
+    },
+    {
+      "episode": 502,
+      "color": "Red",
+      "task": "Task2",
+      "frame": 230,
+      "release": 277,
+      "index": 796307
+    },
+    {
+      "episode": 502,
+      "color": "Yellow",
+      "task": "Task2",
+      "frame": 669,
+      "release": 716,
+      "index": 796746
+    },
+    {
+      "episode": 502,
+      "color": "Wood",
+      "task": "Task2",
+      "frame": 1078,
+      "release": 1125,
+      "index": 797155
+    },
+    {
+      "episode": 502,
+      "color": "Green",
+      "task": "Task2",
+      "frame": 1517,
+      "release": 1564,
+      "index": 797594
+    },
+    {
+      "episode": 502,
+      "color": "Blue",
+      "task": "Task2",
+      "frame": 1900,
+      "release": 1947,
+      "index": 797977
+    },
+    {
+      "episode": 560,
+      "color": "Red",
+      "task": "Task2",
+      "frame": 225,
+      "release": 272,
+      "index": 904708
+    },
+    {
+      "episode": 560,
+      "color": "Yellow",
+      "task": "Task2",
+      "frame": 637,
+      "release": 684,
+      "index": 905120
+    },
+    {
+      "episode": 560,
+      "color": "Wood",
+      "task": "Task2",
+      "frame": 1016,
+      "release": 1063,
+      "index": 905499
+    },
+    {
+      "episode": 560,
+      "color": "Green",
+      "task": "Task2",
+      "frame": 1372,
+      "release": 1419,
+      "index": 905855
+    },
+    {
+      "episode": 560,
+      "color": "Blue",
+      "task": "Task2",
+      "frame": 1711,
+      "release": 1758,
+      "index": 906194
+    }
+  ],
+  "limitations": [
+    "Single fresh AdamW step; historical optimizer moments and original training trajectory are not replayed.",
+    "Same-color near-placement50-frame loss, FP32 eval mode, no augmentation; not original uniform training sampler.",
+    "Evaluation episodes excluded from these updates but included in original575 training.",
+    "Nominal FK commanded gripper positions, no physical feedback, grasp/contact verification, or task success measurement.",
+    "Arm and gripper objectives have different Adam preconditioning; their effects are not additive shares of the full effect.",
+    "Two update batches and eight evaluation episodes per task are exploratory, not confirmatory statistics."
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "results": [
+    {
+      "case": "pixelscale10",
+      "fit_stable_lifts": 10,
+      "fit_n": 15,
+      "rows": [
+        {
+          "episode": 0,
+          "color": "red",
+          "stable_lift": false,
+          "max_z_cm": 1.1679583901563029,
+          "two_pad_frames": 10
+        },
+        {
+          "episode": 0,
+          "color": "yellow",
+          "stable_lift": false,
+          "max_z_cm": 1.0727103864599792,
+          "two_pad_frames": 0
+        },
+        {
+          "episode": 0,
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 10.617592727666493,
+          "two_pad_frames": 60
+        },
+        {
+          "episode": 0,
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 10.52026412822561,
+          "two_pad_frames": 28
+        },
+        {
+          "episode": 0,
+          "color": "blue",
+          "stable_lift": false,
+          "max_z_cm": 1.142996469332101,
+          "two_pad_frames": 0
+        },
+        {
+          "episode": 20,
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 14.859351110673277,
+          "two_pad_frames": 50
+        },
+        {
+          "episode": 20,
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 13.377834866075794,
+          "two_pad_frames": 63
+        },
+        {
+          "episode": 20,
+          "color": "wood",
+          "stable_lift": false,
+          "max_z_cm": 1.0367866723212353,
+          "two_pad_frames": 1
+        },
+        {
+          "episode": 20,
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 11.012461937353626,
+          "two_pad_frames": 62
+        },
+        {
+          "episode": 20,
+          "color": "blue",
+          "stable_lift": false,
+          "max_z_cm": 1.0540679646226119,
+          "two_pad_frames": 0
+        },
+        {
+          "episode": 353,
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 9.37887065242179,
+          "two_pad_frames": 61
+        },
+        {
+          "episode": 353,
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 7.97720086624871,
+          "two_pad_frames": 65
+        },
+        {
+          "episode": 353,
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 8.625441374793468,
+          "two_pad_frames": 57
+        },
+        {
+          "episode": 353,
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 8.97790899583939,
+          "two_pad_frames": 60
+        },
+        {
+          "episode": 353,
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 8.04612593285937,
+          "two_pad_frames": 51
+        }
+      ]
+    },
+    {
+      "case": "pixelscale20",
+      "fit_stable_lifts": 14,
+      "fit_n": 15,
+      "rows": [
+        {
+          "episode": 0,
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 8.587296217354583,
+          "two_pad_frames": 63
+        },
+        {
+          "episode": 0,
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 10.465826221168193,
+          "two_pad_frames": 60
+        },
+        {
+          "episode": 0,
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 10.655726395967134,
+          "two_pad_frames": 63
+        },
+        {
+          "episode": 0,
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 11.354996491243075,
+          "two_pad_frames": 62
+        },
+        {
+          "episode": 0,
+          "color": "blue",
+          "stable_lift": false,
+          "max_z_cm": 1.0534738391264742,
+          "two_pad_frames": 0
+        },
+        {
+          "episode": 20,
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 14.378230980884954,
+          "two_pad_frames": 49
+        },
+        {
+          "episode": 20,
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 13.637444377186952,
+          "two_pad_frames": 63
+        },
+        {
+          "episode": 20,
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 16.345496320362756,
+          "two_pad_frames": 62
+        },
+        {
+          "episode": 20,
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 11.011631409990576,
+          "two_pad_frames": 63
+        },
+        {
+          "episode": 20,
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 10.33417989226876,
+          "two_pad_frames": 44
+        },
+        {
+          "episode": 353,
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 9.17199557288691,
+          "two_pad_frames": 60
+        },
+        {
+          "episode": 353,
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 7.821546577909112,
+          "two_pad_frames": 65
+        },
+        {
+          "episode": 353,
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 9.182954519640841,
+          "two_pad_frames": 58
+        },
+        {
+          "episode": 353,
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 8.692591527387034,
+          "two_pad_frames": 59
+        },
+        {
+          "episode": 353,
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 7.731251372931528,
+          "two_pad_frames": 53
+        }
+      ]
+    },
+    {
+      "case": "pixelscale40",
+      "fit_stable_lifts": 14,
+      "fit_n": 15,
+      "rows": [
+        {
+          "episode": 0,
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 8.732518905308815,
+          "two_pad_frames": 63
+        },
+        {
+          "episode": 0,
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 10.457824127246747,
+          "two_pad_frames": 60
+        },
+        {
+          "episode": 0,
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 10.745311751167117,
+          "two_pad_frames": 64
+        },
+        {
+          "episode": 0,
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 11.311904987420904,
+          "two_pad_frames": 62
+        },
+        {
+          "episode": 0,
+          "color": "blue",
+          "stable_lift": false,
+          "max_z_cm": 1.0764031844612614,
+          "two_pad_frames": 0
+        },
+        {
+          "episode": 20,
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 14.391648607783807,
+          "two_pad_frames": 49
+        },
+        {
+          "episode": 20,
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 13.584614889927016,
+          "two_pad_frames": 63
+        },
+        {
+          "episode": 20,
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 16.33192141832262,
+          "two_pad_frames": 63
+        },
+        {
+          "episode": 20,
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 9.403494035361113,
+          "two_pad_frames": 62
+        },
+        {
+          "episode": 20,
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 10.469797736811593,
+          "two_pad_frames": 45
+        },
+        {
+          "episode": 353,
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 9.107567388847079,
+          "two_pad_frames": 59
+        },
+        {
+          "episode": 353,
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 7.406704059256396,
+          "two_pad_frames": 65
+        },
+        {
+          "episode": 353,
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 9.438322597472078,
+          "two_pad_frames": 61
+        },
+        {
+          "episode": 353,
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 8.610788532106339,
+          "two_pad_frames": 59
+        },
+        {
+          "episode": 353,
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 7.6833745601719015,
+          "two_pad_frames": 51
+        }
+      ]
+    }
+  ],
+  "seconds": 14.34802508354187
+}

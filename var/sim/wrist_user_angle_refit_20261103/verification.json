@@ -1,0 +1,27 @@
+{
+  "changed_only": "cameras.wrist",
+  "initial_state_unchanged": true,
+  "initial_top_rgb_identical": true,
+  "identical_30_commands_qpos_equal": true,
+  "final_top_rgb_identical": true,
+  "camera": {
+    "position": [
+      -0.01553162691210634,
+      0.0516299947088356,
+      -0.03456112154421069
+    ],
+    "xyaxes": [
+      0.9646345008764384,
+      0.26351182006488305,
+      0.006465323267824807,
+      -0.18294634200736704,
+      0.6869647050233405,
+      -0.7032852408506228
+    ],
+    "fovy": 44.01323427567307,
+    "calibration_status": "Camera-only visual fit to latest user real wrist screenshot; manual finger outlines/three visible inner goal corners; joints and initial jaw fixed."
+  },
+  "reference": "manually traced user screenshot; exact source frame unknown",
+  "remaining_mismatch": "right fingertip height, CAD appearance, different block layout; approximate camera fit only",
+  "rollout_tested": false
+}

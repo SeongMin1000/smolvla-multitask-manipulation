@@ -1,0 +1,866 @@
+[
+  {
+    "case": "current",
+    "episode": 0,
+    "stats": [
+      {
+        "color": "red",
+        "close": 114,
+        "opening": 198,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.993879843198537
+      },
+      {
+        "color": "yellow",
+        "close": 381,
+        "opening": 473,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0704972209476986
+      },
+      {
+        "color": "wood",
+        "close": 675,
+        "opening": 780,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 62,
+        "max_center_height_cm": 11.004565667489388
+      },
+      {
+        "color": "green",
+        "close": 940,
+        "opening": 1039,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 58,
+        "max_center_height_cm": 11.338133036564058
+      },
+      {
+        "color": "blue",
+        "close": 1229,
+        "opening": 1308,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.057499507016166
+      }
+    ],
+    "lifts": 2,
+    "max_sampled_overlap_mm": 5.574905041011428
+  },
+  {
+    "case": "current",
+    "episode": 20,
+    "stats": [
+      {
+        "color": "red",
+        "close": 126,
+        "opening": 215,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 56,
+        "max_center_height_cm": 14.20622513166075
+      },
+      {
+        "color": "yellow",
+        "close": 405,
+        "opening": 500,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 55,
+        "max_center_height_cm": 13.459197100147833
+      },
+      {
+        "color": "wood",
+        "close": 708,
+        "opening": 822,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 75,
+        "max_center_height_cm": 16.648696026927286
+      },
+      {
+        "color": "green",
+        "close": 1076,
+        "opening": 1171,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 2.343734871949863
+      },
+      {
+        "color": "blue",
+        "close": 1373,
+        "opening": 1481,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 60,
+        "max_center_height_cm": 10.140673117457181
+      }
+    ],
+    "lifts": 4,
+    "max_sampled_overlap_mm": 4.337657203585763
+  },
+  {
+    "case": "current",
+    "episode": 353,
+    "stats": [
+      {
+        "color": "red",
+        "close": 121,
+        "opening": 311,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 140,
+        "max_center_height_cm": 15.506995776725892
+      },
+      {
+        "color": "yellow",
+        "close": 545,
+        "opening": 731,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0023485263543004
+      },
+      {
+        "color": "wood",
+        "close": 947,
+        "opening": 1112,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 160,
+        "max_center_height_cm": 16.738819578309883
+      },
+      {
+        "color": "green",
+        "close": 1325,
+        "opening": 1518,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 181,
+        "max_center_height_cm": 15.523311000455855
+      },
+      {
+        "color": "blue",
+        "close": 1727,
+        "opening": 1889,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0372623362885807
+      }
+    ],
+    "lifts": 3,
+    "max_sampled_overlap_mm": 3.4611308080219585
+  },
+  {
+    "case": "current",
+    "episode": 48,
+    "stats": [
+      {
+        "color": "red",
+        "close": 112,
+        "opening": 202,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 2.28500677800742
+      },
+      {
+        "color": "yellow",
+        "close": 378,
+        "opening": 443,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0419851945782075
+      },
+      {
+        "color": "wood",
+        "close": 613,
+        "opening": 713,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985384
+      },
+      {
+        "color": "green",
+        "close": 897,
+        "opening": 986,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0080606691231955
+      },
+      {
+        "color": "blue",
+        "close": 1187,
+        "opening": 1282,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 56,
+        "max_center_height_cm": 11.976239536070093
+      }
+    ],
+    "lifts": 1,
+    "max_sampled_overlap_mm": 3.0137830709806135
+  },
+  {
+    "case": "current",
+    "episode": 372,
+    "stats": [
+      {
+        "color": "red",
+        "close": 150,
+        "opening": 339,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985384
+      },
+      {
+        "color": "yellow",
+        "close": 549,
+        "opening": 752,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 191,
+        "max_center_height_cm": 15.530428369173057
+      },
+      {
+        "color": "wood",
+        "close": 978,
+        "opening": 1144,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 152,
+        "max_center_height_cm": 15.82455182711173
+      },
+      {
+        "color": "green",
+        "close": 1367,
+        "opening": 1521,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 131,
+        "max_center_height_cm": 15.958827601948794
+      },
+      {
+        "color": "blue",
+        "close": 1714,
+        "opening": 1902,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.2924206751116778
+      }
+    ],
+    "lifts": 3,
+    "max_sampled_overlap_mm": 5.34828785380018
+  },
+  {
+    "case": "current",
+    "episode": 400,
+    "stats": [
+      {
+        "color": "red",
+        "close": 115,
+        "opening": 310,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985368
+      },
+      {
+        "color": "yellow",
+        "close": 501,
+        "opening": 716,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985366
+      },
+      {
+        "color": "wood",
+        "close": 932,
+        "opening": 1122,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 179,
+        "max_center_height_cm": 15.43222738712307
+      },
+      {
+        "color": "green",
+        "close": 1345,
+        "opening": 1551,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 193,
+        "max_center_height_cm": 16.079798741514068
+      },
+      {
+        "color": "blue",
+        "close": 1764,
+        "opening": 1973,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 193,
+        "max_center_height_cm": 15.819741382246576
+      }
+    ],
+    "lifts": 3,
+    "max_sampled_overlap_mm": 5.569952098920311
+  },
+  {
+    "case": "refit_point_only",
+    "episode": 0,
+    "stats": [
+      {
+        "color": "red",
+        "close": 114,
+        "opening": 198,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985381
+      },
+      {
+        "color": "yellow",
+        "close": 381,
+        "opening": 473,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0560632668900838
+      },
+      {
+        "color": "wood",
+        "close": 675,
+        "opening": 780,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 63,
+        "max_center_height_cm": 11.060641283936432
+      },
+      {
+        "color": "green",
+        "close": 940,
+        "opening": 1039,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 60,
+        "max_center_height_cm": 11.407171660006656
+      },
+      {
+        "color": "blue",
+        "close": 1229,
+        "opening": 1308,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0253370268945563
+      }
+    ],
+    "lifts": 2,
+    "max_sampled_overlap_mm": 3.5147540625176763
+  },
+  {
+    "case": "refit_point_only",
+    "episode": 20,
+    "stats": [
+      {
+        "color": "red",
+        "close": 126,
+        "opening": 215,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 57,
+        "max_center_height_cm": 14.218638900550692
+      },
+      {
+        "color": "yellow",
+        "close": 405,
+        "opening": 500,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 55,
+        "max_center_height_cm": 13.519017396398386
+      },
+      {
+        "color": "wood",
+        "close": 708,
+        "opening": 822,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 72,
+        "max_center_height_cm": 16.205405461644045
+      },
+      {
+        "color": "green",
+        "close": 1076,
+        "opening": 1171,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 2.082892081156649
+      },
+      {
+        "color": "blue",
+        "close": 1373,
+        "opening": 1481,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 62,
+        "max_center_height_cm": 10.586131324596025
+      }
+    ],
+    "lifts": 4,
+    "max_sampled_overlap_mm": 4.014747364097329
+  },
+  {
+    "case": "refit_point_only",
+    "episode": 353,
+    "stats": [
+      {
+        "color": "red",
+        "close": 121,
+        "opening": 311,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 140,
+        "max_center_height_cm": 15.5154936464381
+      },
+      {
+        "color": "yellow",
+        "close": 545,
+        "opening": 731,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 2.1083363168976508
+      },
+      {
+        "color": "wood",
+        "close": 947,
+        "opening": 1112,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 159,
+        "max_center_height_cm": 16.607321169665138
+      },
+      {
+        "color": "green",
+        "close": 1325,
+        "opening": 1518,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 181,
+        "max_center_height_cm": 15.584316461300062
+      },
+      {
+        "color": "blue",
+        "close": 1727,
+        "opening": 1889,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.7078986336496875
+      }
+    ],
+    "lifts": 3,
+    "max_sampled_overlap_mm": 4.06865127706482
+  },
+  {
+    "case": "refit_point_only",
+    "episode": 48,
+    "stats": [
+      {
+        "color": "red",
+        "close": 112,
+        "opening": 202,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985381
+      },
+      {
+        "color": "yellow",
+        "close": 378,
+        "opening": 443,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.997314738741494
+      },
+      {
+        "color": "wood",
+        "close": 613,
+        "opening": 713,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985385
+      },
+      {
+        "color": "green",
+        "close": 897,
+        "opening": 986,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.126538067278233
+      },
+      {
+        "color": "blue",
+        "close": 1187,
+        "opening": 1282,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 56,
+        "max_center_height_cm": 11.766238339094333
+      }
+    ],
+    "lifts": 1,
+    "max_sampled_overlap_mm": 3.6638810692815698
+  },
+  {
+    "case": "refit_point_only",
+    "episode": 372,
+    "stats": [
+      {
+        "color": "red",
+        "close": 150,
+        "opening": 339,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9983049055077015
+      },
+      {
+        "color": "yellow",
+        "close": 549,
+        "opening": 752,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 191,
+        "max_center_height_cm": 15.503590702345353
+      },
+      {
+        "color": "wood",
+        "close": 978,
+        "opening": 1144,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 152,
+        "max_center_height_cm": 15.753991874762708
+      },
+      {
+        "color": "green",
+        "close": 1367,
+        "opening": 1521,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 133,
+        "max_center_height_cm": 16.52568877237977
+      },
+      {
+        "color": "blue",
+        "close": 1714,
+        "opening": 1902,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 175,
+        "max_center_height_cm": 15.667973647319162
+      }
+    ],
+    "lifts": 4,
+    "max_sampled_overlap_mm": 5.511525762019386
+  },
+  {
+    "case": "refit_point_only",
+    "episode": 400,
+    "stats": [
+      {
+        "color": "red",
+        "close": 115,
+        "opening": 310,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0889364129239285
+      },
+      {
+        "color": "yellow",
+        "close": 501,
+        "opening": 716,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985381
+      },
+      {
+        "color": "wood",
+        "close": 932,
+        "opening": 1122,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 179,
+        "max_center_height_cm": 15.236222100006207
+      },
+      {
+        "color": "green",
+        "close": 1345,
+        "opening": 1551,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 193,
+        "max_center_height_cm": 15.85924472143926
+      },
+      {
+        "color": "blue",
+        "close": 1764,
+        "opening": 1973,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 192,
+        "max_center_height_cm": 15.783591793176033
+      }
+    ],
+    "lifts": 3,
+    "max_sampled_overlap_mm": 4.975132434009084
+  },
+  {
+    "case": "clearance1mm",
+    "episode": 0,
+    "stats": [
+      {
+        "color": "red",
+        "close": 114,
+        "opening": 198,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0571319805296295
+      },
+      {
+        "color": "yellow",
+        "close": 381,
+        "opening": 473,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985382
+      },
+      {
+        "color": "wood",
+        "close": 675,
+        "opening": 780,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 68,
+        "max_center_height_cm": 11.514030320571335
+      },
+      {
+        "color": "green",
+        "close": 940,
+        "opening": 1039,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 60,
+        "max_center_height_cm": 11.52210711044526
+      },
+      {
+        "color": "blue",
+        "close": 1229,
+        "opening": 1308,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985382
+      }
+    ],
+    "lifts": 2,
+    "max_sampled_overlap_mm": 3.5520557823985133
+  },
+  {
+    "case": "clearance1mm",
+    "episode": 20,
+    "stats": [
+      {
+        "color": "red",
+        "close": 126,
+        "opening": 215,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 2.153108226797254
+      },
+      {
+        "color": "yellow",
+        "close": 405,
+        "opening": 500,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.1800396551721453
+      },
+      {
+        "color": "wood",
+        "close": 708,
+        "opening": 822,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985381
+      },
+      {
+        "color": "green",
+        "close": 1076,
+        "opening": 1171,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985384
+      },
+      {
+        "color": "blue",
+        "close": 1373,
+        "opening": 1481,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 74,
+        "max_center_height_cm": 11.771092353625285
+      }
+    ],
+    "lifts": 1,
+    "max_sampled_overlap_mm": 2.5121213972758945
+  },
+  {
+    "case": "clearance1mm",
+    "episode": 353,
+    "stats": [
+      {
+        "color": "red",
+        "close": 121,
+        "opening": 311,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0526753929451578
+      },
+      {
+        "color": "yellow",
+        "close": 545,
+        "opening": 731,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.9949982665437977
+      },
+      {
+        "color": "wood",
+        "close": 947,
+        "opening": 1112,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 160,
+        "max_center_height_cm": 17.124348323461362
+      },
+      {
+        "color": "green",
+        "close": 1325,
+        "opening": 1518,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.9688393747817963
+      },
+      {
+        "color": "blue",
+        "close": 1727,
+        "opening": 1889,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.2242774460155323
+      }
+    ],
+    "lifts": 1,
+    "max_sampled_overlap_mm": 4.214443832074881
+  },
+  {
+    "case": "clearance1mm",
+    "episode": 48,
+    "stats": [
+      {
+        "color": "red",
+        "close": 112,
+        "opening": 202,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 2.1755655108476706
+      },
+      {
+        "color": "yellow",
+        "close": 378,
+        "opening": 443,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985373
+      },
+      {
+        "color": "wood",
+        "close": 613,
+        "opening": 713,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985384
+      },
+      {
+        "color": "green",
+        "close": 897,
+        "opening": 986,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985375
+      },
+      {
+        "color": "blue",
+        "close": 1187,
+        "opening": 1282,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.2376689596810835
+      }
+    ],
+    "lifts": 0,
+    "max_sampled_overlap_mm": 3.4747983540744607
+  },
+  {
+    "case": "clearance1mm",
+    "episode": 372,
+    "stats": [
+      {
+        "color": "red",
+        "close": 150,
+        "opening": 339,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985375
+      },
+      {
+        "color": "yellow",
+        "close": 549,
+        "opening": 752,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 2.046068628290239
+      },
+      {
+        "color": "wood",
+        "close": 978,
+        "opening": 1144,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 154,
+        "max_center_height_cm": 17.15696132970694
+      },
+      {
+        "color": "green",
+        "close": 1367,
+        "opening": 1521,
+        "stable_lift_proxy": true,
+        "bilateral_airborne_longest_frames": 134,
+        "max_center_height_cm": 16.662027269748293
+      },
+      {
+        "color": "blue",
+        "close": 1714,
+        "opening": 1902,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0687622011638604
+      }
+    ],
+    "lifts": 2,
+    "max_sampled_overlap_mm": 4.127499382106977
+  },
+  {
+    "case": "clearance1mm",
+    "episode": 400,
+    "stats": [
+      {
+        "color": "red",
+        "close": 115,
+        "opening": 310,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985381
+      },
+      {
+        "color": "yellow",
+        "close": 501,
+        "opening": 716,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 0.9938798431985381
+      },
+      {
+        "color": "wood",
+        "close": 932,
+        "opening": 1122,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.1889783124440945
+      },
+      {
+        "color": "green",
+        "close": 1345,
+        "opening": 1551,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.0051020820493533
+      },
+      {
+        "color": "blue",
+        "close": 1764,
+        "opening": 1973,
+        "stable_lift_proxy": false,
+        "bilateral_airborne_longest_frames": 0,
+        "max_center_height_cm": 1.8734492214961045
+      }
+    ],
+    "lifts": 0,
+    "max_sampled_overlap_mm": 2.22546395444963
+  }
+]

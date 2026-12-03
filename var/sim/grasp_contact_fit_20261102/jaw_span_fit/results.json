@@ -1,0 +1,88 @@
+[
+  {
+    "span_rad": 1.8,
+    "fit_retained_count": 3,
+    "fit_mean_gripper_rmse": 9.552306969960531,
+    "episodes": [
+      {
+        "episode": 0,
+        "span_rad": 1.8,
+        "retained_before_opening": true,
+        "carry_gripper_rmse": 22.245447158813477,
+        "final_xyz": [
+          0.2975478953536321,
+          0.08872038834664872,
+          0.009938798431985385
+        ],
+        "final_center_error_cm": 9.607523030908702
+      },
+      {
+        "episode": 353,
+        "span_rad": 1.8,
+        "retained_before_opening": true,
+        "carry_gripper_rmse": 4.738868713378906,
+        "final_xyz": [
+          0.26822248685732575,
+          -0.012923454480700943,
+          0.00993879843198539
+        ],
+        "final_center_error_cm": 1.213247568063552
+      },
+      {
+        "episode": 372,
+        "span_rad": 1.8,
+        "retained_before_opening": true,
+        "carry_gripper_rmse": 1.672605037689209,
+        "final_xyz": [
+          0.2786266694061645,
+          -0.0006597259411495767,
+          0.009938798431985378
+        ],
+        "final_center_error_cm": 0.4714334556461125
+      }
+    ]
+  },
+  {
+    "span_rad": 1.4542349624615725,
+    "fit_retained_count": 2,
+    "fit_mean_gripper_rmse": 11.389833529790243,
+    "episodes": [
+      {
+        "episode": 0,
+        "span_rad": 1.4542349624615725,
+        "retained_before_opening": true,
+        "carry_gripper_rmse": 21.904006958007812,
+        "final_xyz": [
+          0.29672087338545655,
+          0.08870742470874926,
+          0.009938798431985377
+        ],
+        "final_center_error_cm": 9.58945295884854
+      },
+      {
+        "episode": 353,
+        "span_rad": 1.4542349624615725,
+        "retained_before_opening": true,
+        "carry_gripper_rmse": 10.569988250732422,
+        "final_xyz": [
+          0.26804220611988716,
+          -0.013544768511189064,
+          0.009938798431985375
+        ],
+        "final_center_error_cm": 1.2669707014615408
+      },
+      {
+        "episode": 372,
+        "span_rad": 1.4542349624615725,
+        "retained_before_opening": false,
+        "carry_gripper_rmse": 1.6955053806304932,
+        "final_xyz": [
+          0.02595074401933247,
+          -0.3315721978499804,
+          0.00993879843198539
+        ],
+        "final_center_error_cm": 41.20911546447247
+      }
+    ]
+  }
+]

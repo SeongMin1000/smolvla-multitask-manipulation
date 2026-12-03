@@ -1,0 +1,576 @@
+[
+  {
+    "task": "A",
+    "init": 0,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.439203898111979,
+    "video_sample_max_mae": 3.0426432291666665,
+    "other_goal_on_any": false,
+    "max_lift_mm": 111.04678520991884,
+    "first_lift_step": 58,
+    "min_correct_xy_after_lift_mm": 6.683217942566436,
+    "min_other_xy_after_lift_mm": 158.18893333766803,
+    "final_correct_xy_mm": 15.013570291635373,
+    "final_other_xy_mm": 175.01482431469944,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 111.04678520991884,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "A",
+    "init": 1,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.363824026925223,
+    "video_sample_max_mae": 2.7017745971679688,
+    "other_goal_on_any": false,
+    "max_lift_mm": 142.036239896695,
+    "first_lift_step": 68,
+    "min_correct_xy_after_lift_mm": 1.7584990913291445,
+    "min_other_xy_after_lift_mm": 162.37025088428393,
+    "final_correct_xy_mm": 1.7584990913291445,
+    "final_other_xy_mm": 162.90190266726,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 142.036239896695,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "A",
+    "init": 2,
+    "success": false,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.525896223764571,
+    "video_sample_max_mae": 2.8478215535481772,
+    "other_goal_on_any": false,
+    "max_lift_mm": 140.9970597108392,
+    "first_lift_step": 60,
+    "min_correct_xy_after_lift_mm": 9.662737214809022,
+    "min_other_xy_after_lift_mm": 169.36064139588848,
+    "final_correct_xy_mm": 32.28713488761584,
+    "final_other_xy_mm": 171.90186777736736,
+    "openings_after_lift": [
+      {
+        "step": 99,
+        "time_s": 5.0,
+        "correct_xy_mm": 31.81048618977044,
+        "other_xy_mm": 169.53839204895826,
+        "height_gain_mm": 11.482948351763223
+      },
+      {
+        "step": 102,
+        "time_s": 5.15,
+        "correct_xy_mm": 31.781632753235098,
+        "other_xy_mm": 169.7198158108876,
+        "height_gain_mm": 12.13573087885489
+      },
+      {
+        "step": 104,
+        "time_s": 5.25,
+        "correct_xy_mm": 32.42973180946373,
+        "other_xy_mm": 171.10192384551434,
+        "height_gain_mm": 18.00018573104245
+      },
+      {
+        "step": 290,
+        "time_s": 14.55,
+        "correct_xy_mm": 32.39195501771261,
+        "other_xy_mm": 172.21396839888956,
+        "height_gain_mm": 11.992409786343972
+      },
+      {
+        "step": 330,
+        "time_s": 16.55,
+        "correct_xy_mm": 32.28756649733499,
+        "other_xy_mm": 171.90160093216275,
+        "height_gain_mm": 11.995112128209694
+      }
+    ],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 140.9970597108392,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "A",
+    "init": 3,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.3340466817220054,
+    "video_sample_max_mae": 2.6552200317382812,
+    "other_goal_on_any": false,
+    "max_lift_mm": 134.6726731855683,
+    "first_lift_step": 63,
+    "min_correct_xy_after_lift_mm": 19.951739628210696,
+    "min_other_xy_after_lift_mm": 167.96737584253887,
+    "final_correct_xy_mm": 19.951739628210696,
+    "final_other_xy_mm": 193.6570757016837,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 134.6726731855683,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "A",
+    "init": 4,
+    "success": false,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.4728294251457092,
+    "video_sample_max_mae": 2.9289957682291665,
+    "other_goal_on_any": false,
+    "max_lift_mm": 127.0220637550994,
+    "first_lift_step": 60,
+    "min_correct_xy_after_lift_mm": 20.922473676006085,
+    "min_other_xy_after_lift_mm": 133.36890389516086,
+    "final_correct_xy_mm": 39.104513142011974,
+    "final_other_xy_mm": 173.58619885646837,
+    "openings_after_lift": [
+      {
+        "step": 100,
+        "time_s": 5.05,
+        "correct_xy_mm": 40.036935330151245,
+        "other_xy_mm": 174.47709388388702,
+        "height_gain_mm": 12.43063558200641
+      },
+      {
+        "step": 289,
+        "time_s": 14.5,
+        "correct_xy_mm": 39.105001940015974,
+        "other_xy_mm": 173.58596267640385,
+        "height_gain_mm": 13.03908723269165
+      },
+      {
+        "step": 310,
+        "time_s": 15.55,
+        "correct_xy_mm": 39.10490862316874,
+        "other_xy_mm": 173.58600776512984,
+        "height_gain_mm": 13.039074311488319
+      },
+      {
+        "step": 339,
+        "time_s": 17.0,
+        "correct_xy_mm": 39.10477975771709,
+        "other_xy_mm": 173.58607003066498,
+        "height_gain_mm": 13.039056468077902
+      },
+      {
+        "step": 387,
+        "time_s": 19.4,
+        "correct_xy_mm": 39.10456646488651,
+        "other_xy_mm": 173.5861730912475,
+        "height_gain_mm": 13.039026934553831
+      },
+      {
+        "step": 390,
+        "time_s": 19.55,
+        "correct_xy_mm": 39.10455313415529,
+        "other_xy_mm": 173.58617953254992,
+        "height_gain_mm": 13.039025088725008
+      }
+    ],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 127.0220637550994,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "A",
+    "init": 5,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.3804274664984812,
+    "video_sample_max_mae": 2.857213338216146,
+    "other_goal_on_any": false,
+    "max_lift_mm": 140.33856456223037,
+    "first_lift_step": 58,
+    "min_correct_xy_after_lift_mm": 0.7153789085500226,
+    "min_other_xy_after_lift_mm": 128.357712529977,
+    "final_correct_xy_mm": 18.819981493124228,
+    "final_other_xy_mm": 146.92027748310778,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 140.33856456223037,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "A",
+    "init": 6,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.3524856567382812,
+    "video_sample_max_mae": 2.925043741861979,
+    "other_goal_on_any": false,
+    "max_lift_mm": 132.30230173432454,
+    "first_lift_step": 61,
+    "min_correct_xy_after_lift_mm": 6.838901182195377,
+    "min_other_xy_after_lift_mm": 159.74991694473852,
+    "final_correct_xy_mm": 25.3307739952664,
+    "final_other_xy_mm": 185.04833066404677,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 132.30230173432454,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "A",
+    "init": 7,
+    "success": false,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.4279316493443077,
+    "video_sample_max_mae": 2.9716618855794272,
+    "other_goal_on_any": false,
+    "max_lift_mm": 12.183306878430834,
+    "first_lift_step": null,
+    "min_correct_xy_after_lift_mm": null,
+    "min_other_xy_after_lift_mm": null,
+    "final_correct_xy_mm": 212.94866172348245,
+    "final_other_xy_mm": 171.03820180556582,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 12.183306878430834,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "A",
+    "init": 8,
+    "success": false,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.479806688096788,
+    "video_sample_max_mae": 2.871068318684896,
+    "other_goal_on_any": false,
+    "max_lift_mm": 8.361692904759966,
+    "first_lift_step": null,
+    "min_correct_xy_after_lift_mm": null,
+    "min_other_xy_after_lift_mm": null,
+    "final_correct_xy_mm": 235.83290940706874,
+    "final_other_xy_mm": 186.22998425687612,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 8.361692904759966,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 13.783262284303488
+    }
+  },
+  {
+    "task": "A",
+    "init": 9,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.5161912706163196,
+    "video_sample_max_mae": 3.2080891927083335,
+    "other_goal_on_any": false,
+    "max_lift_mm": 122.07364625355366,
+    "first_lift_step": 59,
+    "min_correct_xy_after_lift_mm": 12.741837873274653,
+    "min_other_xy_after_lift_mm": 147.84405873463635,
+    "final_correct_xy_mm": 17.82941932174834,
+    "final_other_xy_mm": 177.33772277631311,
+    "openings_after_lift": [
+      {
+        "step": 81,
+        "time_s": 4.1,
+        "correct_xy_mm": 13.341649131092167,
+        "other_xy_mm": 172.78804904909651,
+        "height_gain_mm": 64.99122952352121
+      }
+    ],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 122.07364625355366,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "B",
+    "init": 0,
+    "success": false,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.1628836979941712,
+    "video_sample_max_mae": 2.7634480794270835,
+    "other_goal_on_any": false,
+    "max_lift_mm": 119.05856615076904,
+    "first_lift_step": 65,
+    "min_correct_xy_after_lift_mm": 27.89128498690967,
+    "min_other_xy_after_lift_mm": 154.68620792778242,
+    "final_correct_xy_mm": 38.14694549151969,
+    "final_other_xy_mm": 194.12408693597337,
+    "openings_after_lift": [
+      {
+        "step": 109,
+        "time_s": 5.5,
+        "correct_xy_mm": 38.737382100385275,
+        "other_xy_mm": 197.9666950099548,
+        "height_gain_mm": 42.28505938134619
+      },
+      {
+        "step": 113,
+        "time_s": 5.7,
+        "correct_xy_mm": 38.37920549957761,
+        "other_xy_mm": 198.51863241937644,
+        "height_gain_mm": 42.396219326207074
+      },
+      {
+        "step": 116,
+        "time_s": 5.85,
+        "correct_xy_mm": 38.86119781053635,
+        "other_xy_mm": 195.81060545418308,
+        "height_gain_mm": 44.431622504344844
+      },
+      {
+        "step": 121,
+        "time_s": 6.1,
+        "correct_xy_mm": 36.707783543036115,
+        "other_xy_mm": 192.2937816365408,
+        "height_gain_mm": 42.18678225057082
+      }
+    ],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 119.05856615076904,
+      "akita_black_bowl_3": 3.865664796400714,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "B",
+    "init": 1,
+    "success": false,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.209124610537575,
+    "video_sample_max_mae": 2.5769220987955728,
+    "other_goal_on_any": false,
+    "max_lift_mm": 111.05155756376561,
+    "first_lift_step": 52,
+    "min_correct_xy_after_lift_mm": 4.037628082761794,
+    "min_other_xy_after_lift_mm": 108.7984778345169,
+    "final_correct_xy_mm": 45.961490417846576,
+    "final_other_xy_mm": 178.24943923198637,
+    "openings_after_lift": [
+      {
+        "step": 94,
+        "time_s": 4.75,
+        "correct_xy_mm": 40.456513132743126,
+        "other_xy_mm": 171.22829212095704,
+        "height_gain_mm": 31.42962205082256
+      }
+    ],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 111.05155756376561,
+      "akita_black_bowl_3": 11.910448387750128,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "B",
+    "init": 2,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.4756846957736545,
+    "video_sample_max_mae": 2.7783025105794272,
+    "other_goal_on_any": false,
+    "max_lift_mm": 121.45461150945613,
+    "first_lift_step": 57,
+    "min_correct_xy_after_lift_mm": 28.598874577874135,
+    "min_other_xy_after_lift_mm": 113.82149072946231,
+    "final_correct_xy_mm": 28.598874577874135,
+    "final_other_xy_mm": 154.60729630286573,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 121.45461150945613,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "B",
+    "init": 3,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.4085792541503905,
+    "video_sample_max_mae": 2.7285868326822915,
+    "other_goal_on_any": false,
+    "max_lift_mm": 114.20955234820119,
+    "first_lift_step": 55,
+    "min_correct_xy_after_lift_mm": 26.993806423830645,
+    "min_other_xy_after_lift_mm": 117.10308475024163,
+    "final_correct_xy_mm": 29.431324354286108,
+    "final_other_xy_mm": 162.2845972693657,
+    "openings_after_lift": [
+      {
+        "step": 90,
+        "time_s": 4.55,
+        "correct_xy_mm": 42.10521340147395,
+        "other_xy_mm": 149.07957972022896,
+        "height_gain_mm": 51.44992450552899
+      },
+      {
+        "step": 92,
+        "time_s": 4.65,
+        "correct_xy_mm": 35.16349549481919,
+        "other_xy_mm": 155.15192143671572,
+        "height_gain_mm": 52.37200811806764
+      }
+    ],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 114.20955234820119,
+      "akita_black_bowl_3": 4.223506514754116,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "B",
+    "init": 4,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.5620193481445312,
+    "video_sample_max_mae": 2.979034423828125,
+    "other_goal_on_any": false,
+    "max_lift_mm": 93.90509555226045,
+    "first_lift_step": 83,
+    "min_correct_xy_after_lift_mm": 19.616152886039604,
+    "min_other_xy_after_lift_mm": 136.55003359173918,
+    "final_correct_xy_mm": 19.616152886039604,
+    "final_other_xy_mm": 169.25979591958728,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 93.90509555226045,
+      "akita_black_bowl_3": 3.8922697205561185,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "B",
+    "init": 5,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.464380173456101,
+    "video_sample_max_mae": 2.9227472941080728,
+    "other_goal_on_any": false,
+    "max_lift_mm": 130.4709264113113,
+    "first_lift_step": 59,
+    "min_correct_xy_after_lift_mm": 14.369408272499713,
+    "min_other_xy_after_lift_mm": 108.17095223671329,
+    "final_correct_xy_mm": 21.539890890727964,
+    "final_other_xy_mm": 190.94519342307302,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 130.4709264113113,
+      "akita_black_bowl_3": 5.543569431287754,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "B",
+    "init": 6,
+    "success": false,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.4533375331333707,
+    "video_sample_max_mae": 3.077662150065104,
+    "other_goal_on_any": false,
+    "max_lift_mm": 7.767656467282169,
+    "first_lift_step": null,
+    "min_correct_xy_after_lift_mm": null,
+    "min_other_xy_after_lift_mm": null,
+    "final_correct_xy_mm": 172.01400696029435,
+    "final_other_xy_mm": 196.01183762138714,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 7.767656467282169,
+      "akita_black_bowl_3": 7.1185783444469575,
+      "akita_black_bowl_1": 0.1086053656463859
+    }
+  },
+  {
+    "task": "B",
+    "init": 7,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.524778093610491,
+    "video_sample_max_mae": 2.93585205078125,
+    "other_goal_on_any": false,
+    "max_lift_mm": 139.46475918456903,
+    "first_lift_step": 56,
+    "min_correct_xy_after_lift_mm": 16.815962726184747,
+    "min_other_xy_after_lift_mm": 115.60328279731387,
+    "final_correct_xy_mm": 16.815962726184747,
+    "final_other_xy_mm": 167.7244751729264,
+    "openings_after_lift": [
+      {
+        "step": 105,
+        "time_s": 5.3,
+        "correct_xy_mm": 18.81463475606692,
+        "other_xy_mm": 161.8870365436766,
+        "height_gain_mm": 52.912737293475345
+      },
+      {
+        "step": 108,
+        "time_s": 5.45,
+        "correct_xy_mm": 17.210782862365427,
+        "other_xy_mm": 166.28566605795515,
+        "height_gain_mm": 55.024512891085784
+      }
+    ],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 139.46475918456903,
+      "akita_black_bowl_3": 0.1224008404376864,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "B",
+    "init": 8,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.401259104410807,
+    "video_sample_max_mae": 2.7653681437174478,
+    "other_goal_on_any": false,
+    "max_lift_mm": 124.94820085553604,
+    "first_lift_step": 61,
+    "min_correct_xy_after_lift_mm": 29.710153041007448,
+    "min_other_xy_after_lift_mm": 115.68506657312737,
+    "final_correct_xy_mm": 29.710153041007448,
+    "final_other_xy_mm": 147.06802043431082,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 124.94820085553604,
+      "akita_black_bowl_3": 4.914957330015568e-10,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  },
+  {
+    "task": "B",
+    "init": 9,
+    "success": true,
+    "success_trace_mismatches": [],
+    "video_sample_mae": 2.505931091308594,
+    "video_sample_max_mae": 2.8891169230143228,
+    "other_goal_on_any": false,
+    "max_lift_mm": 100.4611999751892,
+    "first_lift_step": 52,
+    "min_correct_xy_after_lift_mm": 4.61295714558774,
+    "min_other_xy_after_lift_mm": 142.99024611548546,
+    "final_correct_xy_mm": 28.06390777950318,
+    "final_other_xy_mm": 182.88466331930667,
+    "openings_after_lift": [],
+    "max_object_height_gains_mm": {
+      "akita_black_bowl_2": 100.4611999751892,
+      "akita_black_bowl_3": 3.5731197425025174,
+      "akita_black_bowl_1": 4.914957330015568e-10
+    }
+  }
+]

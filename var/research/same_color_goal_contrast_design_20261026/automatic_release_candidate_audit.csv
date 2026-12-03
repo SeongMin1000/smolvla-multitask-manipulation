@@ -1,0 +1,11 @@
+task,color,candidate_episodes,release_candidates,release_plus3_available
+Task1,Blue,15,15,15
+Task1,Green,15,15,15
+Task1,Red,35,35,35
+Task1,Wood,15,15,15
+Task1,Yellow,15,14,14
+Task2,Blue,15,15,15
+Task2,Green,15,15,15
+Task2,Red,35,35,35
+Task2,Wood,15,15,15
+Task2,Yellow,15,15,15

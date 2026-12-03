@@ -1,0 +1,37 @@
+{
+  "BASE575": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+    "kind": "standard",
+    "step": 0
+  },
+  "OFF_030000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/OFF/checkpoints/030000/pretrained_model",
+    "kind": "standard",
+    "step": 30000
+  },
+  "OFF_050000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/OFF/checkpoints/050000/pretrained_model",
+    "kind": "standard",
+    "step": 50000
+  },
+  "GLOBAL_030000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/GLOBAL/checkpoints/030000/pretrained_model",
+    "kind": "standard",
+    "step": 30000
+  },
+  "GLOBAL_050000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/GLOBAL/checkpoints/050000/pretrained_model",
+    "kind": "standard",
+    "step": 50000
+  },
+  "LORASP_030000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/LORASP/checkpoints/030000/pretrained_model",
+    "kind": "lora_sp",
+    "step": 30000
+  },
+  "LORASP_050000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/LORASP/checkpoints/050000/pretrained_model",
+    "kind": "lora_sp",
+    "step": 50000
+  }
+}

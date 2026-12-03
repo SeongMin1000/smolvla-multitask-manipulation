@@ -1,0 +1,10 @@
+.mode{display:flex;gap:4px;align-items:center;margin-top:20px;flex-wrap:wrap}
+.mode a{display:inline-block;padding:7px 15px;border:1px solid var(--line);border-radius:6px;text-decoration:none;background:white;font-size:1rem;font-weight:600}
+.mode a[aria-current]{background:var(--ink);color:white;border-color:var(--ink)}
+.mode-note{font-size:.96rem;color:var(--sub);margin-top:8px}
+.trace-panel{background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.trace-panel canvas{display:block;width:100%;height:auto;background:#f6f8f7}
+.trace-key{margin:8px 0;color:var(--sub);font-size:.95rem}
+.trace-panel .trace-foot{padding:8px 14px 12px;color:var(--sub);font-size:.9rem;min-height:2.5rem}
+
+.pair-outcomes{display:flex;gap:5px;align-items:center;flex-wrap:wrap}

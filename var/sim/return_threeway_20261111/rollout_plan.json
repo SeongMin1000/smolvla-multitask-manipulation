@@ -1,0 +1,19 @@
+{
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "task": 2,
+  "seconds": 20,
+  "threshold_remaining": 0.2,
+  "latency_ms": 120,
+  "seed": 1030,
+  "starts": [
+    [
+      353,
+      326
+    ],
+    [
+      372,
+      354
+    ]
+  ],
+  "note": "Recorded state and fitted placed blocks at initialization only; all subsequent frames/state from physics. No automatic attachment or GT replay."
+}

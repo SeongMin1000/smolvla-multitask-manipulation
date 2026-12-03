@@ -1,0 +1,4 @@
+{
+  "575": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+  "755_ON": "/home/eslab/lerobot/outputs/train/smolvla_865base_rwfm755_masked575_samecolor_pcgrad_expertonly_30k/checkpoints/020000/pretrained_model"
+}

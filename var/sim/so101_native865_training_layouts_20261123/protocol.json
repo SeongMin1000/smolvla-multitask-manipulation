@@ -1,0 +1,44 @@
+{
+  "repo_id": "eslab1234/multitask_5blocks_v3_865ep_trimmed_merged",
+  "episodes_training_filter": null,
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "checkpoint_step": 150000,
+  "layouts_file": "/home/eslab/lerobot/var/sim/full_expert_replay_20261116/cases.json",
+  "layouts_sha256": "eb03e0503b3a7328e4984ce2916ccd9c8d8195a3603af949e4681bd72ebc091a",
+  "episodes": {
+    "1": [
+      0,
+      39,
+      78,
+      117,
+      156,
+      196,
+      235,
+      274,
+      313,
+      352
+    ],
+    "2": [
+      353,
+      378,
+      402,
+      427,
+      451,
+      476,
+      500,
+      525,
+      549,
+      574
+    ]
+  },
+  "scene": "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113/ep353/scene.xml",
+  "steps": 2700,
+  "fps": 30,
+  "delay_ms": 120,
+  "chunk": 50,
+  "queue": "latest_only",
+  "request_remaining_fraction": 0.2,
+  "seed": 1030,
+  "jaw_offset_change_deg": 0,
+  "inputs": "Rendered simulator images + simulator encoder state on every inference; initialize once from real state and Top-derived five block poses; no demonstration controls or corrections."
+}

@@ -1,0 +1,89 @@
+{
+  "task": "slot",
+  "layout_index": 0,
+  "success": false,
+  "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+  "error": "yellow: insufficient pregrasp clearance {'fixed': 0.0, 'moving': 0.04486372896825892}; contact frames=0",
+  "events": [
+    {
+      "stage": "block_hover",
+      "color": "red",
+      "tcp": [
+        0.19508326756596592,
+        -0.07492417436561068,
+        0.06518037072829114
+      ]
+    },
+    {
+      "stage": "pregrasp_clearance",
+      "color": "red",
+      "clearance_m": {
+        "fixed": 0.004752864928001643,
+        "moving": 0.04486135485855036
+      },
+      "descent_contact_frames": 0
+    },
+    {
+      "stage": "lift",
+      "color": "red",
+      "success": true
+    },
+    {
+      "stage": "red_return_observe",
+      "pose": "observe",
+      "max_joint_error_deg": 0.03724228413409717,
+      "tcp": [
+        0.15495291317435705,
+        -0.012689172879811294,
+        0.20719375029320647
+      ]
+    },
+    {
+      "stage": "block_hover",
+      "color": "yellow",
+      "tcp": [
+        0.19508322013916313,
+        0.07490864984784909,
+        0.06518035916318163
+      ]
+    },
+    {
+      "stage": "pregrasp_clearance",
+      "color": "yellow",
+      "clearance_m": {
+        "fixed": 0.0,
+        "moving": 0.04486372896825892
+      },
+      "descent_contact_frames": 0
+    }
+  ],
+  "sim_seconds": 28.266666666657198,
+  "max_finger_penetration_m": 0.00027947651408944643,
+  "final_positions": {
+    "red": [
+      0.2699468427491667,
+      -0.05006796538124352,
+      0.009938798431985394
+    ],
+    "yellow": [
+      0.20000000000000007,
+      0.07500000000000005,
+      0.009938798431985384
+    ],
+    "wood": [
+      0.4,
+      -0.14999999999999997,
+      0.009938798431985384
+    ],
+    "green": [
+      0.4,
+      -0.08999999999999997,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.4,
+      -0.030000000000000217,
+      0.009938798431985382
+    ]
+  }
+}

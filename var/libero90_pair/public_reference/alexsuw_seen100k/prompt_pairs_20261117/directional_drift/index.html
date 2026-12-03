@@ -1,0 +1,19 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>하강 방향 편향 분석</title>
+<style>body{max-width:1200px;margin:30px auto;padding:0 18px;background:#111c27;color:#e4edf5;font:17px/1.6 sans-serif}a{color:#89ceff}table{border-collapse:collapse;width:100%}td,th{border:1px solid #526575;padding:8px}img{max-width:100%}</style>
+<h1>목표에 내려놓을 때 다른 작업의 목표 쪽으로 치우치는가?</h1>
+<p>같은 초기 배치의 공개 모델 A/B 실행 20회에서 저장한 실제 물체 XYZ를 사용했다. 새 모델 추론·학습 없이 전체 성공/실패를 분석했다.</p>
+<p><b>A는 분석 가능한 8회 모두 마지막 30mm 하강 구간에서 뒤쪽 그릇 방향으로 움직였다.
+그중 init2·4는 다른 목표 쪽 오차가 커지면서 1cm 이상 남았다.
+B는 10회 모두 접시 반대 방향으로 움직였다. 따라서 서로 상대 목표로 끌리는 대칭적인 혼동 패턴은 아니다.</b></p>
+<p>A에서 그 방향으로 움직인 모든 경우를 나쁜 편향으로 세면 안 된다. 음수 오차가 0으로 가까워지는 경우는 정답 방향 보정이다.
+B도 접시 쪽에 오차가 남은 경우가 있지만, 하강 중에는 그 오차를 줄였다.
+두 작업에서 공통으로 ‘접시→뒤쪽 그릇’ 방향 성분이 나타났으며, 자연스러운 배치 궤적·파지 자세·접촉·제어 중 무엇 때문인지는 이 분석만으로 확정할 수 없다.</p>
+<h2>측정 기준</h2><p>+는 현재 지시의 목표에서 다른 작업 목표로 향하는 방향, −는 그 반대다.
+그릇과 목표의 몸체 원점 사이 수평 오차를 그 방향으로 투영했다. 실제 물체 이동과 목표 자체의 이동도 분리했다.</p>
+<p>지속 열기 시작=파지 후 0.25초 이상 이어지는 첫 열기 명령의 시작. 실제 접촉 해제 시점은 아니다.
+그때 그릇 높이보다 30mm 높은 지점을 하강하며 통과한 순간부터 지속 열기 시작까지 비교했다.
+10/20/40/60mm 기준과 최초 열기 전 0.5/1초 기준도 JSON에 저장했다. A7·8은 집어 운반하지 못해 하강 비교에서 제외했다.</p>
+<p>마지막 1초 전체에는 목표로 이동하는 운송 과정이 섞여 A의 방향 변화 부호가 달라진다. 따라서 이 결과는 전체 운송이 아니라 배치 끝부분의 국소 움직임을 뜻한다.</p>
+<h2>실행별 수치 (mm)</h2><table><tr><th>배치</th><th>작업</th><th>공식 성공 경험</th><th>하강 시작 방향 오차</th><th>열기 방향 오차</th><th>변화</th><th>실제 그릇 이동: 접시→뒤쪽</th></tr><tr><td>0</td><td>A</td><td>True</td><td>-9.5</td><td>-7.4</td><td>+2.0</td><td>+2.4</td></tr><tr><td>0</td><td>B</td><td>True</td><td>-2.3</td><td>-22.3</td><td>-20.0</td><td>+20.2</td></tr><tr><td>1</td><td>A</td><td>True</td><td>-13.2</td><td>+1.3</td><td>+14.5</td><td>+14.5</td></tr><tr><td>1</td><td>B</td><td>True</td><td>+14.8</td><td>+4.3</td><td>-10.5</td><td>+8.5</td></tr><tr><td>2</td><td>A</td><td>False</td><td>+9.1</td><td>+21.0</td><td>+11.9</td><td>+11.8</td></tr><tr><td>2</td><td>B</td><td>False</td><td>+59.7</td><td>+31.4</td><td>-28.4</td><td>+34.2</td></tr><tr><td>3</td><td>A</td><td>True</td><td>-27.5</td><td>-19.5</td><td>+8.0</td><td>+6.3</td></tr><tr><td>3</td><td>B</td><td>True</td><td>+15.7</td><td>+3.6</td><td>-12.1</td><td>+8.6</td></tr><tr><td>4</td><td>A</td><td>False</td><td>+2.1</td><td>+10.7</td><td>+8.6</td><td>+10.4</td></tr><tr><td>4</td><td>B</td><td>True</td><td>-12.3</td><td>-43.1</td><td>-30.8</td><td>+33.5</td></tr><tr><td>5</td><td>A</td><td>True</td><td>-0.7</td><td>+4.7</td><td>+5.4</td><td>+9.6</td></tr><tr><td>5</td><td>B</td><td>False</td><td>+2.0</td><td>-20.7</td><td>-22.7</td><td>+22.3</td></tr><tr><td>6</td><td>A</td><td>True</td><td>+0.7</td><td>+8.9</td><td>+8.2</td><td>+8.1</td></tr><tr><td>6</td><td>B</td><td>False</td><td>+36.8</td><td>+22.8</td><td>-14.0</td><td>+13.9</td></tr><tr><td>7</td><td>A</td><td>False</td><td colspan="4">집어 운반하지 못해 제외</td></tr><tr><td>7</td><td>B</td><td>True</td><td>+23.7</td><td>-1.9</td><td>-25.6</td><td>+25.0</td></tr><tr><td>8</td><td>A</td><td>False</td><td colspan="4">집어 운반하지 못해 제외</td></tr><tr><td>8</td><td>B</td><td>True</td><td>+20.4</td><td>+5.3</td><td>-15.0</td><td>+14.9</td></tr><tr><td>9</td><td>A</td><td>True</td><td>-12.9</td><td>-1.9</td><td>+10.9</td><td>+11.2</td></tr><tr><td>9</td><td>B</td><td>True</td><td>+9.3</td><td>-23.7</td><td>-33.0</td><td>+34.1</td></tr></table><h2>하강 중 방향 오차 변화</h2><img src="descent_change.png">
+<h2>전체 시간 곡선</h2><p>파랑=방향 오차, 회색=초기 대비 높이, 초록 음영=마지막 30mm 하강 구간, 주황 점선=첫 열기 명령, 빨강 점선=지속 열기 명령 시작.</p><img src="all_descent_curves.png">
+<p><a href="../">원본 A/B 영상</a> · <a href="metrics.csv">수치 CSV</a> · <a href="summary.json">구간·민감도 포함 JSON</a></p></html>

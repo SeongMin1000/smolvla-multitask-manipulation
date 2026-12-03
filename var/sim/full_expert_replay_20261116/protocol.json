@@ -1,0 +1,340 @@
+{
+  "episodes": {
+    "1": [
+      0,
+      39,
+      78,
+      117,
+      156,
+      196,
+      235,
+      274,
+      313,
+      352
+    ],
+    "2": [
+      353,
+      378,
+      402,
+      427,
+      451,
+      476,
+      500,
+      525,
+      549,
+      574
+    ]
+  },
+  "selection": "10 evenly spaced original full episodes per task, selected before results; no placement-only additions.",
+  "dataset": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017",
+  "calibration": "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113/ep353",
+  "control_hz": 30,
+  "replay": "Every recorded action; reset recorded observation.state only once, before frame0. No subsequent forcing.",
+  "tail": "Hold final recorded command 5 seconds to test settling; labelled separately from recorded demonstration.",
+  "task1": "All five flat <=15deg, table-supported, no finger contact, whole footprints inside target, stable >=5s. Separate per-color endpoint check <=15mm against image-estimated actual final block centres.",
+  "task2": "Ordered red/yellow/wood/green/blue contacting tower, adjacent XY distance <25mm, Z difference12..28mm, base on table inside goal, all flat <=15deg, no finger contact, position range <3mm for5s.",
+  "limitations": "Initial block poses and Task1 references inferred from RGB with frozen approximate camera. Historical joint calibration may differ by session. Not a model or hardware success rate.",
+  "source_sha256": {
+    "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113/ep353/scene.xml": "4ebafcc63b03649a57cb09ad56e9bf982f96ce0ec940cfa26b9739c10c92c5e0",
+    "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113/ep353/config.json": "e869140900921d3fcdf98f39a55b5c674d810c295bd0db5a2fd7a113901b6806",
+    "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113/wrist_response.json": "5beb079dea5ce6d726bf0de626a2e042b407b6b7ec186f6a1a82cd1bf4821084"
+  },
+  "manual_roi_review": "All20 initial actual images and Task1 final images reviewed before physics replay. Blue background/robot confusion corrected with per-image ROI and saturation threshold; episode574 wood/yellow separation constrained. No case discarded.",
+  "overrides": {
+    "0": {
+      "initial": {
+        "blue": [
+          10,
+          78,
+          203,
+          271
+        ]
+      },
+      "final": {
+        "blue": [
+          210,
+          325,
+          190,
+          260
+        ]
+      }
+    },
+    "352": {
+      "initial": {
+        "blue": [
+          260,
+          328,
+          104,
+          172
+        ]
+      },
+      "final": {
+        "blue": [
+          210,
+          325,
+          190,
+          260
+        ]
+      }
+    },
+    "378": {
+      "initial": {
+        "blue": [
+          332,
+          400,
+          282,
+          350
+        ]
+      }
+    },
+    "402": {
+      "initial": {
+        "blue": [
+          309,
+          377,
+          121,
+          189
+        ]
+      }
+    },
+    "427": {
+      "initial": {
+        "blue": [
+          579,
+          640,
+          125,
+          193
+        ]
+      }
+    },
+    "476": {
+      "initial": {
+        "blue": [
+          402,
+          470,
+          162,
+          230
+        ]
+      }
+    },
+    "574": {
+      "initial": {
+        "wood": [
+          445,
+          515,
+          225,
+          271
+        ],
+        "yellow": [
+          460,
+          535,
+          270,
+          315
+        ],
+        "blue": [
+          431,
+          499,
+          141,
+          209
+        ]
+      }
+    },
+    "39": {
+      "final": {
+        "blue": [
+          210,
+          325,
+          190,
+          260
+        ]
+      },
+      "initial": {
+        "blue": [
+          368,
+          436,
+          293,
+          361
+        ]
+      }
+    },
+    "78": {
+      "final": {
+        "blue": [
+          210,
+          325,
+          190,
+          260
+        ]
+      },
+      "initial": {
+        "blue": [
+          500,
+          568,
+          270,
+          338
+        ]
+      }
+    },
+    "117": {
+      "final": {
+        "blue": [
+          210,
+          325,
+          190,
+          260
+        ]
+      },
+      "initial": {
+        "blue": [
+          392,
+          460,
+          213,
+          281
+        ]
+      }
+    },
+    "156": {
+      "final": {
+        "blue": [
+          210,
+          325,
+          190,
+          260
+        ]
+      },
+      "initial": {
+        "blue": [
+          184,
+          252,
+          126,
+          194
+        ]
+      }
+    },
+    "196": {
+      "final": {
+        "blue": [
+          210,
+          325,
+          190,
+          260
+        ]
+      },
+      "initial": {
+        "blue": [
+          384,
+          452,
+          165,
+          233
+        ]
+      }
+    },
+    "235": {
+      "final": {
+        "blue": [
+          210,
+          325,
+          190,
+          260
+        ]
+      },
+      "initial": {
+        "blue": [
+          139,
+          207,
+          279,
+          347
+        ]
+      }
+    },
+    "274": {
+      "final": {
+        "blue": [
+          210,
+          325,
+          190,
+          260
+        ]
+      },
+      "initial": {
+        "blue": [
+          324,
+          392,
+          162,
+          230
+        ]
+      }
+    },
+    "313": {
+      "final": {
+        "blue": [
+          210,
+          325,
+          190,
+          260
+        ]
+      },
+      "initial": {
+        "blue": [
+          283,
+          351,
+          291,
+          359
+        ]
+      }
+    },
+    "353": {
+      "initial": {
+        "blue": [
+          481,
+          549,
+          124,
+          192
+        ]
+      }
+    },
+    "451": {
+      "initial": {
+        "blue": [
+          505,
+          573,
+          182,
+          250
+        ]
+      }
+    },
+    "500": {
+      "initial": {
+        "blue": [
+          410,
+          478,
+          45,
+          110
+        ]
+      }
+    },
+    "525": {
+      "initial": {
+        "blue": [
+          15,
+          83,
+          129,
+          197
+        ]
+      }
+    },
+    "549": {
+      "initial": {
+        "blue": [
+          468,
+          536,
+          136,
+          204
+        ]
+      }
+    }
+  },
+  "cases_sha256": "eb03e0503b3a7328e4984ce2916ccd9c8d8195a3603af949e4681bd72ebc091a",
+  "metric_review": "The two broad faces of unmarked4x4x2cm blocks are equivalent. Flatness uses min(theta,180-theta)<=15deg. Raw directed normal tilt retained in traces; old derived metrics retained separately. This changes no actions or physical trajectories.",
+  "secondary_boundary_review": "Post-replay supplement: full oriented extent may cross target boundary by<=20mm, as project graduation requirements permit. Retains original stricter full-footprint metric. Endpoint distance thresholds10/15/20mm are separate from containment."
+}

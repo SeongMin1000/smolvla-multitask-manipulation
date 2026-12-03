@@ -1,0 +1,758 @@
+[
+  {
+    "label": "ep0 f0 initial ",
+    "images": {
+      "top": {
+        "real": "0_real_top.png",
+        "current": "0_current_top.png",
+        "shoulder_6": "0_shoulder_6_top.png",
+        "shoulder_3": "0_shoulder_3_top.png",
+        "shoulder_0": "0_shoulder_0_top.png",
+        "point_only": "0_point_only_top.png"
+      },
+      "wrist": {
+        "real": "0_real_wrist.png",
+        "current": "0_current_wrist.png",
+        "shoulder_6": "0_shoulder_6_wrist.png",
+        "shoulder_3": "0_shoulder_3_wrist.png",
+        "shoulder_0": "0_shoulder_0_wrist.png",
+        "point_only": "0_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep20 f0 initial ",
+    "images": {
+      "top": {
+        "real": "1_real_top.png",
+        "current": "1_current_top.png",
+        "shoulder_6": "1_shoulder_6_top.png",
+        "shoulder_3": "1_shoulder_3_top.png",
+        "shoulder_0": "1_shoulder_0_top.png",
+        "point_only": "1_point_only_top.png"
+      },
+      "wrist": {
+        "real": "1_real_wrist.png",
+        "current": "1_current_wrist.png",
+        "shoulder_6": "1_shoulder_6_wrist.png",
+        "shoulder_3": "1_shoulder_3_wrist.png",
+        "shoulder_0": "1_shoulder_0_wrist.png",
+        "point_only": "1_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep48 f0 initial ",
+    "images": {
+      "top": {
+        "real": "2_real_top.png",
+        "current": "2_current_top.png",
+        "shoulder_6": "2_shoulder_6_top.png",
+        "shoulder_3": "2_shoulder_3_top.png",
+        "shoulder_0": "2_shoulder_0_top.png",
+        "point_only": "2_point_only_top.png"
+      },
+      "wrist": {
+        "real": "2_real_wrist.png",
+        "current": "2_current_wrist.png",
+        "shoulder_6": "2_shoulder_6_wrist.png",
+        "shoulder_3": "2_shoulder_3_wrist.png",
+        "shoulder_0": "2_shoulder_0_wrist.png",
+        "point_only": "2_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep353 f0 initial ",
+    "images": {
+      "top": {
+        "real": "3_real_top.png",
+        "current": "3_current_top.png",
+        "shoulder_6": "3_shoulder_6_top.png",
+        "shoulder_3": "3_shoulder_3_top.png",
+        "shoulder_0": "3_shoulder_0_top.png",
+        "point_only": "3_point_only_top.png"
+      },
+      "wrist": {
+        "real": "3_real_wrist.png",
+        "current": "3_current_wrist.png",
+        "shoulder_6": "3_shoulder_6_wrist.png",
+        "shoulder_3": "3_shoulder_3_wrist.png",
+        "shoulder_0": "3_shoulder_0_wrist.png",
+        "point_only": "3_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep372 f0 initial ",
+    "images": {
+      "top": {
+        "real": "4_real_top.png",
+        "current": "4_current_top.png",
+        "shoulder_6": "4_shoulder_6_top.png",
+        "shoulder_3": "4_shoulder_3_top.png",
+        "shoulder_0": "4_shoulder_0_top.png",
+        "point_only": "4_point_only_top.png"
+      },
+      "wrist": {
+        "real": "4_real_wrist.png",
+        "current": "4_current_wrist.png",
+        "shoulder_6": "4_shoulder_6_wrist.png",
+        "shoulder_3": "4_shoulder_3_wrist.png",
+        "shoulder_0": "4_shoulder_0_wrist.png",
+        "point_only": "4_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep400 f0 initial ",
+    "images": {
+      "top": {
+        "real": "5_real_top.png",
+        "current": "5_current_top.png",
+        "shoulder_6": "5_shoulder_6_top.png",
+        "shoulder_3": "5_shoulder_3_top.png",
+        "shoulder_0": "5_shoulder_0_top.png",
+        "point_only": "5_point_only_top.png"
+      },
+      "wrist": {
+        "real": "5_real_wrist.png",
+        "current": "5_current_wrist.png",
+        "shoulder_6": "5_shoulder_6_wrist.png",
+        "shoulder_3": "5_shoulder_3_wrist.png",
+        "shoulder_0": "5_shoulder_0_wrist.png",
+        "point_only": "5_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep0 f112 pregrasp red",
+    "images": {
+      "top": {
+        "real": "6_real_top.png",
+        "current": "6_current_top.png",
+        "shoulder_6": "6_shoulder_6_top.png",
+        "shoulder_3": "6_shoulder_3_top.png",
+        "shoulder_0": "6_shoulder_0_top.png",
+        "point_only": "6_point_only_top.png"
+      },
+      "wrist": {
+        "real": "6_real_wrist.png",
+        "current": "6_current_wrist.png",
+        "shoulder_6": "6_shoulder_6_wrist.png",
+        "shoulder_3": "6_shoulder_3_wrist.png",
+        "shoulder_0": "6_shoulder_0_wrist.png",
+        "point_only": "6_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep0 f379 pregrasp yellow",
+    "images": {
+      "top": {
+        "real": "7_real_top.png",
+        "current": "7_current_top.png",
+        "shoulder_6": "7_shoulder_6_top.png",
+        "shoulder_3": "7_shoulder_3_top.png",
+        "shoulder_0": "7_shoulder_0_top.png",
+        "point_only": "7_point_only_top.png"
+      },
+      "wrist": {
+        "real": "7_real_wrist.png",
+        "current": "7_current_wrist.png",
+        "shoulder_6": "7_shoulder_6_wrist.png",
+        "shoulder_3": "7_shoulder_3_wrist.png",
+        "shoulder_0": "7_shoulder_0_wrist.png",
+        "point_only": "7_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep0 f673 pregrasp wood",
+    "images": {
+      "top": {
+        "real": "8_real_top.png",
+        "current": "8_current_top.png",
+        "shoulder_6": "8_shoulder_6_top.png",
+        "shoulder_3": "8_shoulder_3_top.png",
+        "shoulder_0": "8_shoulder_0_top.png",
+        "point_only": "8_point_only_top.png"
+      },
+      "wrist": {
+        "real": "8_real_wrist.png",
+        "current": "8_current_wrist.png",
+        "shoulder_6": "8_shoulder_6_wrist.png",
+        "shoulder_3": "8_shoulder_3_wrist.png",
+        "shoulder_0": "8_shoulder_0_wrist.png",
+        "point_only": "8_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep0 f938 pregrasp green",
+    "images": {
+      "top": {
+        "real": "9_real_top.png",
+        "current": "9_current_top.png",
+        "shoulder_6": "9_shoulder_6_top.png",
+        "shoulder_3": "9_shoulder_3_top.png",
+        "shoulder_0": "9_shoulder_0_top.png",
+        "point_only": "9_point_only_top.png"
+      },
+      "wrist": {
+        "real": "9_real_wrist.png",
+        "current": "9_current_wrist.png",
+        "shoulder_6": "9_shoulder_6_wrist.png",
+        "shoulder_3": "9_shoulder_3_wrist.png",
+        "shoulder_0": "9_shoulder_0_wrist.png",
+        "point_only": "9_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep0 f1227 pregrasp blue",
+    "images": {
+      "top": {
+        "real": "10_real_top.png",
+        "current": "10_current_top.png",
+        "shoulder_6": "10_shoulder_6_top.png",
+        "shoulder_3": "10_shoulder_3_top.png",
+        "shoulder_0": "10_shoulder_0_top.png",
+        "point_only": "10_point_only_top.png"
+      },
+      "wrist": {
+        "real": "10_real_wrist.png",
+        "current": "10_current_wrist.png",
+        "shoulder_6": "10_shoulder_6_wrist.png",
+        "shoulder_3": "10_shoulder_3_wrist.png",
+        "shoulder_0": "10_shoulder_0_wrist.png",
+        "point_only": "10_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep20 f124 pregrasp red",
+    "images": {
+      "top": {
+        "real": "11_real_top.png",
+        "current": "11_current_top.png",
+        "shoulder_6": "11_shoulder_6_top.png",
+        "shoulder_3": "11_shoulder_3_top.png",
+        "shoulder_0": "11_shoulder_0_top.png",
+        "point_only": "11_point_only_top.png"
+      },
+      "wrist": {
+        "real": "11_real_wrist.png",
+        "current": "11_current_wrist.png",
+        "shoulder_6": "11_shoulder_6_wrist.png",
+        "shoulder_3": "11_shoulder_3_wrist.png",
+        "shoulder_0": "11_shoulder_0_wrist.png",
+        "point_only": "11_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep20 f403 pregrasp yellow",
+    "images": {
+      "top": {
+        "real": "12_real_top.png",
+        "current": "12_current_top.png",
+        "shoulder_6": "12_shoulder_6_top.png",
+        "shoulder_3": "12_shoulder_3_top.png",
+        "shoulder_0": "12_shoulder_0_top.png",
+        "point_only": "12_point_only_top.png"
+      },
+      "wrist": {
+        "real": "12_real_wrist.png",
+        "current": "12_current_wrist.png",
+        "shoulder_6": "12_shoulder_6_wrist.png",
+        "shoulder_3": "12_shoulder_3_wrist.png",
+        "shoulder_0": "12_shoulder_0_wrist.png",
+        "point_only": "12_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep20 f706 pregrasp wood",
+    "images": {
+      "top": {
+        "real": "13_real_top.png",
+        "current": "13_current_top.png",
+        "shoulder_6": "13_shoulder_6_top.png",
+        "shoulder_3": "13_shoulder_3_top.png",
+        "shoulder_0": "13_shoulder_0_top.png",
+        "point_only": "13_point_only_top.png"
+      },
+      "wrist": {
+        "real": "13_real_wrist.png",
+        "current": "13_current_wrist.png",
+        "shoulder_6": "13_shoulder_6_wrist.png",
+        "shoulder_3": "13_shoulder_3_wrist.png",
+        "shoulder_0": "13_shoulder_0_wrist.png",
+        "point_only": "13_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep20 f1074 pregrasp green",
+    "images": {
+      "top": {
+        "real": "14_real_top.png",
+        "current": "14_current_top.png",
+        "shoulder_6": "14_shoulder_6_top.png",
+        "shoulder_3": "14_shoulder_3_top.png",
+        "shoulder_0": "14_shoulder_0_top.png",
+        "point_only": "14_point_only_top.png"
+      },
+      "wrist": {
+        "real": "14_real_wrist.png",
+        "current": "14_current_wrist.png",
+        "shoulder_6": "14_shoulder_6_wrist.png",
+        "shoulder_3": "14_shoulder_3_wrist.png",
+        "shoulder_0": "14_shoulder_0_wrist.png",
+        "point_only": "14_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep20 f1371 pregrasp blue",
+    "images": {
+      "top": {
+        "real": "15_real_top.png",
+        "current": "15_current_top.png",
+        "shoulder_6": "15_shoulder_6_top.png",
+        "shoulder_3": "15_shoulder_3_top.png",
+        "shoulder_0": "15_shoulder_0_top.png",
+        "point_only": "15_point_only_top.png"
+      },
+      "wrist": {
+        "real": "15_real_wrist.png",
+        "current": "15_current_wrist.png",
+        "shoulder_6": "15_shoulder_6_wrist.png",
+        "shoulder_3": "15_shoulder_3_wrist.png",
+        "shoulder_0": "15_shoulder_0_wrist.png",
+        "point_only": "15_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep353 f119 pregrasp red",
+    "images": {
+      "top": {
+        "real": "16_real_top.png",
+        "current": "16_current_top.png",
+        "shoulder_6": "16_shoulder_6_top.png",
+        "shoulder_3": "16_shoulder_3_top.png",
+        "shoulder_0": "16_shoulder_0_top.png",
+        "point_only": "16_point_only_top.png"
+      },
+      "wrist": {
+        "real": "16_real_wrist.png",
+        "current": "16_current_wrist.png",
+        "shoulder_6": "16_shoulder_6_wrist.png",
+        "shoulder_3": "16_shoulder_3_wrist.png",
+        "shoulder_0": "16_shoulder_0_wrist.png",
+        "point_only": "16_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep353 f543 pregrasp yellow",
+    "images": {
+      "top": {
+        "real": "17_real_top.png",
+        "current": "17_current_top.png",
+        "shoulder_6": "17_shoulder_6_top.png",
+        "shoulder_3": "17_shoulder_3_top.png",
+        "shoulder_0": "17_shoulder_0_top.png",
+        "point_only": "17_point_only_top.png"
+      },
+      "wrist": {
+        "real": "17_real_wrist.png",
+        "current": "17_current_wrist.png",
+        "shoulder_6": "17_shoulder_6_wrist.png",
+        "shoulder_3": "17_shoulder_3_wrist.png",
+        "shoulder_0": "17_shoulder_0_wrist.png",
+        "point_only": "17_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep353 f945 pregrasp wood",
+    "images": {
+      "top": {
+        "real": "18_real_top.png",
+        "current": "18_current_top.png",
+        "shoulder_6": "18_shoulder_6_top.png",
+        "shoulder_3": "18_shoulder_3_top.png",
+        "shoulder_0": "18_shoulder_0_top.png",
+        "point_only": "18_point_only_top.png"
+      },
+      "wrist": {
+        "real": "18_real_wrist.png",
+        "current": "18_current_wrist.png",
+        "shoulder_6": "18_shoulder_6_wrist.png",
+        "shoulder_3": "18_shoulder_3_wrist.png",
+        "shoulder_0": "18_shoulder_0_wrist.png",
+        "point_only": "18_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep353 f1323 pregrasp green",
+    "images": {
+      "top": {
+        "real": "19_real_top.png",
+        "current": "19_current_top.png",
+        "shoulder_6": "19_shoulder_6_top.png",
+        "shoulder_3": "19_shoulder_3_top.png",
+        "shoulder_0": "19_shoulder_0_top.png",
+        "point_only": "19_point_only_top.png"
+      },
+      "wrist": {
+        "real": "19_real_wrist.png",
+        "current": "19_current_wrist.png",
+        "shoulder_6": "19_shoulder_6_wrist.png",
+        "shoulder_3": "19_shoulder_3_wrist.png",
+        "shoulder_0": "19_shoulder_0_wrist.png",
+        "point_only": "19_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep353 f1725 pregrasp blue",
+    "images": {
+      "top": {
+        "real": "20_real_top.png",
+        "current": "20_current_top.png",
+        "shoulder_6": "20_shoulder_6_top.png",
+        "shoulder_3": "20_shoulder_3_top.png",
+        "shoulder_0": "20_shoulder_0_top.png",
+        "point_only": "20_point_only_top.png"
+      },
+      "wrist": {
+        "real": "20_real_wrist.png",
+        "current": "20_current_wrist.png",
+        "shoulder_6": "20_shoulder_6_wrist.png",
+        "shoulder_3": "20_shoulder_3_wrist.png",
+        "shoulder_0": "20_shoulder_0_wrist.png",
+        "point_only": "20_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep48 f110 pregrasp red",
+    "images": {
+      "top": {
+        "real": "21_real_top.png",
+        "current": "21_current_top.png",
+        "shoulder_6": "21_shoulder_6_top.png",
+        "shoulder_3": "21_shoulder_3_top.png",
+        "shoulder_0": "21_shoulder_0_top.png",
+        "point_only": "21_point_only_top.png"
+      },
+      "wrist": {
+        "real": "21_real_wrist.png",
+        "current": "21_current_wrist.png",
+        "shoulder_6": "21_shoulder_6_wrist.png",
+        "shoulder_3": "21_shoulder_3_wrist.png",
+        "shoulder_0": "21_shoulder_0_wrist.png",
+        "point_only": "21_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep48 f376 pregrasp yellow",
+    "images": {
+      "top": {
+        "real": "22_real_top.png",
+        "current": "22_current_top.png",
+        "shoulder_6": "22_shoulder_6_top.png",
+        "shoulder_3": "22_shoulder_3_top.png",
+        "shoulder_0": "22_shoulder_0_top.png",
+        "point_only": "22_point_only_top.png"
+      },
+      "wrist": {
+        "real": "22_real_wrist.png",
+        "current": "22_current_wrist.png",
+        "shoulder_6": "22_shoulder_6_wrist.png",
+        "shoulder_3": "22_shoulder_3_wrist.png",
+        "shoulder_0": "22_shoulder_0_wrist.png",
+        "point_only": "22_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep48 f611 pregrasp wood",
+    "images": {
+      "top": {
+        "real": "23_real_top.png",
+        "current": "23_current_top.png",
+        "shoulder_6": "23_shoulder_6_top.png",
+        "shoulder_3": "23_shoulder_3_top.png",
+        "shoulder_0": "23_shoulder_0_top.png",
+        "point_only": "23_point_only_top.png"
+      },
+      "wrist": {
+        "real": "23_real_wrist.png",
+        "current": "23_current_wrist.png",
+        "shoulder_6": "23_shoulder_6_wrist.png",
+        "shoulder_3": "23_shoulder_3_wrist.png",
+        "shoulder_0": "23_shoulder_0_wrist.png",
+        "point_only": "23_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep48 f895 pregrasp green",
+    "images": {
+      "top": {
+        "real": "24_real_top.png",
+        "current": "24_current_top.png",
+        "shoulder_6": "24_shoulder_6_top.png",
+        "shoulder_3": "24_shoulder_3_top.png",
+        "shoulder_0": "24_shoulder_0_top.png",
+        "point_only": "24_point_only_top.png"
+      },
+      "wrist": {
+        "real": "24_real_wrist.png",
+        "current": "24_current_wrist.png",
+        "shoulder_6": "24_shoulder_6_wrist.png",
+        "shoulder_3": "24_shoulder_3_wrist.png",
+        "shoulder_0": "24_shoulder_0_wrist.png",
+        "point_only": "24_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep48 f1185 pregrasp blue",
+    "images": {
+      "top": {
+        "real": "25_real_top.png",
+        "current": "25_current_top.png",
+        "shoulder_6": "25_shoulder_6_top.png",
+        "shoulder_3": "25_shoulder_3_top.png",
+        "shoulder_0": "25_shoulder_0_top.png",
+        "point_only": "25_point_only_top.png"
+      },
+      "wrist": {
+        "real": "25_real_wrist.png",
+        "current": "25_current_wrist.png",
+        "shoulder_6": "25_shoulder_6_wrist.png",
+        "shoulder_3": "25_shoulder_3_wrist.png",
+        "shoulder_0": "25_shoulder_0_wrist.png",
+        "point_only": "25_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep372 f148 pregrasp red",
+    "images": {
+      "top": {
+        "real": "26_real_top.png",
+        "current": "26_current_top.png",
+        "shoulder_6": "26_shoulder_6_top.png",
+        "shoulder_3": "26_shoulder_3_top.png",
+        "shoulder_0": "26_shoulder_0_top.png",
+        "point_only": "26_point_only_top.png"
+      },
+      "wrist": {
+        "real": "26_real_wrist.png",
+        "current": "26_current_wrist.png",
+        "shoulder_6": "26_shoulder_6_wrist.png",
+        "shoulder_3": "26_shoulder_3_wrist.png",
+        "shoulder_0": "26_shoulder_0_wrist.png",
+        "point_only": "26_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep372 f547 pregrasp yellow",
+    "images": {
+      "top": {
+        "real": "27_real_top.png",
+        "current": "27_current_top.png",
+        "shoulder_6": "27_shoulder_6_top.png",
+        "shoulder_3": "27_shoulder_3_top.png",
+        "shoulder_0": "27_shoulder_0_top.png",
+        "point_only": "27_point_only_top.png"
+      },
+      "wrist": {
+        "real": "27_real_wrist.png",
+        "current": "27_current_wrist.png",
+        "shoulder_6": "27_shoulder_6_wrist.png",
+        "shoulder_3": "27_shoulder_3_wrist.png",
+        "shoulder_0": "27_shoulder_0_wrist.png",
+        "point_only": "27_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep372 f976 pregrasp wood",
+    "images": {
+      "top": {
+        "real": "28_real_top.png",
+        "current": "28_current_top.png",
+        "shoulder_6": "28_shoulder_6_top.png",
+        "shoulder_3": "28_shoulder_3_top.png",
+        "shoulder_0": "28_shoulder_0_top.png",
+        "point_only": "28_point_only_top.png"
+      },
+      "wrist": {
+        "real": "28_real_wrist.png",
+        "current": "28_current_wrist.png",
+        "shoulder_6": "28_shoulder_6_wrist.png",
+        "shoulder_3": "28_shoulder_3_wrist.png",
+        "shoulder_0": "28_shoulder_0_wrist.png",
+        "point_only": "28_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep372 f1365 pregrasp green",
+    "images": {
+      "top": {
+        "real": "29_real_top.png",
+        "current": "29_current_top.png",
+        "shoulder_6": "29_shoulder_6_top.png",
+        "shoulder_3": "29_shoulder_3_top.png",
+        "shoulder_0": "29_shoulder_0_top.png",
+        "point_only": "29_point_only_top.png"
+      },
+      "wrist": {
+        "real": "29_real_wrist.png",
+        "current": "29_current_wrist.png",
+        "shoulder_6": "29_shoulder_6_wrist.png",
+        "shoulder_3": "29_shoulder_3_wrist.png",
+        "shoulder_0": "29_shoulder_0_wrist.png",
+        "point_only": "29_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep372 f1712 pregrasp blue",
+    "images": {
+      "top": {
+        "real": "30_real_top.png",
+        "current": "30_current_top.png",
+        "shoulder_6": "30_shoulder_6_top.png",
+        "shoulder_3": "30_shoulder_3_top.png",
+        "shoulder_0": "30_shoulder_0_top.png",
+        "point_only": "30_point_only_top.png"
+      },
+      "wrist": {
+        "real": "30_real_wrist.png",
+        "current": "30_current_wrist.png",
+        "shoulder_6": "30_shoulder_6_wrist.png",
+        "shoulder_3": "30_shoulder_3_wrist.png",
+        "shoulder_0": "30_shoulder_0_wrist.png",
+        "point_only": "30_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep400 f113 pregrasp red",
+    "images": {
+      "top": {
+        "real": "31_real_top.png",
+        "current": "31_current_top.png",
+        "shoulder_6": "31_shoulder_6_top.png",
+        "shoulder_3": "31_shoulder_3_top.png",
+        "shoulder_0": "31_shoulder_0_top.png",
+        "point_only": "31_point_only_top.png"
+      },
+      "wrist": {
+        "real": "31_real_wrist.png",
+        "current": "31_current_wrist.png",
+        "shoulder_6": "31_shoulder_6_wrist.png",
+        "shoulder_3": "31_shoulder_3_wrist.png",
+        "shoulder_0": "31_shoulder_0_wrist.png",
+        "point_only": "31_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep400 f499 pregrasp yellow",
+    "images": {
+      "top": {
+        "real": "32_real_top.png",
+        "current": "32_current_top.png",
+        "shoulder_6": "32_shoulder_6_top.png",
+        "shoulder_3": "32_shoulder_3_top.png",
+        "shoulder_0": "32_shoulder_0_top.png",
+        "point_only": "32_point_only_top.png"
+      },
+      "wrist": {
+        "real": "32_real_wrist.png",
+        "current": "32_current_wrist.png",
+        "shoulder_6": "32_shoulder_6_wrist.png",
+        "shoulder_3": "32_shoulder_3_wrist.png",
+        "shoulder_0": "32_shoulder_0_wrist.png",
+        "point_only": "32_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep400 f930 pregrasp wood",
+    "images": {
+      "top": {
+        "real": "33_real_top.png",
+        "current": "33_current_top.png",
+        "shoulder_6": "33_shoulder_6_top.png",
+        "shoulder_3": "33_shoulder_3_top.png",
+        "shoulder_0": "33_shoulder_0_top.png",
+        "point_only": "33_point_only_top.png"
+      },
+      "wrist": {
+        "real": "33_real_wrist.png",
+        "current": "33_current_wrist.png",
+        "shoulder_6": "33_shoulder_6_wrist.png",
+        "shoulder_3": "33_shoulder_3_wrist.png",
+        "shoulder_0": "33_shoulder_0_wrist.png",
+        "point_only": "33_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep400 f1343 pregrasp green",
+    "images": {
+      "top": {
+        "real": "34_real_top.png",
+        "current": "34_current_top.png",
+        "shoulder_6": "34_shoulder_6_top.png",
+        "shoulder_3": "34_shoulder_3_top.png",
+        "shoulder_0": "34_shoulder_0_top.png",
+        "point_only": "34_point_only_top.png"
+      },
+      "wrist": {
+        "real": "34_real_wrist.png",
+        "current": "34_current_wrist.png",
+        "shoulder_6": "34_shoulder_6_wrist.png",
+        "shoulder_3": "34_shoulder_3_wrist.png",
+        "shoulder_0": "34_shoulder_0_wrist.png",
+        "point_only": "34_point_only_wrist.png"
+      }
+    }
+  },
+  {
+    "label": "ep400 f1762 pregrasp blue",
+    "images": {
+      "top": {
+        "real": "35_real_top.png",
+        "current": "35_current_top.png",
+        "shoulder_6": "35_shoulder_6_top.png",
+        "shoulder_3": "35_shoulder_3_top.png",
+        "shoulder_0": "35_shoulder_0_top.png",
+        "point_only": "35_point_only_top.png"
+      },
+      "wrist": {
+        "real": "35_real_wrist.png",
+        "current": "35_current_wrist.png",
+        "shoulder_6": "35_shoulder_6_wrist.png",
+        "shoulder_3": "35_shoulder_3_wrist.png",
+        "shoulder_0": "35_shoulder_0_wrist.png",
+        "point_only": "35_point_only_wrist.png"
+      }
+    }
+  }
+]

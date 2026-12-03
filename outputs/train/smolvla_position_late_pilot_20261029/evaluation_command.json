@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/eslab/miniconda3/envs/lerobot/bin/python",
+    "-m",
+    "lerobot.grad_project.tools.lora_sp_long_evaluate",
+    "--experiment",
+    "/home/eslab/lerobot/outputs/train/smolvla_position_late_pilot_20261029",
+    "--case-plan",
+    "/home/eslab/lerobot/outputs/train/smolvla_position_late_pilot_20261029/evaluation_cases.json",
+    "--output-dir",
+    "/home/eslab/lerobot/outputs/train/smolvla_position_late_pilot_20261029/evaluation"
+  ],
+  "pid": 4015023
+}

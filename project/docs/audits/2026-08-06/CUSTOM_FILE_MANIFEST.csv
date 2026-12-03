@@ -1,0 +1,240 @@
+category,git_state,path,role,evidence,recommended_action
+simulation_recovery,untracked,project/scripts/tools/complete_five_block_75mm_collection.sh,Last8slot quarterturn recovery and4source merge conversion audit,A,Monitor collection_75mm_final status
+simulation_recovery,untracked,src/lerobot/grad_project/simulation/merge_five_block_collections.py,Accepted-only complete276 hardlink merge with source provenance,A,Keep with collection recovery
+simulation_recovery,untracked,project/scripts/tools/collect_five_block_75mm_supplement.sh,Recover53 alignment plus2 stacking scenarios then merge convert audit,A,Monitor live status before claiming completion
+simulation_recovery,untracked,tests/grad_project/test_collection_recovery.py,Zone grasp rotation and missing duplicate failed merge rejection,A,19focused tests passed
+tracked_modified,modified,.gitignore,프로젝트 생성물 ignore 규칙,A,생성물 경로 재편 후 규칙 갱신
+tracked_modified,modified,src/lerobot/async_inference/configs.py,observation debug 설정,A,유지 후 공통 config로 문서화
+tracked_modified,modified,src/lerobot/async_inference/helpers.py,SmolVLA 영상 shape/normalization 처리,A,별도 핵심 commit
+tracked_modified,modified,src/lerobot/async_inference/policy_server.py,SmolVLA resize 분기와 입력 진단,A,LoRA load smoke test 추가
+tracked_modified,modified,src/lerobot/async_inference/robot_client.py,서버 전송 직전 카메라 캡처,A,진단 옵션으로 유지
+tracked_modified,modified,src/lerobot/robots/so_follower/config_so_follower.py,tracking watchdog 설정,A,안전 commit
+tracked_modified,modified,src/lerobot/robots/so_follower/so_follower.py,캘리브레이션·동기화 제한·watchdog,A,안전 commit 및 실제 장비 검증
+tracked_modified,modified,src/lerobot/robots/utils.py,공통 목표 변화량 축척 함수,A,안전 commit
+tracked_modified,modified,src/lerobot/teleoperators/so_leader/so_leader.py,leader wrist-roll 캘리브레이션,A,장비별 근거 문서화
+tracked_modified,modified,src/lerobot/utils/utils.py,회전 로그,A,유지
+tracked_modified,modified,tests/async_inference/test_helpers.py,영상 입력 회귀 테스트,A,유지
+tracked_modified,modified,tests/robots/test_so100_follower.py,로봇 안전 회귀 테스트,A,유지·확장
+active_custom_code,untracked,merge_grasp_v2_datasets.py,grasp-v2 데이터셋 병합,A,문법 오류 우선 수정 후 tools로 이동
+active_custom_code,untracked,scripts/grad_project.sh,졸업과제 통합 메뉴,A,project/scripts/tools로 이동
+active_custom_code,untracked,scripts/run_smolvla_red_observe_inference.sh,로봇 PC SmolVLA 실행,A,project/scripts/robot로 이동·profile화
+active_custom_code,untracked,scripts/run_smolvla_red_policy_server.sh,GPU 정책 서버 실행,A,project/scripts/gpu로 이동
+legacy_custom_code,untracked,src/lerobot/async_inference/hybrid_cv_act_client.py,OpenCV+ACT FSM,A,archive/legacy_act로 격리
+legacy_custom_code,untracked,src/lerobot/async_inference/hybrid_cv_diffusion_client.py,OpenCV+Diffusion FSM,A,archive/legacy_diffusion로 격리
+active_custom_code,untracked,src/lerobot/async_inference/hybrid_detect_once.py,단일 프레임 검출,A,lerobot.grad_project.perception로 이동
+active_custom_code,untracked,src/lerobot/async_inference/hybrid_goto_both_pose.py,leader/follower 동시 포즈 이동,A,lerobot.grad_project.control로 이동
+active_custom_code,untracked,src/lerobot/async_inference/hybrid_paths.py,프로젝트 경로 resolver,A,유일한 경로 기준으로 승격
+active_custom_code,untracked,src/lerobot/async_inference/hybrid_record_color_sequence.py,색 순서 데이터 기록,A,기본 순서 수정 후 recording으로 이동
+active_custom_code,untracked,src/lerobot/async_inference/hybrid_record_grasp_zone.py,영역별 grasp 기록,A,recording으로 이동
+active_custom_code,untracked,src/lerobot/async_inference/hybrid_save_pose.py,런타임 포즈 저장,A,백업 계약 수정 후 tools로 이동
+active_custom_code,untracked,src/lerobot/async_inference/opencv_block_detector.py,블록 검출 v4,A,perception으로 이동
+active_custom_code,untracked,src/lerobot/async_inference/opencv_calibrate.py,detector 보정,A,perception/tools로 이동
+orphan_custom_code,untracked,src/lerobot/async_inference/opencv_target_verifier.py,고정 슬롯 배치 검증,A,FSM 연결 여부 결정 후 perception으로 이동
+active_custom_code,untracked,src/lerobot/async_inference/safe_config_io.py,원자적 JSON 저장,A,백업 API 계약 정리
+active_custom_code,untracked,src/lerobot/async_inference/smolvla_record_observe_return.py,SmolVLA end-to-end 기록,A,recording으로 이동
+active_asset,untracked,assets/opencv/top_background.png,top detector 배경,A,project/assets/opencv로 이동
+active_config,untracked,configs/opencv_detector.json,detector 설정,A,project/config/detector.json으로 이동
+data_config,untracked,grasp_v2_splits.json,데이터셋 분할,A,project/config 또는 dataset metadata로 이동
+ambiguous_config,untracked,hybrid_runtime.json,현재 스크립트가 읽는 runtime,A,실제 로봇 검증 후 canonical 지정
+orphan_config,untracked,hybrid_runtime_smolvla.json,별도 SmolVLA runtime,A,canonical과 병합 또는 삭제
+config_backup,untracked,hybrid_runtime.before_clear_pregrasp.json,이전 runtime,A,var/backups로 이동 후 Git 이력화
+config_backup,untracked,hybrid_runtime.before_fix_gripper_open.json,이전 runtime,A,var/backups로 이동 후 Git 이력화
+config_backup,untracked,hybrid_runtime.before_observe_open.json,이전 runtime,A,후보 포즈 검증 후 var/backups로 이동
+config_backup,untracked,hybrid_runtime.before_wide_paper_20260714_205413.json,이전 runtime,A,후보 포즈 검증 후 var/backups로 이동
+verifier_asset,untracked,target_empty_reference.png,target verifier 빈 기준,A,project/assets/opencv로 이동
+verifier_config,untracked,target_verifier.json,target verifier 설정,A,미사용 키 정리·project/config로 이동
+source_backup,untracked,scripts/run_smolvla_red_observe_inference.sh.bak_before_synchronized_safety_20260804_153829,안전 수정 전 실행기,B,commit 후 var/backups 또는 제거
+source_backup,untracked,scripts/run_smolvla_red_observe_inference.sh.pre_smolvla_input_fix_20260802_185227,입력 수정 전 실행기,B,commit 후 var/backups 또는 제거
+source_backup,untracked,src/lerobot/async_inference/helpers.py.pre_aspect_fix,비율 보존 전 helper,B,Git 이력으로 대체
+duplicate_backup,untracked,src/lerobot/async_inference/helpers.py.pre_smolvla_input_fix_20260802_185227,위 helper 백업과 동일,B,Git 이력화 후 중복 제거
+source_backup,untracked,src/lerobot/async_inference/policy_server.py.pre_smolvla_input_fix_20260802_185227,입력 수정 전 서버,B,Git 이력으로 대체
+source_backup,untracked,src/lerobot/async_inference/opencv_target_verifier.py.bak_before_single_slot_fix,단일 슬롯 수정 전 verifier,B,Git 이력으로 대체
+source_backup,untracked,src/lerobot/async_inference/opencv_target_verifier.py.bak_before_slot_fix,슬롯 수정 전 verifier,B,Git 이력으로 대체
+source_backup,untracked,src/lerobot/robots/so_follower/config_so_follower.py.bak_before_synchronized_safety_20260804_153829,안전 config 전,B,Git 이력으로 대체
+source_backup,untracked,src/lerobot/robots/so_follower/so_follower.py.bak_before_synchronized_safety_20260804_153829,동기화 안전 전 follower,B,Git 이력으로 대체
+source_backup,untracked,src/lerobot/robots/utils.py.bak_before_synchronized_safety_20260804_153829,안전 helper 전,B,Git 이력으로 대체
+source_backup,untracked,tests/robots/test_so100_follower.py.bak_before_synchronized_safety_20260804_153829,안전 테스트 전,B,Git 이력으로 대체
+generated_group,untracked,debug/client_camera_inputs/**,96회 카메라 캡처 384파일,A,var/debug 또는 저장소 밖으로 이동
+generated_group,ignored,src/**/__pycache__/**,Python bytecode 등 363파일,A,삭제 가능 생성물
+generated_group,ignored,assets/opencv/calibration/**,calibration 이미지 25파일,A,var/calibration 또는 별도 실험 보관
+generated_group,ignored,logs/**,로그 10파일,A,var/logs로 이동
+generated_group,ignored,outputs/**,출력 이미지 2파일,A,var/outputs로 이동
+agent_rule,modified,AGENTS.md,Antigravity 프로젝트 계약·안전·스킬 라우팅,A,프로젝트 규칙 변경 시 함께 갱신
+agent_skill,added,.agents/skills/so101-record-data/SKILL.md,촬영·recovery 데이터 워크플로,A,recorder 변경 시 검토
+agent_skill,added,.agents/skills/so101-train-policy/SKILL.md,학습·LoRA·checkpoint 워크플로,A,LeRobot CLI 변경 시 검토
+agent_skill,added,.agents/skills/so101-run-inference/SKILL.md,GPU 서버·로봇 클라이언트 안전 실행,A,launcher 변경 시 검토
+agent_skill,added,.agents/skills/so101-diagnose-runtime/SKILL.md,입력부터 모터까지 단계별 진단,A,회귀 진단 변경 시 검토
+agent_skill,added,.agents/skills/so101-evaluate-experiment/SKILL.md,구역·실패코드·공식 시간 평가,A,평가 기준 변경 시 검토
+agent_skill,added,.agents/skills/so101-maintain-project/SKILL.md,경로·import·Git·회귀검사 유지보수,A,구조 변경 시 검토
+agent_skill,added,.agents/skills/so101-package-demo/SKILL.md,Jetson·Docker·최종 리허설,A,평가 서버 확정 시 갱신
+agent_profile,added,project/config/experiment-profiles/active.env.example,비밀정보 없는 공유 profile 템플릿,A,필수 변수 변경 시 갱신
+agent_profile,added_ignored,project/config/experiment-profiles/active.env,2026-08-06 현재 실험 profile,A,모델·네트워크·파라미터 선택 시 갱신
+agent_context,added,project/docs/agent-context/project-contract.md,프로젝트 고정 계약,A,공식 목표·안전 계약 변경 시 갱신
+agent_context,added,project/docs/agent-context/hardware-and-paths.md,장비·경로·변수·전처리 기준,A,장비·경로 변경 시 갱신
+agent_context,added,project/docs/agent-context/dataset-model-registry.md,데이터셋·모델 상태 레지스트리,A,학습·평가 후 갱신
+agent_context,added,project/docs/agent-context/experiment-history.md,실험 단계와 핵심 결과,A,중요 실험 후만 갱신
+agent_context,added,project/docs/agent-context/decisions-and-known-failures.md,확정 결정·실패·미해결 항목,A,원인 확정·해결 시 갱신
+agent_context,added,project/docs/agent-context/graduation-requirements.md,공식 v1.5·v2.0·추가 안내 정리,A,새 공지 수신 시 갱신
+agent_context,added,project/docs/agent-context/roadmap.md,Task1·Task2·Jetson·Docker 로드맵,A,단계 완료 시 갱신
+agent_context,added,project/docs/agent-context/evaluation-log-template.csv,trial ID 없는 평가 로그 템플릿,A,평가 필드 변경 시 갱신
+agent_tool,added,project/scripts/tools/check_antigravity_setup.py,Antigravity 구조 읽기 전용 검증,A,스킬·profile 구조 변경 시 갱신
+active_custom_code,added,project/scripts/robot/run_async_inference.sh,통합 observe 관측 포즈 비동기 추론 스크립트(ACT/Diffusion/SmolVLA),A,유지
+ignore_rule,modified,.gitignore,active.env 로컬 유지 규칙,A,profile 정책 변경 시 검토
+project_followup_20261021,untracked,src/lerobot/grad_project/inference/tfcag.py,동결 단일 모델의 TF-CAG 액션 청크 혼합 함수,A,후보 연구 코드 유지; 실물 실행·학습 없음
+project_followup_20261021,untracked,src/lerobot/grad_project/inference/tfcag_experiment.py,575 TF-CAG 오프라인 추론·원본 재현·색상별 평가,A,후보 연구 코드 유지; 실물 실행·학습 없음
+project_followup_20261021,untracked,project/scripts/tools/evaluate_smolvla_tfcag.py,TF-CAG 실험 CLI 진입점,A,후보 연구 코드 유지; 실물 실행·학습 없음
+project_followup_20261021,untracked,tests/grad_project/test_tfcag.py,혼합 수식·정확한 원본 endpoint·입력 검증 8개 검사,A,후보 연구 코드 유지; 실물 실행·학습 없음
+project_followup_20261021,untracked,src/lerobot/grad_project/tools/instruction_loss_probe.py,동일 시연의 올바른·반대 지시문 FM 손실 비교와 구간별 집계,A,동결 모델 오프라인 진단; 실물 실행·학습 없음
+project_followup_20261021,untracked,project/scripts/tools/probe_smolvla_instruction_loss.py,지시문별 정답 행동 손실 진단 CLI,A,동결 모델 오프라인 진단; 실물 실행·학습 없음
+project_followup_20261021,untracked,tests/grad_project/test_instruction_loss_probe.py,반복 관측 중복 제거·opening 마스크·손실 부호·색상별 집계 검사,A,연구용 수치 검증 유지
+project_followup_20261022,untracked,src/lerobot/grad_project/training/__init__.py,독립 연구 학습 모듈 패키지,A,공통 정책·로봇 runtime과 분리 유지
+project_followup_20261022,untracked,src/lerobot/grad_project/training/lora_sp.py,공유 LoRA-SP bank 이식·선택 규칙 분리·단일 전체 체크포인트 로더,A,논문 성능 재현이나 편향 개선으로 해석하지 않음
+project_followup_20261022,untracked,src/lerobot/grad_project/training/lora_sp_preflight.py,실제865 모델의 주입·역전파·저장·재로딩 실행 검증,A,1~12step 제한 smoke; 본학습 trainer 아님
+project_followup_20261022,untracked,project/scripts/tools/check_smolvla_lora_sp_port.py,LoRA-SP 이식 검증 CLI,A,로봇 연결·업로드 없음
+project_followup_20261022,untracked,tests/grad_project/test_lora_sp.py,선택 경계·명시적 행렬 수식·동결·0초기화·상태복원 13개 검사,A,수치·학습 연결 검증 유지
+project_followup_20261022,untracked,src/lerobot/grad_project/training/lora_sp_train.py,865 공유 LoRA-SP bounded10k 학습·작업별 고정FM 진단·원자적 체크포인트와 재개,A,사용자 승인 pilot; 부모 노출 데이터이며 실물 성능 검증 아님
+project_followup_20261022,untracked,project/scripts/train/train_smolvla_lora_sp.py,독립 LoRA-SP 학습 CLI,A,기존 공통 학습기·정책서버 변경 없음
+project_followup_20261022,untracked,tests/grad_project/test_lora_sp_train.py,패딩 가중 그래디언트·재개 배치·스케줄 경계·무효 배치 검사4개,A,학습 수식 및 결정적 샘플링 검증
+project_followup_20261022,untracked,src/lerobot/grad_project/tools/lora_sp_evaluate.py,865·LoRA-SP1k5k10k의 고정 관측 FK 방향·긴청크·색상별 큰오차 비교,A,실물 성공·미학습 일반화·기법 독립기여로 해석하지 않음
+project_followup_20261022,untracked,project/scripts/tools/evaluate_smolvla_lora_sp.py,LoRA-SP 고정 관측 편향 평가 CLI,A,로봇 연결·학습·외부 업로드 없음
+project_followup_20261022,untracked,tests/grad_project/test_lora_sp_evaluate.py,시간창·방향부호·초기offset과 증가량·방향미정 처리 검사5개,A,오차 지표의 단위 및 평가 범위 검증
+project_followup_20261022,untracked,src/lerobot/grad_project/training/pcgrad_continue.py,고정575 fullFT OFF·GLOBAL의10k 상태복원과총50k 연장·진단,A,기존 backward·증강·scheduler 보존; 원래source변경없음
+project_followup_20261022,untracked,src/lerobot/grad_project/training/lora_sp_long_train.py,575 공유 LoRA-SP 신규50k와150k LR horizon·고정865 processor,A,865 pilot과분리; 입력·noise fingerprint·50k 상한 보존
+project_followup_20261022,untracked,src/lerobot/grad_project/training/resource_probe.py,두 실제 학습 job의40update VRAM·속도 실측,A,새profile만사용; OOM시소유한probe만종료; 원본보존
+project_followup_20261022,untracked,src/lerobot/grad_project/training/long_experiment.py,50k 세 조건의준비·순차또는제한병렬감독·통제확인·자동평가,A,50k초과학습없음; 외부업로드·물리실행없음
+project_followup_20261022,untracked,src/lerobot/grad_project/tools/lora_sp_long_evaluate.py,575baseline과세방법30k50k의동일관측FK·matchedOFF 비교,A,실물성공·완전미학습일반화주장금지
+project_followup_20261022,untracked,tests/grad_project/test_long_experiment.py,기존수식·sampler·증강동등성·장기LR·총50k상한 guard6개,A,local원본snapshot없으면관련동등성검사만skip
+project_followup_20261025,untracked,src/lerobot/grad_project/training/pcgrad_seed40k.py,새seed1003·1004의OFF/ON각40k순차감독·입력통제·고정평가·세seed집계,A,기존학습수식불변;실패시중단;원본결과읽기전용;업로드·물리실행없음
+project_followup_20261025,untracked,tests/grad_project/test_pcgrad_seed40k.py,40k상한·새seed·동일조건·로그변조·중복업데이트·OFF투영·원본보고서보존검사8개,A,기존6개수식guard와총14검사통과
+project_python,untracked,src/lerobot/grad_project/training/goal_contrast.py,same-color post-grasp future-keyframe contrast offline training/data/preflight/supervisor,A,keep isolated; native runtime unchanged
+project_python,untracked,src/lerobot/grad_project/training/goal_contrast_data.py,same-color post-grasp future-keyframe contrast offline training/data/preflight/supervisor,A,keep isolated; native runtime unchanged
+project_python,untracked,src/lerobot/grad_project/training/goal_contrast_experiment.py,same-color post-grasp future-keyframe contrast offline training/data/preflight/supervisor,A,keep isolated; native runtime unchanged
+project_python,untracked,src/lerobot/grad_project/training/goal_contrast_preflight.py,same-color post-grasp future-keyframe contrast offline training/data/preflight/supervisor,A,keep isolated; native runtime unchanged
+project_python,untracked,src/lerobot/grad_project/training/goal_contrast_train.py,same-color post-grasp future-keyframe contrast offline training/data/preflight/supervisor,A,keep isolated; native runtime unchanged
+project_test,untracked,tests/grad_project/test_goal_contrast.py,future-goal contrast gradient signs and deterministic paired sampling/context mask guards,A,keep
+project_followup_20261028,untracked,src/lerobot/grad_project/training/position_loss.py,Differentiable URDF FK and sampled-flow clean-action position loss,A,isolated offline only; preserve existing models; no physical success claim
+project_followup_20261028,untracked,src/lerobot/grad_project/training/position_train.py,Same575 same865 nativeFM with same-time pre-opening planar position supervision,A,isolated offline only; preserve existing models; no physical success claim
+project_followup_20261028,untracked,src/lerobot/grad_project/training/position_preflight.py,Native FM gradient and normalizer parity plus FK calculus and export gates,A,isolated offline only; preserve existing models; no physical success claim
+project_followup_20261028,untracked,src/lerobot/grad_project/training/position_experiment.py,One40k positionON model with historicalOFF controls and automatic fixed evaluation,A,isolated offline only; preserve existing models; no physical success claim
+project_followup_20261028,untracked,tests/grad_project/test_position_loss.py,Independent analytic FK and gradient flow temporal alignment padding guards,A,isolated offline only; preserve existing models; no physical success claim
+project_followup_20261029,untracked,src/lerobot/grad_project/tools/position_flow_probe.py,Read-only paired GT-mixed and native ten-step flow diagnostic; no optimizer,A,keep isolated; no robot or closed-loop success claim
+project_followup_20261029,untracked,tests/grad_project/test_position_flow_probe.py,Passive trace and dtype arithmetic and episode-weighting guards,A,keep isolated; no robot or closed-loop success claim
+project_followup_20261029,untracked,src/lerobot/grad_project/training/position_late_pilot.py,Bounded matched40k-to41k continuation with low-noise position weights and restored Adam/RNG,A,same initial model/optimizer;1000updates per arm; offline native evaluation
+project_followup_20261029,untracked,tests/grad_project/test_position_late_pilot.py,Time-weight calculus microbatch alignment optimizer identity and authorization-cap guards,A,six focused tests; preserve frozen historical sources
+project_followup_20261030,untracked,src/lerobot/grad_project/tools/release_event_audit.py,Read-only575/865Task2 cached forecast trajectories and censored command-opening event audit,A,Preserve original metrics and models; report event coverage and paired available events
+project_followup_20261030,untracked,tests/grad_project/test_release_event_audit.py,Seven guards for opening persistence censoring physical coordinate units and equal episode weighting,A,Offline diagnostics; not robot performance tests
+project_followup_20261030,untracked,src/lerobot/grad_project/tools/goal_control_audit.py,Real Task1 negative and different Task2 positive evaluator controls plus nominalFK joint injection,A,Keep offline read-only; separate geometric discrimination from physical policy efficacy
+project_followup_20261030,untracked,tests/grad_project/test_goal_control_audit.py,Independent ranking ties metric direction and bounded joint-injection guards,A,Five new tests; preserve existing metrics and models
+project_followup_20261030,untracked,src/lerobot/grad_project/training/final_chunk_preflight.py,Exact native10step final-chunk position autograd and bounded matched4update smoke,A,No policy or inference edits; preserve checkpoints; implementation proof only
+project_followup_20261030,untracked,tests/grad_project/test_final_chunk_preflight.py,Native parity target-taint differentiation authorization-cap and forecast-retention guards,A,Five targeted guards; no hardware
+project_followup_20261030,untracked,src/lerobot/grad_project/training/final_chunk_train.py,Native FM plus actual10stage final-chunk planar FK auxiliary with isolated noise and atomic native checkpoints,A,Offline only; preserve frozen prior sources and models; no robot/upload
+project_followup_20261030,untracked,src/lerobot/grad_project/training/final_chunk_experiment.py,Bounded40k durable supervisor with reused matched OFF control and fixed13checkpoint evaluation,A,Offline only; preserve frozen prior sources and models; no robot/upload
+project_followup_20261030,untracked,tests/grad_project/test_final_chunk_train.py,Five cases for active-scene loss normalization gradient accumulation RNG isolation OFF and mode restoration,A,Offline only; preserve frozen prior sources and models; no robot/upload
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/fit_offsets.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/environment.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/rebuild.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/__init__.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/rollout.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/tasks.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/fit_dataset_camera.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/fit_views.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/calibration.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/scene.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling; optional shadow casting,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/calibrate_scene.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,src/lerobot/grad_project/simulation/viewer.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling; live native policy controls,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,tests/grad_project/test_so101_simulation.py,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/config/simulation/so101_dataset_v1.json,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling; optional shadow casting,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/scripts/tools/run_so101_dataset_sim.sh,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/LICENSE,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/cad.xml,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/PROVENANCE.json,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/base_so101_v2.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/wrist_roll_pitch_so101_v2.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/wrist_roll_follower_so101_v1.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/wrist_roll_pitch_so101_v2.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/waveshare_mounting_plate_so101_v2.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/under_arm_so101_v1.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/waveshare_mounting_plate_so101_v2.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/base_so101_v2.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/under_arm_so101_v1.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/motor_holder_so101_base_v1.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/upper_arm_so101_v1.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/sts3215_03a_v1.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/sts3215_03a_v1.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/base_motor_holder_so101_v1.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/motor_holder_so101_base_v1.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/sts3215_03a_no_horn_v1.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/sts3215_03a_no_horn_v1.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/motor_holder_so101_wrist_v1.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/moving_jaw_so101_v1.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/motor_holder_so101_wrist_v1.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/base_motor_holder_so101_v1.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/rotation_pitch_so101_v1.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/upper_arm_so101_v1.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/rotation_pitch_so101_v1.part,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/moving_jaw_so101_v1.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261030,untracked,project/assets/simulation/so101/meshes/wrist_roll_follower_so101_v1.stl,Offline dataset-guided SO101 MuJoCo draft;licensed CAD or scene/unit/camera/replay/feedback tooling,A,No physical policy-ranking claim; preserve prior sources and data; review final_draft artifacts
+project_followup_20261102,untracked,src/lerobot/grad_project/simulation/appearance.py,Offline MuJoCo RGB sampling/render-fit or fresh-config GUI launcher,A,Image-derived visual draft; preserve original models/runtime/data and old frozen scenes
+project_followup_20261103,untracked,project/scripts/tools/open_so101_sim.sh,Fresh-config MuJoCo GUI launcher defaulting to async latest_only50 remaining0.2 assumed120ms,A,Preserve original models/runtime/data and locked Top; trailing control sync restores previous mode
+project_followup_20261102,untracked,src/lerobot/grad_project/simulation/camera_editor.py,Actual MuJoCo camera editor persistence or projection/attachment/viewport tests,A,Keep camera-local pose and OpenCV intrinsics consistent; no physical calibration claim
+project_followup_20261102,untracked,tests/grad_project/test_so101_camera_editor.py,Actual MuJoCo camera editor persistence or projection/attachment/viewport tests,A,Keep camera-local pose and OpenCV intrinsics consistent; no physical calibration claim
+project_followup_20261102,untracked,src/lerobot/grad_project/simulation/fit_top_corners.py,Real-frame landmark picker and fixed-FOV Top camera candidate fitter,A,Input config preserved; image-derived geometry and fixed intrinsics assumptions
+project_followup_20261102,untracked,tests/grad_project/test_so101_top_corners.py,Camera pose recovery and unused-check-point regression tests,A,Synthetic geometry verification only
+project_followup_20261103,untracked,src/lerobot/grad_project/simulation/align_top_camera.py,Interactive real-frame comparison and forward-height-pitch fitting with checker correspondences,A,Preserve source configs; saved visual candidates are not physical calibration
+project_followup_20261103,untracked,tests/grad_project/test_so101_top_alignment.py,Joint camera fit recovery and checker/crop geometry tests,A,Synthetic verification and headless render smoke only
+project_followup_20261103,untracked,project/config/simulation/so101_top_camera_locked_20261103.json,User-confirmed complete scene with locked Top camera,A,Preserve Top pose/FOV unless explicitly instructed; visual approval only
+project_followup_20261103,untracked,project/config/simulation/so101_top_camera_locked_20261103.camera.json,Named independent Top-camera baseline record,A,Preserve numeric Top calibration; source scene and image resolution recorded
+project_followup_20261102,untracked,src/lerobot/grad_project/simulation/workspace.py,Measured85cm checker/paper geometry or exact datum/support tests,A,Robot-side25cm datum user-confirmed and applied; image-derived paper/cell registration remains approximate
+project_followup_20261102,untracked,tests/grad_project/test_so101_workspace.py,Measured85cm checker/paper geometry or exact datum/support tests,A,Robot-side25cm datum user-confirmed and applied; image-derived paper/cell registration remains approximate
+project_followup_20261102,untracked,project/scripts/tools/run_so101_model_sim.sh,Native checkpoint-processor model rollout launcher with fresh measured scene snapshot,A,Default575Task2/30s/refresh35; GPU smoke passed; no physical efficacy claim
+project_followup_20261102,untracked,src/lerobot/grad_project/simulation/live_policy.py,Shared native predictor and background GPU worker with stale-safe live rollout lifecycle,A,No hardware/video required; synchronous physics pause during inference; pinned local presets
+project_followup_20261102,untracked,tests/grad_project/test_so101_live_policy.py,Live inference pause/reset/task-change/stale-future/invalid-output and worker ordering tests,A,Preserve feedback and episode boundaries when switching models or editing cameras
+project_followup_20261103,untracked,src/lerobot/grad_project/simulation/async_policy.py,Simulation-clock async latest-only queues and deterministic offline worker,A,Native feedback during GPU inference; assumed latency not measured network; current client timestamp and server state-filter semantics
+project_followup_20261103,untracked,tests/grad_project/test_so101_async_policy.py,Async threshold/timing/moving-during-inference/mailbox/stale-result and real-client queue parity tests,A,No hardware; preserve task/reset isolation and continuing empty-queue physics
+project_followup_20261103,untracked,src/lerobot/grad_project/simulation/scene.py,Opt-in segmented CAD finger contacts and pair-level rigid-contact prior,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,tests/grad_project/test_so101_simulation.py,Segmented collision preserves camera inertia free bodies and gravity,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/config/simulation/so101_cad_contact_hard.json,Separate diagnostic hard-filament contact preset; default unchanged,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/assets/simulation/so101/contact_segments/moving_4.stl,Derived convex CAD contact asset; source license and approximation in PROVENANCE,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/assets/simulation/so101/contact_segments/fixed_1.stl,Derived convex CAD contact asset; source license and approximation in PROVENANCE,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/assets/simulation/so101/contact_segments/moving_2.stl,Derived convex CAD contact asset; source license and approximation in PROVENANCE,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/assets/simulation/so101/contact_segments/moving_0.stl,Derived convex CAD contact asset; source license and approximation in PROVENANCE,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/assets/simulation/so101/contact_segments/moving_3.stl,Derived convex CAD contact asset; source license and approximation in PROVENANCE,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/assets/simulation/so101/contact_segments/moving_1.stl,Derived convex CAD contact asset; source license and approximation in PROVENANCE,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/assets/simulation/so101/contact_segments/fixed_3.stl,Derived convex CAD contact asset; source license and approximation in PROVENANCE,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/assets/simulation/so101/contact_segments/fixed_2.stl,Derived convex CAD contact asset; source license and approximation in PROVENANCE,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/assets/simulation/so101/contact_segments/PROVENANCE.json,Derived convex CAD contact asset; source license and approximation in PROVENANCE,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_followup_20261103,untracked,project/assets/simulation/so101/contact_segments/fixed_0.stl,Derived convex CAD contact asset; source license and approximation in PROVENANCE,A,Less numerical overlap; self-alignment unresolved; not an efficacy claim
+project_custom,untracked,src/lerobot/grad_project/simulation/align_wrist_camera.py,Local wrist camera real-frame overlay server,2026-11-04 camera render/save and HTTP smoke passed,keep
+project_custom,untracked,project/assets/simulation/wrist_alignment.html,Wrist camera seven-axis controls and opacity UI,2026-11-04 camera render/save and HTTP smoke passed,keep
+project_custom,untracked,project/scripts/tools/open_wrist_alignment.sh,Launch offline wrist camera overlay editor,2026-11-04 camera render/save and HTTP smoke passed,keep
+project_custom,untracked,project/scripts/tools/open_top_alignment_browser.sh,Initial-scene Top HTML calibration launcher,2026-11-05 offline render/save/HTTP validation,keep
+active_custom_code,untracked,src/lerobot/grad_project/simulation/custom_goal_pair.py,Custom same-scene slot and stack Panda environment,2026-11-17 pilot_v2 verified20/20,Retain; no learned-policy claims
+active_custom_code,untracked,src/lerobot/grad_project/simulation/collect_custom_goal_pair.py,Scripted paired source-demo collector with success mask,2026-11-17 pilot_v2 verified20/20,Retain; no learned-policy claims
+active_custom_code,untracked,src/lerobot/grad_project/simulation/verify_custom_goal_pair.py,Exact replay and data alignment validator,2026-11-17 pilot_v2 verified20/20,Retain; no learned-policy claims
+active_custom_code,untracked,project/scripts/tools/run_custom_goal_pair.sh,Isolated custom scene pilot launcher,2026-11-17 pilot_v2 verified20/20,Retain; no learned-policy claims
+active_custom_code,untracked,project/docs/agent-context/custom-goal-pair.md,Custom goal pair protocol and remaining generation gates,2026-11-17 pilot_v2 verified20/20,Retain; no learned-policy claims
+active_custom_code,untracked,src/lerobot/grad_project/simulation/five_block_goal_pair.py,Five-block custom environment setup,2026-11-17 ten paired layouts;56hover checks,No rollout performance claims
+active_custom_code,untracked,src/lerobot/grad_project/simulation/preview_five_block_scene.py,Five-block custom environment setup,2026-11-17 ten paired layouts;56hover checks,No rollout performance claims
+active_custom_code,untracked,project/config/simulation/five_block_goal_pair.json,Five-block custom environment setup,2026-11-17 ten paired layouts;56hover checks,No rollout performance claims
+active_custom_code,untracked,src/lerobot/grad_project/simulation/collect_five_block_demos.py,Automatic paired five-block physics expert and RGB recorder,2026-11-17 physics20/20; rendered6/6 exact replay passed,Raw HDF5; no learned-policy claims
+active_custom_code,untracked,src/lerobot/grad_project/simulation/verify_five_block_demos.py,Physical action replay and paired observation/action auditor,2026-11-17 physics20/20; rendered6/6 exact replay passed,Raw HDF5; no learned-policy claims
+active_custom_code,untracked,project/scripts/tools/collect_five_block_demos.sh,Isolated five-block collection launcher,2026-11-17 physics20/20; rendered6/6 exact replay passed,Raw HDF5; no learned-policy claims
+active_custom_code,untracked,src/lerobot/grad_project/simulation/grid_zones.py,Physical-size lattice with FOV / IK / controller / symmetry filters and bounded spawn,2026-11-17 grid_zones_v3:12zones;1000layouts;8tests passed,No learned-policy claim
+active_custom_code,untracked,src/lerobot/grad_project/simulation/grid_zone_overlay.py,Non-colliding floor Zone ID and Target Area debug overlay,2026-11-17 grid_zones_v3:12zones;1000layouts;8tests passed,No learned-policy claim
+active_custom_code,untracked,src/lerobot/grad_project/simulation/preview_grid_zones.py,1000-layout audit and paired camera overlay preview,2026-11-17 grid_zones_v3:12zones;1000layouts;8tests passed,No learned-policy claim
+active_custom_code,untracked,tests/grad_project/test_grid_zones.py,Physical-size / symmetry / rotated bounds / explicit target / distractor / FOV tests,2026-11-17 grid_zones_v3:12zones;1000layouts;8tests passed,No learned-policy claim
+active_custom_code,untracked,src/lerobot/grad_project/simulation/generate_grid_scenarios.py,46-zone balanced two-task shooting-script CSP and CSV/XLSX exporter,2026-11-17 138EP per task; all exact marginal/overlap checks passed,Scenario only; collector integration pending
+active_custom_code,untracked,tests/grad_project/test_grid_scenarios.py,Grid input and infeasible CSP and spreadsheet format checks,2026-11-17 4passed,Keep
+active_custom_code,untracked,src/lerobot/grad_project/simulation/collect_grid_scenarios.py,CSV episode runner with attempts and resume and coverage accounting,2026-11-17 17tests; physics replay4/4 exact,88 plans blocked by spacing; no bulk collection
+active_custom_code,untracked,src/lerobot/grad_project/simulation/scenario_layout.py,Agentview micro directions and strict physical spawn checks,2026-11-17 17tests; physics replay4/4 exact,88 plans blocked by spacing; no bulk collection
+active_custom_code,untracked,project/scripts/tools/collect_grid_scenarios.sh,CSV scenario collection launcher,2026-11-17 17tests; physics replay4/4 exact,88 plans blocked by spacing; no bulk collection
+active_custom_code,untracked,tests/grad_project/test_scenario_layout.py,Micro camera directions and fixed slot mapping and spacing rejection tests,2026-11-17 17tests; physics replay4/4 exact,88 plans blocked by spacing; no bulk collection
+custom,untracked,src/lerobot/grad_project/simulation/convert_five_block_to_lerobot.py,성공한5블록시연 LeRobot변환,2026-11-17 local conversion pilot,유지
+custom,untracked,src/lerobot/grad_project/simulation/verify_five_block_conversion.py,원본값 영상 청크 학습전처리 검증,2026-11-17 local conversion pilot,유지
+custom,untracked,tests/grad_project/test_five_block_conversion.py,실패시연 제외 및 안정성구간 절단검사,2026-11-17 local conversion pilot,유지
+custom,untracked,project/scripts/tools/collect_five_block_75mm_full.sh,75mm 전체 시연 수집 검증 변환 실행,2026-11-17 75mm batch,유지
+custom,untracked,tests/grad_project/test_collection_physics_gate.py,물리 사전검사 및 RGB 궤적 동일성 검증,2026-11-17 75mm batch,유지
+simulation_dataset,untracked,src/lerobot/grad_project/simulation/audit_adaptive_collection.py,Audit500 adaptive20fps raw coverage timing and goal stability,A,All500 passed20261120
+simulation_training,untracked,src/lerobot/grad_project/training/train_adaptive500_baseline.py,Grouped225train25val per task preparation and Expert-only baseline,A,Await conversion audit and smoke gates
+simulation_training,untracked,project/scripts/gpu/prepare_train_adaptive500.sh,Guarded conversion verification and training queue,A,Monitor adaptive500_preflight pipeline_status.json
+simulation_training,untracked,tests/grad_project/test_adaptive500_split.py,Exact grouped split balance and impossible split rejection,A,Tests passed20261120

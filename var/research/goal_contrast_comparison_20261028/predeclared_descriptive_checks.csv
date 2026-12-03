@@ -1,0 +1,7 @@
+step,task1_planar_not_worse,task2_long_bias_lower,task2_release_bias_lower,slot10_not_increased,slot20_not_increased,all_five
+1000,True,True,True,True,True,True
+5000,True,False,False,True,True,False
+10000,True,True,True,True,False,False
+20000,True,True,False,True,False,False
+30000,False,False,True,True,True,False
+40000,False,True,True,True,True,False

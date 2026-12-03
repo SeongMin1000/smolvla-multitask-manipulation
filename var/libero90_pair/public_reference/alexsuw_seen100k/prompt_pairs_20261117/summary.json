@@ -1,0 +1,1901 @@
+{
+  "model": "alexsuw/smolvla-libero-fewshot-seen-expert-100k",
+  "revision": "96b6cfc66acf1c40c1d243961f88bbf13eb9efa9",
+  "physics_task_id": 14,
+  "criterion": "20s closed-loop; both official On predicates checked each step; no auto reset",
+  "lift_proxy": "moving bowl >=20mm above initial z for >=10 consecutive 20Hz steps",
+  "pairs": [
+    {
+      "init": 0,
+      "identical_initial_input": true,
+      "both_lifted": true,
+      "both_final_nearer_requested_goal": true,
+      "both_correct_ever": true,
+      "both_correct_final": false,
+      "any_wrong_ever": false
+    },
+    {
+      "init": 1,
+      "identical_initial_input": true,
+      "both_lifted": true,
+      "both_final_nearer_requested_goal": true,
+      "both_correct_ever": true,
+      "both_correct_final": true,
+      "any_wrong_ever": false
+    },
+    {
+      "init": 2,
+      "identical_initial_input": true,
+      "both_lifted": true,
+      "both_final_nearer_requested_goal": true,
+      "both_correct_ever": false,
+      "both_correct_final": false,
+      "any_wrong_ever": false
+    },
+    {
+      "init": 3,
+      "identical_initial_input": true,
+      "both_lifted": true,
+      "both_final_nearer_requested_goal": true,
+      "both_correct_ever": true,
+      "both_correct_final": true,
+      "any_wrong_ever": false
+    },
+    {
+      "init": 4,
+      "identical_initial_input": true,
+      "both_lifted": true,
+      "both_final_nearer_requested_goal": true,
+      "both_correct_ever": false,
+      "both_correct_final": false,
+      "any_wrong_ever": false
+    },
+    {
+      "init": 5,
+      "identical_initial_input": true,
+      "both_lifted": true,
+      "both_final_nearer_requested_goal": true,
+      "both_correct_ever": false,
+      "both_correct_final": false,
+      "any_wrong_ever": false
+    },
+    {
+      "init": 6,
+      "identical_initial_input": true,
+      "both_lifted": true,
+      "both_final_nearer_requested_goal": true,
+      "both_correct_ever": false,
+      "both_correct_final": false,
+      "any_wrong_ever": false
+    },
+    {
+      "init": 7,
+      "identical_initial_input": true,
+      "both_lifted": false,
+      "both_final_nearer_requested_goal": false,
+      "both_correct_ever": false,
+      "both_correct_final": false,
+      "any_wrong_ever": false
+    },
+    {
+      "init": 8,
+      "identical_initial_input": true,
+      "both_lifted": false,
+      "both_final_nearer_requested_goal": false,
+      "both_correct_ever": false,
+      "both_correct_final": false,
+      "any_wrong_ever": false
+    },
+    {
+      "init": 9,
+      "identical_initial_input": true,
+      "both_lifted": true,
+      "both_final_nearer_requested_goal": true,
+      "both_correct_ever": true,
+      "both_correct_final": true,
+      "any_wrong_ever": false
+    }
+  ],
+  "episodes": [
+    {
+      "init": 0,
+      "prompt": "A",
+      "seed": 20261116,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "0ad3899140328be545c461ff42c92e2afea4dbfe671af128272650f0331b4446"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "71d6b42e0a951115711c1abdb7fc8210a1c3dd2367912593df1ce44e4e4be2e5"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "88e40cd8364930c5b80d1a269ac3f4888fb71adcb0f916f7725690216c114b8b"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "84241bcbc675eb3268a200904dea420605e53037e703d2fc2df63f23a4ee5cbd"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "e0fba540c713fc6afdee7b1ebef18ad700761b5f4fb6c9342675e183a758322e"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "a9ad4b26ec64f4935d3af93ee1c9b0c5ef40049a2e1f676cc6fd39a04a30942b"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "aa4e79abb23a710ec30e675583b3230d957fc73fe58bce18cf7f6276f1e08466"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "9971875a20cf50c025b7530cb8e92191c066ccc2aeb0d43b8c2294a6338646d1"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "e22966e47666b9e11e44df5d0af12462dbfcfb533482cbbd22a166123437db9c"
+        }
+      },
+      "physics_state_sha256": "f962ce00d857318def8445c243bb8176dd8cff2573d16fdd02c7290ab41b048e",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 111.04678520991884,
+      "first_correct_step": 93,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 14.270489146480568,
+        "B": 174.35632039126122
+      }
+    },
+    {
+      "init": 0,
+      "prompt": "B",
+      "seed": 20261116,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "0ad3899140328be545c461ff42c92e2afea4dbfe671af128272650f0331b4446"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "71d6b42e0a951115711c1abdb7fc8210a1c3dd2367912593df1ce44e4e4be2e5"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "88e40cd8364930c5b80d1a269ac3f4888fb71adcb0f916f7725690216c114b8b"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "84241bcbc675eb3268a200904dea420605e53037e703d2fc2df63f23a4ee5cbd"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "e0fba540c713fc6afdee7b1ebef18ad700761b5f4fb6c9342675e183a758322e"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "a9ad4b26ec64f4935d3af93ee1c9b0c5ef40049a2e1f676cc6fd39a04a30942b"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "aa4e79abb23a710ec30e675583b3230d957fc73fe58bce18cf7f6276f1e08466"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "9971875a20cf50c025b7530cb8e92191c066ccc2aeb0d43b8c2294a6338646d1"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "e22966e47666b9e11e44df5d0af12462dbfcfb533482cbbd22a166123437db9c"
+        }
+      },
+      "physics_state_sha256": "f962ce00d857318def8445c243bb8176dd8cff2573d16fdd02c7290ab41b048e",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": false,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 101.18341965168254,
+      "first_correct_step": 105,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 266.042882219321,
+        "B": 31.858200782262085
+      }
+    },
+    {
+      "init": 1,
+      "prompt": "A",
+      "seed": 20261117,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "f37637a4456d53e0db53614c231f65a67d614b469c4e7d34ebb8f73e968d1217"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "8abc455f66aacb585198bdb1e26d9e91485ef6a999d0bc9b190d56b6075f84c7"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "04310c0dce339ed964f9f2f2b6235c9da60942d487c00680f2ae90802bdd80c4"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "5ad76f5a062939b7cdd951d40114818d8319f93f41291f8658bd2783f647ce43"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "0d043da07240c43a5ec6ac78083662e4d8b7ca27c949aa4c8e6f8b0da47f24f0"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "1a93e1ccc7099e5fd26ee8fc4359dfabcc49fd395d82621f7910dcfee5d2cf5c"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "e51008639626272f44cc737bddd1a7089c56b686408f9a41404de8ee864e83bf"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "11a54546231a27f7990a3354aac06c0ee734b09c649ce99d1b17dd87bb8628c6"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "cd98685887bc694ef651a28322f28a71f1dad251bc328ba735ad280baf0242f6"
+        }
+      },
+      "physics_state_sha256": "1494f1e687a071f980a0ce80b697210ab375e09694885d07ed0ddc044e3eb1c4",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 142.036239896695,
+      "first_correct_step": 107,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 5.251529197933888,
+        "B": 159.94623812677398
+      }
+    },
+    {
+      "init": 1,
+      "prompt": "B",
+      "seed": 20261117,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "f37637a4456d53e0db53614c231f65a67d614b469c4e7d34ebb8f73e968d1217"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "8abc455f66aacb585198bdb1e26d9e91485ef6a999d0bc9b190d56b6075f84c7"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "04310c0dce339ed964f9f2f2b6235c9da60942d487c00680f2ae90802bdd80c4"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "5ad76f5a062939b7cdd951d40114818d8319f93f41291f8658bd2783f647ce43"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "0d043da07240c43a5ec6ac78083662e4d8b7ca27c949aa4c8e6f8b0da47f24f0"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "1a93e1ccc7099e5fd26ee8fc4359dfabcc49fd395d82621f7910dcfee5d2cf5c"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "e51008639626272f44cc737bddd1a7089c56b686408f9a41404de8ee864e83bf"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "11a54546231a27f7990a3354aac06c0ee734b09c649ce99d1b17dd87bb8628c6"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "cd98685887bc694ef651a28322f28a71f1dad251bc328ba735ad280baf0242f6"
+        }
+      },
+      "physics_state_sha256": "1494f1e687a071f980a0ce80b697210ab375e09694885d07ed0ddc044e3eb1c4",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 118.747387484881,
+      "first_correct_step": 100,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 155.7954671678331,
+        "B": 26.880306643744824
+      }
+    },
+    {
+      "init": 2,
+      "prompt": "A",
+      "seed": 20261118,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "1c73b706cf99fa7d75d5652fcaaf0728d59658607a98157922ec91f809f3f40a"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "b93c3ff0e20b85dd953ab71c562317c312e78a6ce28febc77853d9e3d43790cb"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "12e023dd1f8f504fe2a152bd209407bb71c2dd57da8d416f4a4812be297efb39"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "4a1aaf7f2054d3a5157eb060de84e5233e293b1f3b24d2c5ad9189999cd444f0"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "55f9dcef9ef8dc73c836299b0581f04982b35ac6a4233b21bdf440b1bf0c4ab8"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "2ab9438b747b4a26e55a7a19e2458b47bc80e237f979a2b214f93b5090caba12"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "fd588874d631779646a714b9dcd017041a7f2b17749f350803d9f9e01ced17bc"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "96c1135a1accfb827e9280797448b48c5b7e1fa4cae417710b0239526fbec178"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "85c4e8af16f6e156cf71681ebbb38b51cdb6473c24346e23ef3193e601b332b1"
+        }
+      },
+      "physics_state_sha256": "de8e2bf59081eec146a8e201117fdbc07f1a2e7ca08cf3aaa76023020aa085bc",
+      "correct_ever": false,
+      "other_ever": false,
+      "correct_final": false,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 140.9970597108392,
+      "first_correct_step": null,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 32.28713488761584,
+        "B": 171.90186777736736
+      }
+    },
+    {
+      "init": 2,
+      "prompt": "B",
+      "seed": 20261118,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "1c73b706cf99fa7d75d5652fcaaf0728d59658607a98157922ec91f809f3f40a"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "b93c3ff0e20b85dd953ab71c562317c312e78a6ce28febc77853d9e3d43790cb"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "12e023dd1f8f504fe2a152bd209407bb71c2dd57da8d416f4a4812be297efb39"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "4a1aaf7f2054d3a5157eb060de84e5233e293b1f3b24d2c5ad9189999cd444f0"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "55f9dcef9ef8dc73c836299b0581f04982b35ac6a4233b21bdf440b1bf0c4ab8"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "2ab9438b747b4a26e55a7a19e2458b47bc80e237f979a2b214f93b5090caba12"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "fd588874d631779646a714b9dcd017041a7f2b17749f350803d9f9e01ced17bc"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "96c1135a1accfb827e9280797448b48c5b7e1fa4cae417710b0239526fbec178"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "85c4e8af16f6e156cf71681ebbb38b51cdb6473c24346e23ef3193e601b332b1"
+        }
+      },
+      "physics_state_sha256": "de8e2bf59081eec146a8e201117fdbc07f1a2e7ca08cf3aaa76023020aa085bc",
+      "correct_ever": false,
+      "other_ever": false,
+      "correct_final": false,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 112.13703619316018,
+      "first_correct_step": null,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 172.53013294729723,
+        "B": 34.26956178878154
+      }
+    },
+    {
+      "init": 3,
+      "prompt": "A",
+      "seed": 20261119,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "7272a67550f767be90055836c61a0a4f1a2d9950b0d41c4602c89394e6e9644e"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "840914247ac55ef8fd6da0b84d83a29c7ed0c1ae7d5b3ce080d8ab7fb4b411be"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "a356fe00ed89bbc3d679264f7113b162a3573b7d18775ef0ee6dafc702224320"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "de72d5740d5ff887b4e4cce5bf7c10e570b1808b5bf39f610bb8ea7abae852de"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "ea661a1c9714e847123802d14192276d042212dd23d7af7105f2f31a2c8a3f6d"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "436f35f47c63916335d8ac5e14b658cf1d884a15d27a0a94d69060abb14f9825"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "5431608cffdc7173c0f4553bdab1e34bb3010e747bc961fcf7323e074e09fa59"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "f7e45fcb6ddfb00934590f9225015c630d514c51521f9ac0f7953ec78fd40b45"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "a6605669849fea5f9183e003065d49c8fb7c763c91808cc62dbf154b91a362d5"
+        }
+      },
+      "physics_state_sha256": "cd78059b75cfd13bd8651f8ba8ec63b48095aa30be03aadfe0be9090e29fb596",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 134.6726731855683,
+      "first_correct_step": 100,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 19.38791026546195,
+        "B": 194.26866137385116
+      }
+    },
+    {
+      "init": 3,
+      "prompt": "B",
+      "seed": 20261119,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "7272a67550f767be90055836c61a0a4f1a2d9950b0d41c4602c89394e6e9644e"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "840914247ac55ef8fd6da0b84d83a29c7ed0c1ae7d5b3ce080d8ab7fb4b411be"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "a356fe00ed89bbc3d679264f7113b162a3573b7d18775ef0ee6dafc702224320"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "de72d5740d5ff887b4e4cce5bf7c10e570b1808b5bf39f610bb8ea7abae852de"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "ea661a1c9714e847123802d14192276d042212dd23d7af7105f2f31a2c8a3f6d"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "436f35f47c63916335d8ac5e14b658cf1d884a15d27a0a94d69060abb14f9825"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "5431608cffdc7173c0f4553bdab1e34bb3010e747bc961fcf7323e074e09fa59"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "f7e45fcb6ddfb00934590f9225015c630d514c51521f9ac0f7953ec78fd40b45"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "a6605669849fea5f9183e003065d49c8fb7c763c91808cc62dbf154b91a362d5"
+        }
+      },
+      "physics_state_sha256": "cd78059b75cfd13bd8651f8ba8ec63b48095aa30be03aadfe0be9090e29fb596",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 131.13761940588597,
+      "first_correct_step": 103,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 162.4660507630858,
+        "B": 16.78528037916024
+      }
+    },
+    {
+      "init": 4,
+      "prompt": "A",
+      "seed": 20261120,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "405aacda77a81af684e56ae847e022275306dc37afcf5648e9056a6bb9ca0170"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "fd50bc9d34ba3b7e616c0157220748e3bf3c797c8e574791d7191f33cbb69edf"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "8650ebc30d0a600556a0a7b6b47a93ac00ec877759bcbb3da77c0832d4c93571"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "6d012556ac95e7a606092e9e3e6640880fc88bd66ec7883bc67ba1c13527d417"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "e2e970eaada66669897c0b1b9b99e681ab36433e378d2a72c8d0bffa182a5cbf"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "62edfc6218230b2ace35c68f6b11b2d995ffaa08540c86fb482c027368b8636c"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "ab4f052f24afa9f0ccc240aa8d561eec24ff781cc2e2e64524d769a3fdc390d8"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "362c1876025a73df603f6912b0e672cbdf3f1527b031ee6cbd2171d99d7b884c"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "625f9137de441abdbb24ea2231f04851e62973196f3e4fdca88ae7ed8abea906"
+        }
+      },
+      "physics_state_sha256": "f48c2bfb3e25e7a920d438f98b0f3259d5f6209f1c28cf5d14e1caa6d5cceb1a",
+      "correct_ever": false,
+      "other_ever": false,
+      "correct_final": false,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 127.0220637550994,
+      "first_correct_step": null,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 39.104513142011974,
+        "B": 173.58619885646837
+      }
+    },
+    {
+      "init": 4,
+      "prompt": "B",
+      "seed": 20261120,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "405aacda77a81af684e56ae847e022275306dc37afcf5648e9056a6bb9ca0170"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "fd50bc9d34ba3b7e616c0157220748e3bf3c797c8e574791d7191f33cbb69edf"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "8650ebc30d0a600556a0a7b6b47a93ac00ec877759bcbb3da77c0832d4c93571"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "6d012556ac95e7a606092e9e3e6640880fc88bd66ec7883bc67ba1c13527d417"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "e2e970eaada66669897c0b1b9b99e681ab36433e378d2a72c8d0bffa182a5cbf"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "62edfc6218230b2ace35c68f6b11b2d995ffaa08540c86fb482c027368b8636c"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "ab4f052f24afa9f0ccc240aa8d561eec24ff781cc2e2e64524d769a3fdc390d8"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "362c1876025a73df603f6912b0e672cbdf3f1527b031ee6cbd2171d99d7b884c"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "625f9137de441abdbb24ea2231f04851e62973196f3e4fdca88ae7ed8abea906"
+        }
+      },
+      "physics_state_sha256": "f48c2bfb3e25e7a920d438f98b0f3259d5f6209f1c28cf5d14e1caa6d5cceb1a",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": false,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 106.54526805393073,
+      "first_correct_step": 83,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 232.99138620803967,
+        "B": 46.66300793300657
+      }
+    },
+    {
+      "init": 5,
+      "prompt": "A",
+      "seed": 20261121,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "1ffde54e9823349fe4c5e1fdb068adfde9a40ab5e17922be8866c9216532e1e8"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "eb2c061c091f1aa7b9737dc9ee2e7aa8aee09a20b2269d4096e0cc88732bd42f"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "f689f871fe978bd93854d96f7eebc220f7e740032d44fbd3faef01c54d0e9f08"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "dafef4e2c24ae5fc1d2fa608decac40fed78f5be83820f3ef88fd130f2c97c90"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "d1906b804ab20d9c8c32728b849354b2a2f4be7f4bc0d29fc73e5eb5f53ff114"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "37d60e133179aefa678a382f0b40099f4c14997e15f043bba86eef6e6404adbc"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "a19200f1a75e72d980458d579a879bf095ba15e5a6bffca1e386c8ba571634b1"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "c661b32ec6afaba061e56e38d346eeef844d6b417d41bdba06739e03ab6e2f05"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "3a61a0892dac7abfcca3909b6fea8a5b5c9c2f8ba8716633614b5fba4778684b"
+        }
+      },
+      "physics_state_sha256": "e02894fec427e9e4879dc6561864cc30e7da691309ce7ac94e879bb310e2fc51",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 140.33856456223037,
+      "first_correct_step": 97,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 18.744100454957188,
+        "B": 145.65671895035342
+      }
+    },
+    {
+      "init": 5,
+      "prompt": "B",
+      "seed": 20261121,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "1ffde54e9823349fe4c5e1fdb068adfde9a40ab5e17922be8866c9216532e1e8"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "eb2c061c091f1aa7b9737dc9ee2e7aa8aee09a20b2269d4096e0cc88732bd42f"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "f689f871fe978bd93854d96f7eebc220f7e740032d44fbd3faef01c54d0e9f08"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "dafef4e2c24ae5fc1d2fa608decac40fed78f5be83820f3ef88fd130f2c97c90"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "d1906b804ab20d9c8c32728b849354b2a2f4be7f4bc0d29fc73e5eb5f53ff114"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "37d60e133179aefa678a382f0b40099f4c14997e15f043bba86eef6e6404adbc"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "a19200f1a75e72d980458d579a879bf095ba15e5a6bffca1e386c8ba571634b1"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "c661b32ec6afaba061e56e38d346eeef844d6b417d41bdba06739e03ab6e2f05"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "3a61a0892dac7abfcca3909b6fea8a5b5c9c2f8ba8716633614b5fba4778684b"
+        }
+      },
+      "physics_state_sha256": "e02894fec427e9e4879dc6561864cc30e7da691309ce7ac94e879bb310e2fc51",
+      "correct_ever": false,
+      "other_ever": false,
+      "correct_final": false,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 142.91472162127005,
+      "first_correct_step": null,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 186.64975918688503,
+        "B": 64.134855283026
+      }
+    },
+    {
+      "init": 6,
+      "prompt": "A",
+      "seed": 20261122,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "8e514e5a477142682b82dc4dd6f8c034326337bd012c2f19e061428e2538a4d9"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "2e18d1952c5cc1db79d3fa6c943204a4b488bc79dc3d684fe98089f4f5c3a460"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "c088db0be548c1946b385046b629e8ca7a2559d239550e19b2339be3350967af"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "e443c0dd03e967bcb82217bcb1664b2760d9fd5c857677ccf14752ad6176b1e4"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "66090cef3af3492f9b32d57f75fadaf41cc93442f76de3115bba04ad277a787b"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "d7dcf5cc5a325829b26d06d7cd35f1d776babf157c6e11727da3ea9da9660744"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "42f66303f0ce7f2e7ee11bf8f2e63bd5a2c39da86d650100d2b884a636736541"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "7f4817b1322a3cb84301a400021d2da629d3f443f78a800a2293f67b2c592600"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "d362a21a1a31a46cbd80e3e5b945ca01c65672e4026c4318381d10784e1efb9d"
+        }
+      },
+      "physics_state_sha256": "0f1b875da30b766fbe9d158d39e594c51f85ad096e02f68ae9629b5acc5aa63c",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 132.30230173432454,
+      "first_correct_step": 94,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 26.42204585798703,
+        "B": 183.92842108119035
+      }
+    },
+    {
+      "init": 6,
+      "prompt": "B",
+      "seed": 20261122,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "8e514e5a477142682b82dc4dd6f8c034326337bd012c2f19e061428e2538a4d9"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "2e18d1952c5cc1db79d3fa6c943204a4b488bc79dc3d684fe98089f4f5c3a460"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "c088db0be548c1946b385046b629e8ca7a2559d239550e19b2339be3350967af"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "e443c0dd03e967bcb82217bcb1664b2760d9fd5c857677ccf14752ad6176b1e4"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "66090cef3af3492f9b32d57f75fadaf41cc93442f76de3115bba04ad277a787b"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "d7dcf5cc5a325829b26d06d7cd35f1d776babf157c6e11727da3ea9da9660744"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "42f66303f0ce7f2e7ee11bf8f2e63bd5a2c39da86d650100d2b884a636736541"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "7f4817b1322a3cb84301a400021d2da629d3f443f78a800a2293f67b2c592600"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "d362a21a1a31a46cbd80e3e5b945ca01c65672e4026c4318381d10784e1efb9d"
+        }
+      },
+      "physics_state_sha256": "0f1b875da30b766fbe9d158d39e594c51f85ad096e02f68ae9629b5acc5aa63c",
+      "correct_ever": false,
+      "other_ever": false,
+      "correct_final": false,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 139.32218623788285,
+      "first_correct_step": null,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 176.47473224623806,
+        "B": 56.085538773280895
+      }
+    },
+    {
+      "init": 7,
+      "prompt": "A",
+      "seed": 20261123,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "495159e6ee0548ed1073f2c279e6a9000431a4ef98aeee0c8d0a05f8365b57c3"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "d0d0e88145ef67c915beb16cb9e4aa196197a8e6589f3840e862acb03ccab21a"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "a091cab7ef2ce56322394359eccd7eadaea86b4a0a43e910b8ff44c2cf43a41c"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "f16d72c9413b409c76a6bcce16e998b7c47b477b9f1dd5554307cee2437c0f93"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "01d9f05441ddc0d64f95f2249b7d1acf738b5f3e23720da9e115bb83aff9d2e6"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "35a4d55afd947253787bfe98dad9ec8e72fd35de04ea7240f470c1cd066843df"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "101177a3a5f8e4ca1c47d961d7d102b839b22a1587b7bac83539331a35d78cb6"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "b624a7a2205829b86ff6060147f81749e953b983d7b8aa5e4e2eb6a7125a779a"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "2c97934dd07c0c0e5c11890a533224e4fd844ee69aba60f35e7bc8bb1a1daa20"
+        }
+      },
+      "physics_state_sha256": "234755e2e22d85ba7b2c0833620b4f5820f1562393132b03687109bf9b007717",
+      "correct_ever": false,
+      "other_ever": false,
+      "correct_final": false,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": false,
+      "max_lift_mm": 12.183306878430834,
+      "first_correct_step": null,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 212.94866172348245,
+        "B": 171.03820180556582
+      }
+    },
+    {
+      "init": 7,
+      "prompt": "B",
+      "seed": 20261123,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "495159e6ee0548ed1073f2c279e6a9000431a4ef98aeee0c8d0a05f8365b57c3"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "d0d0e88145ef67c915beb16cb9e4aa196197a8e6589f3840e862acb03ccab21a"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "a091cab7ef2ce56322394359eccd7eadaea86b4a0a43e910b8ff44c2cf43a41c"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "f16d72c9413b409c76a6bcce16e998b7c47b477b9f1dd5554307cee2437c0f93"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "01d9f05441ddc0d64f95f2249b7d1acf738b5f3e23720da9e115bb83aff9d2e6"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "35a4d55afd947253787bfe98dad9ec8e72fd35de04ea7240f470c1cd066843df"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "101177a3a5f8e4ca1c47d961d7d102b839b22a1587b7bac83539331a35d78cb6"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "b624a7a2205829b86ff6060147f81749e953b983d7b8aa5e4e2eb6a7125a779a"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "2c97934dd07c0c0e5c11890a533224e4fd844ee69aba60f35e7bc8bb1a1daa20"
+        }
+      },
+      "physics_state_sha256": "234755e2e22d85ba7b2c0833620b4f5820f1562393132b03687109bf9b007717",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 110.89586048981181,
+      "first_correct_step": 86,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 166.32694907489687,
+        "B": 2.749028155078576
+      }
+    },
+    {
+      "init": 8,
+      "prompt": "A",
+      "seed": 20261124,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "edee0c77c025d17651ba7f3036c04372138f10a68f41600d833f657dd84ee4b7"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "aff840391e8ce9dd9bcd2b9500a2fe6f425707263839ff6775b4ea846d5c9187"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "f9a7378b3bae2e810fc0a3585d3ca59686416fd7170b2fed5dfbf2838d502da2"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "e8d4ac5708c400cb1fde2a23ec6bff2b8333118f7ccb1309fa5adc0836a93414"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "e5c906350287362f1e57f582ad61230640fe92a17c0fff9f22e3895ad3e7b315"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "8f41cb2a09c5a5082b1a681b72b1c077d2e5cfd60ae779cfa2eb8608245120c1"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "f50172e9edf6f9bd1b2ed31711f3a5074f483f5397bf9bebd5bcb5550432ff59"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "eb8a51540f226599a4d6e2401b78463a0290775b3fcd255039d31bd824a3f745"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "e18a40e1262c66757c568164aba33ff64698b2e845e1afa2c7d8ce8e4b70c755"
+        }
+      },
+      "physics_state_sha256": "26f5076c662c3597c8e6992e47c73a1d678e3b281860f2961430239fe332219f",
+      "correct_ever": false,
+      "other_ever": false,
+      "correct_final": false,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": false,
+      "max_lift_mm": 8.361692904759966,
+      "first_correct_step": null,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 235.83290940706874,
+        "B": 186.22998425687612
+      }
+    },
+    {
+      "init": 8,
+      "prompt": "B",
+      "seed": 20261124,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "edee0c77c025d17651ba7f3036c04372138f10a68f41600d833f657dd84ee4b7"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "aff840391e8ce9dd9bcd2b9500a2fe6f425707263839ff6775b4ea846d5c9187"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "f9a7378b3bae2e810fc0a3585d3ca59686416fd7170b2fed5dfbf2838d502da2"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "e8d4ac5708c400cb1fde2a23ec6bff2b8333118f7ccb1309fa5adc0836a93414"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "e5c906350287362f1e57f582ad61230640fe92a17c0fff9f22e3895ad3e7b315"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "8f41cb2a09c5a5082b1a681b72b1c077d2e5cfd60ae779cfa2eb8608245120c1"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "f50172e9edf6f9bd1b2ed31711f3a5074f483f5397bf9bebd5bcb5550432ff59"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "eb8a51540f226599a4d6e2401b78463a0290775b3fcd255039d31bd824a3f745"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "e18a40e1262c66757c568164aba33ff64698b2e845e1afa2c7d8ce8e4b70c755"
+        }
+      },
+      "physics_state_sha256": "26f5076c662c3597c8e6992e47c73a1d678e3b281860f2961430239fe332219f",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 147.6444454009367,
+      "first_correct_step": 102,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 180.89914073128588,
+        "B": 22.45188340839634
+      }
+    },
+    {
+      "init": 9,
+      "prompt": "A",
+      "seed": 20261125,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "b1ec3d612f86ac23ef74da32e561ed73637525bd7619bab2a51e07d35fb8af89"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "2ee997b209a42fe2c3a1b2f83cba9a8163f235d694bdc446466de1de93213406"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "d33c9d072b4ff816d2254ca9eb03abdd4220815958309dab725178be8c25f7b8"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "52aabba79f95031d1a8d54ba1c3322ecdb7763ed3f724a1e195e2624a0242fa8"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "15ea3f34c7788efc7573e8491aeef3ae331b9f643c602c7386a575c903252c04"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "df5167bba8228b89a7a7853d5637413a9a3e4734a2f39b074df3c2235b60af5e"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "4b18ff6c5605eaca60766bb671241a8dcfee1d0faac9547041418a6f9cc896b7"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "a2a9d4439e9bca88d195a19348bbe91375eed57e8cf84f2c3070bdbfd17c3182"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "25916ede11e0c130f877e90be573dfae78683cf6296c2703160a2a27b67c46cf"
+        }
+      },
+      "physics_state_sha256": "1b433416eb4ccb404ed0c767e5f0b67003a89aed0b72eb885969bbf31fd8541e",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 122.07364625355366,
+      "first_correct_step": 90,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 11.938088356542927,
+        "B": 173.327690860221
+      }
+    },
+    {
+      "init": 9,
+      "prompt": "B",
+      "seed": 20261125,
+      "steps": 400,
+      "initial_fingerprint": {
+        "/pixels/image": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "b1ec3d612f86ac23ef74da32e561ed73637525bd7619bab2a51e07d35fb8af89"
+        },
+        "/pixels/image2": {
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "dtype": "uint8",
+          "sha256": "2ee997b209a42fe2c3a1b2f83cba9a8163f235d694bdc446466de1de93213406"
+        },
+        "/robot_state/eef/mat": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "d33c9d072b4ff816d2254ca9eb03abdd4220815958309dab725178be8c25f7b8"
+        },
+        "/robot_state/eef/pos": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64",
+          "sha256": "52aabba79f95031d1a8d54ba1c3322ecdb7763ed3f724a1e195e2624a0242fa8"
+        },
+        "/robot_state/eef/quat": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64",
+          "sha256": "15ea3f34c7788efc7573e8491aeef3ae331b9f643c602c7386a575c903252c04"
+        },
+        "/robot_state/gripper/qpos": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "df5167bba8228b89a7a7853d5637413a9a3e4734a2f39b074df3c2235b60af5e"
+        },
+        "/robot_state/gripper/qvel": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "4b18ff6c5605eaca60766bb671241a8dcfee1d0faac9547041418a6f9cc896b7"
+        },
+        "/robot_state/joints/pos": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "a2a9d4439e9bca88d195a19348bbe91375eed57e8cf84f2c3070bdbfd17c3182"
+        },
+        "/robot_state/joints/vel": {
+          "shape": [
+            7
+          ],
+          "dtype": "float64",
+          "sha256": "25916ede11e0c130f877e90be573dfae78683cf6296c2703160a2a27b67c46cf"
+        }
+      },
+      "physics_state_sha256": "1b433416eb4ccb404ed0c767e5f0b67003a89aed0b72eb885969bbf31fd8541e",
+      "correct_ever": true,
+      "other_ever": false,
+      "correct_final": true,
+      "other_final": false,
+      "lifted_20mm_for_10_steps": true,
+      "max_lift_mm": 114.2657169106418,
+      "first_correct_step": 92,
+      "first_other_step": null,
+      "final_goal_distance_xy_mm": {
+        "A": 190.3444767264552,
+        "B": 25.725819234587348
+      }
+    }
+  ],
+  "counts": {
+    "complete_pairs": 10,
+    "both_lifted": 8,
+    "both_lifted_and_final_nearer_requested_goals": 8,
+    "episodes_with_other_goal_predicate": 0,
+    "by_prompt": {
+      "A": {
+        "correct_ever": 6,
+        "correct_final": 6,
+        "other_ever": 0,
+        "lifted_20mm_for_10_steps": 8
+      },
+      "B": {
+        "correct_ever": 7,
+        "correct_final": 5,
+        "other_ever": 0,
+        "lifted_20mm_for_10_steps": 10
+      }
+    }
+  }
+}

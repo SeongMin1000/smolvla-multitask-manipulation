@@ -1,0 +1,18 @@
+{
+  "left": {
+    "n": 5,
+    "success_rate": 0.0,
+    "placement_rate": 0.0,
+    "mean_distance_mm": 199.7166183814276,
+    "mean_signed_lateral_mm": 89.71138985161396,
+    "failures": {
+      "grasp_failed": 5
+    },
+    "destinations": {
+      "unassigned": 5
+    },
+    "placed_count": 0,
+    "mean_inward_mm_among_placed": null,
+    "inward_ge10mm_count_among_placed": 0
+  }
+}

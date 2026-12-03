@@ -1,0 +1,38 @@
+{
+  "episodes": [
+    353,
+    372,
+    365,
+    389,
+    411,
+    435,
+    459,
+    483,
+    507,
+    531
+  ],
+  "seconds": 90,
+  "seed": 1030,
+  "conditions": [
+    "current",
+    "cumulative"
+  ],
+  "task": 2,
+  "prefix": "Reconstruct all1050ticks from saved policy chunks through original async queue and physics. Verify every native state, block position,command and request state against35s traces. Advance sameCPU torch.Generator(1030) by randn(1,50,32) once per cached request. Continue same queue/dynamic state/noise sequence with fresh native865 inference until2700ticks. No reset at35s.",
+  "video": "Original350frames copied losslessly, append550freshframes at10fps. Actual references contain only recordedepisodeframes; viewer labels end andholds finalframe. Recordedactionreplay remains35s.",
+  "unchanged": {
+    "chunk": 50,
+    "latest_only": true,
+    "remaining_threshold": 0.2,
+    "assumed_latency_ms": 120,
+    "physics_hz": 600,
+    "control_hz": 30,
+    "camera_joints_layout": "exact previous scenes; new8use353frozenconfig"
+  },
+  "limits": "Clearance not exactobservepose. Lift ofindividualcolours notproof ofstacking. Diagnostic simulation, no claimrealHILsuccess orofficial5stackscore. Twoindependent workerprocesses, sameperrunseed. No defaultchanges.",
+  "source": {
+    "src/lerobot/grad_project/simulation/extend_recorded_rollouts.py": "f5aba45444e2431980602c60309670e947fddffbf7d3e239a93f793431ed68af",
+    "src/lerobot/grad_project/simulation/extend_recorded_references.py": "ce9760de673b959c329a99eb7b7e689c39d1a3ffbda2fcbb3ee613973b312562",
+    "var/sim/expanded_scenes_20261114/scripts/common.py": "6998352b8084d4a1e40a6baf4b36e5129cbcb6981c9e680ad0b2e3e7040c76f1"
+  }
+}

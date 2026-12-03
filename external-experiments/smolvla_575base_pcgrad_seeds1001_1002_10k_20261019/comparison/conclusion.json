@@ -1,0 +1,66 @@
+{
+  "complete_training_seeds": [
+    1000,
+    1001,
+    1002
+  ],
+  "primary_10k_whole_episode_arm_losses": [
+    {
+      "kind": "axis",
+      "step": 10000,
+      "source": "Task1_branch",
+      "task": "Task1",
+      "protocol": "uniform_episode",
+      "phase": "all50",
+      "metric": "arm5",
+      "training_seeds": 3,
+      "off_mean": 0.14121928036547848,
+      "off_seed_sd": 0.0022468431762318903,
+      "on_mean": 0.13766384672726398,
+      "on_seed_sd": 0.008352260827478546,
+      "paired_delta_mean": -0.0035554336382145335,
+      "paired_delta_seed_sd": 0.0061973305097613035,
+      "relative_reduction_mean_percent": 2.5618098210109888,
+      "seeds_with_lower_on": 2,
+      "best_seed_delta": -0.00977474266564149,
+      "worst_seed_delta": 0.002619681993054096,
+      "description": "Task1 whole-episode arm FM"
+    },
+    {
+      "kind": "axis",
+      "step": 10000,
+      "source": "Original865_Task2",
+      "task": "Task2",
+      "protocol": "uniform_episode",
+      "phase": "all50",
+      "metric": "arm5",
+      "training_seeds": 3,
+      "off_mean": 0.06854572017607664,
+      "off_seed_sd": 0.0037691227105279106,
+      "on_mean": 0.06698676156289356,
+      "on_seed_sd": 0.0027955253052755554,
+      "paired_delta_mean": -0.0015589586131830684,
+      "paired_delta_seed_sd": 0.00536931176015618,
+      "relative_reduction_mean_percent": 2.0193728278679504,
+      "seeds_with_lower_on": 2,
+      "best_seed_delta": -0.006471842437887593,
+      "worst_seed_delta": 0.004172721942607094,
+      "description": "Task2 whole-episode arm FM"
+    }
+  ],
+  "primary_direction_consistent_in_both_tasks": false,
+  "interpretation": "Report all seeds and both prelocked checkpoints. Consistent direction means only these three training runs on this fixed validation split; it is not a general significance/physical-success claim.",
+  "error_bars": "Sample standard deviation across training seeds, n=3. Not frame-level or episode-bootstrap confidence intervals.",
+  "checkpoint_selection": "None; both5k and10k reported for both arms at every seed.",
+  "physical_rollout": false,
+  "upload": false,
+  "limitations": [
+    "New controlled recipe, not exact historical865 replay.",
+    "56 fixed diagnostic episodes excluded from new training.575 parent may have seen Clean episodes.",
+    "Fixed historical865 normalizer includes reserved episodes statistics; not strict unseen validation.",
+    "LaterTask2 targets and observation conditions changed together; report separately.",
+    "Three training seeds on one repeatedly examined dataset split; fixed normalizer includes reserved statistics.",
+    "Recorded observations/FK commands only; no physical rollout or contact/block success measurement.",
+    "Stop each new arm at10k of the original150k schedule. No autonomous extension."
+  ]
+}

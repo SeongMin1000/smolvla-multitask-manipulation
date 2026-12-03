@@ -1,0 +1,84 @@
+{
+  "fit": {
+    "old": 32.97916666666667,
+    "new": 4.083333333333334
+  },
+  "check": {
+    "old": 37.0,
+    "new": 15.541666666666666
+  },
+  "source_sha256": {
+    "project/config/simulation/so101_dataset_v1.json": "47695ef0b5edcc7d10e4bb91499008be5216367cda56a3d283cd7ebde53b6f38",
+    "project/config/runtime.json": "93a71ded448b3d77db89bc73a2f79ac6fd08eab4ba1b1d6c8ebcc9f204e4e0a5",
+    "src/lerobot/grad_project/simulation/scene.py": "433eee60ede7811498f2d5fd82bfecdaa3202fa652b1f719d747fe030e6222db",
+    "src/lerobot/grad_project/simulation/viewer.py": "ab0cc9bc37f30c1ae6a4f7703c38a6ac3a47901972691ec1e396bc48924fbafd",
+    "src/lerobot/grad_project/simulation/appearance.py": "3951f008e58b100b165ff35a3221e1bf051f82ce1700f1dd1e704dda55a3692e",
+    "src/lerobot/grad_project/simulation/calibration.py": "8721855fed9b5934ec0f9f12fd63a140fbf66b523342b82d630a753dd36cdb1e",
+    "src/lerobot/grad_project/simulation/fit_views.py": "1b56a4d5ba36fb6da6199bdc73b78ed4cbcd7b106113f47d393efdbb30b1adf9",
+    "project/scripts/tools/open_so101_sim.sh": "7a95ecbd8f626f062c056b02c3dcf77318ff75eacc973b46ace8c1db9a038349",
+    "tests/grad_project/test_so101_simulation.py": "ce78668f7749943b88eb7be04624f4dcb08761c21dcc9ff50f8c87ba364f8349"
+  },
+  "scene_sha256": "b3680893c021ff07bd61de39d9d80763a8792526d231f21a4d645576183e6d50",
+  "tests_passed": 22,
+  "physical_validation": false,
+  "status": "Visual draft: observe pose and horizontal jaw prior corrected; color medians fitted. Camera/dynamics/contact still not independently identified.",
+  "expert_replay_layer_checks": [
+    {
+      "episode": 745,
+      "expected_layer_center_z_m": 0.01,
+      "old_final_xyz_m": [
+        0.3036093818454674,
+        -0.0026839748102758273,
+        0.008418277867152463
+      ],
+      "new_final_xyz_m": [
+        0.2942095324137237,
+        -0.018980499039279675,
+        0.00992201230242331
+      ],
+      "tracking_rmse_deg": 1.7354666314834406,
+      "frames": 121
+    },
+    {
+      "episode": 805,
+      "expected_layer_center_z_m": 0.05,
+      "old_final_xyz_m": [
+        0.37123371660513116,
+        0.010100142523765879,
+        0.00993879509185164
+      ],
+      "new_final_xyz_m": [
+        0.3070467180020113,
+        -0.01030286921232113,
+        0.04970260857719762
+      ],
+      "tracking_rmse_deg": 1.2312008944558508,
+      "frames": 162
+    },
+    {
+      "episode": 826,
+      "expected_layer_center_z_m": 0.06999999999999999,
+      "old_final_xyz_m": [
+        0.36099185443663745,
+        0.017874942263538002,
+        0.018485582298750598
+      ],
+      "new_final_xyz_m": [
+        0.30008605109206626,
+        -0.010266492345355425,
+        0.06955172109741824
+      ],
+      "tracking_rmse_deg": 1.3845175114316,
+      "frames": 142
+    }
+  ],
+  "scope_note": "New Wood/Green end-height agrees with expected layer after visual wrist-zero correction. In-hand initialization and inferred initial tower; not pickup success, model efficacy, or independently validated physical twin.",
+  "checks": {
+    "pytest": "22 passed",
+    "ruff": "6 scoped files check and format passed",
+    "project_syntax": "AST all project Python;27JSON;22shell scripts passed",
+    "runtime_regression": "15PASS/3SKIP/0FAIL",
+    "general_setup": "pre-existing active.env missing; explicit offline config used",
+    "hardware_or_live_network": "not run"
+  }
+}

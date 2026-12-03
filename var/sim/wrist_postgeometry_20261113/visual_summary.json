@@ -1,0 +1,50 @@
+[
+  {
+    "stage": "initial",
+    "condition": "before",
+    "finger_boundary_px": 5.722242593765259,
+    "finger_iou": 0.8292960028808066,
+    "target_corner_px": 19.79153070298948
+  },
+  {
+    "stage": "initial",
+    "condition": "after",
+    "finger_boundary_px": 3.4766316413879395,
+    "finger_iou": 0.8865159724428193,
+    "target_corner_px": 8.446825540663694
+  },
+  {
+    "stage": "pickup",
+    "condition": "before",
+    "finger_boundary_px": 5.272023916244507,
+    "finger_iou": 0.841417496550726,
+    "red_boundary_px": 32.56939506530762,
+    "red_iou": 0.6533974453832296
+  },
+  {
+    "stage": "pickup",
+    "condition": "after",
+    "finger_boundary_px": 2.7187331914901733,
+    "finger_iou": 0.9003809324629151,
+    "red_boundary_px": 31.7921085357666,
+    "red_iou": 0.6780932534713168
+  },
+  {
+    "stage": "release",
+    "condition": "before",
+    "finger_boundary_px": 7.631839632987976,
+    "finger_iou": 0.838998708327838,
+    "red_boundary_px": 33.52827739715576,
+    "red_iou": 0.5532256895471448,
+    "target_edge_px": 4.055432441304255
+  },
+  {
+    "stage": "release",
+    "condition": "after",
+    "finger_boundary_px": 5.095263242721558,
+    "finger_iou": 0.9017799520994013,
+    "red_boundary_px": 25.659855842590332,
+    "red_iou": 0.6472203962507281,
+    "target_edge_px": 5.381620146707268
+  }
+]

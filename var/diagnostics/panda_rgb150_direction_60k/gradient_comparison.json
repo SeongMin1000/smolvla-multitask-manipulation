@@ -1,0 +1,63 @@
+{
+  "train": {
+    "1-50000": {
+      "n": 50000,
+      "negative": 2504,
+      "median_cos": 0.4949304610490799
+    },
+    "1-60000": {
+      "n": 60000,
+      "negative": 3334,
+      "median_cos": 0.4703322947025299
+    },
+    "40001-50000": {
+      "n": 10000,
+      "negative": 738,
+      "median_cos": 0.37909190356731415
+    },
+    "50001-60000": {
+      "n": 10000,
+      "negative": 830,
+      "median_cos": 0.34635962545871735
+    }
+  },
+  "matched_50_to_60": {
+    "grasp": {
+      "both_negative": 0,
+      "new_negative": 0,
+      "resolved": 0,
+      "neither": 48,
+      "median_paired_cosine_change": -0.05436435341835022
+    },
+    "red": {
+      "both_negative": 0,
+      "new_negative": 0,
+      "resolved": 0,
+      "neither": 48,
+      "median_paired_cosine_change": -0.06671878695487976
+    },
+    "yellow": {
+      "both_negative": 0,
+      "new_negative": 2,
+      "resolved": 0,
+      "neither": 46,
+      "median_paired_cosine_change": -0.08378487825393677
+    },
+    "green_place": {
+      "both_negative": 1,
+      "new_negative": 1,
+      "resolved": 5,
+      "neither": 41,
+      "median_paired_cosine_change": -0.052909836173057556
+    },
+    "whole": {
+      "both_negative": 1,
+      "new_negative": 3,
+      "resolved": 0,
+      "neither": 44,
+      "median_paired_cosine_change": -0.21126437187194824
+    }
+  },
+  "green_cosine_lower_than_grasp_at_60": 45,
+  "median_paired_green_minus_grasp_cosine_at_60": -0.294698029756546
+}

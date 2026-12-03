@@ -1,0 +1,30 @@
+{
+ "inputs": "/home/eslab/lerobot/eslab1234/smolvla_rwfm_general_masked575_topgrasp_755ep_v1",
+ "task_counts": {
+  "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position.": 353,
+  "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.": 222
+ },
+ "stages": [
+  "random",
+  "grasp",
+  "transport",
+  "before_open",
+  "after_open"
+ ],
+ "eligible": {
+  "('Task1', 'Red')": 31,
+  "('Task2', 'Red')": 32,
+  "('Task1', 'Yellow')": 30,
+  "('Task2', 'Yellow')": 31,
+  "('Task1', 'Wood')": 29,
+  "('Task2', 'Wood')": 31,
+  "('Task1', 'Green')": 29,
+  "('Task2', 'Green')": 29,
+  "('Task1', 'Blue')": 30,
+  "('Task2', 'Blue')": 30
+ },
+ "weights": "frozen FP32, BF16 autocast, no image augmentation",
+ "noise": "independent slot/stack, constant across stage and checkpoints",
+ "trials": 48,
+ "per_task": 12
+}

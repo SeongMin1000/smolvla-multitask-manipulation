@@ -1,0 +1,258 @@
+[
+  {
+    "frame": 339,
+    "camera": "top",
+    "condition": "baseline",
+    "kind": "red",
+    "iou": 0.3087557603686636,
+    "centroid_error_px": 20.18520384890811
+  },
+  {
+    "frame": 339,
+    "camera": "top",
+    "condition": "baseline",
+    "kind": "purple",
+    "iou": 0.4773267698468983,
+    "centroid_error_px": 34.972459801459856
+  },
+  {
+    "frame": 339,
+    "camera": "top",
+    "condition": "fitted",
+    "kind": "red",
+    "iou": 0.30637813211845105,
+    "centroid_error_px": 21.675426735672247
+  },
+  {
+    "frame": 339,
+    "camera": "top",
+    "condition": "fitted",
+    "kind": "purple",
+    "iou": 0.4773267698468983,
+    "centroid_error_px": 34.972459801459856
+  },
+  {
+    "frame": 339,
+    "camera": "wrist",
+    "condition": "baseline",
+    "kind": "red",
+    "iou": 0.5938615027540097,
+    "centroid_error_px": 58.538431561732374
+  },
+  {
+    "frame": 339,
+    "camera": "wrist",
+    "condition": "baseline",
+    "kind": "purple",
+    "iou": 0.6562165670942072,
+    "centroid_error_px": 37.910412049262646
+  },
+  {
+    "frame": 339,
+    "camera": "wrist",
+    "condition": "fitted",
+    "kind": "red",
+    "iou": 0.8547781812280666,
+    "centroid_error_px": 1.0275000681482944
+  },
+  {
+    "frame": 339,
+    "camera": "wrist",
+    "condition": "fitted",
+    "kind": "purple",
+    "iou": 0.7390665003610583,
+    "centroid_error_px": 38.8086384220361
+  },
+  {
+    "frame": 354,
+    "camera": "top",
+    "condition": "baseline",
+    "kind": "red",
+    "iou": 0.33262146289375333,
+    "centroid_error_px": 16.772838450731093
+  },
+  {
+    "frame": 354,
+    "camera": "top",
+    "condition": "baseline",
+    "kind": "purple",
+    "iou": 0.48583832954310524,
+    "centroid_error_px": 33.18558169642182
+  },
+  {
+    "frame": 354,
+    "camera": "top",
+    "condition": "fitted",
+    "kind": "red",
+    "iou": 0.33527851458885943,
+    "centroid_error_px": 18.309143872119694
+  },
+  {
+    "frame": 354,
+    "camera": "top",
+    "condition": "fitted",
+    "kind": "purple",
+    "iou": 0.48583832954310524,
+    "centroid_error_px": 33.18558169642182
+  },
+  {
+    "frame": 354,
+    "camera": "wrist",
+    "condition": "baseline",
+    "kind": "red",
+    "iou": 0.5707366575949075,
+    "centroid_error_px": 61.708694145574405
+  },
+  {
+    "frame": 354,
+    "camera": "wrist",
+    "condition": "baseline",
+    "kind": "purple",
+    "iou": 0.7097154575749808,
+    "centroid_error_px": 47.017925999292
+  },
+  {
+    "frame": 354,
+    "camera": "wrist",
+    "condition": "fitted",
+    "kind": "red",
+    "iou": 0.9370174353334708,
+    "centroid_error_px": 6.450198443513492
+  },
+  {
+    "frame": 354,
+    "camera": "wrist",
+    "condition": "fitted",
+    "kind": "purple",
+    "iou": 0.7768205070071276,
+    "centroid_error_px": 34.245732761679605
+  },
+  {
+    "frame": 369,
+    "camera": "top",
+    "condition": "baseline",
+    "kind": "red",
+    "iou": 0.3408018867924528,
+    "centroid_error_px": 16.3788255997007
+  },
+  {
+    "frame": 369,
+    "camera": "top",
+    "condition": "baseline",
+    "kind": "purple",
+    "iou": 0.48512064897976076,
+    "centroid_error_px": 33.5567407881306
+  },
+  {
+    "frame": 369,
+    "camera": "top",
+    "condition": "fitted",
+    "kind": "red",
+    "iou": 0.35735380980507975,
+    "centroid_error_px": 17.993393628744492
+  },
+  {
+    "frame": 369,
+    "camera": "top",
+    "condition": "fitted",
+    "kind": "purple",
+    "iou": 0.4851620379951161,
+    "centroid_error_px": 33.55845466496954
+  },
+  {
+    "frame": 369,
+    "camera": "wrist",
+    "condition": "baseline",
+    "kind": "red",
+    "iou": 0.596222838962973,
+    "centroid_error_px": 54.37903277978142
+  },
+  {
+    "frame": 369,
+    "camera": "wrist",
+    "condition": "baseline",
+    "kind": "purple",
+    "iou": 0.710783308555903,
+    "centroid_error_px": 46.60486535188991
+  },
+  {
+    "frame": 369,
+    "camera": "wrist",
+    "condition": "fitted",
+    "kind": "red",
+    "iou": 0.811185086551265,
+    "centroid_error_px": 25.058456958617164
+  },
+  {
+    "frame": 369,
+    "camera": "wrist",
+    "condition": "fitted",
+    "kind": "purple",
+    "iou": 0.7738304010861572,
+    "centroid_error_px": 33.83324445912089
+  },
+  {
+    "frame": 384,
+    "camera": "top",
+    "condition": "baseline",
+    "kind": "red",
+    "iou": 0.6413911060433295,
+    "centroid_error_px": 19.661182069680986
+  },
+  {
+    "frame": 384,
+    "camera": "top",
+    "condition": "baseline",
+    "kind": "purple",
+    "iou": 0.47218751346460425,
+    "centroid_error_px": 36.12750324965069
+  },
+  {
+    "frame": 384,
+    "camera": "top",
+    "condition": "fitted",
+    "kind": "red",
+    "iou": 0.649032992036405,
+    "centroid_error_px": 21.334198488216504
+  },
+  {
+    "frame": 384,
+    "camera": "top",
+    "condition": "fitted",
+    "kind": "purple",
+    "iou": 0.47218751346460425,
+    "centroid_error_px": 36.12750324965069
+  },
+  {
+    "frame": 384,
+    "camera": "wrist",
+    "condition": "baseline",
+    "kind": "red",
+    "iou": 0.6795465294598197,
+    "centroid_error_px": 29.501796976259445
+  },
+  {
+    "frame": 384,
+    "camera": "wrist",
+    "condition": "baseline",
+    "kind": "purple",
+    "iou": 0.7204333931731662,
+    "centroid_error_px": 44.86550705854168
+  },
+  {
+    "frame": 384,
+    "camera": "wrist",
+    "condition": "fitted",
+    "kind": "red",
+    "iou": 0.699438041989959,
+    "centroid_error_px": 35.716664228703785
+  },
+  {
+    "frame": 384,
+    "camera": "wrist",
+    "condition": "fitted",
+    "kind": "purple",
+    "iou": 0.7505888186438577,
+    "centroid_error_px": 32.30623683978112
+  }
+]

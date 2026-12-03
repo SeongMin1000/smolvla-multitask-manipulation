@@ -1,0 +1,29 @@
+{
+  "all_1000_batch_fingerprints_reproduced_for_all_three_arms": true,
+  "validation_episodes_excluded": true,
+  "coverage": [
+    {
+      "task": "Task1",
+      "anchors": 16000,
+      "valid_action_targets": 674808,
+      "targets_open35": 44516,
+      "chunks_containing_open35": 6541,
+      "open35_target_fraction": 0.06596839397280412,
+      "open35_chunk_fraction": 0.4088125
+    },
+    {
+      "task": "Task2",
+      "anchors": 16000,
+      "valid_action_targets": 707169,
+      "targets_open35": 30878,
+      "chunks_containing_open35": 4738,
+      "open35_target_fraction": 0.04366424433197722,
+      "open35_chunk_fraction": 0.296125
+    }
+  ],
+  "meaning": "Opening target commands are present in actual sampled future chunks; unweighted count of native valid target frames, not proof of adequate loss contribution.",
+  "limitations": [
+    "No causal conclusion about opening suppression.",
+    "The >=35 threshold is a command convention, not a measured physical opening."
+  ]
+}

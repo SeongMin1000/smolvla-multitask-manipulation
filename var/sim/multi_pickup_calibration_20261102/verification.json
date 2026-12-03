@@ -1,0 +1,14 @@
+{
+  "initial_source_pixels_compared_to_prior_extractions": {
+    "0": 0,
+    "20": 0,
+    "353": 0,
+    "400": 0
+  },
+  "full_trace_finite_and_source_actions_exact": true,
+  "same_physics_contacts_jaw_and_stage_between_cases": true,
+  "no_weld_constraints": true,
+  "counts_independently_recomputed": true,
+  "active_config_unchanged": true,
+  "models_not_used": true
+}

@@ -1,0 +1,5 @@
+source,window,metric,on_minus_off,conditional_episode_95lo,conditional_episode_95hi,bootstrap_repeats,training_seed_uncertainty,confirmatory_significance_test
+Task1_branch,release_last15,planar_rmse_mm,0.13513067636856416,-1.166489747252981,1.3675318495748052,10000,False,False
+Original865_Task2,common50_before_release,positive_toward_mm,-0.28501302883696955,-0.5594985729331733,-0.03365259422885298,10000,False,False
+Original865_Task2,release_last15,positive_toward_mm,-0.003110256189403515,-0.31067950159634605,0.2886402557042417,10000,False,False
+Original865_Task2,release_last15,planar_rmse_mm,0.32988053872395745,-0.27295488185392347,0.9105217368935244,10000,False,False

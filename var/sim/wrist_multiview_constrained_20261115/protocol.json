@@ -1,0 +1,34 @@
+{
+  "fit_poses": [
+    [
+      353,
+      0
+    ],
+    [
+      353,
+      119
+    ],
+    [
+      353,
+      311
+    ],
+    [
+      353,
+      356
+    ],
+    [
+      372,
+      0
+    ],
+    [
+      372,
+      148
+    ]
+  ],
+  "check": "Remaining six historical poses. ep372 release entirely withheld from NEW camera/joint optimization. Historical baseline used these episodes, so not independent unseen evaluation.",
+  "block_reconstruction": "All noninitial reference block XY/yaw fitted using Top only, including check-frame Top. No held-check wrist images or goal features used by optimizer. Thus check measures wrist/kinematic transfer, not unseen scene reconstruction.",
+  "fixed": "All block dimensions 4x4x2cm and center height10.1mm; no pitch/roll, no floating, no resizing. Top camera, board, base, jaw mapping, materials, friction, motor gains frozen.",
+  "variables": "Shared first5 joint-offset deltas, wrist-local XYZ translation/rotation and vertical FOV. Per-session existing camera baseline retained.",
+  "objective": "Stage-balanced silhouette boundaries and IoU of Top robot/red, wrist finger/red; initial goal corners and release goal edge; CAD floor and block penetration penalty. Bounds fixed before fitting.",
+  "limits": "Approximate HSV masks/manual corners; image fit is not unique physical calibration. No policy or real robot test. Floor metric samples CAD vertices, not complete contact validation."
+}

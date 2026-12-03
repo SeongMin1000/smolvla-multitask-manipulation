@@ -1,0 +1,580 @@
+{
+  "episodes": [
+    {
+      "episode": 15,
+      "task": "slot",
+      "success": false,
+      "steps": 3600,
+      "placed_order": [
+        "yellow",
+        "wood"
+      ],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            -0.07665294958550821,
+            0.07532843822802882,
+            0.8098922445797833
+          ],
+          "yellow": [
+            -0.07474657320257767,
+            -0.00033288566809924633,
+            0.8098922445797845
+          ],
+          "wood": [
+            -0.0748822551038221,
+            -0.06692394432611497,
+            0.8098922445797833
+          ],
+          "green": [
+            -0.11823036414527847,
+            0.04158502602715276,
+            0.8098922445797833
+          ],
+          "blue": [
+            -0.12234749214167179,
+            -0.040347394962498714,
+            0.9044255448164066
+          ]
+        },
+        "slot_each": [
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "stack_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 2124,
+      "video": "slot_015.mp4"
+    },
+    {
+      "episode": 25,
+      "task": "slot",
+      "success": false,
+      "steps": 3600,
+      "placed_order": [
+        "red",
+        "yellow",
+        "wood",
+        "green"
+      ],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            -0.07633125694795734,
+            0.06836154811633079,
+            0.8098922445797833
+          ],
+          "yellow": [
+            -0.07694799662126123,
+            -0.0010157830759254646,
+            0.8098922445797833
+          ],
+          "wood": [
+            -0.07411488520266538,
+            -0.07098863115830768,
+            0.8098922445797833
+          ],
+          "green": [
+            -0.12154825310991842,
+            0.03918776267762435,
+            0.8098922445797833
+          ],
+          "blue": [
+            0.014477205066872305,
+            -0.15594890180507479,
+            0.8098922445797833
+          ]
+        },
+        "slot_each": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "stack_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 1036,
+      "video": "slot_025.mp4"
+    },
+    {
+      "episode": 0,
+      "task": "slot",
+      "success": false,
+      "steps": 3600,
+      "placed_order": [],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            0.08750000000073349,
+            -0.1582499999998451,
+            0.8098922445797833
+          ],
+          "yellow": [
+            -0.2105006236713031,
+            0.031200057077812142,
+            0.8098922445797833
+          ],
+          "wood": [
+            -0.13946627447865237,
+            0.21911573853755292,
+            0.8098922445797833
+          ],
+          "green": [
+            -0.2874999999998987,
+            -0.21675000000051567,
+            0.8098922445797833
+          ],
+          "blue": [
+            0.08749999999992579,
+            0.03125000000026965,
+            0.8098922445797833
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 857,
+      "video": "slot_000.mp4"
+    },
+    {
+      "episode": 103,
+      "task": "slot",
+      "success": false,
+      "steps": 3600,
+      "placed_order": [
+        "red",
+        "yellow",
+        "green"
+      ],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            -0.050947791989123054,
+            0.07755043150380736,
+            0.8098922445797833
+          ],
+          "yellow": [
+            -0.0747686738866606,
+            -0.005417579587137198,
+            0.8098922445797833
+          ],
+          "wood": [
+            -0.07718621682866596,
+            -0.06554042908802132,
+            0.8098922445797833
+          ],
+          "green": [
+            -0.07931134427137912,
+            0.0419803347133486,
+            0.8198922445797845
+          ],
+          "blue": [
+            -0.21249999999920227,
+            -0.279250000000031,
+            0.8098922445797833
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 2152,
+      "video": "slot_103.mp4"
+    },
+    {
+      "episode": 20,
+      "task": "slot",
+      "success": false,
+      "steps": 3600,
+      "placed_order": [],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            -0.08232593388428144,
+            0.08058722632976209,
+            0.8098922445797833
+          ],
+          "yellow": [
+            0.1746005590157602,
+            0.020515742388410876,
+            0.8098922445797833
+          ],
+          "wood": [
+            -0.21250000000007835,
+            -0.22074999999976416,
+            0.8098922445797833
+          ],
+          "green": [
+            0.08550107882943309,
+            -0.031315682195654,
+            0.8098922445797833
+          ],
+          "blue": [
+            0.012499999999582201,
+            0.15824999999948194,
+            0.8098922445797833
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 1163,
+      "video": "slot_020.mp4"
+    },
+    {
+      "episode": 197,
+      "task": "stack",
+      "success": false,
+      "steps": 3600,
+      "placed_order": [
+        "red"
+      ],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            -0.09724224205117954,
+            -0.0015044721400782359,
+            0.8098922445797833
+          ],
+          "yellow": [
+            0.012499999999998969,
+            -0.09575000000025852,
+            0.8098922445797833
+          ],
+          "wood": [
+            -0.13946627447786578,
+            -0.2191157385372696,
+            0.8098922445797833
+          ],
+          "green": [
+            0.16250000000023376,
+            -0.0937499999999221,
+            0.8098922445797833
+          ],
+          "blue": [
+            0.012500000000004785,
+            -0.21875000000094838,
+            0.8098922445797833
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 680,
+      "video": "stack_197.mp4"
+    },
+    {
+      "episode": 262,
+      "task": "stack",
+      "success": false,
+      "steps": 3600,
+      "placed_order": [
+        "red"
+      ],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            -0.10163543515614726,
+            0.00164105805730798,
+            0.8098922445797833
+          ],
+          "yellow": [
+            0.012499999999950804,
+            -0.1542499999991917,
+            0.8098922445797833
+          ],
+          "wood": [
+            0.012500000000159505,
+            0.09174999999912344,
+            0.8098922445797833
+          ],
+          "green": [
+            -0.21249999999989963,
+            -0.2832499999997987,
+            0.8098922445797833
+          ],
+          "blue": [
+            -0.2124999999999235,
+            0.2812499999997962,
+            0.8098922445797833
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 1055,
+      "video": "stack_262.mp4"
+    },
+    {
+      "episode": 212,
+      "task": "stack",
+      "success": false,
+      "steps": 3600,
+      "placed_order": [
+        "red",
+        "yellow"
+      ],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            -0.09627693323458959,
+            0.003631630054202913,
+            0.8097930831048619
+          ],
+          "yellow": [
+            -0.09398101290994532,
+            -0.00014278694045425234,
+            0.829578953699597
+          ],
+          "wood": [
+            0.08750000000090088,
+            -0.15425000000002811,
+            0.8098922445797833
+          ],
+          "green": [
+            -0.28947332965325157,
+            -0.2190755304531812,
+            0.8098922445797833
+          ],
+          "blue": [
+            0.0874999999991373,
+            0.029249999999878745,
+            0.8098922445797833
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 1443,
+      "video": "stack_212.mp4"
+    },
+    {
+      "episode": 191,
+      "task": "stack",
+      "success": false,
+      "steps": 3600,
+      "placed_order": [
+        "red",
+        "yellow",
+        "wood",
+        "green"
+      ],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            -0.07230505193579433,
+            0.0014300742437593995,
+            0.8198922445797833
+          ],
+          "yellow": [
+            -0.050602198940673894,
+            0.001211278297003342,
+            0.8198922445797833
+          ],
+          "wood": [
+            -0.029700047687429555,
+            0.0009545692232282974,
+            0.8198922445797833
+          ],
+          "green": [
+            -0.008331925975000203,
+            0.003403685724842275,
+            0.8198922445797833
+          ],
+          "blue": [
+            -0.06336581871536488,
+            0.014473508706523204,
+            0.9078183270313309
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 1978,
+      "video": "stack_191.mp4"
+    },
+    {
+      "episode": 188,
+      "task": "stack",
+      "success": false,
+      "steps": 3600,
+      "placed_order": [
+        "red"
+      ],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            -0.09786934571408178,
+            -0.0014846707030667192,
+            0.8097951140592335
+          ],
+          "yellow": [
+            -0.08601328791161147,
+            -0.0037019501996271797,
+            0.8295251730263155
+          ],
+          "wood": [
+            -0.2721645866055579,
+            -0.28481145981304773,
+            0.8098922445797833
+          ],
+          "green": [
+            0.08949892117058525,
+            -0.03118431780364108,
+            0.8098922445797833
+          ],
+          "blue": [
+            0.014477205067038335,
+            0.15594890180524895,
+            0.8098922445797833
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 1112,
+      "video": "stack_188.mp4"
+    }
+  ],
+  "max_steps": 3600,
+  "chunk": 50,
+  "replan": 10,
+  "criterion": "all five correct goals continuously 5s, <=2mm motion, >=10cm final retreat, first goal arrivals in prescribed color order",
+  "scope": "train layouts; not independent final test",
+  "split": "train",
+  "rates": {
+    "slot": 0.0,
+    "stack": 0.0
+  }
+}

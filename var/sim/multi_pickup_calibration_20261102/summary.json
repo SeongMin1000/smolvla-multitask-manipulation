@@ -1,0 +1,54 @@
+{
+  "fit_episodes": [
+    0,
+    20,
+    353
+  ],
+  "check_episodes": [
+    48,
+    372,
+    400
+  ],
+  "n_fit_grasps": 15,
+  "n_check_grasps": 15,
+  "full_check_replays": {
+    "active_baseline": {
+      "n_grasps": 15,
+      "stable_lifts": 2
+    },
+    "offsets_only": {
+      "n_grasps": 15,
+      "stable_lifts": 11
+    }
+  },
+  "local_probe_camera_only": {
+    "n": 15,
+    "stable_lifts": 2,
+    "sustained_lifts": 2,
+    "any_two_pad": 4,
+    "non_target_contact_cases": 0
+  },
+  "candidate_joint_offsets_deg": [
+    1.2127882262364549,
+    9.096430301194564,
+    -2.239135737044574,
+    0.7523288279054131,
+    -86.02887478175475
+  ],
+  "kinematic_proxy_check_mean_mm_before": 42.87698455429669,
+  "kinematic_proxy_check_mean_mm_after": 15.655936058533195,
+  "fit_objective": "Robust joint/FK point residual on calibration episodes only; no policy outputs or pickup rewards in fitting.",
+  "physical_lift_criterion": "10consecutive frames centerZ>4cm,>=8frames pad contact,local center drift<2cm; all counted lifts also have two-pad contacts. This is pickup stage, not full task success.",
+  "initial_pose_caveat": "Initial block3Dpositions inferred from real images;3source detections manually corrected. Not independently measured geometry.",
+  "candidate_scope": "Simulator calibration candidate only. Not a learned policy change or verified real-world improvement. Wrist camera/jaw/motor/contact parameters still approximate.",
+  "active_config_unchanged": true,
+  "no_model_training_or_inference": true,
+  "artifacts": {
+    "config": "offsets_only/config.json",
+    "full_checks": "full_replays.json",
+    "probes": "pickup_probes.json",
+    "fit": "kinematic_fit.json",
+    "comparison": "comparison.jpg"
+  },
+  "active_config_sha256": "6c6f32b9c529da6b6eccc830fec27fd65069e838ba5bd328b522d529de455f8b"
+}

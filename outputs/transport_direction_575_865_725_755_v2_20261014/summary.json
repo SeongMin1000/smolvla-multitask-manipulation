@@ -1,0 +1,94 @@
+{
+  "validation": {
+    "rows": 2400,
+    "generated_shape": [
+      4,
+      600,
+      50,
+      6
+    ],
+    "paired_seeds": true
+  },
+  "scope": "Recorded Task2 observations; action chunks generated with native checkpoint processors and converted to physical joint units. No robot rollout.",
+  "limitations": [
+    "Direction projection is in joint-angle space, not Cartesian slot position",
+    "Task1 slot prototypes inferred from recorded gripper-release actions; no physical target measurement",
+    "Clean and branch samples differ in collection session and targets; source-separated comparisons",
+    "Each observation uses two paired noise draws; those are not independent physical trials",
+    "No full manual video/annotation audit"
+  ],
+  "macro": [
+    {
+      "model": "575",
+      "source": "branch",
+      "arm_rmse_deg": 10.214277563416626,
+      "arm_mae_deg": 7.678661924196722,
+      "slot_axis_projection_deg": 8.210075467646607,
+      "pan_toward_slot_deg": 0.8717185914621404,
+      "pan_bias_deg": -0.41032558581470474
+    },
+    {
+      "model": "575",
+      "source": "clean",
+      "arm_rmse_deg": 1.7794461972468754,
+      "arm_mae_deg": 1.3259768015010356,
+      "slot_axis_projection_deg": 0.2607761943601898,
+      "pan_toward_slot_deg": 0.44177893049465017,
+      "pan_bias_deg": 0.4655392847019074
+    },
+    {
+      "model": "725",
+      "source": "branch",
+      "arm_rmse_deg": 2.640174900645158,
+      "arm_mae_deg": 2.0496777345347335,
+      "slot_axis_projection_deg": 1.131910110779034,
+      "pan_toward_slot_deg": -0.013626482015928509,
+      "pan_bias_deg": 0.33030523073849255
+    },
+    {
+      "model": "725",
+      "source": "clean",
+      "arm_rmse_deg": 1.7269771884488765,
+      "arm_mae_deg": 1.280785361537361,
+      "slot_axis_projection_deg": 0.34352067522014496,
+      "pan_toward_slot_deg": 0.5094812134170821,
+      "pan_bias_deg": 0.3835542387689375
+    },
+    {
+      "model": "755",
+      "source": "branch",
+      "arm_rmse_deg": 2.31483017602046,
+      "arm_mae_deg": 1.8026644930282996,
+      "slot_axis_projection_deg": 0.8062169341137654,
+      "pan_toward_slot_deg": -0.1869769952941325,
+      "pan_bias_deg": 0.32828543658030257
+    },
+    {
+      "model": "755",
+      "source": "clean",
+      "arm_rmse_deg": 2.481866545999825,
+      "arm_mae_deg": 1.825730380995789,
+      "slot_axis_projection_deg": 0.08512199508460057,
+      "pan_toward_slot_deg": 0.9461206311801401,
+      "pan_bias_deg": 1.9304314240326383
+    },
+    {
+      "model": "865",
+      "source": "branch",
+      "arm_rmse_deg": 2.81905503760233,
+      "arm_mae_deg": 2.1674259397663134,
+      "slot_axis_projection_deg": 2.3741854023885787,
+      "pan_toward_slot_deg": 0.7898183603624933,
+      "pan_bias_deg": -1.9209264889692341
+    },
+    {
+      "model": "865",
+      "source": "clean",
+      "arm_rmse_deg": 1.5262781481097238,
+      "arm_mae_deg": 1.132118975253368,
+      "slot_axis_projection_deg": 0.21644848951171264,
+      "pan_toward_slot_deg": 0.45060927944065493,
+      "pan_bias_deg": 0.3434472701138208
+    }
+  ]
+}

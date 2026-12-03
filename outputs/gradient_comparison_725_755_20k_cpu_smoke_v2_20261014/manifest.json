@@ -1,0 +1,77 @@
+{
+  "config": {
+    "model": [
+      "725=outputs/train/smolvla_865base_rwfm725_samecolor_pcgrad_expertonly_30k/checkpoints/020000/pretrained_model",
+      "755=outputs/train/smolvla_865base_rwfm755_masked575_samecolor_pcgrad_expertonly_30k/checkpoints/020000/pretrained_model"
+    ],
+    "task1_dataset": "eslab1234/smolvla_task1_hil_575_285k_v4_120ep_trimmed_merged",
+    "task2_dataset": "eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged",
+    "colors": [
+      "Green"
+    ],
+    "phases": [
+      "MID"
+    ],
+    "repeats": 1,
+    "batch_size": 2,
+    "micro_batch_size": 1,
+    "device": "cpu",
+    "threads": 8,
+    "seed": 42,
+    "output_dir": "outputs/gradient_comparison_725_755_20k_cpu_smoke_v2_20261014"
+  },
+  "evaluation_scope": "in-sample placement diagnostic",
+  "plan": [
+    {
+      "phase": "MID",
+      "color": "Green",
+      "comparison": "cross_task",
+      "repeat": 0,
+      "seed": 42,
+      "task_a": "Task1",
+      "task_b": "Task2",
+      "indices_a": [
+        13510,
+        12662
+      ],
+      "indices_b": [
+        16738,
+        18217
+      ]
+    },
+    {
+      "phase": "MID",
+      "color": "Green",
+      "comparison": "within_t1",
+      "repeat": 0,
+      "seed": 1042,
+      "task_a": "Task1",
+      "task_b": "Task1",
+      "indices_a": [
+        12992,
+        11923
+      ],
+      "indices_b": [
+        13658,
+        11909
+      ]
+    },
+    {
+      "phase": "MID",
+      "color": "Green",
+      "comparison": "within_t2",
+      "repeat": 0,
+      "seed": 2042,
+      "task_a": "Task2",
+      "task_b": "Task2",
+      "indices_a": [
+        17886,
+        18058
+      ],
+      "indices_b": [
+        17753,
+        17907
+      ]
+    }
+  ]
+}

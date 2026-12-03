@@ -1,0 +1,32 @@
+{
+  "checkpoint": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF/checkpoints/040000/pretrained_model",
+  "input_sha256": {
+    "/home/eslab/lerobot/src/lerobot/grad_project/training/final_chunk_preflight.py": "3871a2f5c346ad1e704fb4fcc3827f21d61bf1e02ac3a90d04e7749ee752f95a",
+    "/home/eslab/lerobot/src/lerobot/policies/smolvla/modeling_smolvla.py": "81e56863d30d7d3903395a1e7ea09fed6cf41372775d53f6e8b25d1657adebbc",
+    "/home/eslab/lerobot/src/lerobot/policies/smolvla/smolvlm_with_expert.py": "f7542fa2bf904f9ef64d26843809f913a5e93c4dfa538dda06db0b288391ab4d",
+    "/home/eslab/lerobot/src/lerobot/grad_project/training/position_loss.py": "239f0359306b2a05b08ee00b89637be452da55c2f521560c95d46a0b489d36d0",
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF/checkpoints/040000/pretrained_model/model.safetensors": "e01364cd7793c132e5045562ce04cb955b0effb18c3181f8fc1e7ee98d98b634",
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_position_loss40k_20261028/plan.json": "832b52751dcb494dc5c00a06a49e49bfc68eea6ca5325971636f8783a5de42af"
+  },
+  "additional_updates_each": 4,
+  "train_cases": 10,
+  "probe_cases": 20,
+  "seed": 101030,
+  "batch": 10,
+  "microbatch": 1,
+  "optimizer": "freshAdamW1e-6/.9/.95/wd.01/clip10 in both arms; not a resume",
+  "position_lambda": 0.0012,
+  "gradient_scope": "same native dense355428576 elements, token embedding frozen",
+  "mode": "eval-mode differentiable inference and FM in both arms; no augmentation",
+  "objective": "A nativeFM; B nativeFM+.0012*actual_final_chunk_position",
+  "noise": "Fixed native generation noise per case across updates; matched FM noise/time per case/update",
+  "export_model": false,
+  "long_training": false,
+  "limits": [
+    "Four updates on ten repeatedly reused training scenes, not an efficacy experiment",
+    "Probe scenes excluded from this recipe but exposed to historical parent/statistics",
+    "Native denoising computation is not robot execution time",
+    "Command-FK with nominal URDF, no physical block motion/contact/closed-loop feedback",
+    "No proxy/velocity loss used for position supervision"
+  ]
+}

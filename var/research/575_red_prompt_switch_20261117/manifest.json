@@ -1,0 +1,934 @@
+{
+  "checkpoint": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+  "weight_sha256": "b8db29ccdad218723b3e32fc10b17849e75b6312b4634f9e1b9dede5d21bc5cd",
+  "checkpoint_files": {
+    "train_config.json": "8fedef60297b20f2268567403c700e79081813f57850853065bd7c78f5588837",
+    "policy_preprocessor.json": "922072d52b24a67f894ef692eb71f9f4b8c3c57cabbf3b1c71725b310d5bc335",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "6c8c05125997af344a6ffb879dfcf26e78ece87d5274762b24a682512722e3fb",
+    "config.json": "7ac26e2268effce1c9fe8e7298f550a5674341bacb04a6026cbb8ab5fec4878c",
+    "policy_postprocessor.json": "2b78bb742065288df2ec63b0ee35f97a1f6950171cf2272f7e34b1fe3873b17b",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": "6c8c05125997af344a6ffb879dfcf26e78ece87d5274762b24a682512722e3fb"
+  },
+  "data_root": "/home/eslab/lerobot/eslab1234/smolvla_rwfm_general_masked575_topgrasp_755ep_v1",
+  "chosen_episodes": {
+    "Task1": [
+      33,
+      90,
+      93,
+      106,
+      110,
+      114,
+      115,
+      128,
+      142,
+      173,
+      184,
+      200,
+      244,
+      263,
+      292,
+      296,
+      330,
+      343,
+      345,
+      349
+    ],
+    "Task2": [
+      355,
+      361,
+      363,
+      373,
+      381,
+      382,
+      390,
+      402,
+      417,
+      419,
+      453,
+      467,
+      470,
+      475,
+      502,
+      525,
+      534,
+      556,
+      560,
+      569
+    ]
+  },
+  "contexts": [
+    {
+      "context": 0,
+      "source_task": "Task1",
+      "episode": 33,
+      "delay": 20,
+      "frame": 132,
+      "index": 47758,
+      "close_frame": 112,
+      "release_frame": 204
+    },
+    {
+      "context": 1,
+      "source_task": "Task1",
+      "episode": 33,
+      "delay": 40,
+      "frame": 152,
+      "index": 47778,
+      "close_frame": 112,
+      "release_frame": 204
+    },
+    {
+      "context": 2,
+      "source_task": "Task1",
+      "episode": 90,
+      "delay": 20,
+      "frame": 127,
+      "index": 125346,
+      "close_frame": 107,
+      "release_frame": 180
+    },
+    {
+      "context": 3,
+      "source_task": "Task1",
+      "episode": 90,
+      "delay": 40,
+      "frame": 147,
+      "index": 125366,
+      "close_frame": 107,
+      "release_frame": 180
+    },
+    {
+      "context": 4,
+      "source_task": "Task1",
+      "episode": 93,
+      "delay": 20,
+      "frame": 115,
+      "index": 129246,
+      "close_frame": 95,
+      "release_frame": 176
+    },
+    {
+      "context": 5,
+      "source_task": "Task1",
+      "episode": 93,
+      "delay": 40,
+      "frame": 135,
+      "index": 129266,
+      "close_frame": 95,
+      "release_frame": 176
+    },
+    {
+      "context": 6,
+      "source_task": "Task1",
+      "episode": 106,
+      "delay": 20,
+      "frame": 122,
+      "index": 146541,
+      "close_frame": 102,
+      "release_frame": 188
+    },
+    {
+      "context": 7,
+      "source_task": "Task1",
+      "episode": 106,
+      "delay": 40,
+      "frame": 142,
+      "index": 146561,
+      "close_frame": 102,
+      "release_frame": 188
+    },
+    {
+      "context": 8,
+      "source_task": "Task1",
+      "episode": 110,
+      "delay": 20,
+      "frame": 118,
+      "index": 152101,
+      "close_frame": 98,
+      "release_frame": 194
+    },
+    {
+      "context": 9,
+      "source_task": "Task1",
+      "episode": 110,
+      "delay": 40,
+      "frame": 138,
+      "index": 152121,
+      "close_frame": 98,
+      "release_frame": 194
+    },
+    {
+      "context": 10,
+      "source_task": "Task1",
+      "episode": 114,
+      "delay": 20,
+      "frame": 122,
+      "index": 157555,
+      "close_frame": 102,
+      "release_frame": 196
+    },
+    {
+      "context": 11,
+      "source_task": "Task1",
+      "episode": 114,
+      "delay": 40,
+      "frame": 142,
+      "index": 157575,
+      "close_frame": 102,
+      "release_frame": 196
+    },
+    {
+      "context": 12,
+      "source_task": "Task1",
+      "episode": 115,
+      "delay": 20,
+      "frame": 121,
+      "index": 158888,
+      "close_frame": 101,
+      "release_frame": 188
+    },
+    {
+      "context": 13,
+      "source_task": "Task1",
+      "episode": 115,
+      "delay": 40,
+      "frame": 141,
+      "index": 158908,
+      "close_frame": 101,
+      "release_frame": 188
+    },
+    {
+      "context": 14,
+      "source_task": "Task1",
+      "episode": 128,
+      "delay": 20,
+      "frame": 125,
+      "index": 176746,
+      "close_frame": 105,
+      "release_frame": 220
+    },
+    {
+      "context": 15,
+      "source_task": "Task1",
+      "episode": 128,
+      "delay": 40,
+      "frame": 145,
+      "index": 176766,
+      "close_frame": 105,
+      "release_frame": 220
+    },
+    {
+      "context": 16,
+      "source_task": "Task1",
+      "episode": 142,
+      "delay": 20,
+      "frame": 130,
+      "index": 195881,
+      "close_frame": 110,
+      "release_frame": 240
+    },
+    {
+      "context": 17,
+      "source_task": "Task1",
+      "episode": 142,
+      "delay": 40,
+      "frame": 150,
+      "index": 195901,
+      "close_frame": 110,
+      "release_frame": 240
+    },
+    {
+      "context": 18,
+      "source_task": "Task1",
+      "episode": 173,
+      "delay": 20,
+      "frame": 118,
+      "index": 238442,
+      "close_frame": 98,
+      "release_frame": 215
+    },
+    {
+      "context": 19,
+      "source_task": "Task1",
+      "episode": 173,
+      "delay": 40,
+      "frame": 138,
+      "index": 238462,
+      "close_frame": 98,
+      "release_frame": 215
+    },
+    {
+      "context": 20,
+      "source_task": "Task1",
+      "episode": 184,
+      "delay": 20,
+      "frame": 113,
+      "index": 252953,
+      "close_frame": 93,
+      "release_frame": 193
+    },
+    {
+      "context": 21,
+      "source_task": "Task1",
+      "episode": 184,
+      "delay": 40,
+      "frame": 133,
+      "index": 252973,
+      "close_frame": 93,
+      "release_frame": 193
+    },
+    {
+      "context": 22,
+      "source_task": "Task1",
+      "episode": 200,
+      "delay": 20,
+      "frame": 116,
+      "index": 273793,
+      "close_frame": 96,
+      "release_frame": 163
+    },
+    {
+      "context": 23,
+      "source_task": "Task1",
+      "episode": 200,
+      "delay": 40,
+      "frame": 136,
+      "index": 273813,
+      "close_frame": 96,
+      "release_frame": 163
+    },
+    {
+      "context": 24,
+      "source_task": "Task1",
+      "episode": 244,
+      "delay": 20,
+      "frame": 155,
+      "index": 336553,
+      "close_frame": 135,
+      "release_frame": 247
+    },
+    {
+      "context": 25,
+      "source_task": "Task1",
+      "episode": 244,
+      "delay": 40,
+      "frame": 175,
+      "index": 336573,
+      "close_frame": 135,
+      "release_frame": 247
+    },
+    {
+      "context": 26,
+      "source_task": "Task1",
+      "episode": 263,
+      "delay": 20,
+      "frame": 140,
+      "index": 362292,
+      "close_frame": 120,
+      "release_frame": 220
+    },
+    {
+      "context": 27,
+      "source_task": "Task1",
+      "episode": 263,
+      "delay": 40,
+      "frame": 160,
+      "index": 362312,
+      "close_frame": 120,
+      "release_frame": 220
+    },
+    {
+      "context": 28,
+      "source_task": "Task1",
+      "episode": 292,
+      "delay": 20,
+      "frame": 174,
+      "index": 403418,
+      "close_frame": 154,
+      "release_frame": 270
+    },
+    {
+      "context": 29,
+      "source_task": "Task1",
+      "episode": 292,
+      "delay": 40,
+      "frame": 194,
+      "index": 403438,
+      "close_frame": 154,
+      "release_frame": 270
+    },
+    {
+      "context": 30,
+      "source_task": "Task1",
+      "episode": 296,
+      "delay": 20,
+      "frame": 204,
+      "index": 410744,
+      "close_frame": 184,
+      "release_frame": 316
+    },
+    {
+      "context": 31,
+      "source_task": "Task1",
+      "episode": 296,
+      "delay": 40,
+      "frame": 224,
+      "index": 410764,
+      "close_frame": 184,
+      "release_frame": 316
+    },
+    {
+      "context": 32,
+      "source_task": "Task1",
+      "episode": 330,
+      "delay": 20,
+      "frame": 153,
+      "index": 463122,
+      "close_frame": 133,
+      "release_frame": 215
+    },
+    {
+      "context": 33,
+      "source_task": "Task1",
+      "episode": 330,
+      "delay": 40,
+      "frame": 173,
+      "index": 463142,
+      "close_frame": 133,
+      "release_frame": 215
+    },
+    {
+      "context": 34,
+      "source_task": "Task1",
+      "episode": 343,
+      "delay": 20,
+      "frame": 143,
+      "index": 482756,
+      "close_frame": 123,
+      "release_frame": 208
+    },
+    {
+      "context": 35,
+      "source_task": "Task1",
+      "episode": 343,
+      "delay": 40,
+      "frame": 163,
+      "index": 482776,
+      "close_frame": 123,
+      "release_frame": 208
+    },
+    {
+      "context": 36,
+      "source_task": "Task1",
+      "episode": 345,
+      "delay": 20,
+      "frame": 140,
+      "index": 485417,
+      "close_frame": 120,
+      "release_frame": 191
+    },
+    {
+      "context": 37,
+      "source_task": "Task1",
+      "episode": 345,
+      "delay": 40,
+      "frame": 160,
+      "index": 485437,
+      "close_frame": 120,
+      "release_frame": 191
+    },
+    {
+      "context": 38,
+      "source_task": "Task1",
+      "episode": 349,
+      "delay": 20,
+      "frame": 176,
+      "index": 491090,
+      "close_frame": 156,
+      "release_frame": 274
+    },
+    {
+      "context": 39,
+      "source_task": "Task1",
+      "episode": 349,
+      "delay": 40,
+      "frame": 196,
+      "index": 491110,
+      "close_frame": 156,
+      "release_frame": 274
+    },
+    {
+      "context": 40,
+      "source_task": "Task2",
+      "episode": 355,
+      "delay": 20,
+      "frame": 136,
+      "index": 500655,
+      "close_frame": 116,
+      "release_frame": 298
+    },
+    {
+      "context": 41,
+      "source_task": "Task2",
+      "episode": 355,
+      "delay": 40,
+      "frame": 156,
+      "index": 500675,
+      "close_frame": 116,
+      "release_frame": 298
+    },
+    {
+      "context": 42,
+      "source_task": "Task2",
+      "episode": 361,
+      "delay": 20,
+      "frame": 117,
+      "index": 512115,
+      "close_frame": 97,
+      "release_frame": 264
+    },
+    {
+      "context": 43,
+      "source_task": "Task2",
+      "episode": 361,
+      "delay": 40,
+      "frame": 137,
+      "index": 512135,
+      "close_frame": 97,
+      "release_frame": 264
+    },
+    {
+      "context": 44,
+      "source_task": "Task2",
+      "episode": 363,
+      "delay": 20,
+      "frame": 136,
+      "index": 515938,
+      "close_frame": 116,
+      "release_frame": 294
+    },
+    {
+      "context": 45,
+      "source_task": "Task2",
+      "episode": 363,
+      "delay": 40,
+      "frame": 156,
+      "index": 515958,
+      "close_frame": 116,
+      "release_frame": 294
+    },
+    {
+      "context": 46,
+      "source_task": "Task2",
+      "episode": 373,
+      "delay": 20,
+      "frame": 129,
+      "index": 535111,
+      "close_frame": 109,
+      "release_frame": 273
+    },
+    {
+      "context": 47,
+      "source_task": "Task2",
+      "episode": 373,
+      "delay": 40,
+      "frame": 149,
+      "index": 535131,
+      "close_frame": 109,
+      "release_frame": 273
+    },
+    {
+      "context": 48,
+      "source_task": "Task2",
+      "episode": 381,
+      "delay": 20,
+      "frame": 119,
+      "index": 550712,
+      "close_frame": 99,
+      "release_frame": 293
+    },
+    {
+      "context": 49,
+      "source_task": "Task2",
+      "episode": 381,
+      "delay": 40,
+      "frame": 139,
+      "index": 550732,
+      "close_frame": 99,
+      "release_frame": 293
+    },
+    {
+      "context": 50,
+      "source_task": "Task2",
+      "episode": 382,
+      "delay": 20,
+      "frame": 151,
+      "index": 552733,
+      "close_frame": 131,
+      "release_frame": 351
+    },
+    {
+      "context": 51,
+      "source_task": "Task2",
+      "episode": 382,
+      "delay": 40,
+      "frame": 171,
+      "index": 552753,
+      "close_frame": 131,
+      "release_frame": 351
+    },
+    {
+      "context": 52,
+      "source_task": "Task2",
+      "episode": 390,
+      "delay": 20,
+      "frame": 128,
+      "index": 569007,
+      "close_frame": 108,
+      "release_frame": 289
+    },
+    {
+      "context": 53,
+      "source_task": "Task2",
+      "episode": 390,
+      "delay": 40,
+      "frame": 148,
+      "index": 569027,
+      "close_frame": 108,
+      "release_frame": 289
+    },
+    {
+      "context": 54,
+      "source_task": "Task2",
+      "episode": 402,
+      "delay": 20,
+      "frame": 157,
+      "index": 593485,
+      "close_frame": 137,
+      "release_frame": 320
+    },
+    {
+      "context": 55,
+      "source_task": "Task2",
+      "episode": 402,
+      "delay": 40,
+      "frame": 177,
+      "index": 593505,
+      "close_frame": 137,
+      "release_frame": 320
+    },
+    {
+      "context": 56,
+      "source_task": "Task2",
+      "episode": 417,
+      "delay": 20,
+      "frame": 131,
+      "index": 624207,
+      "close_frame": 111,
+      "release_frame": 314
+    },
+    {
+      "context": 57,
+      "source_task": "Task2",
+      "episode": 417,
+      "delay": 40,
+      "frame": 151,
+      "index": 624227,
+      "close_frame": 111,
+      "release_frame": 314
+    },
+    {
+      "context": 58,
+      "source_task": "Task2",
+      "episode": 419,
+      "delay": 20,
+      "frame": 138,
+      "index": 628536,
+      "close_frame": 118,
+      "release_frame": 323
+    },
+    {
+      "context": 59,
+      "source_task": "Task2",
+      "episode": 419,
+      "delay": 40,
+      "frame": 158,
+      "index": 628556,
+      "close_frame": 118,
+      "release_frame": 323
+    },
+    {
+      "context": 60,
+      "source_task": "Task2",
+      "episode": 453,
+      "delay": 20,
+      "frame": 133,
+      "index": 696651,
+      "close_frame": 113,
+      "release_frame": 346
+    },
+    {
+      "context": 61,
+      "source_task": "Task2",
+      "episode": 453,
+      "delay": 40,
+      "frame": 153,
+      "index": 696671,
+      "close_frame": 113,
+      "release_frame": 346
+    },
+    {
+      "context": 62,
+      "source_task": "Task2",
+      "episode": 467,
+      "delay": 20,
+      "frame": 130,
+      "index": 725801,
+      "close_frame": 110,
+      "release_frame": 280
+    },
+    {
+      "context": 63,
+      "source_task": "Task2",
+      "episode": 467,
+      "delay": 40,
+      "frame": 150,
+      "index": 725821,
+      "close_frame": 110,
+      "release_frame": 280
+    },
+    {
+      "context": 64,
+      "source_task": "Task2",
+      "episode": 470,
+      "delay": 20,
+      "frame": 156,
+      "index": 731797,
+      "close_frame": 136,
+      "release_frame": 337
+    },
+    {
+      "context": 65,
+      "source_task": "Task2",
+      "episode": 470,
+      "delay": 40,
+      "frame": 176,
+      "index": 731817,
+      "close_frame": 136,
+      "release_frame": 337
+    },
+    {
+      "context": 66,
+      "source_task": "Task2",
+      "episode": 475,
+      "delay": 20,
+      "frame": 140,
+      "index": 742027,
+      "close_frame": 120,
+      "release_frame": 319
+    },
+    {
+      "context": 67,
+      "source_task": "Task2",
+      "episode": 475,
+      "delay": 40,
+      "frame": 160,
+      "index": 742047,
+      "close_frame": 120,
+      "release_frame": 319
+    },
+    {
+      "context": 68,
+      "source_task": "Task2",
+      "episode": 502,
+      "delay": 20,
+      "frame": 120,
+      "index": 796197,
+      "close_frame": 100,
+      "release_frame": 277
+    },
+    {
+      "context": 69,
+      "source_task": "Task2",
+      "episode": 502,
+      "delay": 40,
+      "frame": 140,
+      "index": 796217,
+      "close_frame": 100,
+      "release_frame": 277
+    },
+    {
+      "context": 70,
+      "source_task": "Task2",
+      "episode": 525,
+      "delay": 20,
+      "frame": 123,
+      "index": 839873,
+      "close_frame": 103,
+      "release_frame": 279
+    },
+    {
+      "context": 71,
+      "source_task": "Task2",
+      "episode": 525,
+      "delay": 40,
+      "frame": 143,
+      "index": 839893,
+      "close_frame": 103,
+      "release_frame": 279
+    },
+    {
+      "context": 72,
+      "source_task": "Task2",
+      "episode": 534,
+      "delay": 20,
+      "frame": 157,
+      "index": 856583,
+      "close_frame": 137,
+      "release_frame": 306
+    },
+    {
+      "context": 73,
+      "source_task": "Task2",
+      "episode": 534,
+      "delay": 40,
+      "frame": 177,
+      "index": 856603,
+      "close_frame": 137,
+      "release_frame": 306
+    },
+    {
+      "context": 74,
+      "source_task": "Task2",
+      "episode": 556,
+      "delay": 20,
+      "frame": 126,
+      "index": 897449,
+      "close_frame": 106,
+      "release_frame": 269
+    },
+    {
+      "context": 75,
+      "source_task": "Task2",
+      "episode": 556,
+      "delay": 40,
+      "frame": 146,
+      "index": 897469,
+      "close_frame": 106,
+      "release_frame": 269
+    },
+    {
+      "context": 76,
+      "source_task": "Task2",
+      "episode": 560,
+      "delay": 20,
+      "frame": 125,
+      "index": 904608,
+      "close_frame": 105,
+      "release_frame": 272
+    },
+    {
+      "context": 77,
+      "source_task": "Task2",
+      "episode": 560,
+      "delay": 40,
+      "frame": 145,
+      "index": 904628,
+      "close_frame": 105,
+      "release_frame": 272
+    },
+    {
+      "context": 78,
+      "source_task": "Task2",
+      "episode": 569,
+      "delay": 20,
+      "frame": 143,
+      "index": 921934,
+      "close_frame": 123,
+      "release_frame": 287
+    },
+    {
+      "context": 79,
+      "source_task": "Task2",
+      "episode": 569,
+      "delay": 40,
+      "frame": 163,
+      "index": 921954,
+      "close_frame": 123,
+      "release_frame": 287
+    }
+  ],
+  "prompts": {
+    "Task1": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position.",
+    "Task2": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block."
+  },
+  "draws": 3,
+  "seed": 20261119,
+  "geometry": {
+    "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+    "rotation_determinants_one": true,
+    "gripper_command_does_not_change_frame": true,
+    "pan_analytical_jacobian_check": true,
+    "urdf": "/mnt/sda1/smolvla_rl/SO-ARM100/Simulation/SO101/so101_new_calib.urdf",
+    "urdf_sha256": "3a65d2d35e68a8d2f0c2cc176d19b884506543c93ba72980145b80abe276022c",
+    "chain": [
+      "shoulder_pan",
+      "shoulder_lift",
+      "elbow_flex",
+      "wrist_flex",
+      "wrist_roll",
+      "gripper_frame_joint"
+    ],
+    "table_plane_normal": [
+      -0.1167995025441052,
+      -0.0074878990130993195,
+      0.993127286692808
+    ],
+    "models": [
+      "865",
+      "822",
+      "initial_PCGrad",
+      "725",
+      "755_ON",
+      "755_OFF",
+      "initial_PCGrad_OFF",
+      "FP32_ON",
+      "FP32_OFF"
+    ],
+    "segments_per_model": 227,
+    "contexts_per_model": 4122,
+    "definition": "Positive dot product of planar FK(prediction)-FK(demonstration) with direction from Task2 demonstration release to same-color Task1 median release position.",
+    "uncertainty": "Episode bootstrap, fixed models and one noise seed per context. Does not cover Task1 slot-reference estimation, calibration, training seed or hardware uncertainty.",
+    "limitations": [
+      "URDF candidate found on this machine; its exact identity with the historical robot-PC URDF has not been established.",
+      "Uses gripper_frame_link; +/-20mm local Z offsets and base XY plane are sensitivity checks, not measured block geometry.",
+      "Direction undefined where Task1/Task2 reference positions are separated by at most 5mm; these rows retain planar magnitude but omit directional scores.",
+      "Recorded observations refreshed every five frames; no predicted actions propagated to the next observation.",
+      "Direction alignment is not proof of cross-task interference or physical block displacement."
+    ],
+    "source_sha256": "793f4b2fbb2ae44df4e2696c2236987de8993d60557dc7576bef325dd6d184cd"
+  },
+  "slot": [
+    0.3253190520533825,
+    0.0882118974870399,
+    0.0621213733147406
+  ],
+  "tower": [
+    0.291205767107955,
+    0.0127617346482677,
+    0.0492811244080761
+  ],
+  "normal": [
+    -0.1167995025441052,
+    -0.0074878990130993195,
+    0.993127286692808
+  ],
+  "selection": "First red cycle only; close+20 and close+40 commanded frames, both before detected opening. Original Task1 and Task2 source observations retained separately.",
+  "interpretation": "Positive (T1prediction-T2prediction) along tower-to-slot axis = correct relative prompt response. Absolute target proximity within50 steps is descriptive, not successful placement.",
+  "limitations": [
+    "Heuristic grasp timing; representative images inspected, not contact verification for all observations.",
+    "Two targets are physically plausible before first placement, but swapped prompts may remain outside training scene/state distribution.",
+    "Task2 source trajectories include a longer hover route;50 commands need not reach either final target.",
+    "Original training-domain data, no policy-action feedback, robot rollout or causal training-interference claim."
+  ]
+}

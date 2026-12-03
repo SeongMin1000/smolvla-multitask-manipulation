@@ -1,0 +1,60 @@
+[
+  {
+    "episode": 353,
+    "pre_frames": [
+      157,
+      167
+    ],
+    "post_frames": [
+      187,
+      196
+    ],
+    "relative_shift_xy_px": [
+      1.9280452161910944,
+      0.37619074061512947
+    ],
+    "relative_shift_norm_px": 1.96440266468001,
+    "pre_jitter_max_px": 0.2116140728527233,
+    "quality": {
+      "finger": {
+        "min_count_prepost": 16,
+        "median_ncc_prepost": 0.9898822903633118,
+        "median_spread_px_prepost": 0.3388888997324497
+      },
+      "block": {
+        "min_count_prepost": 28,
+        "median_ncc_prepost": 0.9890878796577454,
+        "median_spread_px_prepost": 0.4853320105133591
+      }
+    }
+  },
+  {
+    "episode": 372,
+    "pre_frames": [
+      194,
+      204
+    ],
+    "post_frames": [
+      224,
+      233
+    ],
+    "relative_shift_xy_px": [
+      0.6836566254496574,
+      0.7141940128058195
+    ],
+    "relative_shift_norm_px": 0.988665499271059,
+    "pre_jitter_max_px": 0.23278448716134395,
+    "quality": {
+      "finger": {
+        "min_count_prepost": 24,
+        "median_ncc_prepost": 0.9784427583217621,
+        "median_spread_px_prepost": 0.3917979440418292
+      },
+      "block": {
+        "min_count_prepost": 12,
+        "median_ncc_prepost": 0.9535320997238159,
+        "median_spread_px_prepost": 1.074947855801519
+      }
+    }
+  }
+]

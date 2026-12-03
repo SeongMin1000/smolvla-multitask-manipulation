@@ -1,0 +1,156 @@
+[
+  {
+    "episode": 353,
+    "frame": 0,
+    "state": [
+      -1.6703296899795532,
+      -87.42857360839844,
+      16.571428298950195,
+      95.20879364013672,
+      -7.472527503967285,
+      44.658119201660156
+    ],
+    "state_roundtrip_max_error": 0.0,
+    "reproduces_latest_saved_initial_image": true,
+    "tip_real_px": [
+      285.0,
+      148.0
+    ],
+    "tip_sim_px": [
+      294.0,
+      156.0
+    ],
+    "tip_delta_sim_minus_real_px": [
+      9.0,
+      8.0
+    ],
+    "target_real_approx_points": [
+      [
+        513.0,
+        229.0
+      ],
+      [
+        110.0,
+        131.0
+      ],
+      [
+        534.0,
+        56.0
+      ]
+    ],
+    "target_sim_projected_points": [
+      [
+        506.5144440367899,
+        220.12407764515183
+      ],
+      [
+        113.96287786803714,
+        127.87891623599916
+      ],
+      [
+        528.8024764210664,
+        48.486679244441945
+      ]
+    ],
+    "target_corner_mean_error_px": 8.3910542603508,
+    "target_lower_inner_edge_real_angle_deg": 13.667679209734205,
+    "target_lower_inner_edge_sim_angle_deg": 13.223934754008368,
+    "target_lower_inner_edge_real_length_px": 414.7444996621414,
+    "target_lower_inner_edge_sim_length_px": 403.2442211674475,
+    "purple_silhouette_iou_above_y450": 0.8220402768343951,
+    "paper_roi_xyxy": [
+      450,
+      350,
+      550,
+      430
+    ],
+    "paper_median_RGB_real": [
+      206.0,
+      218.0,
+      222.0
+    ],
+    "paper_median_RGB_sim": [
+      189.0,
+      193.0,
+      189.0
+    ],
+    "jaw_gap": "Not measurable: opposite finger outside view at these initial states."
+  },
+  {
+    "episode": 372,
+    "frame": 0,
+    "state": [
+      -1.6703296899795532,
+      -86.9011001586914,
+      16.571428298950195,
+      95.20879364013672,
+      -7.736263751983643,
+      44.658119201660156
+    ],
+    "state_roundtrip_max_error": 0.0,
+    "reproduces_latest_saved_initial_image": true,
+    "tip_real_px": [
+      283.0,
+      148.0
+    ],
+    "tip_sim_px": [
+      286.0,
+      171.0
+    ],
+    "tip_delta_sim_minus_real_px": [
+      3.0,
+      23.0
+    ],
+    "target_real_approx_points": [
+      [
+        505.0,
+        256.0
+      ],
+      [
+        113.0,
+        165.0
+      ],
+      [
+        520.0,
+        94.0
+      ]
+    ],
+    "target_sim_projected_points": [
+      [
+        493.3604561352239,
+        234.81607323869142
+      ],
+      [
+        124.17138921608856,
+        158.83435862653158
+      ],
+      [
+        508.0079579429527,
+        75.47450774764877
+      ]
+    ],
+    "target_corner_mean_error_px": 19.666351366645532,
+    "target_lower_inner_edge_real_angle_deg": 13.069317896282177,
+    "target_lower_inner_edge_sim_angle_deg": 11.629495119250421,
+    "target_lower_inner_edge_real_length_px": 402.42390585053465,
+    "target_lower_inner_edge_sim_length_px": 376.9267675398306,
+    "purple_silhouette_iou_above_y450": 0.8317413525774775,
+    "paper_roi_xyxy": [
+      450,
+      350,
+      550,
+      430
+    ],
+    "paper_median_RGB_real": [
+      209.0,
+      218.0,
+      222.0
+    ],
+    "paper_median_RGB_sim": [
+      189.0,
+      193.0,
+      189.0
+    ],
+    "jaw_gap": "Not measurable: opposite finger outside view at these initial states."
+  }
+]

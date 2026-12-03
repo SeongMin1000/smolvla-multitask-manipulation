@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "yellow_height_range_cm": 0.01633406481407907,
+    "yellow_max_height_cm": 0.9938798431985384,
+    "yellow_min_tcp_distance_cm": 30.291306311437367
+  },
+  "housing": {
+    "yellow_height_range_cm": 0.01633406481407907,
+    "yellow_max_height_cm": 0.9938798431985384,
+    "yellow_min_tcp_distance_cm": 28.959362673823684
+  }
+}

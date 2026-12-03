@@ -1,0 +1,24 @@
+{
+  "on_off_differences": {
+    "job_name": [
+      "smolvla_822base_branch247_fp32_validmean_pair_v1_full_ON",
+      "smolvla_822base_branch247_fp32_validmean_pair_v1_full_OFF"
+    ],
+    "output_dir": [
+      "/mnt/sda1/lerobot_experiments/smolvla_822base_branch247_fp32_validmean_pair_v1/ON",
+      "/mnt/sda1/lerobot_experiments/smolvla_822base_branch247_fp32_validmean_pair_v1/OFF"
+    ],
+    "use_pcgrad": [
+      true,
+      false
+    ]
+  },
+  "task1_samples_per_update": 16,
+  "task2_samples_per_update": 16,
+  "total_samples_per_update": 32,
+  "physical_microbatch": 8,
+  "historical_initial_pcgrad_same_batch_and_schedule": true,
+  "base822_batch_size": 32,
+  "parent865_batch_size": 16,
+  "note": "Microbatch8 is accumulated to16 per task,32 per update. Base822 has a different dataset/sampler;865 was fullFT. Neither is a matched ON/OFF control."
+}

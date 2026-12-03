@@ -1,0 +1,7 @@
+{
+  "BASE575": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+    "kind": "standard",
+    "step": 0
+  }
+}

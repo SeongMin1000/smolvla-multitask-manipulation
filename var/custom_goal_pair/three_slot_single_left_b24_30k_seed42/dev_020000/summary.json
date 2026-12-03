@@ -1,0 +1,19 @@
+{
+  "left": {
+    "n": 5,
+    "success_rate": 0.2,
+    "placement_rate": 0.2,
+    "mean_distance_mm": 54.23832694502103,
+    "mean_signed_lateral_mm": -10.546969858235226,
+    "failures": {
+      "outside_or_crosses_border": 4
+    },
+    "destinations": {
+      "unassigned": 4,
+      "left": 1
+    },
+    "placed_count": 1,
+    "mean_inward_mm_among_placed": 13.411094853578664,
+    "inward_ge10mm_count_among_placed": 1
+  }
+}

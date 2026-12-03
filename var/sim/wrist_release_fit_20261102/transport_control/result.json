@@ -1,0 +1,44 @@
+{
+  "episode": 372,
+  "close": 150,
+  "opening35": 343,
+  "method": "DIAGNOSTIC ONLY: modified gripper command0 during carry in second case, all original first5 commands and physics unchanged. Not a native policy evaluation or deployable fix. No attachments/state resets.",
+  "rows": [
+    {
+      "case": "original_commands",
+      "at230_red": [
+        0.01952731097000445,
+        -0.3282215073036096,
+        0.009938798431974852
+      ],
+      "at343_red": [
+        0.019527310970008423,
+        -0.32822150730361305,
+        0.009938798431985377
+      ],
+      "last_red": [
+        0.019527310970008423,
+        -0.32822150730361305,
+        0.009938798431985377
+      ]
+    },
+    {
+      "case": "counterfactual_hold_closed",
+      "at230_red": [
+        0.15291667953518376,
+        -0.29579627881215703,
+        0.09459998176226377
+      ],
+      "at343_red": [
+        0.28206371938012964,
+        0.00851326682698917,
+        0.01673231241471635
+      ],
+      "last_red": [
+        0.2773465748787867,
+        0.008468045646156263,
+        0.009938798431985377
+      ]
+    }
+  ]
+}

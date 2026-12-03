@@ -1,0 +1,16 @@
+{
+  "previous": {
+    "clearance_time_s": null,
+    "yellow_lift_time_s": null,
+    "max_tcp_rise_cm": 0.4258644266305379,
+    "yellow_max_lift_cm": 0.01633406481407907,
+    "yellow_min_distance_cm": 30.857013527385845
+  },
+  "jointfit": {
+    "clearance_time_s": null,
+    "yellow_lift_time_s": null,
+    "max_tcp_rise_cm": 7.321557022416866,
+    "yellow_max_lift_cm": 0.01633406481407907,
+    "yellow_min_distance_cm": 30.291306311437367
+  }
+}

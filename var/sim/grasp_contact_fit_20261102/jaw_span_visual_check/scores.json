@@ -1,0 +1,676 @@
+{
+  "summary": [
+    {
+      "case": "baseline",
+      "span_rad": 2.1542349624615724,
+      "zero_delta_rad": 0,
+      "fit_mean_hand_iou": 0.6748095748955799,
+      "check_mean_hand_iou": 0.7938440881256809
+    },
+    {
+      "case": "span1.8",
+      "span_rad": 1.8,
+      "zero_delta_rad": 0,
+      "fit_mean_hand_iou": 0.6748095748955799,
+      "check_mean_hand_iou": 0.7938440881256809
+    },
+    {
+      "case": "span1.454",
+      "span_rad": 1.4542349624615725,
+      "zero_delta_rad": 0,
+      "fit_mean_hand_iou": 0.6748095748955799,
+      "check_mean_hand_iou": 0.7938440881256809
+    },
+    {
+      "case": "zero_minus.15",
+      "span_rad": 2.1542349624615724,
+      "zero_delta_rad": -0.15,
+      "fit_mean_hand_iou": 0.6748095748955799,
+      "check_mean_hand_iou": 0.7938440881256809
+    }
+  ],
+  "rows": [
+    {
+      "key": "ep0_f158",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 26.63817596435547,
+      "case": "baseline",
+      "hand_iou": 0.6353819139596137
+    },
+    {
+      "key": "ep0_f158",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 26.63817596435547,
+      "case": "span1.8",
+      "hand_iou": 0.6353819139596137
+    },
+    {
+      "key": "ep0_f158",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 26.63817596435547,
+      "case": "span1.454",
+      "hand_iou": 0.6353819139596137
+    },
+    {
+      "key": "ep0_f158",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 26.63817596435547,
+      "case": "zero_minus.15",
+      "hand_iou": 0.6353819139596137
+    },
+    {
+      "key": "ep0_f183",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 26.63817596435547,
+      "case": "baseline",
+      "hand_iou": 0.6216201943388255
+    },
+    {
+      "key": "ep0_f183",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 26.63817596435547,
+      "case": "span1.8",
+      "hand_iou": 0.6216201943388255
+    },
+    {
+      "key": "ep0_f183",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 26.63817596435547,
+      "case": "span1.454",
+      "hand_iou": 0.6216201943388255
+    },
+    {
+      "key": "ep0_f183",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 26.63817596435547,
+      "case": "zero_minus.15",
+      "hand_iou": 0.6216201943388255
+    },
+    {
+      "key": "ep0_f203",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 29.41595458984375,
+      "case": "baseline",
+      "hand_iou": 0.6401729888774746
+    },
+    {
+      "key": "ep0_f203",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 29.41595458984375,
+      "case": "span1.8",
+      "hand_iou": 0.6401729888774746
+    },
+    {
+      "key": "ep0_f203",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 29.41595458984375,
+      "case": "span1.454",
+      "hand_iou": 0.6401729888774746
+    },
+    {
+      "key": "ep0_f203",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 29.41595458984375,
+      "case": "zero_minus.15",
+      "hand_iou": 0.6401729888774746
+    },
+    {
+      "key": "ep0_f223",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 35.398860931396484,
+      "case": "baseline",
+      "hand_iou": 0.5985321290589345
+    },
+    {
+      "key": "ep0_f223",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 35.398860931396484,
+      "case": "span1.8",
+      "hand_iou": 0.5985321290589345
+    },
+    {
+      "key": "ep0_f223",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 35.398860931396484,
+      "case": "span1.454",
+      "hand_iou": 0.5985321290589345
+    },
+    {
+      "key": "ep0_f223",
+      "episode": 0,
+      "fit": true,
+      "native_gripper": 35.398860931396484,
+      "case": "zero_minus.15",
+      "hand_iou": 0.5985321290589345
+    },
+    {
+      "key": "ep20_f174",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 26.424501419067383,
+      "case": "baseline",
+      "hand_iou": 0.6708587544606884
+    },
+    {
+      "key": "ep20_f174",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 26.424501419067383,
+      "case": "span1.8",
+      "hand_iou": 0.6708587544606884
+    },
+    {
+      "key": "ep20_f174",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 26.424501419067383,
+      "case": "span1.454",
+      "hand_iou": 0.6708587544606884
+    },
+    {
+      "key": "ep20_f174",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 26.424501419067383,
+      "case": "zero_minus.15",
+      "hand_iou": 0.6708587544606884
+    },
+    {
+      "key": "ep20_f199",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 26.424501419067383,
+      "case": "baseline",
+      "hand_iou": 0.6320744888657377
+    },
+    {
+      "key": "ep20_f199",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 26.424501419067383,
+      "case": "span1.8",
+      "hand_iou": 0.6320744888657377
+    },
+    {
+      "key": "ep20_f199",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 26.424501419067383,
+      "case": "span1.454",
+      "hand_iou": 0.6320744888657377
+    },
+    {
+      "key": "ep20_f199",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 26.424501419067383,
+      "case": "zero_minus.15",
+      "hand_iou": 0.6320744888657377
+    },
+    {
+      "key": "ep20_f219",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 28.632478713989258,
+      "case": "baseline",
+      "hand_iou": 0.5561885624907237
+    },
+    {
+      "key": "ep20_f219",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 28.632478713989258,
+      "case": "span1.8",
+      "hand_iou": 0.5561885624907237
+    },
+    {
+      "key": "ep20_f219",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 28.632478713989258,
+      "case": "span1.454",
+      "hand_iou": 0.5561885624907237
+    },
+    {
+      "key": "ep20_f219",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 28.632478713989258,
+      "case": "zero_minus.15",
+      "hand_iou": 0.5561885624907237
+    },
+    {
+      "key": "ep20_f239",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 42.094017028808594,
+      "case": "baseline",
+      "hand_iou": 0.5934921763869132
+    },
+    {
+      "key": "ep20_f239",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 42.094017028808594,
+      "case": "span1.8",
+      "hand_iou": 0.5934921763869132
+    },
+    {
+      "key": "ep20_f239",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 42.094017028808594,
+      "case": "span1.454",
+      "hand_iou": 0.5934921763869132
+    },
+    {
+      "key": "ep20_f239",
+      "episode": 20,
+      "fit": true,
+      "native_gripper": 42.094017028808594,
+      "case": "zero_minus.15",
+      "hand_iou": 0.5934921763869132
+    },
+    {
+      "key": "ep353_f270",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 23.076923370361328,
+      "case": "baseline",
+      "hand_iou": 0.7318649716451205
+    },
+    {
+      "key": "ep353_f270",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 23.076923370361328,
+      "case": "span1.8",
+      "hand_iou": 0.7318649716451205
+    },
+    {
+      "key": "ep353_f270",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 23.076923370361328,
+      "case": "span1.454",
+      "hand_iou": 0.7318649716451205
+    },
+    {
+      "key": "ep353_f270",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 23.076923370361328,
+      "case": "zero_minus.15",
+      "hand_iou": 0.7318649716451205
+    },
+    {
+      "key": "ep353_f295",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 23.076923370361328,
+      "case": "baseline",
+      "hand_iou": 0.8087408442999119
+    },
+    {
+      "key": "ep353_f295",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 23.076923370361328,
+      "case": "span1.8",
+      "hand_iou": 0.8087408442999119
+    },
+    {
+      "key": "ep353_f295",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 23.076923370361328,
+      "case": "span1.454",
+      "hand_iou": 0.8087408442999119
+    },
+    {
+      "key": "ep353_f295",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 23.076923370361328,
+      "case": "zero_minus.15",
+      "hand_iou": 0.8087408442999119
+    },
+    {
+      "key": "ep353_f315",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 28.703702926635742,
+      "case": "baseline",
+      "hand_iou": 0.8068115897780356
+    },
+    {
+      "key": "ep353_f315",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 28.703702926635742,
+      "case": "span1.8",
+      "hand_iou": 0.8068115897780356
+    },
+    {
+      "key": "ep353_f315",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 28.703702926635742,
+      "case": "span1.454",
+      "hand_iou": 0.8068115897780356
+    },
+    {
+      "key": "ep353_f315",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 28.703702926635742,
+      "case": "zero_minus.15",
+      "hand_iou": 0.8068115897780356
+    },
+    {
+      "key": "ep353_f335",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 47.150997161865234,
+      "case": "baseline",
+      "hand_iou": 0.8019762845849803
+    },
+    {
+      "key": "ep353_f335",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 47.150997161865234,
+      "case": "span1.8",
+      "hand_iou": 0.8019762845849803
+    },
+    {
+      "key": "ep353_f335",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 47.150997161865234,
+      "case": "span1.454",
+      "hand_iou": 0.8019762845849803
+    },
+    {
+      "key": "ep353_f335",
+      "episode": 353,
+      "fit": true,
+      "native_gripper": 47.150997161865234,
+      "case": "zero_minus.15",
+      "hand_iou": 0.8019762845849803
+    },
+    {
+      "key": "ep372_f298",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 22.86324691772461,
+      "case": "baseline",
+      "hand_iou": 0.729864099066009
+    },
+    {
+      "key": "ep372_f298",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 22.86324691772461,
+      "case": "span1.8",
+      "hand_iou": 0.729864099066009
+    },
+    {
+      "key": "ep372_f298",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 22.86324691772461,
+      "case": "span1.454",
+      "hand_iou": 0.729864099066009
+    },
+    {
+      "key": "ep372_f298",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 22.86324691772461,
+      "case": "zero_minus.15",
+      "hand_iou": 0.729864099066009
+    },
+    {
+      "key": "ep372_f323",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 22.86324691772461,
+      "case": "baseline",
+      "hand_iou": 0.8103266435351482
+    },
+    {
+      "key": "ep372_f323",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 22.86324691772461,
+      "case": "span1.8",
+      "hand_iou": 0.8103266435351482
+    },
+    {
+      "key": "ep372_f323",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 22.86324691772461,
+      "case": "span1.454",
+      "hand_iou": 0.8103266435351482
+    },
+    {
+      "key": "ep372_f323",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 22.86324691772461,
+      "case": "zero_minus.15",
+      "hand_iou": 0.8103266435351482
+    },
+    {
+      "key": "ep372_f343",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 28.27635383605957,
+      "case": "baseline",
+      "hand_iou": 0.8067674233616839
+    },
+    {
+      "key": "ep372_f343",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 28.27635383605957,
+      "case": "span1.8",
+      "hand_iou": 0.8067674233616839
+    },
+    {
+      "key": "ep372_f343",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 28.27635383605957,
+      "case": "span1.454",
+      "hand_iou": 0.8067674233616839
+    },
+    {
+      "key": "ep372_f343",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 28.27635383605957,
+      "case": "zero_minus.15",
+      "hand_iou": 0.8067674233616839
+    },
+    {
+      "key": "ep372_f363",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 46.22507095336914,
+      "case": "baseline",
+      "hand_iou": 0.8040920481633153
+    },
+    {
+      "key": "ep372_f363",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 46.22507095336914,
+      "case": "span1.8",
+      "hand_iou": 0.8040920481633153
+    },
+    {
+      "key": "ep372_f363",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 46.22507095336914,
+      "case": "span1.454",
+      "hand_iou": 0.8040920481633153
+    },
+    {
+      "key": "ep372_f363",
+      "episode": 372,
+      "fit": false,
+      "native_gripper": 46.22507095336914,
+      "case": "zero_minus.15",
+      "hand_iou": 0.8040920481633153
+    },
+    {
+      "key": "ep415_f262",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 23.076923370361328,
+      "case": "baseline",
+      "hand_iou": 0.7588990510541457
+    },
+    {
+      "key": "ep415_f262",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 23.076923370361328,
+      "case": "span1.8",
+      "hand_iou": 0.7588990510541457
+    },
+    {
+      "key": "ep415_f262",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 23.076923370361328,
+      "case": "span1.454",
+      "hand_iou": 0.7588990510541457
+    },
+    {
+      "key": "ep415_f262",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 23.076923370361328,
+      "case": "zero_minus.15",
+      "hand_iou": 0.7588990510541457
+    },
+    {
+      "key": "ep415_f287",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 23.076923370361328,
+      "case": "baseline",
+      "hand_iou": 0.8083328164733611
+    },
+    {
+      "key": "ep415_f287",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 23.076923370361328,
+      "case": "span1.8",
+      "hand_iou": 0.8083328164733611
+    },
+    {
+      "key": "ep415_f287",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 23.076923370361328,
+      "case": "span1.454",
+      "hand_iou": 0.8083328164733611
+    },
+    {
+      "key": "ep415_f287",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 23.076923370361328,
+      "case": "zero_minus.15",
+      "hand_iou": 0.8083328164733611
+    },
+    {
+      "key": "ep415_f307",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 27.849002838134766,
+      "case": "baseline",
+      "hand_iou": 0.8150279261032345
+    },
+    {
+      "key": "ep415_f307",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 27.849002838134766,
+      "case": "span1.8",
+      "hand_iou": 0.8150279261032345
+    },
+    {
+      "key": "ep415_f307",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 27.849002838134766,
+      "case": "span1.454",
+      "hand_iou": 0.8150279261032345
+    },
+    {
+      "key": "ep415_f307",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 27.849002838134766,
+      "case": "zero_minus.15",
+      "hand_iou": 0.8150279261032345
+    },
+    {
+      "key": "ep415_f327",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 53.846153259277344,
+      "case": "baseline",
+      "hand_iou": 0.8174426972485492
+    },
+    {
+      "key": "ep415_f327",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 53.846153259277344,
+      "case": "span1.8",
+      "hand_iou": 0.8174426972485492
+    },
+    {
+      "key": "ep415_f327",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 53.846153259277344,
+      "case": "span1.454",
+      "hand_iou": 0.8174426972485492
+    },
+    {
+      "key": "ep415_f327",
+      "episode": 415,
+      "fit": false,
+      "native_gripper": 53.846153259277344,
+      "case": "zero_minus.15",
+      "hand_iou": 0.8174426972485492
+    }
+  ],
+  "scope": "Static hand-only left ROI consistency, approximate HSVmask. No model/replay inference; physical overlap rejectszero-.15 regardlessIoU.",
+  "interpretation": "Left ROI is the FIXED finger: changing jaw leaves it invariant. IoU contains no information about jaw span. Earlier verbal assumption that visible left finger is moving is superseded. Right moving jaw is clipped/occluded, so this left-ROI probe cannot identify mapping."
+}

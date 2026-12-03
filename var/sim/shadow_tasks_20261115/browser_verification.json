@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "task": "1",
+      "synced_play": [
+        {
+          "t": 1.200844,
+          "paused": false,
+          "duration": 90
+        },
+        {
+          "t": 1.200813,
+          "paused": false,
+          "duration": 90
+        }
+      ],
+      "seek80": [
+        80,
+        80
+      ],
+      "camera_modes": true
+    },
+    {
+      "task": "2",
+      "synced_play": [
+        {
+          "t": 1.202046,
+          "paused": false,
+          "duration": 90
+        },
+        {
+          "t": 1.201968,
+          "paused": false,
+          "duration": 90
+        }
+      ],
+      "seek80": [
+        80,
+        80
+      ],
+      "camera_modes": true
+    }
+  ],
+  "layouts": 10,
+  "tasks": 2
+}

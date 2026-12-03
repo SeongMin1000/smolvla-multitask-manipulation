@@ -1,0 +1,12 @@
+{
+  "ranking_rows_independently_checked": 210,
+  "rank_sum_vs_pairwise_max_abs": 0,
+  "injected_command_frames": 4200,
+  "independent_TorchFK_vs_NumPyFK_max_abs_m": 1.6653345369377348e-16,
+  "max_injection_residual_mm": 0.04988052708779318,
+  "all280_injection_sequences_within_0p05mm": true,
+  "gripper_unchanged": true,
+  "new_and_preserved_tests": "12 passed",
+  "ruff": "passed",
+  "physical_validation": false
+}

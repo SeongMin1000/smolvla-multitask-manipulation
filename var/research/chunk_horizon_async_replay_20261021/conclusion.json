@@ -1,0 +1,43 @@
+{
+  "complete": true,
+  "model_conditions": 36,
+  "horizons": [
+    5,
+    15,
+    30,
+    40,
+    50
+  ],
+  "replay_scenarios": 24,
+  "physical_rollout": false,
+  "new_training": false,
+  "source_scripts_created": false,
+  "findings": [
+    "Longer scored horizons often reveal larger command error; effect is model/data-dependent.",
+    "On later corrected Task2 common50 anchors,865 planarRMSE5->50=10.966->14.957mm and positive slotward error6.434->10.402mm.",
+    "On original865 Task2 common50 anchors,865 remains lower-error than575 at50 commands: planar7.160 vs11.638mm. Short horizons alone do not explain the historical physical ranking mismatch.",
+    "On additionalTask1 release scenes with50 valid labels,575 positive demonstrated-Task2-centerward error5->50=13.061->37.758mm;865 at50=2.432mm. Original575-domain Task1 effects are substantially smaller.",
+    "At10k, matched3-seed originalTask2 common50 planarRMSE OFF13.1867->ON12.7140mm, all3 lower; positive slotward error OFF4.1489->ON4.3377mm, only1/3 lower. Preserve both outcomes.",
+    "Legacy755 and822-base ON/OFF pairs remain very close at long horizons.",
+    "Queue replacement/weighted blending changes commanded trajectories. Historical actual scheduling not recovered; results are saved-observation sensitivity analyses, not reproduced physical rollout."
+  ],
+  "limitations": [
+    "Recorded demonstrations supply every observation; no predicted camera/state propagation or physical execution.",
+    "No block contact, motor tracking or controller clamp simulation.",
+    "GT demonstration release determines analysis end; not actual predicted completion.",
+    "Actual historical thresholds/latencies not recovered; replay is explicitly a parameter sensitivity study.",
+    "Requests quantized to saved5-frame observation grid; continuous server requests and observation-similarity rejection not reproduced.",
+    "Task1 has only release-anchor forecasts, so multi-chunk replay is unavailable there.",
+    "In-sample/previously inspected observations; no new held-out physical success evidence.",
+    "Overlapping anchors/noise draws are not independent robot trials.",
+    "Native legacy, native history and FP32 cohorts are separate; no isolated PCGrad claim across cohorts."
+  ],
+  "validation": {
+    "prior_first5_macro_rows_checked": 15,
+    "prior_first5_max_discrepancy_mm": 2.6645352591003757e-15,
+    "horizon_groups_checked": 12982,
+    "cumulative_squared_error_and_peak_monotonic": true,
+    "raw_long_horizon_model_horizon_rows_checked": 15,
+    "raw_long_horizon_max_discrepancy_mm": 1.7763568394002505e-15
+  }
+}

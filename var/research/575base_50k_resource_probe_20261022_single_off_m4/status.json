@@ -1,0 +1,13 @@
+{
+  "seconds": 72.99593657301739,
+  "used_mib": 320,
+  "free_mib": 23930,
+  "utilization": 5,
+  "codes": {
+    "OFF": 0
+  },
+  "process_memory": "",
+  "pids": {
+    "OFF": 3526445
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "episode": 353,
+      "body_pos_fixed": true,
+      "body_quat_fixed": true,
+      "body_mass_fixed": true,
+      "body_inertia_fixed": true,
+      "geom_pos_fixed": true,
+      "geom_size_fixed": true,
+      "geom_rgba_fixed": true,
+      "mat_rgba_fixed": true,
+      "pair_friction_fixed": true,
+      "pair_solref_fixed": true,
+      "pair_solimp_fixed": true,
+      "actuator_gainprm_fixed": true,
+      "actuator_biasprm_fixed": true,
+      "actuator_forcerange_fixed": true,
+      "top_camera_fixed": true
+    },
+    {
+      "episode": 372,
+      "body_pos_fixed": true,
+      "body_quat_fixed": true,
+      "body_mass_fixed": true,
+      "body_inertia_fixed": true,
+      "geom_pos_fixed": true,
+      "geom_size_fixed": true,
+      "geom_rgba_fixed": true,
+      "mat_rgba_fixed": true,
+      "pair_friction_fixed": true,
+      "pair_solref_fixed": true,
+      "pair_solimp_fixed": true,
+      "actuator_gainprm_fixed": true,
+      "actuator_biasprm_fixed": true,
+      "actuator_forcerange_fixed": true,
+      "top_camera_fixed": true
+    }
+  ],
+  "sha256": {
+    "var/sim/joint_wrist_bundle_fixedmasks_20261113/wrist_response.json": "5beb079dea5ce6d726bf0de626a2e042b407b6b7ec186f6a1a82cd1bf4821084",
+    "var/sim/joint_wrist_bundle_fixedmasks_20261113/ep353/scene.xml": "4ebafcc63b03649a57cb09ad56e9bf982f96ce0ec940cfa26b9739c10c92c5e0",
+    "var/sim/joint_wrist_bundle_fixedmasks_20261113/ep353/config.json": "e869140900921d3fcdf98f39a55b5c674d810c295bd0db5a2fd7a113901b6806",
+    "var/sim/joint_wrist_bundle_fixedmasks_20261113/ep372/scene.xml": "63378e57f0b4055798eea3c4c1dec2bd6d2b5f40890dbd4b53843da708fe1cef",
+    "var/sim/joint_wrist_bundle_fixedmasks_20261113/ep372/config.json": "d23e76e66839dc8f4c441888526ff73fbef8915f4365f3d75ab56731dd9293c2"
+  },
+  "note": "Joint offsets and matching joint/actuator ranges intentionally shift. Other physics,Topcamera and rawstate labels preserved. Wrist RGBresponse applies only to camera frame,does not affectcontacts orstate."
+}

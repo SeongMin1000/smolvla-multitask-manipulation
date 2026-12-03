@@ -1,0 +1,72 @@
+{
+  "episode": 372,
+  "seed": 1032,
+  "seconds": 300,
+  "start_frame": 0,
+  "lift_times": {
+    "red": 8.0,
+    "yellow": null,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "five_block_success_time_s": null,
+  "max_contact_chain": 1,
+  "stable5s_height": 1,
+  "stack_first_5s_by_height": {
+    "1": 19.333333333333332,
+    "2": null,
+    "3": null,
+    "4": null,
+    "5": null
+  },
+  "longest_hold_seconds_by_height": {
+    "1": 109.73333333333333,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+  },
+  "stable_paths": [
+    {
+      "colors": [
+        "red"
+      ],
+      "longest_s": 109.73333333333333,
+      "first5s": 19.333333333333332
+    }
+  ],
+  "final_positions": {
+    "red": [
+      0.285971400937526,
+      -0.004430291372812771,
+      0.009938798431985375
+    ],
+    "yellow": [
+      0.02980031887673125,
+      -0.24111532601953833,
+      0.009938798431985384
+    ],
+    "wood": [
+      0.17642999614152732,
+      0.06629971449621697,
+      0.009938798431985384
+    ],
+    "green": [
+      0.18472476955682127,
+      -0.020514585237424617,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.15131928317041557,
+      -0.2400302316396697,
+      0.009938798431985382
+    ]
+  },
+  "final_chain": [
+    "red"
+  ],
+  "model_calls": 354,
+  "wall_seconds": 269.55868220329285,
+  "video": "var/sim/five_stack_from_initial_20261112/ep372_s1032/browser.mp4"
+}

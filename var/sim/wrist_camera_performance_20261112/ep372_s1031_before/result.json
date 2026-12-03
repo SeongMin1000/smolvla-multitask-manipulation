@@ -1,0 +1,17 @@
+{
+  "episode": 372,
+  "start_frame": 354,
+  "seed": 1031,
+  "condition": "before",
+  "initial_qpos_hash": "f4b93cb12acd65eda66f4f4d8c364b5c1e4b3fdbb4dc73d0ddee3382c58f4cb2",
+  "clearance_time_s": null,
+  "yellow_approach_s": null,
+  "yellow_lift_s": null,
+  "yellow_stack_s": null,
+  "max_tcp_rise_cm": 7.865905300784701,
+  "yellow_max_lift_cm": -0.016120156801461595,
+  "yellow_min_distance_cm": 31.077019346848772,
+  "calls": 38,
+  "wall_seconds": 34.00335717201233,
+  "video": "var/sim/wrist_camera_performance_20261112/ep372_s1031_before/browser.mp4"
+}

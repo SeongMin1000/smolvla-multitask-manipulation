@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "microbatch": 2,
+  "effective_batch": 16,
+  "peak_device_used_mib": 20583,
+  "min_device_free_mib": 3668,
+  "stable_two_job_candidate": true,
+  "returncodes": {
+    "OFF": 0,
+    "LORASP": 0
+  },
+  "profiles": {
+    "OFF": {
+      "max_allocated_gib": 11.913572311401367,
+      "max_reserved_gib": 12.326171875,
+      "steps_run": 40,
+      "microbatch": 2
+    },
+    "LORASP": {
+      "max_allocated_gib": 6.732370853424072,
+      "max_reserved_gib": 6.814453125,
+      "steps_run": 40,
+      "microbatch": 2
+    }
+  },
+  "failure": null,
+  "original_checkpoints_modified": false,
+  "note": "Disposable40-update real-data probes, not efficacy training. No model checkpoint written."
+}

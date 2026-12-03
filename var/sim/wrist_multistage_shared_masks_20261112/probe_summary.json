@@ -1,0 +1,245 @@
+[
+  {
+    "episode": 353,
+    "stage": "initial",
+    "condition": "shared_before",
+    "n": 3,
+    "mae_deg": 1.444452424844106,
+    "dz40_cm": -3.5368150585819365,
+    "height_error_cm": 0.6393651553340445
+  },
+  {
+    "episode": 353,
+    "stage": "initial",
+    "condition": "shared_after",
+    "n": 3,
+    "mae_deg": 3.3752665519714355,
+    "dz40_cm": -2.136064586519749,
+    "height_error_cm": 2.0401156273962315
+  },
+  {
+    "episode": 353,
+    "stage": "initial",
+    "condition": "current_per_episode",
+    "n": 3,
+    "mae_deg": 1.444452424844106,
+    "dz40_cm": -3.5368150585819365,
+    "height_error_cm": 0.6393651553340445
+  },
+  {
+    "episode": 353,
+    "stage": "pickup",
+    "condition": "shared_before",
+    "n": 3,
+    "mae_deg": 4.603537956873576,
+    "dz40_cm": 9.829272473837497,
+    "height_error_cm": 0.5803637488698227
+  },
+  {
+    "episode": 353,
+    "stage": "pickup",
+    "condition": "shared_after",
+    "n": 3,
+    "mae_deg": 4.199625174204509,
+    "dz40_cm": 10.104009776917563,
+    "height_error_cm": 0.4440683740469016
+  },
+  {
+    "episode": 353,
+    "stage": "pickup",
+    "condition": "current_per_episode",
+    "n": 3,
+    "mae_deg": 4.603537956873576,
+    "dz40_cm": 9.829272473837497,
+    "height_error_cm": 0.5803637488698227
+  },
+  {
+    "episode": 353,
+    "stage": "release",
+    "condition": "shared_before",
+    "n": 12,
+    "mae_deg": 5.3242451548576355,
+    "dz40_cm": 6.240694935667079,
+    "height_error_cm": 5.055973038575986
+  },
+  {
+    "episode": 353,
+    "stage": "release",
+    "condition": "shared_after",
+    "n": 12,
+    "mae_deg": 8.291793465614319,
+    "dz40_cm": 3.8970925733715283,
+    "height_error_cm": 7.399575400871537
+  },
+  {
+    "episode": 353,
+    "stage": "release",
+    "condition": "current_per_episode",
+    "n": 12,
+    "mae_deg": 5.3242451548576355,
+    "dz40_cm": 6.240694935667079,
+    "height_error_cm": 5.055973038575986
+  },
+  {
+    "episode": 372,
+    "stage": "initial",
+    "condition": "shared_before",
+    "n": 3,
+    "mae_deg": 3.3947768211364746,
+    "dz40_cm": -1.1160489040491384,
+    "height_error_cm": 1.824614537777996
+  },
+  {
+    "episode": 372,
+    "stage": "initial",
+    "condition": "shared_after",
+    "n": 3,
+    "mae_deg": 3.185100873311361,
+    "dz40_cm": -1.0624525699628953,
+    "height_error_cm": 1.8782108718642396
+  },
+  {
+    "episode": 372,
+    "stage": "initial",
+    "condition": "current_per_episode",
+    "n": 3,
+    "mae_deg": 5.261697928110759,
+    "dz40_cm": -0.06547806237964433,
+    "height_error_cm": 2.8751853794474904
+  },
+  {
+    "episode": 372,
+    "stage": "pickup",
+    "condition": "shared_before",
+    "n": 3,
+    "mae_deg": 6.217751661936442,
+    "dz40_cm": 3.6782729105466268,
+    "height_error_cm": 7.1966840006618495
+  },
+  {
+    "episode": 372,
+    "stage": "pickup",
+    "condition": "shared_after",
+    "n": 3,
+    "mae_deg": 6.701639652252197,
+    "dz40_cm": 2.819223601994222,
+    "height_error_cm": 8.055733309214252
+  },
+  {
+    "episode": 372,
+    "stage": "pickup",
+    "condition": "current_per_episode",
+    "n": 3,
+    "mae_deg": 6.219117800394694,
+    "dz40_cm": 3.754531842204321,
+    "height_error_cm": 7.1204250690041535
+  },
+  {
+    "episode": 372,
+    "stage": "release",
+    "condition": "shared_before",
+    "n": 12,
+    "mae_deg": 10.165044705073038,
+    "dz40_cm": 3.5220329128538435,
+    "height_error_cm": 7.849619538332209
+  },
+  {
+    "episode": 372,
+    "stage": "release",
+    "condition": "shared_after",
+    "n": 12,
+    "mae_deg": 9.968654553095499,
+    "dz40_cm": 2.9849709961660085,
+    "height_error_cm": 8.386681455020044
+  },
+  {
+    "episode": 372,
+    "stage": "release",
+    "condition": "current_per_episode",
+    "n": 12,
+    "mae_deg": 9.186966379483541,
+    "dz40_cm": 6.540711219314214,
+    "height_error_cm": 6.623143878408928
+  },
+  {
+    "episode": "all",
+    "stage": "initial",
+    "condition": "shared_before",
+    "n": 6,
+    "mae_deg": 2.41961462299029,
+    "dz40_cm": -2.326431981315537,
+    "height_error_cm": 1.2319898465560204
+  },
+  {
+    "episode": "all",
+    "stage": "initial",
+    "condition": "shared_after",
+    "n": 6,
+    "mae_deg": 3.280183712641398,
+    "dz40_cm": -1.5992585782413222,
+    "height_error_cm": 1.9591632496302358
+  },
+  {
+    "episode": "all",
+    "stage": "initial",
+    "condition": "current_per_episode",
+    "n": 6,
+    "mae_deg": 3.3530751764774323,
+    "dz40_cm": -1.8011465604807906,
+    "height_error_cm": 1.7572752673907674
+  },
+  {
+    "episode": "all",
+    "stage": "pickup",
+    "condition": "shared_before",
+    "n": 6,
+    "mae_deg": 5.410644809405009,
+    "dz40_cm": 6.753772692192062,
+    "height_error_cm": 3.8885238747658355
+  },
+  {
+    "episode": "all",
+    "stage": "pickup",
+    "condition": "shared_after",
+    "n": 6,
+    "mae_deg": 5.450632413228353,
+    "dz40_cm": 6.461616689455892,
+    "height_error_cm": 4.249900841630577
+  },
+  {
+    "episode": "all",
+    "stage": "pickup",
+    "condition": "current_per_episode",
+    "n": 6,
+    "mae_deg": 5.411327878634135,
+    "dz40_cm": 6.791902158020908,
+    "height_error_cm": 3.8503944089369884
+  },
+  {
+    "episode": "all",
+    "stage": "release",
+    "condition": "shared_before",
+    "n": 24,
+    "mae_deg": 7.744644929965337,
+    "dz40_cm": 4.881363924260461,
+    "height_error_cm": 6.452796288454098
+  },
+  {
+    "episode": "all",
+    "stage": "release",
+    "condition": "shared_after",
+    "n": 24,
+    "mae_deg": 9.13022400935491,
+    "dz40_cm": 3.441031784768768,
+    "height_error_cm": 7.8931284279457925
+  },
+  {
+    "episode": "all",
+    "stage": "release",
+    "condition": "current_per_episode",
+    "n": 24,
+    "mae_deg": 7.2556057671705885,
+    "dz40_cm": 6.390703077490648,
+    "height_error_cm": 5.839558458492456
+  }
+]

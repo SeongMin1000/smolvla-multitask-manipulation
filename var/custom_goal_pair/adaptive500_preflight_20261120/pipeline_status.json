@@ -1,0 +1,7 @@
+{
+  "state": "COMPLETE",
+  "updated": "2026-11-22T00:01:46.114219+09:00",
+  "dataset": "/home/eslab/lerobot/var/custom_goal_pair/lerobot_adaptive500_20fps",
+  "run": "/mnt/sda1/lerobot_experiments/panda_adaptive500_expertonly_150k_20261120",
+  "supervisor_pid": 143563
+}

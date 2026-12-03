@@ -1,0 +1,22 @@
+{
+  "status": "design_consistency_passed",
+  "FM_episodes": 809,
+  "aux_metadata_candidates": 190,
+  "Task1_candidates": 95,
+  "Task2_candidates": 95,
+  "automatic_release_candidates": 189,
+  "visually_validated_goals": 0,
+  "missing_release_candidate_episode": 681,
+  "reserved_episodes_not_used_in_aux_candidates": true,
+  "source_metadata_hashes_unchanged": true,
+  "existing_running_experiment_sources_unchanged": true,
+  "sampling_batch": 16,
+  "training_or_GPU_execution_started": false,
+  "not_done": [
+    "visual_success/goal/phase review",
+    "pair/cache construction",
+    "implementation",
+    "native parity/gradient/VRAM checks",
+    "training"
+  ]
+}

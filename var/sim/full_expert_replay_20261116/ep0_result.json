@@ -1,0 +1,174 @@
+{
+  "episode": 0,
+  "task": 1,
+  "recorded_frames": 1496,
+  "recorded_seconds": 49.86666666666667,
+  "total_steps": 1646,
+  "layout_sha256": "eb03e0503b3a7328e4984ce2916ccd9c8d8195a3603af949e4681bd72ebc091a",
+  "action_sha256": "8b3dd72c96accae20b7797af34ffe59d397b6b6624a859710b7ef835d6a86715",
+  "lift_s": {
+    "red": 4.466666666666667,
+    "yellow": null,
+    "wood": 23.2,
+    "green": 32.0,
+    "blue": 41.43333333333333
+  },
+  "stable_table_place_s": {
+    "red": 6.8,
+    "yellow": null,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "lifted_colors": 4,
+  "best_stable_separate_count": 1,
+  "best_stable_ordered_tower": 1,
+  "final_positions": {
+    "red": [
+      0.2711052364135201,
+      0.05646356565230473,
+      0.00992605531910162
+    ],
+    "yellow": [
+      0.23905193846763434,
+      0.25045790984380933,
+      0.009938798431985384
+    ],
+    "wood": [
+      0.30469499958725715,
+      -0.07573323285579579,
+      0.009938798431985378
+    ],
+    "green": [
+      0.237052372572987,
+      0.02975585137303065,
+      0.020949406132072423
+    ],
+    "blue": [
+      0.22611925915762668,
+      -0.03175619661594182,
+      0.009938798431985372
+    ]
+  },
+  "best_flat_separate_count": 1,
+  "best_flat_ordered_tower": 1,
+  "best_image_reference_slot_count": 0,
+  "full_geometry_success": false,
+  "full_success_verified_s": null,
+  "image_reference_slots_success": false,
+  "final_stable": {
+    "placed": [
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "slots": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "tower": 1
+  },
+  "final_reference_error_mm": {
+    "red": 21.46666491526447,
+    "yellow": 267.5962929402066,
+    "wood": 19.72750489538584,
+    "green": 5.29939674110436,
+    "blue": 2.4887412108296467
+  },
+  "final_tilt_deg": {
+    "red": 0.010405211640568793,
+    "yellow": 0.0,
+    "wood": 2.091309789151873e-06,
+    "green": 43.68678006230724,
+    "blue": 2.831646840510158e-06
+  },
+  "wall_seconds": 13.671910303644836,
+  "during_recording": {
+    "lift_s": {
+      "red": 4.466666666666667,
+      "yellow": null,
+      "wood": 23.2,
+      "green": 32.0,
+      "blue": 41.43333333333333
+    },
+    "stable_table_place_s": {
+      "red": 6.8,
+      "yellow": null,
+      "wood": null,
+      "green": null,
+      "blue": null
+    },
+    "lifted_colors": 4,
+    "best_stable_separate_count": 1,
+    "best_stable_ordered_tower": 1,
+    "final_positions": {
+      "red": [
+        0.2711049510642924,
+        0.056463345588217424,
+        0.009925968504312684
+      ],
+      "yellow": [
+        0.23905193846763434,
+        0.25045790984380933,
+        0.009938798431985384
+      ],
+      "wood": [
+        0.30469499958725715,
+        -0.07573323285579579,
+        0.009938798431985378
+      ],
+      "green": [
+        0.23705213769877473,
+        0.029755382668732813,
+        0.020949382610529643
+      ],
+      "blue": [
+        0.22611925915762668,
+        -0.03175619661594182,
+        0.009938798431985372
+      ]
+    },
+    "best_flat_separate_count": 1,
+    "best_flat_ordered_tower": 1,
+    "best_image_reference_slot_count": 0,
+    "full_geometry_success": false,
+    "full_success_verified_s": null,
+    "image_reference_slots_success": false,
+    "final_stable": {
+      "placed": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slots": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "tower": 1
+    },
+    "final_reference_error_mm": {
+      "red": 21.466935407852144,
+      "yellow": 267.5962929402066,
+      "wood": 19.72750489538584,
+      "green": 5.299333150018414,
+      "blue": 2.4887412108296467
+    },
+    "final_tilt_deg": {
+      "red": 0.011009920160397708,
+      "yellow": 0.0,
+      "wood": 2.091309789151873e-06,
+      "green": 43.68538223400052,
+      "blue": 2.831646840510158e-06
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "steps": 15000,
+  "conflict_count": 5247,
+  "conflict_fraction": 0.3498,
+  "conflict_cosine_median": -0.0979,
+  "projection_gradient_angle_deg_median": 1.3732715268445836,
+  "projection_gradient_angle_deg_p95": 7.148963226099569,
+  "projection_gradient_direction_cosine_median": 0.9997127786098952,
+  "preclip_norm_over10_steps": 0,
+  "note": "Direction estimates reconstructed from rounded CSV norms/cosines, not saved full gradients.",
+  "batches_with_repeated_episode": 15128,
+  "task_batches": 30000,
+  "microbatch_unequal_valid_weights_fraction": 0.9872,
+  "microbatch_valid_weight_deviation_median": 0.023744911804613272,
+  "microbatch_valid_weight_deviation_p95": 0.0758928571428571,
+  "microbatch_valid_weight_deviation_max": 0.18229166666666663,
+  "sample_padding_fraction": 0.30390833333333334
+}

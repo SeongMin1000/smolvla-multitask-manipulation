@@ -1,0 +1,138 @@
+{
+  "points_source": "var/sim/top_target_check_02/points_order_corrected.json",
+  "mean_error_px": 10.93445869693293,
+  "points": [
+    {
+      "label": "target_rear_left",
+      "xyz_m": [
+        0.20763528778157825,
+        -0.1252686426017843,
+        0
+      ],
+      "use_for_fit": false,
+      "target_edge": "outer",
+      "pixel": [
+        215,
+        210
+      ],
+      "predicted_pixel": [
+        215.53982501138847,
+        217.086975443015
+      ],
+      "delta_sim_minus_real_px": [
+        0.5398250113884728,
+        7.086975443015007
+      ],
+      "error_px": 7.107505326963766,
+      "before_pixel": [
+        215.53982501138847,
+        217.086975443015
+      ],
+      "after_pixel": [
+        215.53982501138847,
+        217.086975443015
+      ],
+      "before_error_px": 7.107505326963766,
+      "after_error_px": 7.107505326963766
+    },
+    {
+      "label": "target_rear_right",
+      "xyz_m": [
+        0.20763528778157825,
+        0.11473135739821572,
+        0
+      ],
+      "use_for_fit": false,
+      "target_edge": "outer",
+      "pixel": [
+        421,
+        210
+      ],
+      "predicted_pixel": [
+        422.0305792112822,
+        218.22713380780357
+      ],
+      "delta_sim_minus_real_px": [
+        1.0305792112822019,
+        8.227133807803568
+      ],
+      "error_px": 8.291430769308244,
+      "before_pixel": [
+        422.0305792112822,
+        218.22713380780357
+      ],
+      "after_pixel": [
+        422.0305792112822,
+        218.22713380780357
+      ],
+      "before_error_px": 8.291430769308244,
+      "after_error_px": 8.291430769308244
+    },
+    {
+      "label": "target_front_right",
+      "xyz_m": [
+        0.34763528778157826,
+        0.11473135739821572,
+        0
+      ],
+      "use_for_fit": false,
+      "target_edge": "outer",
+      "pixel": [
+        433,
+        318
+      ],
+      "predicted_pixel": [
+        434.0604081293945,
+        332.3773255454358
+      ],
+      "delta_sim_minus_real_px": [
+        1.0604081293944887,
+        14.377325545435781
+      ],
+      "error_px": 14.416378020859685,
+      "before_pixel": [
+        434.0604081293945,
+        332.3773255454358
+      ],
+      "after_pixel": [
+        434.0604081293945,
+        332.3773255454358
+      ],
+      "before_error_px": 14.416378020859685,
+      "after_error_px": 14.416378020859685
+    },
+    {
+      "label": "target_front_left",
+      "xyz_m": [
+        0.34763528778157826,
+        -0.1252686426017843,
+        0
+      ],
+      "use_for_fit": false,
+      "target_edge": "outer",
+      "pixel": [
+        206,
+        318
+      ],
+      "predicted_pixel": [
+        203.88715337665795,
+        331.76126669204245
+      ],
+      "delta_sim_minus_real_px": [
+        -2.112846623342051,
+        13.761266692042454
+      ],
+      "error_px": 13.922520670600026,
+      "before_pixel": [
+        203.88715337665795,
+        331.76126669204245
+      ],
+      "after_pixel": [
+        203.88715337665795,
+        331.76126669204245
+      ],
+      "before_error_px": 13.922520670600026,
+      "after_error_px": 13.922520670600026
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "conditions": 30,
+  "stage_counts": {
+    "approach": 10,
+    "post_grasp_transport": 10,
+    "pre_release": 10
+  },
+  "unique_observations": 222,
+  "within_task_disjoint_batches": true,
+  "all_original575": true
+}

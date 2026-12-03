@@ -1,0 +1,44 @@
+{
+  "all_sim_both": {
+    "mean_mm": 10.248137988307667,
+    "mean_delta_from_real_mm": -130.74772301789383,
+    "decreased_pairs": 12,
+    "n": 12
+  },
+  "all_sim_wrist": {
+    "mean_mm": 56.551427479808105,
+    "mean_delta_from_real_mm": -84.44443352639344,
+    "decreased_pairs": 12,
+    "n": 12
+  },
+  "background": {
+    "mean_mm": 137.3771880363116,
+    "mean_delta_from_real_mm": -3.618672969889921,
+    "decreased_pairs": 9,
+    "n": 12
+  },
+  "fixed": {
+    "mean_mm": 98.86368888083035,
+    "mean_delta_from_real_mm": -42.13217212537118,
+    "decreased_pairs": 12,
+    "n": 12
+  },
+  "fixed_interior": {
+    "mean_mm": 133.73867140154357,
+    "mean_delta_from_real_mm": -7.257189604657971,
+    "decreased_pairs": 9,
+    "n": 12
+  },
+  "real": {
+    "mean_mm": 140.99586100620152,
+    "mean_delta_from_real_mm": 0.0,
+    "decreased_pairs": 0,
+    "n": 12
+  },
+  "red": {
+    "mean_mm": 104.72884457681285,
+    "mean_delta_from_real_mm": -36.26701642938869,
+    "decreased_pairs": 12,
+    "n": 12
+  }
+}

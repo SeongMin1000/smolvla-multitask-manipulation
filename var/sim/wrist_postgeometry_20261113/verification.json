@@ -1,0 +1,46 @@
+[
+  {
+    "episode": 353,
+    "XML_only_wrist_changed": true,
+    "arrays_equal": {
+      "body_pos": true,
+      "body_quat": true,
+      "body_mass": true,
+      "body_inertia": true,
+      "geom_pos": true,
+      "geom_size": true,
+      "geom_friction": true,
+      "mat_rgba": true,
+      "pair_friction": true,
+      "pair_solref": true,
+      "pair_solimp": true,
+      "actuator_gainprm": true,
+      "actuator_biasprm": true,
+      "actuator_ctrlrange": true,
+      "jnt_range": true
+    },
+    "same_command_dynamics_identical": true
+  },
+  {
+    "episode": 372,
+    "XML_only_wrist_changed": true,
+    "arrays_equal": {
+      "body_pos": true,
+      "body_quat": true,
+      "body_mass": true,
+      "body_inertia": true,
+      "geom_pos": true,
+      "geom_size": true,
+      "geom_friction": true,
+      "mat_rgba": true,
+      "pair_friction": true,
+      "pair_solref": true,
+      "pair_solimp": true,
+      "actuator_gainprm": true,
+      "actuator_biasprm": true,
+      "actuator_ctrlrange": true,
+      "jnt_range": true
+    },
+    "same_command_dynamics_identical": true
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "mode": "lora",
+  "measured": 30,
+  "warmup": 10,
+  "ms_per_step": {
+    "zero": 0.3135530898968379,
+    "data_wait": 53.122072791059814,
+    "preprocessing": 35.58021429926157,
+    "forward": 347.69427453478175,
+    "backward": 132.9158827972909,
+    "conflict": 2.961302548646927,
+    "optimizer_and_clip": 2.940814786901077
+  }
+}

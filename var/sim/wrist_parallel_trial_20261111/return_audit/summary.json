@@ -1,0 +1,57 @@
+{
+  "postrelease_window_s": [
+    8,
+    40
+  ],
+  "fresh_chunks_received": 43,
+  "held_command_steps": 0,
+  "total_steps": 960,
+  "postrelease_first5_tracking_mae_deg": 1.6626472679603224,
+  "postrelease_pad_mid_actual_xyz_minmax_mm": [
+    [
+      20.352056005546398,
+      -277.0225888670959,
+      22.38634734704735
+    ],
+    [
+      277.0500513481484,
+      -1.8505395122408106,
+      207.10622818971348
+    ]
+  ],
+  "postrelease_pad_mid_command_xyz_minmax_mm": [
+    [
+      23.21498000755777,
+      -302.9110508586228,
+      14.367906019811208
+    ],
+    [
+      280.922040075422,
+      -1.721507422958908,
+      216.8316300154925
+    ]
+  ],
+  "jaw_command_range": [
+    0.34566688537597656,
+    52.338714599609375
+  ],
+  "red_height_range_mm": [
+    9.938798431985385,
+    9.938798431985385
+  ],
+  "close_open_events": [
+    {
+      "time_s": 22.233,
+      "event": "close_command",
+      "value": 21.825651168823242
+    },
+    {
+      "time_s": 35.133,
+      "event": "open_command",
+      "value": 40.11520767211914
+    }
+  ],
+  "receive_delay_steps": [
+    4
+  ]
+}

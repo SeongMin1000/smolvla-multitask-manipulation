@@ -1,0 +1,48 @@
+{
+  "models": [
+    "865",
+    "822",
+    "initial_PCGrad",
+    "725",
+    "755_ON",
+    "755_OFF",
+    "initial_PCGrad_OFF",
+    "FP32_ON",
+    "FP32_OFF"
+  ],
+  "segments": 227,
+  "contexts_per_model": 4122,
+  "total_contexts": 37098,
+  "all_selected_phase_frames_scored_once_per_model": true,
+  "all_predictions_finite": true,
+  "transport_excluded": true,
+  "task1_excluded": true,
+  "training_seed_count": 1,
+  "held_out": false,
+  "closed_loop": false,
+  "cartesian_position_evaluation": false,
+  "training_controls": {
+    "same_step_sequence": true,
+    "same_color_sequence": true,
+    "same_hil_cadence": true,
+    "same_learning_rates": true,
+    "on_conflict_count": 5046,
+    "off_projection": false,
+    "off_cosine_log_is_placeholder": true
+  },
+  "training_controls_scope": "755 ON/OFF only",
+  "matched_initial_pcgrad_control": null,
+  "fp32_pair_controls": {
+    "steps": 15000,
+    "identical_color_and_lr_sequences": true,
+    "initial_losses_identical": true,
+    "first_projection_step": 3,
+    "on_projection_count": 3378,
+    "off_projection_count": 0,
+    "fp32_weights_and_optimizer_moments_verified": true,
+    "valid_frame_accumulation": true,
+    "last_probe_update_fraction_on": 0.997141182422638,
+    "last_probe_update_fraction_off": 0.9972569346427916
+  },
+  "statistics_sha256": "8806cf54f4f5ae6641093406940a07884ff0acc15d91012ebe8060012cf8ee37"
+}

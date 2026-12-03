@@ -1,0 +1,8 @@
+{
+  "state": "numerical_review_complete",
+  "updated": "2026-10-29T11:35:37+0900",
+  "endpoint": 40000,
+  "all_saved_checkpoints_reviewed": true,
+  "actual_new_models": 1,
+  "physical_or_closed_loop_evaluation": false
+}

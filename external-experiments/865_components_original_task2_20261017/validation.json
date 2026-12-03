@@ -1,0 +1,12 @@
+{
+  "all_parameter_groups_checked_exactly": true,
+  "restored_forecast_max_difference_deg": 0.0,
+  "original_metadata_matches_prior": true,
+  "episodes": 25,
+  "original_hover_targets_only": true,
+  "all_dense_frames_covered_once": true,
+  "all_forecasts_finite": true,
+  "fixed865_input_processing_and_dtypes": true,
+  "no_training": true,
+  "source_checkpoint_files_unchanged": true
+}

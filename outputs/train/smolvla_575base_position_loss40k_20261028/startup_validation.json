@@ -1,0 +1,20 @@
+{
+  "steps_checked": 56,
+  "identical_initial_core": true,
+  "identical_batches_augmented_inputs_fm_noise_times_lr": true,
+  "native_first_fm_abs_difference": 0.0,
+  "control": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF",
+  "new_model": "/home/eslab/lerobot/outputs/train/smolvla_575base_position_loss40k_20261028/ON",
+  "bitwise_training_reproduction_claim": false,
+  "first12_inputs_match_smoke": {
+    "step": true,
+    "batch_fingerprint": true,
+    "input_fingerprint": true,
+    "fm_fingerprint": true,
+    "lr": true,
+    "lambda": true,
+    "phase_mask_fingerprint": true
+  },
+  "first12_postupdate_fm_max_abs_vs_smoke": 0.0015833261422812939,
+  "updated": "2026-10-28T12:22:10+0900"
+}

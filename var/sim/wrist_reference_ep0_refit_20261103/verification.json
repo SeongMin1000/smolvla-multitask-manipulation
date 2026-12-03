@@ -1,0 +1,16 @@
+{
+  "changes": [
+    "cameras.wrist",
+    "initial_state[5]",
+    "initial_pose_source"
+  ],
+  "first5_initial_state_unchanged": true,
+  "top_camera_unchanged": true,
+  "top_pixels_identical_at_same_jaw_state": true,
+  "physics30steps_identical_when_same_initial_state": true,
+  "jaw_before": 45.0,
+  "jaw_after": 27.207977294921875,
+  "jaw_mapping_and_all_joint_offsets_unchanged": true,
+  "fovy_after": 44.74938255912492,
+  "no_policy_rollout_test": true
+}

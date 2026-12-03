@@ -1,0 +1,32 @@
+{
+  "base_rear_x_m": -0.022364712218421755,
+  "previous_paper_gap_cm": 2.6437190704815783,
+  "workspace_shift_x_cm": -2.6437190704815783,
+  "new_base_to_paper_gap_m": 2.0816681711721685e-17,
+  "board_cm": [
+    85.0,
+    85.0
+  ],
+  "robot_side_to_white_inner_cm": 25.0,
+  "rear_edge_pixels": [
+    [
+      12.617303577405153,
+      68.28216739076137
+    ],
+    [
+      627.382696422595,
+      68.28216739076166
+    ]
+  ],
+  "side_margins_pixels": [
+    12.617303577405153,
+    12.617303577404982
+  ],
+  "goal_center_pixel": [
+    320.0,
+    259.98865051091934
+  ],
+  "wrist_camera_unchanged": true,
+  "initial_joints_unchanged": true,
+  "shadow_off": true
+}

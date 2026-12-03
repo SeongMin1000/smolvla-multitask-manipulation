@@ -1,0 +1,157 @@
+{
+  "scenes": 12,
+  "candidates": 3,
+  "checks": [
+    {
+      "scene": "0",
+      "camera": "top",
+      "variant": "soft",
+      "images": [
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f0_real_top.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f0_current_top.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f0_soft_top.png"
+        }
+      ]
+    },
+    {
+      "scene": "2",
+      "camera": "wrist",
+      "variant": "shadow_only",
+      "images": [
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f311_real_wrist.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f311_current_wrist.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f311_shadow_only_wrist.png"
+        }
+      ]
+    },
+    {
+      "scene": "2",
+      "camera": "wrist",
+      "variant": "soft",
+      "images": [
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f311_real_wrist.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f311_current_wrist.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f311_soft_wrist.png"
+        }
+      ]
+    },
+    {
+      "scene": "2",
+      "camera": "wrist",
+      "variant": "relief",
+      "images": [
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f311_real_wrist.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f311_current_wrist.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep353_f311_relief_wrist.png"
+        }
+      ]
+    },
+    {
+      "scene": "11",
+      "camera": "top",
+      "variant": "soft",
+      "images": [
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep372_f384_real_top.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep372_f384_current_top.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep372_f384_soft_top.png"
+        }
+      ]
+    },
+    {
+      "scene": "11",
+      "camera": "wrist",
+      "variant": "soft",
+      "images": [
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep372_f384_real_wrist.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep372_f384_current_wrist.png"
+        },
+        {
+          "width": 640,
+          "height": 480,
+          "complete": true,
+          "src": "http://localhost:8882/shadow_compare/ep372_f384_soft_wrist.png"
+        }
+      ]
+    }
+  ],
+  "opacity_changes_canvas": true
+}

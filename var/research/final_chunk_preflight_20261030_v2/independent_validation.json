@@ -1,0 +1,10 @@
+{
+  "raw_forecasts_checked": 180,
+  "all30case_forecasts_preserved_at_step0_and4": true,
+  "independent_NumPyFK_vs_Torch_score_max_abs_mm": 2.5030166672657117e-05,
+  "same_seed_rerun_postupdate_max_case_difference_mm": 0.4559955596923828,
+  "same_seed_rerun_is_not_replication_evidence": true,
+  "tests": "15 passed",
+  "scope": "4updates/10fixedtraining and20separateprobes; no new candidate policy saved",
+  "same_actual_input_noise_and_time_fingerprints_all_updates": true
+}

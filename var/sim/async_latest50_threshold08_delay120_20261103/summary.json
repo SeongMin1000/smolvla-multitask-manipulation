@@ -1,0 +1,151 @@
+{
+  "plan": {
+    "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+    "task": 2,
+    "chunk": 50,
+    "aggregate": "latest_only",
+    "remaining_threshold": 0.8,
+    "nominal_response_ms": 120,
+    "control_hz": 30,
+    "delivery_ticks": 4,
+    "quantized_response_ms": 133.33333333333334,
+    "latency_scope": "Assumed lumped processing+transport delay, plus server mailbox waiting; user unsure120ms definition. Offline deterministic virtual time, not actual network.",
+    "server_mailbox": 1,
+    "server_joint_L2_filter": 1,
+    "state_stamp": "max(latest_executed_action,0)",
+    "source_config_sha256": "88bf31097d3c7180b3b17d4cfc07ddb3bf435ce77b497b1472dff4b4042e5132",
+    "baseline": "var/sim/release_control_audit_20261103/capNone_seed1030..1032",
+    "no_forced_actions_or_intermediate_resets": true
+  },
+  "rows": [
+    {
+      "seed": 1030,
+      "wall_s": 114.77859630901366,
+      "calls": 792,
+      "responses": 791,
+      "hold_frames": 4,
+      "physics_advanced_while_predicting_frames": 3161,
+      "discarded_actions": 3951,
+      "response_ms_mean": 133.33333333333331,
+      "observation_age_ms_mean": 133.3754740834387,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 7.733333333333333,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 4.6444991908806355
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": 152.23333333333332,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 1.7805602316205826
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.408657122668988
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "seed": 1031,
+      "wall_s": 116.25578334392048,
+      "calls": 792,
+      "responses": 791,
+      "hold_frames": 4,
+      "physics_advanced_while_predicting_frames": 3160,
+      "discarded_actions": 3956,
+      "response_ms_mean": 133.33333333333331,
+      "observation_age_ms_mean": 133.58617783396542,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 7.433333333333334,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.1666411570771
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 10.620324518164159
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "seed": 1032,
+      "wall_s": 117.78435128205456,
+      "calls": 800,
+      "responses": 800,
+      "hold_frames": 4,
+      "physics_advanced_while_predicting_frames": 3196,
+      "discarded_actions": 3998,
+      "response_ms_mean": 133.33333333333331,
+      "observation_age_ms_mean": 133.45833333333331,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.7,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 4.681136117735584
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": 178.2,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 16.149975426822337
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.055819216523416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2572 @@
+[
+  {
+    "episode": 353,
+    "frame": 0,
+    "stage": "initial",
+    "mode": "baseline",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      76.76551818847656,
+      291.41754150390625,
+      68.6326904296875,
+      71.66839599609375
+    ],
+    "sim_visible_red_rect_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sim_unoccluded_red_rect_px": [
+      -753.5022583007812,
+      525.8582763671875,
+      154.1033172607422,
+      262.85760498046875
+    ],
+    "red_size_error_pct": null,
+    "red_center_error_px": null,
+    "finger_boundary_px": 8.069265365600586,
+    "top_robot_boundary_px": 0.49312788248062134,
+    "goal_error_px": 5.961929140853518,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.10623225612079809,
+      0.01262070769745251,
+      0.28231123704926653
+    ],
+    "block_xyz_m": [
+      0.018045932574436502,
+      0.30504132150430285,
+      0.0101
+    ],
+    "camera_block_distance_mm": 409.1278536297556,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 0,
+    "stage": "initial",
+    "mode": "fov",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      76.76551818847656,
+      291.41754150390625,
+      68.6326904296875,
+      71.66839599609375
+    ],
+    "sim_visible_red_rect_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sim_unoccluded_red_rect_px": [
+      -1029.907470703125,
+      599.4611206054688,
+      193.78179931640625,
+      330.5380859375
+    ],
+    "red_size_error_pct": null,
+    "red_center_error_px": null,
+    "finger_boundary_px": 17.32210922241211,
+    "top_robot_boundary_px": 0.49312788248062134,
+    "goal_error_px": 67.90769982305521,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.10623225612079809,
+      0.01262070769745251,
+      0.28231123704926653
+    ],
+    "block_xyz_m": [
+      0.018045932574436502,
+      0.30504132150430285,
+      0.0101
+    ],
+    "camera_block_distance_mm": 409.1278536297556,
+    "fovy_deg": 32.776714158970144
+  },
+  {
+    "episode": 353,
+    "frame": 0,
+    "stage": "initial",
+    "mode": "mount_depth",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      76.76551818847656,
+      291.41754150390625,
+      68.6326904296875,
+      71.66839599609375
+    ],
+    "sim_visible_red_rect_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sim_unoccluded_red_rect_px": [
+      -899.5180053710938,
+      565.2825927734375,
+      176.5899658203125,
+      323.3873596191406
+    ],
+    "red_size_error_pct": null,
+    "red_center_error_px": null,
+    "finger_boundary_px": 25.716251373291016,
+    "top_robot_boundary_px": 0.49312788248062134,
+    "goal_error_px": 25.793208258796735,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.11332691024176425,
+      0.010461346562572619,
+      0.2590717442950808
+    ],
+    "block_xyz_m": [
+      0.018045932574436502,
+      0.30504132150430285,
+      0.0101
+    ],
+    "camera_block_distance_mm": 397.29429369076934,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 0,
+    "stage": "initial",
+    "mode": "joint_offsets",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      76.76551818847656,
+      291.41754150390625,
+      68.6326904296875,
+      71.66839599609375
+    ],
+    "sim_visible_red_rect_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sim_unoccluded_red_rect_px": [
+      -737.7278442382812,
+      464.7171325683594,
+      162.03089904785156,
+      247.01100158691406
+    ],
+    "red_size_error_pct": null,
+    "red_center_error_px": null,
+    "finger_boundary_px": 8.069265365600586,
+    "top_robot_boundary_px": 0.49312788248062134,
+    "goal_error_px": 66.51010526976971,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.11732097757842601,
+      0.013315220918696174,
+      0.2713095497592099
+    ],
+    "block_xyz_m": [
+      0.018045932574436502,
+      0.30504132150430285,
+      0.0101
+    ],
+    "camera_block_distance_mm": 403.9679210145736,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 0,
+    "stage": "initial",
+    "mode": "block_height_control",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      76.76551818847656,
+      291.41754150390625,
+      68.6326904296875,
+      71.66839599609375
+    ],
+    "sim_visible_red_rect_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sim_unoccluded_red_rect_px": [
+      -886.4553833007812,
+      540.89697265625,
+      177.49105834960938,
+      320.0167236328125
+    ],
+    "red_size_error_pct": null,
+    "red_center_error_px": null,
+    "finger_boundary_px": 8.069265365600586,
+    "top_robot_boundary_px": 0.49312788248062134,
+    "goal_error_px": 5.961929140853518,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.10623225612079809,
+      0.01262070769745251,
+      0.28231123704926653
+    ],
+    "block_xyz_m": [
+      0.018045932574436502,
+      0.30504132150430285,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 392.45384760249374,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 119,
+    "stage": "pickup",
+    "mode": "baseline",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      473.5751037597656,
+      229.18453979492188,
+      348.72784423828125,
+      352.34112548828125
+    ],
+    "sim_visible_red_rect_px": [
+      427.681396484375,
+      182.36553955078125,
+      324.08270263671875,
+      349.7016906738281
+    ],
+    "sim_unoccluded_red_rect_px": [
+      427.75799560546875,
+      182.1041259765625,
+      324.600830078125,
+      350.2116394042969
+    ],
+    "red_size_error_pct": 3.9081348521473105,
+    "red_center_error_px": 65.5610490408755,
+    "finger_boundary_px": 3.1390278339385986,
+    "top_robot_boundary_px": 0.5637581944465637,
+    "floor_penetration_mm": 0.7140027906354027,
+    "camera_xyz_m": [
+      0.04003933353983846,
+      0.3310906143928821,
+      0.09819505091900309
+    ],
+    "block_xyz_m": [
+      0.017931317087188724,
+      0.30661116879580014,
+      0.0101
+    ],
+    "camera_block_distance_mm": 94.06777155132822,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 119,
+    "stage": "pickup",
+    "mode": "fov",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      473.5751037597656,
+      229.18453979492188,
+      348.72784423828125,
+      352.34112548828125
+    ],
+    "sim_visible_red_rect_px": [
+      449.099853515625,
+      195.6531524658203,
+      384.7581481933594,
+      406.5044250488281
+    ],
+    "sim_unoccluded_red_rect_px": [
+      455.50347900390625,
+      167.19708251953125,
+      408.178955078125,
+      440.38409423828125
+    ],
+    "red_size_error_pct": 12.852164922122233,
+    "red_center_error_px": 41.51375447640864,
+    "finger_boundary_px": 14.221681594848633,
+    "top_robot_boundary_px": 0.5637581944465637,
+    "floor_penetration_mm": 0.7140027906354027,
+    "camera_xyz_m": [
+      0.04003933353983846,
+      0.3310906143928821,
+      0.09819505091900309
+    ],
+    "block_xyz_m": [
+      0.017931317087188724,
+      0.30661116879580014,
+      0.0101
+    ],
+    "camera_block_distance_mm": 94.06777155132822,
+    "fovy_deg": 32.776714158970144
+  },
+  {
+    "episode": 353,
+    "frame": 119,
+    "stage": "pickup",
+    "mode": "mount_depth",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      473.5751037597656,
+      229.18453979492188,
+      348.72784423828125,
+      352.34112548828125
+    ],
+    "sim_visible_red_rect_px": [
+      441.0,
+      210.5,
+      396.0,
+      421.0
+    ],
+    "sim_unoccluded_red_rect_px": [
+      482.70294189453125,
+      162.7362060546875,
+      446.39044189453125,
+      525.5741577148438
+    ],
+    "red_size_error_pct": 16.521039391554147,
+    "red_center_error_px": 37.55328763647087,
+    "finger_boundary_px": 24.51885986328125,
+    "top_robot_boundary_px": 0.5637581944465637,
+    "floor_penetration_mm": 0.7140027906354027,
+    "camera_xyz_m": [
+      0.030186689862013998,
+      0.3251266097159748,
+      0.07669093406081805
+    ],
+    "block_xyz_m": [
+      0.017931317087188724,
+      0.30661116879580014,
+      0.0101
+    ],
+    "camera_block_distance_mm": 70.19521503215603,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 119,
+    "stage": "pickup",
+    "mode": "joint_offsets",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      473.5751037597656,
+      229.18453979492188,
+      348.72784423828125,
+      352.34112548828125
+    ],
+    "sim_visible_red_rect_px": [
+      356.0,
+      190.5,
+      381.0,
+      482.0
+    ],
+    "sim_unoccluded_red_rect_px": [
+      333.2884216308594,
+      153.00167846679688,
+      419.33502197265625,
+      490.0957336425781
+    ],
+    "red_size_error_pct": 23.02674889630685,
+    "red_center_error_px": 123.77559793135538,
+    "finger_boundary_px": 13.777700424194336,
+    "top_robot_boundary_px": 1.96934175491333,
+    "floor_penetration_mm": 17.651503712214023,
+    "camera_xyz_m": [
+      0.04063424543625187,
+      0.32453866271808446,
+      0.07621513509485753
+    ],
+    "block_xyz_m": [
+      0.017931317087188724,
+      0.30661116879580014,
+      0.0101
+    ],
+    "camera_block_distance_mm": 72.16667570677963,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 119,
+    "stage": "pickup",
+    "mode": "block_height_control",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      473.5751037597656,
+      229.18453979492188,
+      348.72784423828125,
+      352.34112548828125
+    ],
+    "sim_visible_red_rect_px": [
+      416.42706298828125,
+      260.39093017578125,
+      438.2535400390625,
+      446.6171875
+    ],
+    "sim_unoccluded_red_rect_px": [
+      408.56988525390625,
+      259.9707336425781,
+      434.39373779296875,
+      501.99560546875
+    ],
+    "red_size_error_pct": 26.214561535750125,
+    "red_center_error_px": 65.11326565778921,
+    "finger_boundary_px": 14.009550094604492,
+    "top_robot_boundary_px": 0.5637581944465637,
+    "floor_penetration_mm": 0.7140027906354027,
+    "camera_xyz_m": [
+      0.04003933353983846,
+      0.3310906143928821,
+      0.09819505091900309
+    ],
+    "block_xyz_m": [
+      0.017931317087188724,
+      0.30661116879580014,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 70.51555809949375,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "stage": "release",
+    "mode": "baseline",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      455.2062683105469,
+      236.68634033203125,
+      335.4448547363281,
+      355.001220703125
+    ],
+    "sim_visible_red_rect_px": [
+      479.0068359375,
+      227.07366943359375,
+      259.79327392578125,
+      280.05615234375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      479.7070007324219,
+      227.55760192871094,
+      259.8622131347656,
+      280.564208984375
+    ],
+    "red_size_error_pct": 21.83191376755747,
+    "red_center_error_px": 25.668472123732574,
+    "finger_boundary_px": 12.13173770904541,
+    "top_robot_boundary_px": 3.5551371574401855,
+    "goal_error_px": 1.9040172900453343,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3095470654887612,
+      0.010935947349943591,
+      0.11367063772490721
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 114.11333780470159,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "stage": "release",
+    "mode": "fov",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      455.2062683105469,
+      236.68634033203125,
+      335.4448547363281,
+      355.001220703125
+    ],
+    "sim_visible_red_rect_px": [
+      496.04547119140625,
+      222.4768829345703,
+      304.4617614746094,
+      326.705322265625
+    ],
+    "sim_unoccluded_red_rect_px": [
+      520.828369140625,
+      224.3539276123047,
+      326.7714538574219,
+      352.8038024902344
+    ],
+    "red_size_error_pct": 8.603533747900721,
+    "red_center_error_px": 43.24059633578439,
+    "finger_boundary_px": 23.885372161865234,
+    "top_robot_boundary_px": 3.5551371574401855,
+    "goal_error_px": 43.36077582982681,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3095470654887612,
+      0.010935947349943591,
+      0.11367063772490721
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 114.11333780470159,
+    "fovy_deg": 32.776714158970144
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "stage": "release",
+    "mode": "mount_depth",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      455.2062683105469,
+      236.68634033203125,
+      335.4448547363281,
+      355.001220703125
+    ],
+    "sim_visible_red_rect_px": [
+      496.77734375,
+      222.4337158203125,
+      306.8636474609375,
+      332.5023193359375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      534.39990234375,
+      225.11737060546875,
+      332.55584716796875,
+      380.8089904785156
+    ],
+    "red_size_error_pct": 7.4290430660650495,
+    "red_center_error_px": 43.94646309618954,
+    "finger_boundary_px": 33.92454528808594,
+    "top_robot_boundary_px": 3.5551371574401855,
+    "goal_error_px": 35.905675337472445,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2995083374261097,
+      0.011657310018357188,
+      0.09144959913838797
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 90.40105406074446,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "stage": "release",
+    "mode": "joint_offsets",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      455.2062683105469,
+      236.68634033203125,
+      335.4448547363281,
+      355.001220703125
+    ],
+    "sim_visible_red_rect_px": [
+      487.44293212890625,
+      154.32620239257812,
+      306.8908996582031,
+      325.1760559082031
+    ],
+    "sim_unoccluded_red_rect_px": [
+      519.3719482421875,
+      156.96401977539062,
+      325.59820556640625,
+      369.8386535644531
+    ],
+    "red_size_error_pct": 8.456845508339134,
+    "red_center_error_px": 88.44430346576125,
+    "finger_boundary_px": 12.13173770904541,
+    "top_robot_boundary_px": 3.1975224018096924,
+    "goal_error_px": 39.62261791063764,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3017266009550753,
+      0.010482334675035915,
+      0.09406248668910895
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 93.32240314982602,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "stage": "release",
+    "mode": "block_height_control",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      455.2062683105469,
+      236.68634033203125,
+      335.4448547363281,
+      355.001220703125
+    ],
+    "sim_visible_red_rect_px": [
+      485.17413330078125,
+      299.8845520019531,
+      296.7422790527344,
+      330.5342102050781
+    ],
+    "sim_unoccluded_red_rect_px": [
+      524.6648559570312,
+      303.2501220703125,
+      330.6097412109375,
+      375.0765075683594
+    ],
+    "red_size_error_pct": 9.214889211646055,
+    "red_center_error_px": 69.94345495004636,
+    "finger_boundary_px": 12.13173770904541,
+    "top_robot_boundary_px": 3.5716657638549805,
+    "goal_error_px": 1.9040172900453343,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3095470654887612,
+      0.010935947349943591,
+      0.11367063772490721
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 91.36709718286306,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "stage": "release",
+    "mode": "baseline",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      469.49725341796875,
+      206.9702911376953,
+      302.59088134765625,
+      322.3861083984375
+    ],
+    "sim_visible_red_rect_px": [
+      479.0068359375,
+      227.07366943359375,
+      259.79327392578125,
+      280.05615234375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      479.7070007324219,
+      227.55760192871094,
+      259.8622131347656,
+      280.564208984375
+    ],
+    "red_size_error_pct": 13.636962434296269,
+    "red_center_error_px": 22.23910921336047,
+    "finger_boundary_px": 10.97284984588623,
+    "top_robot_boundary_px": 3.4845118522644043,
+    "goal_error_px": 1.4995113118276655,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3095470654887612,
+      0.010935947349943591,
+      0.11367063772490721
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 114.11333780470159,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "stage": "release",
+    "mode": "fov",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      469.49725341796875,
+      206.9702911376953,
+      302.59088134765625,
+      322.3861083984375
+    ],
+    "sim_visible_red_rect_px": [
+      496.04547119140625,
+      222.4768829345703,
+      304.4617614746094,
+      326.705322265625
+    ],
+    "sim_unoccluded_red_rect_px": [
+      520.828369140625,
+      224.3539276123047,
+      326.7714538574219,
+      352.8038024902344
+    ],
+    "red_size_error_pct": 0.9790256385239116,
+    "red_center_error_px": 30.745117597771095,
+    "finger_boundary_px": 23.602148056030273,
+    "top_robot_boundary_px": 3.4845118522644043,
+    "goal_error_px": 42.47864382492773,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3095470654887612,
+      0.010935947349943591,
+      0.11367063772490721
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 114.11333780470159,
+    "fovy_deg": 32.776714158970144
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "stage": "release",
+    "mode": "mount_depth",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      469.49725341796875,
+      206.9702911376953,
+      302.59088134765625,
+      322.3861083984375
+    ],
+    "sim_visible_red_rect_px": [
+      496.77734375,
+      222.4337158203125,
+      306.8636474609375,
+      332.5023193359375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      534.39990234375,
+      225.11737060546875,
+      332.55584716796875,
+      380.8089904785156
+    ],
+    "red_size_error_pct": 2.2749890950193308,
+    "red_center_error_px": 31.357946862617766,
+    "finger_boundary_px": 33.82645797729492,
+    "top_robot_boundary_px": 3.4845118522644043,
+    "goal_error_px": 35.058368734351795,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2995083374261097,
+      0.011657310018357188,
+      0.09144959913838797
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 90.40105406074446,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "stage": "release",
+    "mode": "joint_offsets",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      469.49725341796875,
+      206.9702911376953,
+      302.59088134765625,
+      322.3861083984375
+    ],
+    "sim_visible_red_rect_px": [
+      489.11639404296875,
+      154.47483825683594,
+      310.317138671875,
+      325.15411376953125
+    ],
+    "sim_unoccluded_red_rect_px": [
+      519.3719482421875,
+      156.96401977539062,
+      325.59820556640625,
+      369.8386535644531
+    ],
+    "red_size_error_pct": 1.7059834945573393,
+    "red_center_error_px": 56.04179915054523,
+    "finger_boundary_px": 10.97284984588623,
+    "top_robot_boundary_px": 2.9189844131469727,
+    "goal_error_px": 40.633006689043846,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3017266009550753,
+      0.010482334675035915,
+      0.09406248668910895
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 93.32240314982602,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "stage": "release",
+    "mode": "block_height_control",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      469.49725341796875,
+      206.9702911376953,
+      302.59088134765625,
+      322.3861083984375
+    ],
+    "sim_visible_red_rect_px": [
+      492.3002624511719,
+      300.9366455078125,
+      311.65069580078125,
+      330.6177978515625
+    ],
+    "sim_unoccluded_red_rect_px": [
+      524.6648559570312,
+      303.2501220703125,
+      330.6097412109375,
+      375.0765075683594
+    ],
+    "red_size_error_pct": 2.7737220161715648,
+    "red_center_error_px": 96.69360358668398,
+    "finger_boundary_px": 10.97284984588623,
+    "top_robot_boundary_px": 3.4845118522644043,
+    "goal_error_px": 1.4995113118276655,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3095470654887612,
+      0.010935947349943591,
+      0.11367063772490721
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 91.36709718286306,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "stage": "release",
+    "mode": "baseline",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      468.8857421875,
+      205.72183227539062,
+      302.7940368652344,
+      321.8392028808594
+    ],
+    "sim_visible_red_rect_px": [
+      481.4100646972656,
+      226.01766967773438,
+      263.9427795410156,
+      285.3622741699219
+    ],
+    "sim_unoccluded_red_rect_px": [
+      482.20281982421875,
+      226.51950073242188,
+      263.9961853027344,
+      286.1346435546875
+    ],
+    "red_size_error_pct": 12.082408722445138,
+    "red_center_error_px": 23.8491020835376,
+    "finger_boundary_px": 10.839405059814453,
+    "top_robot_boundary_px": 3.54390811920166,
+    "goal_error_px": 1.4140473406308103,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3095175558851516,
+      0.010934240400965663,
+      0.1118235223582603
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 112.42785684931356,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "stage": "release",
+    "mode": "fov",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      468.8857421875,
+      205.72183227539062,
+      302.7940368652344,
+      321.8392028808594
+    ],
+    "sim_visible_red_rect_px": [
+      496.4561462402344,
+      220.96206665039062,
+      305.9771728515625,
+      331.89093017578125
+    ],
+    "sim_unoccluded_red_rect_px": [
+      523.966796875,
+      223.048583984375,
+      331.9699401855469,
+      359.80853271484375
+    ],
+    "red_size_error_pct": 2.0872342972489744,
+    "red_center_error_px": 31.502252672403664,
+    "finger_boundary_px": 23.495037078857422,
+    "top_robot_boundary_px": 3.54390811920166,
+    "goal_error_px": 42.45278557676604,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3095175558851516,
+      0.010934240400965663,
+      0.1118235223582603
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 112.42785684931356,
+    "fovy_deg": 32.776714158970144
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "stage": "release",
+    "mode": "mount_depth",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      468.8857421875,
+      205.72183227539062,
+      302.7940368652344,
+      321.8392028808594
+    ],
+    "sim_visible_red_rect_px": [
+      497.0320739746094,
+      220.68048095703125,
+      308.0531311035156,
+      339.25555419921875
+    ],
+    "sim_unoccluded_red_rect_px": [
+      539.2369384765625,
+      223.71041870117188,
+      339.3291320800781,
+      391.0445251464844
+    ],
+    "red_size_error_pct": 3.574181194146553,
+    "red_center_error_px": 31.874396675871253,
+    "finger_boundary_px": 33.72649002075195,
+    "top_robot_boundary_px": 3.54390811920166,
+    "goal_error_px": 35.45283362511364,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.29930893392930863,
+      0.011645747329309656,
+      0.08967970207511082
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 88.7343114574843,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "stage": "release",
+    "mode": "joint_offsets",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      468.8857421875,
+      205.72183227539062,
+      302.7940368652344,
+      321.8392028808594
+    ],
+    "sim_visible_red_rect_px": [
+      486.77105712890625,
+      157.95274353027344,
+      311.7695007324219,
+      327.3733825683594
+    ],
+    "sim_unoccluded_red_rect_px": [
+      523.7740478515625,
+      155.5642547607422,
+      332.2242431640625,
+      379.3367919921875
+    ],
+    "red_size_error_pct": 2.341881122167555,
+    "red_center_error_px": 51.00755169670635,
+    "finger_boundary_px": 10.839405059814453,
+    "top_robot_boundary_px": 3.0665478706359863,
+    "goal_error_px": 40.290914197325165,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3015471460737049,
+      0.010471929247945959,
+      0.09227604546584427
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 91.6467657869918,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "stage": "release",
+    "mode": "block_height_control",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      468.8857421875,
+      205.72183227539062,
+      302.7940368652344,
+      321.8392028808594
+    ],
+    "sim_visible_red_rect_px": [
+      492.74774169921875,
+      301.98223876953125,
+      313.28045654296875,
+      336.5467529296875
+    ],
+    "sim_unoccluded_red_rect_px": [
+      529.0609130859375,
+      304.6835632324219,
+      336.69061279296875,
+      384.62237548828125
+    ],
+    "red_size_error_pct": 4.016531430010229,
+    "red_center_error_px": 99.17389212446216,
+    "finger_boundary_px": 10.839405059814453,
+    "top_robot_boundary_px": 3.54390811920166,
+    "goal_error_px": 1.4140473406308103,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.3095175558851516,
+      0.010934240400965663,
+      0.1118235223582603
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 89.78482713597465,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "stage": "release",
+    "mode": "baseline",
+    "size_fit_pose": true,
+    "real_red_rect_px": [
+      444.4686279296875,
+      147.7538604736328,
+      247.89376831054688,
+      259.10723876953125
+    ],
+    "sim_visible_red_rect_px": [
+      445.7771911621094,
+      170.76661682128906,
+      204.53573608398438,
+      213.47439575195312
+    ],
+    "sim_unoccluded_red_rect_px": [
+      446.30230712890625,
+      171.26181030273438,
+      204.54225158691406,
+      213.70346069335938
+    ],
+    "red_size_error_pct": 17.551067955082296,
+    "red_center_error_px": 23.049930421800397,
+    "finger_boundary_px": 16.716524124145508,
+    "top_robot_boundary_px": 3.948587417602539,
+    "goal_error_px": 1.6810253139043896,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.30010970679647975,
+      0.011119170121529465,
+      0.1468502687705559
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 142.38446253119344,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "stage": "release",
+    "mode": "fov",
+    "size_fit_pose": true,
+    "real_red_rect_px": [
+      444.4686279296875,
+      147.7538604736328,
+      247.89376831054688,
+      259.10723876953125
+    ],
+    "sim_visible_red_rect_px": [
+      477.966796875,
+      153.05429077148438,
+      257.1712951660156,
+      267.9318542480469
+    ],
+    "sim_unoccluded_red_rect_px": [
+      478.82257080078125,
+      153.56312561035156,
+      257.207763671875,
+      268.7277526855469
+    ],
+    "red_size_error_pct": 3.5741593314632003,
+    "red_center_error_px": 33.91492125939675,
+    "finger_boundary_px": 26.63766860961914,
+    "top_robot_boundary_px": 3.948587417602539,
+    "goal_error_px": 22.477456019725846,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.30010970679647975,
+      0.011119170121529465,
+      0.1468502687705559
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 142.38446253119344,
+    "fovy_deg": 32.776714158970144
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "stage": "release",
+    "mode": "mount_depth",
+    "size_fit_pose": true,
+    "real_red_rect_px": [
+      444.4686279296875,
+      147.7538604736328,
+      247.89376831054688,
+      259.10723876953125
+    ],
+    "sim_visible_red_rect_px": [
+      476.17626953125,
+      156.9436798095703,
+      247.23631286621094,
+      266.85009765625
+    ],
+    "sim_unoccluded_red_rect_px": [
+      476.8909912109375,
+      157.42471313476562,
+      247.2957305908203,
+      267.4213562011719
+    ],
+    "red_size_error_pct": 1.626750058605969,
+    "red_center_error_px": 33.012532701389446,
+    "finger_boundary_px": 36.1164436340332,
+    "top_robot_boundary_px": 3.948587417602539,
+    "goal_error_px": 14.64267789276592,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.29155206278803675,
+      0.011711940923392642,
+      0.12401419351932146
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 118.60044582380112,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "stage": "release",
+    "mode": "joint_offsets",
+    "size_fit_pose": true,
+    "real_red_rect_px": [
+      444.4686279296875,
+      147.7538604736328,
+      247.89376831054688,
+      259.10723876953125
+    ],
+    "sim_visible_red_rect_px": [
+      466.98822021484375,
+      104.72265625,
+      231.30311584472656,
+      262.74114990234375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      469.1949157714844,
+      96.88294219970703,
+      248.7488555908203,
+      264.595458984375
+    ],
+    "red_size_error_pct": 4.047559918578686,
+    "red_center_error_px": 48.56764945543137,
+    "finger_boundary_px": 16.716524124145508,
+    "top_robot_boundary_px": 3.545443058013916,
+    "goal_error_px": 50.70202690957163,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.29490881380931633,
+      0.01081751954736558,
+      0.12690181096687791
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.0101
+    ],
+    "camera_block_distance_mm": 121.97150222504902,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "stage": "release",
+    "mode": "block_height_control",
+    "size_fit_pose": true,
+    "real_red_rect_px": [
+      444.4686279296875,
+      147.7538604736328,
+      247.89376831054688,
+      259.10723876953125
+    ],
+    "sim_visible_red_rect_px": [
+      470.5328369140625,
+      207.87242126464844,
+      248.8868865966797,
+      265.43310546875
+    ],
+    "sim_unoccluded_red_rect_px": [
+      471.3511657714844,
+      208.38352966308594,
+      248.78555297851562,
+      266.3760070800781
+    ],
+    "red_size_error_pct": 1.4210156206686975,
+    "red_center_error_px": 65.52544804550531,
+    "finger_boundary_px": 16.716524124145508,
+    "top_robot_boundary_px": 3.948587417602539,
+    "goal_error_px": 1.6810253139043896,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.30010970679647975,
+      0.011119170121529465,
+      0.1468502687705559
+    ],
+    "block_xyz_m": [
+      0.26616512203975146,
+      -0.009386056704107883,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 117.85313959620957,
+    "fovy_deg": 40.59068056784837
+  },
+  {
+    "episode": 372,
+    "frame": 0,
+    "stage": "initial",
+    "mode": "baseline",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      99.3415756225586,
+      268.0841369628906,
+      38.9751091003418,
+      55.62701416015625
+    ],
+    "sim_visible_red_rect_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sim_unoccluded_red_rect_px": [
+      1053.45166015625,
+      804.6619873046875,
+      111.63847351074219,
+      209.03961181640625
+    ],
+    "red_size_error_pct": null,
+    "red_center_error_px": null,
+    "finger_boundary_px": 5.684974670410156,
+    "top_robot_boundary_px": 0.6480711698532104,
+    "goal_error_px": 9.570732632225816,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.10751056747170268,
+      0.010426035204769197,
+      0.27728342842412584
+    ],
+    "block_xyz_m": [
+      0.019240018046203018,
+      -0.3552503670465491,
+      0.0101
+    ],
+    "camera_block_distance_mm": 461.4086101101902,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 0,
+    "stage": "initial",
+    "mode": "fov",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      99.3415756225586,
+      268.0841369628906,
+      38.9751091003418,
+      55.62701416015625
+    ],
+    "sim_visible_red_rect_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sim_unoccluded_red_rect_px": [
+      1227.53515625,
+      938.683349609375,
+      138.13558959960938,
+      258.6548767089844
+    ],
+    "red_size_error_pct": null,
+    "red_center_error_px": null,
+    "finger_boundary_px": 11.699706077575684,
+    "top_robot_boundary_px": 0.6480711698532104,
+    "goal_error_px": 54.428663458072236,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.10751056747170268,
+      0.010426035204769197,
+      0.27728342842412584
+    ],
+    "block_xyz_m": [
+      0.019240018046203018,
+      -0.3552503670465491,
+      0.0101
+    ],
+    "camera_block_distance_mm": 461.4086101101902,
+    "fovy_deg": 36.055620136702
+  },
+  {
+    "episode": 372,
+    "frame": 0,
+    "stage": "initial",
+    "mode": "mount_depth",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      99.3415756225586,
+      268.0841369628906,
+      38.9751091003418,
+      55.62701416015625
+    ],
+    "sim_visible_red_rect_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sim_unoccluded_red_rect_px": [
+      1133.3980712890625,
+      866.524169921875,
+      124.27711486816406,
+      247.333984375
+    ],
+    "red_size_error_pct": null,
+    "red_center_error_px": null,
+    "finger_boundary_px": 22.22304916381836,
+    "top_robot_boundary_px": 0.6480711698532104,
+    "goal_error_px": 22.645937231574944,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.11536938364352749,
+      0.008589379462313612,
+      0.25426307470964105
+    ],
+    "block_xyz_m": [
+      0.019240018046203018,
+      -0.3552503670465491,
+      0.0101
+    ],
+    "camera_block_distance_mm": 448.5931599137947,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 0,
+    "stage": "initial",
+    "mode": "joint_offsets",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      99.3415756225586,
+      268.0841369628906,
+      38.9751091003418,
+      55.62701416015625
+    ],
+    "sim_visible_red_rect_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sim_unoccluded_red_rect_px": [
+      1039.1708984375,
+      751.099365234375,
+      111.74559783935547,
+      186.56629943847656
+    ],
+    "red_size_error_pct": null,
+    "red_center_error_px": null,
+    "finger_boundary_px": 5.684974670410156,
+    "top_robot_boundary_px": 0.6480711698532104,
+    "goal_error_px": 67.32649385834766,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.11799787018100785,
+      0.011082881798652418,
+      0.26624859052116323
+    ],
+    "block_xyz_m": [
+      0.019240018046203018,
+      -0.3552503670465491,
+      0.0101
+    ],
+    "camera_block_distance_mm": 457.782986789307,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 0,
+    "stage": "initial",
+    "mode": "block_height_control",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      99.3415756225586,
+      268.0841369628906,
+      38.9751091003418,
+      55.62701416015625
+    ],
+    "sim_visible_red_rect_px": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sim_unoccluded_red_rect_px": [
+      1142.182861328125,
+      845.7528076171875,
+      124.73516845703125,
+      245.37486267089844
+    ],
+    "red_size_error_pct": null,
+    "red_center_error_px": null,
+    "finger_boundary_px": 5.684974670410156,
+    "top_robot_boundary_px": 0.6480711698532104,
+    "goal_error_px": 9.570732632225816,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.10751056747170268,
+      0.010426035204769197,
+      0.27728342842412584
+    ],
+    "block_xyz_m": [
+      0.019240018046203018,
+      -0.3552503670465491,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 446.9803783850666,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 148,
+    "stage": "pickup",
+    "mode": "baseline",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      474.5826110839844,
+      216.22479248046875,
+      349.8939514160156,
+      360.4300537109375
+    ],
+    "sim_visible_red_rect_px": [
+      467.7048645019531,
+      185.1938018798828,
+      306.5420227050781,
+      309.9017333984375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      472.3666076660156,
+      186.56903076171875,
+      307.4617614746094,
+      318.4123229980469
+    ],
+    "red_size_error_pct": 13.204458558508641,
+    "red_center_error_px": 31.784049076546168,
+    "finger_boundary_px": 4.6604461669921875,
+    "top_robot_boundary_px": 0.5572096705436707,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.011624365246762917,
+      -0.3599742026541729,
+      0.10354441108278681
+    ],
+    "block_xyz_m": [
+      0.01739243146942892,
+      -0.35276943092767404,
+      0.0101
+    ],
+    "camera_block_distance_mm": 93.89908032664042,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 148,
+    "stage": "pickup",
+    "mode": "fov",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      474.5826110839844,
+      216.22479248046875,
+      349.8939514160156,
+      360.4300537109375
+    ],
+    "sim_visible_red_rect_px": [
+      489.9085998535156,
+      169.83184814453125,
+      357.0824279785156,
+      378.39630126953125
+    ],
+    "sim_unoccluded_red_rect_px": [
+      508.53057861328125,
+      173.8872833251953,
+      380.4373474121094,
+      393.9870300292969
+    ],
+    "red_size_error_pct": 3.5195713052804,
+    "red_center_error_px": 48.858890858483406,
+    "finger_boundary_px": 10.984517097473145,
+    "top_robot_boundary_px": 0.5572096705436707,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.011624365246762917,
+      -0.3599742026541729,
+      0.10354441108278681
+    ],
+    "block_xyz_m": [
+      0.01739243146942892,
+      -0.35276943092767404,
+      0.0101
+    ],
+    "camera_block_distance_mm": 93.89908032664042,
+    "fovy_deg": 36.055620136702
+  },
+  {
+    "episode": 372,
+    "frame": 148,
+    "stage": "pickup",
+    "mode": "mount_depth",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      474.5826110839844,
+      216.22479248046875,
+      349.8939514160156,
+      360.4300537109375
+    ],
+    "sim_visible_red_rect_px": [
+      456.5,
+      205.5,
+      365.0,
+      411.0
+    ],
+    "sim_unoccluded_red_rect_px": [
+      550.9949340820312,
+      158.0999298095703,
+      455.9974060058594,
+      476.9498291015625
+    ],
+    "red_size_error_pct": 9.173884316219416,
+    "red_center_error_px": 21.023843544027663,
+    "finger_boundary_px": 21.46728515625,
+    "top_robot_boundary_px": 0.5572096705436707,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.018984012422313633,
+      -0.35831438337550925,
+      0.08034631688321066
+    ],
+    "block_xyz_m": [
+      0.01739243146942892,
+      -0.35276943092767404,
+      0.0101
+    ],
+    "camera_block_distance_mm": 70.48279693112913,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 148,
+    "stage": "pickup",
+    "mode": "joint_offsets",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      474.5826110839844,
+      216.22479248046875,
+      349.8939514160156,
+      360.4300537109375
+    ],
+    "sim_visible_red_rect_px": [
+      411.4070129394531,
+      143.87289428710938,
+      354.043701171875,
+      429.0362854003906
+    ],
+    "sim_unoccluded_red_rect_px": [
+      427.48419189453125,
+      95.63252258300781,
+      442.4232482910156,
+      465.4341735839844
+    ],
+    "red_size_error_pct": 10.110275085798403,
+    "red_center_error_px": 96.05182649539539,
+    "finger_boundary_px": 14.128469467163086,
+    "top_robot_boundary_px": 17.85898208618164,
+    "floor_penetration_mm": 17.245536263142103,
+    "camera_xyz_m": [
+      0.011713462940981759,
+      -0.3549186315048754,
+      0.07978178794930368
+    ],
+    "block_xyz_m": [
+      0.01739243146942892,
+      -0.35276943092767404,
+      0.0101
+    ],
+    "camera_block_distance_mm": 69.94584561273,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 148,
+    "stage": "pickup",
+    "mode": "block_height_control",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      474.5826110839844,
+      216.22479248046875,
+      349.8939514160156,
+      360.4300537109375
+    ],
+    "sim_visible_red_rect_px": [
+      455.2666320800781,
+      211.65982055664062,
+      413.78338623046875,
+      441.6192321777344
+    ],
+    "sim_unoccluded_red_rect_px": [
+      483.3483581542969,
+      218.0176239013672,
+      442.3427734375,
+      470.1791076660156
+    ],
+    "red_size_error_pct": 20.392648710971017,
+    "red_center_error_px": 19.848073295528867,
+    "finger_boundary_px": 9.446941375732422,
+    "top_robot_boundary_px": 0.5572096705436707,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.011624365246762917,
+      -0.3599742026541729,
+      0.10354441108278681
+    ],
+    "block_xyz_m": [
+      0.01739243146942892,
+      -0.35276943092767404,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 68.301036885611,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "stage": "release",
+    "mode": "baseline",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      455.6755676269531,
+      241.3170623779297,
+      340.7174072265625,
+      350.98358154296875
+    ],
+    "sim_visible_red_rect_px": [
+      489.5917053222656,
+      259.1318359375,
+      246.16876220703125,
+      267.2170104980469
+    ],
+    "sim_unoccluded_red_rect_px": [
+      492.42437744140625,
+      260.02447509765625,
+      246.21449279785156,
+      272.2557067871094
+    ],
+    "red_size_error_pct": 25.808054257009466,
+    "red_center_error_px": 38.31018863365414,
+    "finger_boundary_px": 3.392653465270996,
+    "top_robot_boundary_px": 3.401844024658203,
+    "goal_error_px": 12.50102733747683,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.295684864901666,
+      0.008741357372025103,
+      0.11338112572150763
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 109.1812323635174,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "stage": "release",
+    "mode": "fov",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      455.6755676269531,
+      241.3170623779297,
+      340.7174072265625,
+      350.98358154296875
+    ],
+    "sim_visible_red_rect_px": [
+      515.0621337890625,
+      261.4815368652344,
+      301.28582763671875,
+      304.5877380371094
+    ],
+    "sim_unoccluded_red_rect_px": [
+      533.34912109375,
+      264.77728271484375,
+      304.6531677246094,
+      336.8752136230469
+    ],
+    "red_size_error_pct": 12.395955636265715,
+    "red_center_error_px": 62.71658689593811,
+    "finger_boundary_px": 10.426170349121094,
+    "top_robot_boundary_px": 3.401844024658203,
+    "goal_error_px": 63.45348418631145,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.295684864901666,
+      0.008741357372025103,
+      0.11338112572150763
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 109.1812323635174,
+    "fovy_deg": 36.055620136702
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "stage": "release",
+    "mode": "mount_depth",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      455.6755676269531,
+      241.3170623779297,
+      340.7174072265625,
+      350.98358154296875
+    ],
+    "sim_visible_red_rect_px": [
+      517.3473510742188,
+      261.0318603515625,
+      304.2402038574219,
+      324.68890380859375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      553.67041015625,
+      267.1580810546875,
+      325.39630126953125,
+      376.3790588378906
+    ],
+    "red_size_error_pct": 9.09885547598756,
+    "red_center_error_px": 64.74629049380036,
+    "finger_boundary_px": 21.911575317382812,
+    "top_robot_boundary_px": 3.401844024658203,
+    "goal_error_px": 63.65851919542101,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2897655381003776,
+      0.010272326031269456,
+      0.08976569249950672
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 85.79092242195964,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "stage": "release",
+    "mode": "joint_offsets",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      455.6755676269531,
+      241.3170623779297,
+      340.7174072265625,
+      350.98358154296875
+    ],
+    "sim_visible_red_rect_px": [
+      494.9088134765625,
+      169.28802490234375,
+      293.42547607421875,
+      315.82568359375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      525.9915161132812,
+      175.18470764160156,
+      315.88482666015625,
+      355.7372131347656
+    ],
+    "red_size_error_pct": 11.948533949275063,
+    "red_center_error_px": 82.02091086762725,
+    "finger_boundary_px": 3.392653465270996,
+    "top_robot_boundary_px": 3.2033162117004395,
+    "goal_error_px": 35.76695639304272,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2877879823809156,
+      0.008234663174558126,
+      0.09414882240034232
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 88.91017799992937,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "stage": "release",
+    "mode": "block_height_control",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      455.6755676269531,
+      241.3170623779297,
+      340.7174072265625,
+      350.98358154296875
+    ],
+    "sim_visible_red_rect_px": [
+      489.85198974609375,
+      306.56402587890625,
+      267.8809814453125,
+      327.8076171875
+    ],
+    "sim_unoccluded_red_rect_px": [
+      544.663818359375,
+      316.77728271484375,
+      327.8824157714844,
+      378.7074890136719
+    ],
+    "red_size_error_pct": 13.990259590437965,
+    "red_center_error_px": 73.65591676819624,
+    "finger_boundary_px": 3.392653465270996,
+    "top_robot_boundary_px": 3.439617872238159,
+    "goal_error_px": 12.50102733747683,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.295684864901666,
+      0.008741357372025103,
+      0.11338112572150763
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 85.2147605689423,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "stage": "release",
+    "mode": "baseline",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      459.08612060546875,
+      224.77633666992188,
+      305.4652404785156,
+      323.9043273925781
+    ],
+    "sim_visible_red_rect_px": [
+      490.37420654296875,
+      259.27227783203125,
+      246.16876220703125,
+      268.8070068359375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      492.42437744140625,
+      260.02447509765625,
+      246.21449279785156,
+      272.2557067871094
+    ],
+    "red_size_error_pct": 18.21111331221214,
+    "red_center_error_px": 46.5716037762508,
+    "finger_boundary_px": 3.330289602279663,
+    "top_robot_boundary_px": 3.312941312789917,
+    "goal_error_px": 11.074728025998587,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.295684864901666,
+      0.008741357372025103,
+      0.11338112572150763
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 109.1812323635174,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "stage": "release",
+    "mode": "fov",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      459.08612060546875,
+      224.77633666992188,
+      305.4652404785156,
+      323.9043273925781
+    ],
+    "sim_visible_red_rect_px": [
+      515.0621337890625,
+      261.4815368652344,
+      301.28582763671875,
+      304.5877380371094
+    ],
+    "sim_unoccluded_red_rect_px": [
+      533.34912109375,
+      264.77728271484375,
+      304.6531677246094,
+      336.8752136230469
+    ],
+    "red_size_error_pct": 3.6659417665874603,
+    "red_center_error_px": 66.9371778110478,
+    "finger_boundary_px": 11.655233383178711,
+    "top_robot_boundary_px": 3.312941312789917,
+    "goal_error_px": 62.027184874833196,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.295684864901666,
+      0.008741357372025103,
+      0.11338112572150763
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 109.1812323635174,
+    "fovy_deg": 36.055620136702
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "stage": "release",
+    "mode": "mount_depth",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      459.08612060546875,
+      224.77633666992188,
+      305.4652404785156,
+      323.9043273925781
+    ],
+    "sim_visible_red_rect_px": [
+      517.3473510742188,
+      261.0318603515625,
+      304.2402038574219,
+      324.68890380859375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      553.67041015625,
+      267.1580810546875,
+      325.39630126953125,
+      376.3790588378906
+    ],
+    "red_size_error_pct": 0.3216321771391084,
+    "red_center_error_px": 68.62094412905441,
+    "finger_boundary_px": 23.481098175048828,
+    "top_robot_boundary_px": 3.312941312789917,
+    "goal_error_px": 62.27467535338666,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2897655381003776,
+      0.010272326031269456,
+      0.08976569249950672
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 85.79092242195964,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "stage": "release",
+    "mode": "joint_offsets",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      459.08612060546875,
+      224.77633666992188,
+      305.4652404785156,
+      323.9043273925781
+    ],
+    "sim_visible_red_rect_px": [
+      501.2567443847656,
+      169.45947265625,
+      307.7549133300781,
+      315.1528625488281
+    ],
+    "sim_unoccluded_red_rect_px": [
+      525.9915161132812,
+      175.18470764160156,
+      315.88482666015625,
+      355.7372131347656
+    ],
+    "red_size_error_pct": 1.7257181265412536,
+    "red_center_error_px": 69.55801143104988,
+    "finger_boundary_px": 3.330289602279663,
+    "top_robot_boundary_px": 2.9059953689575195,
+    "goal_error_px": 37.263938453472726,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2877879823809156,
+      0.008234663174558126,
+      0.09414882240034232
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 88.91017799992937,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "stage": "release",
+    "mode": "block_height_control",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      459.08612060546875,
+      224.77633666992188,
+      305.4652404785156,
+      323.9043273925781
+    ],
+    "sim_visible_red_rect_px": [
+      510.4866943359375,
+      310.67596435546875,
+      311.1617431640625,
+      327.3084411621094
+    ],
+    "sim_unoccluded_red_rect_px": [
+      544.663818359375,
+      316.77728271484375,
+      327.8824157714844,
+      378.7074890136719
+    ],
+    "red_size_error_pct": 1.4579119557864506,
+    "red_center_error_px": 100.10377123933407,
+    "finger_boundary_px": 3.330289602279663,
+    "top_robot_boundary_px": 3.312941312789917,
+    "goal_error_px": 11.074728025998587,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.295684864901666,
+      0.008741357372025103,
+      0.11338112572150763
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 85.2147605689423,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "stage": "release",
+    "mode": "baseline",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      459.76556396484375,
+      226.6212921142578,
+      304.33599853515625,
+      322.54461669921875
+    ],
+    "sim_visible_red_rect_px": [
+      466.7989807128906,
+      257.7634582519531,
+      248.91513061523438,
+      266.579345703125
+    ],
+    "sim_unoccluded_red_rect_px": [
+      467.36328125,
+      258.26409912109375,
+      248.94578552246094,
+      266.7257080078125
+    ],
+    "red_size_error_pct": 17.780796684112367,
+    "red_center_error_px": 31.926532271756713,
+    "finger_boundary_px": 3.343745708465576,
+    "top_robot_boundary_px": 3.4099721908569336,
+    "goal_error_px": 10.934011570715507,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2958902483655485,
+      0.003540768384231151,
+      0.11233561676465141
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 107.37782415980904,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "stage": "release",
+    "mode": "fov",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      459.76556396484375,
+      226.6212921142578,
+      304.33599853515625,
+      322.54461669921875
+    ],
+    "sim_visible_red_rect_px": [
+      491.73651123046875,
+      260.6689453125,
+      307.9221496582031,
+      309.42974853515625
+    ],
+    "sim_unoccluded_red_rect_px": [
+      502.33966064453125,
+      262.5990295410156,
+      308.03265380859375,
+      330.0326232910156
+    ],
+    "red_size_error_pct": 2.6222079264685116,
+    "red_center_error_px": 46.70529046445537,
+    "finger_boundary_px": 11.66473388671875,
+    "top_robot_boundary_px": 3.4099721908569336,
+    "goal_error_px": 62.23043965417245,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2958902483655485,
+      0.003540768384231151,
+      0.11233561676465141
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 107.37782415980904,
+    "fovy_deg": 36.055620136702
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "stage": "release",
+    "mode": "mount_depth",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      459.76556396484375,
+      226.6212921142578,
+      304.33599853515625,
+      322.54461669921875
+    ],
+    "sim_visible_red_rect_px": [
+      498.3554992675781,
+      262.9393005371094,
+      323.349609375,
+      326.99896240234375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      521.31982421875,
+      265.8170166015625,
+      327.7027893066406,
+      367.47845458984375
+    ],
+    "red_size_error_pct": 3.8142867391970703,
+    "red_center_error_px": 52.99227153530543,
+    "finger_boundary_px": 23.46533203125,
+    "top_robot_boundary_px": 3.4099721908569336,
+    "goal_error_px": 62.91435229506204,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.28989581986622776,
+      0.00520719382561903,
+      0.08874831436921735
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 83.70270197412897,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "stage": "release",
+    "mode": "joint_offsets",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      459.76556396484375,
+      226.6212921142578,
+      304.33599853515625,
+      322.54461669921875
+    ],
+    "sim_visible_red_rect_px": [
+      478.94598388671875,
+      170.17604064941406,
+      316.530029296875,
+      322.47625732421875
+    ],
+    "sim_unoccluded_red_rect_px": [
+      492.943115234375,
+      173.3967742919922,
+      316.90155029296875,
+      351.80078125
+    ],
+    "red_size_error_pct": 2.0139797957617778,
+    "red_center_error_px": 59.6150561629267,
+    "finger_boundary_px": 3.343745708465576,
+    "top_robot_boundary_px": 3.09405517578125,
+    "goal_error_px": 37.18391493811085,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.28789632761131895,
+      0.003187771919551834,
+      0.09314034625069441
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 86.96778017528874,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "stage": "release",
+    "mode": "block_height_control",
+    "size_fit_pose": false,
+    "real_red_rect_px": [
+      459.76556396484375,
+      226.6212921142578,
+      304.33599853515625,
+      322.54461669921875
+    ],
+    "sim_visible_red_rect_px": [
+      491.2744445800781,
+      312.4231872558594,
+      329.6444091796875,
+      331.5376892089844
+    ],
+    "sim_unoccluded_red_rect_px": [
+      511.795654296875,
+      315.55303955078125,
+      332.4295959472656,
+      369.66180419921875
+    ],
+    "red_size_error_pct": 5.552053848655514,
+    "red_center_error_px": 91.40445704403852,
+    "finger_boundary_px": 3.343745708465576,
+    "top_robot_boundary_px": 3.4099721908569336,
+    "goal_error_px": 10.934011570715507,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2958902483655485,
+      0.003540768384231151,
+      0.11233561676465141
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 83.21596098989049,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "stage": "release",
+    "mode": "baseline",
+    "size_fit_pose": true,
+    "real_red_rect_px": [
+      447.7879638671875,
+      156.7990264892578,
+      263.8184509277344,
+      275.3419189453125
+    ],
+    "sim_visible_red_rect_px": [
+      439.12103271484375,
+      188.56304931640625,
+      203.71469116210938,
+      212.6067657470703
+    ],
+    "sim_unoccluded_red_rect_px": [
+      439.66448974609375,
+      189.06857299804688,
+      203.71673583984375,
+      212.75904846191406
+    ],
+    "red_size_error_pct": 22.783348408252902,
+    "red_center_error_px": 32.92520070953363,
+    "finger_boundary_px": 10.675069808959961,
+    "top_robot_boundary_px": 3.9368515014648438,
+    "goal_error_px": 5.328868041879597,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2857343102142215,
+      0.004955428887154736,
+      0.13694986112701285
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 129.34041504976688,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "stage": "release",
+    "mode": "fov",
+    "size_fit_pose": true,
+    "real_red_rect_px": [
+      447.7879638671875,
+      156.7990264892578,
+      263.8184509277344,
+      275.3419189453125
+    ],
+    "sim_visible_red_rect_px": [
+      467.43658447265625,
+      176.46621704101562,
+      252.04286193847656,
+      262.95550537109375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      468.0666809082031,
+      176.98008728027344,
+      252.068603515625,
+      263.2571105957031
+    ],
+    "red_size_error_pct": 4.481038510803748,
+    "red_center_error_px": 27.800479778176545,
+    "finger_boundary_px": 18.605880737304688,
+    "top_robot_boundary_px": 3.9368515014648438,
+    "goal_error_px": 36.3235530725115,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2857343102142215,
+      0.004955428887154736,
+      0.13694986112701285
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 129.34041504976688,
+    "fovy_deg": 36.055620136702
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "stage": "release",
+    "mode": "mount_depth",
+    "size_fit_pose": true,
+    "real_red_rect_px": [
+      447.7879638671875,
+      156.7990264892578,
+      263.8184509277344,
+      275.3419189453125
+    ],
+    "sim_visible_red_rect_px": [
+      472.21295166015625,
+      173.9866180419922,
+      259.52813720703125,
+      271.43310546875
+    ],
+    "sim_unoccluded_red_rect_px": [
+      472.88629150390625,
+      174.5133819580078,
+      259.4537658691406,
+      271.9668273925781
+    ],
+    "red_size_error_pct": 1.5229294090088052,
+    "red_center_error_px": 29.866257416527745,
+    "finger_boundary_px": 30.95794677734375,
+    "top_robot_boundary_px": 3.9368515014648438,
+    "goal_error_px": 31.36681890910708,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.28007216812000535,
+      0.006178810215756937,
+      0.11325356466303865
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 105.54774099465659,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "stage": "release",
+    "mode": "joint_offsets",
+    "size_fit_pose": true,
+    "real_red_rect_px": [
+      447.7879638671875,
+      156.7990264892578,
+      263.8184509277344,
+      275.3419189453125
+    ],
+    "sim_visible_red_rect_px": [
+      456.0738525390625,
+      101.74830627441406,
+      253.5527801513672,
+      266.5287780761719
+    ],
+    "sim_unoccluded_red_rect_px": [
+      455.7236328125,
+      100.37904357910156,
+      259.8375549316406,
+      267.87384033203125
+    ],
+    "red_size_error_pct": 3.545993191977992,
+    "red_center_error_px": 55.6707979757405,
+    "finger_boundary_px": 10.675069808959961,
+    "top_robot_boundary_px": 3.3732080459594727,
+    "goal_error_px": 48.010014416893505,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2796879508281959,
+      0.0046791498270320935,
+      0.11762119854068596
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.0101
+    ],
+    "camera_block_distance_mm": 109.53797150457058,
+    "fovy_deg": 43.869586545580226
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "stage": "release",
+    "mode": "block_height_control",
+    "size_fit_pose": true,
+    "real_red_rect_px": [
+      447.7879638671875,
+      156.7990264892578,
+      263.8184509277344,
+      275.3419189453125
+    ],
+    "sim_visible_red_rect_px": [
+      466.1667785644531,
+      212.59188842773438,
+      257.18756103515625,
+      273.767333984375
+    ],
+    "sim_unoccluded_red_rect_px": [
+      466.7119140625,
+      213.09414672851562,
+      257.22210693359375,
+      273.9170837402344
+    ],
+    "red_size_error_pct": 1.5426472460527085,
+    "red_center_error_px": 58.74201454633926,
+    "finger_boundary_px": 10.675069808959961,
+    "top_robot_boundary_px": 3.9368515014648438,
+    "goal_error_px": 5.328868041879597,
+    "floor_penetration_mm": 0.0,
+    "camera_xyz_m": [
+      0.2857343102142215,
+      0.004955428887154736,
+      0.13694986112701285
+    ],
+    "block_xyz_m": [
+      0.26691110137114404,
+      -0.011889229202382256,
+      0.035869804943780906
+    ],
+    "camera_block_distance_mm": 104.1884516408073,
+    "fovy_deg": 43.869586545580226
+  }
+]

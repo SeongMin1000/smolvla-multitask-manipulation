@@ -1,0 +1,18 @@
+{
+  "865_composition": {
+    "original_clean": 575,
+    "hil_recovery": 50,
+    "task1_placement": 120,
+    "task2_placement": 120
+  },
+  "current_127_matching_865": 40,
+  "actions_identical_count": 40,
+  "states_identical_count": 40,
+  "matching_current_episode_range": [
+    0,
+    39
+  ],
+  "865_task2_exact_old_hover_count": 120,
+  "865_task2_exact_new_hover_count": 0,
+  "max_865_task2_min_old_hover_rmse": 7.045134309613968e-07
+}

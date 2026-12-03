@@ -1,0 +1,46 @@
+[
+  {
+    "stage": "initial",
+    "condition": "before",
+    "top_robot_boundary_px": 0.20907378196716309,
+    "wrist_robot_boundary_px": 3.956356406211853,
+    "target_corner_px": 8.446825540663694
+  },
+  {
+    "stage": "initial",
+    "condition": "after",
+    "top_robot_boundary_px": 0.20907378196716309,
+    "wrist_robot_boundary_px": 4.048462271690369,
+    "target_corner_px": 7.766330886539583
+  },
+  {
+    "stage": "pickup",
+    "condition": "before",
+    "top_robot_boundary_px": 0.26916319131851196,
+    "wrist_robot_boundary_px": 2.5357232093811035,
+    "wrist_red_boundary_px": 31.7921085357666
+  },
+  {
+    "stage": "pickup",
+    "condition": "after",
+    "top_robot_boundary_px": 0.24000491201877594,
+    "wrist_robot_boundary_px": 2.659000039100647,
+    "wrist_red_boundary_px": 27.382680892944336
+  },
+  {
+    "stage": "release",
+    "condition": "before",
+    "top_robot_boundary_px": 2.676638513803482,
+    "wrist_robot_boundary_px": 5.611283659934998,
+    "wrist_red_boundary_px": 25.659855842590332,
+    "target_edge_px": 5.381620146707268
+  },
+  {
+    "stage": "release",
+    "condition": "after",
+    "top_robot_boundary_px": 2.4670658707618713,
+    "wrist_robot_boundary_px": 5.439679116010666,
+    "wrist_red_boundary_px": 24.08516573905945,
+    "target_edge_px": 5.79215452905984
+  }
+]

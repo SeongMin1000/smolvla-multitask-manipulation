@@ -1,0 +1,18 @@
+{
+  "episode": 353,
+  "start_frame": 326,
+  "seed": 1030,
+  "condition": "separate",
+  "initial_qpos_hash": "376fa28fbd1fb7b6b08301d1610dbd9791cfc0cfd603be673ff4fc90c2f047c3",
+  "clearance_time_s": 2.3333333333333335,
+  "yellow_approach_s": 6.166666666666667,
+  "yellow_lift_s": 9.533333333333333,
+  "yellow_stack_5s": null,
+  "longest_unsupported_stack_s": 0.0,
+  "stack_at_end": false,
+  "max_tcp_rise_cm": 16.297537365414076,
+  "yellow_max_lift_cm": 5.615806931335271,
+  "calls": 48,
+  "wall_seconds": 38.018566370010376,
+  "video": "var/sim/wrist_per_episode_20261112/ep353_s1030_separate/browser.mp4"
+}

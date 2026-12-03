@@ -1,0 +1,91 @@
+{
+  "state": "draft environment built and rendered",
+  "static_observation_pairs": 24,
+  "replays": [
+    {
+      "episode": 625,
+      "start_frame": 17,
+      "initial_in_hand_assumption": true,
+      "steps": 175,
+      "simulation_seconds": 5.833333333333432,
+      "mean_arm_tracking_rmse_deg": 4.155340555054801,
+      "target_block_max_height_m": 0.1455565829383577,
+      "target_block_final_xyz_m": [
+        0.3555893251743835,
+        -0.005481922790172052,
+        0.0567525233416209
+      ],
+      "block_above_4cm_at_some_point": true,
+      "height_is_not_pickup_success": true,
+      "reference_video_backend": "FFmpeg libdav1d AV1 RGB visual reference only; not policy observation or numeric state",
+      "ground_truth_resets_after_initialization": 0,
+      "automatic_block_attachment": false,
+      "policy_efficacy_claim": false
+    },
+    {
+      "episode": 745,
+      "start_frame": 41,
+      "initial_in_hand_assumption": true,
+      "steps": 121,
+      "simulation_seconds": 4.03333333333315,
+      "mean_arm_tracking_rmse_deg": 2.8956910795416713,
+      "target_block_max_height_m": 0.21148003043943026,
+      "target_block_final_xyz_m": [
+        0.31457390111010847,
+        -0.003520766607078636,
+        0.06314510413153082
+      ],
+      "block_above_4cm_at_some_point": true,
+      "height_is_not_pickup_success": true,
+      "reference_video_backend": "FFmpeg libdav1d AV1 RGB visual reference only; not policy observation or numeric state",
+      "ground_truth_resets_after_initialization": 0,
+      "automatic_block_attachment": false,
+      "policy_efficacy_claim": false
+    },
+    {
+      "episode": 805,
+      "start_frame": 40,
+      "initial_in_hand_assumption": true,
+      "steps": 162,
+      "simulation_seconds": 5.4000000000000306,
+      "mean_arm_tracking_rmse_deg": 2.158078180787004,
+      "target_block_max_height_m": 0.2128047722377584,
+      "target_block_final_xyz_m": [
+        0.36671447531307627,
+        -0.004785385019026791,
+        0.05676503887524522
+      ],
+      "block_above_4cm_at_some_point": true,
+      "height_is_not_pickup_success": true,
+      "reference_video_backend": "FFmpeg libdav1d AV1 RGB visual reference only; not policy observation or numeric state",
+      "ground_truth_resets_after_initialization": 0,
+      "automatic_block_attachment": false,
+      "policy_efficacy_claim": false
+    },
+    {
+      "episode": 826,
+      "start_frame": 40,
+      "initial_in_hand_assumption": true,
+      "steps": 142,
+      "simulation_seconds": 4.73333333333326,
+      "mean_arm_tracking_rmse_deg": 1.8508476132238414,
+      "target_block_max_height_m": 0.22417238052829053,
+      "target_block_final_xyz_m": [
+        0.374550151890365,
+        0.015620286405987156,
+        0.057362570920778254
+      ],
+      "block_above_4cm_at_some_point": true,
+      "height_is_not_pickup_success": true,
+      "reference_video_backend": "FFmpeg libdav1d AV1 RGB visual reference only; not policy observation or numeric state",
+      "ground_truth_resets_after_initialization": 0,
+      "automatic_block_attachment": false,
+      "policy_efficacy_claim": false
+    }
+  ],
+  "config_sha256": "2754ecb9a28c24b7f8d95c5810c5c75af8c7e2156db37217dc55677068679c3b",
+  "root": "/home/eslab/lerobot",
+  "real_world_validation": false,
+  "closed_loop_policy_evaluation_ready": false,
+  "next_gate": "Expert replay must reproduce contact/placement and visual alignment must be checked before policy ranking"
+}

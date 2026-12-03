@@ -1,0 +1,17 @@
+{
+  "rows": 60,
+  "images_decoded": 72,
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "nonjoint_fit_pose_projected_vs_rendered_size_max_error_px": 0.942901611328125,
+  "joint_fit_visible_vs_full_box_difference_px": [
+    17.44573974609375,
+    6.2847747802734375
+  ],
+  "joint_fit_note": "Joint changes move the block partly out of frame. Full-box projection differs from visible rendered silhouette; reported metrics use visible silhouette.",
+  "null_red_metrics": "not visible, not interpreted as zero error",
+  "live_defaults_changed": false
+}

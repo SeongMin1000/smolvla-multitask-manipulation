@@ -1,0 +1,58 @@
+{
+  "serialized_scene_reproduces_in_memory_fit_all12": [
+    [
+      353,
+      0
+    ],
+    [
+      353,
+      119
+    ],
+    [
+      353,
+      311
+    ],
+    [
+      353,
+      326
+    ],
+    [
+      353,
+      341
+    ],
+    [
+      353,
+      356
+    ],
+    [
+      372,
+      0
+    ],
+    [
+      372,
+      148
+    ],
+    [
+      372,
+      339
+    ],
+    [
+      372,
+      354
+    ],
+    [
+      372,
+      369
+    ],
+    [
+      372,
+      384
+    ]
+  ],
+  "blocks_fixed_4x4x2cm_and_bottom_0_1mm_above_floor": true,
+  "physics_and_mesh_parameters_preserved": true,
+  "original_scene_config_hashes_unchanged": true,
+  "images_decoded": 96,
+  "fit_count": 6,
+  "check_count": 6
+}

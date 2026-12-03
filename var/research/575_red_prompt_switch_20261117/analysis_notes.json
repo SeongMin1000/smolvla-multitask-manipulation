@@ -1,0 +1,19 @@
+{
+  "visual_inspection": "Representative first3 episodes per source, both anchors: red visibly held, not yet placed. Other episodes not manually contact-verified.",
+  "clipped_window": "Last15 predicted commands before min(chunk end, recorded native opening), avoids known native post-release portion. Alternate task timing can differ.",
+  "figure_examples": [
+    {
+      "source_task": "Task1",
+      "episode": 106,
+      "selection": "median episode by signed prompt shift at close+40",
+      "draw": 0
+    },
+    {
+      "source_task": "Task2",
+      "episode": 373,
+      "selection": "median episode by signed prompt shift at close+40",
+      "draw": 0
+    }
+  ],
+  "interpretation": "Prompt response demonstrates causal use of the supplied text at fixed observations; goal success and cause of training interference remain unresolved."
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "file": "ep353_real_top.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "width": 640,
+        "height": 480,
+        "nb_frames": "350"
+      }
+    ],
+    "format": {
+      "duration": "35.000000"
+    }
+  },
+  {
+    "file": "ep353_real_wrist.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "width": 640,
+        "height": 480,
+        "nb_frames": "350"
+      }
+    ],
+    "format": {
+      "duration": "35.000000"
+    }
+  },
+  {
+    "file": "ep353_replay_cumulative.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "width": 1280,
+        "height": 480,
+        "nb_frames": "350"
+      }
+    ],
+    "format": {
+      "duration": "35.000000"
+    }
+  },
+  {
+    "file": "ep353_replay_current.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "width": 1280,
+        "height": 480,
+        "nb_frames": "350"
+      }
+    ],
+    "format": {
+      "duration": "35.000000"
+    }
+  },
+  {
+    "file": "ep372_real_top.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "width": 640,
+        "height": 480,
+        "nb_frames": "350"
+      }
+    ],
+    "format": {
+      "duration": "35.000000"
+    }
+  },
+  {
+    "file": "ep372_real_wrist.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "width": 640,
+        "height": 480,
+        "nb_frames": "350"
+      }
+    ],
+    "format": {
+      "duration": "35.000000"
+    }
+  },
+  {
+    "file": "ep372_replay_cumulative.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "width": 1280,
+        "height": 480,
+        "nb_frames": "350"
+      }
+    ],
+    "format": {
+      "duration": "35.000000"
+    }
+  },
+  {
+    "file": "ep372_replay_current.mp4",
+    "programs": [],
+    "streams": [
+      {
+        "width": 1280,
+        "height": 480,
+        "nb_frames": "350"
+      }
+    ],
+    "format": {
+      "duration": "35.000000"
+    }
+  }
+]

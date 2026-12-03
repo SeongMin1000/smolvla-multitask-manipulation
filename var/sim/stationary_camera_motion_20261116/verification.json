@@ -1,0 +1,37 @@
+{
+  "source_ast": true,
+  "anchor_reprojection_lt1e_8px": true,
+  "motion_metrics_recomputed": true,
+  "full_video_frames_decoded": {
+    "ep353_top_real.mp4": 61,
+    "ep353_wrist_real.mp4": 61,
+    "ep353_motion_overlay.mp4": 61,
+    "ep372_top_real.mp4": 53,
+    "ep372_wrist_real.mp4": 53,
+    "ep372_motion_overlay.mp4": 53
+  },
+  "retained_endpoint_cycle_max_le2px": true,
+  "frozen_scene_hashes_match": true,
+  "browser": {
+    "videos": [
+      {
+        "id": "v353",
+        "duration": 2.033333,
+        "width": 1280,
+        "height": 480,
+        "playbackRate": 0.25
+      },
+      {
+        "id": "v372",
+        "duration": 1.766667,
+        "width": 1280,
+        "height": 480,
+        "playbackRate": 0.25
+      }
+    ],
+    "speed_buttons": true,
+    "plots_loaded": true
+  },
+  "policy_rollout": false,
+  "default_changes": false
+}

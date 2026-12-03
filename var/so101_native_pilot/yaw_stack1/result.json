@@ -1,0 +1,78 @@
+{
+  "task": "stack",
+  "controller": "scripted IK, not SmolVLA",
+  "success": true,
+  "stable_valid_frames": 150,
+  "stable_required_frames": 150,
+  "drift_m": 3.150282670178473e-10,
+  "destination": [
+    0.27,
+    0,
+    0.01
+  ],
+  "events": [
+    {
+      "color": "red",
+      "stage": "lift",
+      "success": true,
+      "position": [
+        0.21485688638834843,
+        -0.06484850316804024,
+        0.07340413538954149
+      ],
+      "contacts": {
+        "fixed": true,
+        "moving": true,
+        "support": false,
+        "robot": true,
+        "support_names": []
+      }
+    },
+    {
+      "color": "yellow",
+      "stage": "lift",
+      "success": true,
+      "position": [
+        0.2149122668527161,
+        0.08491230769874468,
+        0.07340767608912703
+      ],
+      "contacts": {
+        "fixed": true,
+        "moving": true,
+        "support": false,
+        "robot": true,
+        "support_names": []
+      }
+    }
+  ],
+  "sim_seconds": 46.49999999997395,
+  "max_finger_penetration_m": 0.00013315998471282616,
+  "final_positions": {
+    "red": [
+      0.27001869435620274,
+      -0.00015267614780610793,
+      0.009879220154993325
+    ],
+    "yellow": [
+      0.27002950927865804,
+      3.39187044994983e-05,
+      0.02982476042995142
+    ],
+    "wood": [
+      0.4,
+      -0.14999999999999997,
+      0.009938798431985384
+    ],
+    "green": [
+      0.4,
+      -0.08999999999999997,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.4,
+      -0.030000000000000217,
+      0.009938798431985382
+    ]
+  }
+}

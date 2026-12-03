@@ -1,0 +1,54 @@
+{
+  "checkpoint": "/mnt/sda1/lerobot_experiments/panda_rgb150_expert_only_100k_20261130/checkpoints/010000",
+  "green_lift_place_release": [
+    [
+      820,
+      962,
+      1018
+    ]
+  ],
+  "results": {
+    "whole": {
+      "batches": 48,
+      "negative": 3,
+      "median": 0.4478600323200226,
+      "min": -0.33818045258522034,
+      "max": 0.8207396268844604
+    },
+    "green_after_grasp": {
+      "batches": 48,
+      "negative": 3,
+      "median": 0.48674649000167847,
+      "min": -0.417396605014801,
+      "max": 0.8450842499732971
+    },
+    "red": {
+      "batches": 48,
+      "negative": 2,
+      "median": 0.6184506118297577,
+      "min": -0.5414063930511475,
+      "max": 0.8295825719833374
+    },
+    "yellow": {
+      "batches": 48,
+      "negative": 5,
+      "median": 0.6649839580059052,
+      "min": -0.45789358019828796,
+      "max": 0.9263216853141785
+    },
+    "green_place": {
+      "batches": 48,
+      "negative": 13,
+      "median": 0.268300399184227,
+      "min": -0.6790605783462524,
+      "max": 0.7621559500694275
+    },
+    "mixed": {
+      "batches": 48,
+      "negative": 4,
+      "median": 0.5899188220500946,
+      "min": -0.40426531434059143,
+      "max": 0.9230049252510071
+    }
+  }
+}

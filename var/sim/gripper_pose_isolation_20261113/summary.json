@@ -1,0 +1,23 @@
+{
+  "first5_joint_perturbation_deg": 5,
+  "fixed_finger_max_changed_pixels_first5": 0,
+  "moving_finger_max_changed_pixels_first5": 0,
+  "initial_tip_y_real_353": 148,
+  "initial_tip_y_sim_353": 151,
+  "initial_tip_y_real_372": 149,
+  "initial_tip_y_sim_372": 168,
+  "initial_tip_y_shared_372": 151,
+  "fixed_outer_edge_median_abs_vertical_px": {
+    "353": 3.0,
+    "372": 5.0
+  },
+  "shared372_fixed_outer_edge_median_abs_vertical_px": 3.0,
+  "default_changed": false,
+  "limits": [
+    "16 historical snapshots from2episodes",
+    "Tip pixel results reported only on unobscured initialpose; approximate HSV segmentation and visual review",
+    "No claimed complete jaw-angle calibration: movingjaw occluded inheldframes",
+    "Camera-relative finger invariance does not validate world arm pose",
+    "Candidate physical parameters andTop identical; still not validated robotperformance"
+  ]
+}

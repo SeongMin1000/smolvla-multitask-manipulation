@@ -1,0 +1,14 @@
+{
+  "no_new_inference": true,
+  "threshold": 35,
+  "opening_forecast_horizon": 50,
+  "frame_time_seconds": 0.03333333333333333,
+  "gt_opening_offset": 5,
+  "all_models_T2_Clean_predict_an_opening_within50": true,
+  "opening_position_reference": "Demonstration position at its opening command, even if forecast opens at a later time.",
+  "limitations": [
+    "Forecasted actions only; subsequent50 commands are not assumed to be physically executed.",
+    "Earliest threshold crossing is a command landmark, not measured block separation.",
+    "Opening position comparisons elsewhere may involve both-open subsets."
+  ]
+}

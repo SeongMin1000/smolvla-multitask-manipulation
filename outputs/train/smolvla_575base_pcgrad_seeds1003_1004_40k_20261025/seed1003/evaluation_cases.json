@@ -1,0 +1,17 @@
+{
+  "BASE575": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+    "kind": "standard",
+    "step": 0
+  },
+  "OFF_040000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_pcgrad_seeds1003_1004_40k_20261025/seed1003/OFF/checkpoints/040000/pretrained_model",
+    "kind": "standard",
+    "step": 40000
+  },
+  "GLOBAL_040000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_pcgrad_seeds1003_1004_40k_20261025/seed1003/GLOBAL/checkpoints/040000/pretrained_model",
+    "kind": "standard",
+    "step": 40000
+  }
+}

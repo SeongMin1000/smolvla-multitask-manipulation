@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoRL 모델 · 실패 롤아웃</title>
+<style>
+:root{color-scheme:dark;--bg:#111619;--panel:#1a2227;--line:#38454b;--dim:#b7c6cb;--ink:#edf3f3;--mint:#a2e6d6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter","Noto Sans KR",system-ui,sans-serif}main{max-width:1120px;margin:0 auto;padding:28px 24px 42px}h1{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;letter-spacing:-.04em;margin:0 0 7px}h2{font-size:1.2rem;margin:0}p{margin:0}header p,.muted,dt{color:var(--dim)}.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:18px 0 14px}.filters label{display:grid;gap:3px;color:var(--dim);font-size:.9rem}.filters label.check{display:flex;gap:6px;align-items:center;padding:9px 0;color:var(--ink)}input{accent-color:var(--mint)}select,button{background:var(--panel);border:1px solid var(--line);border-radius:6px;color:var(--ink);font:inherit;padding:6px 10px}select{max-width:100%}button{cursor:pointer}button:disabled{opacity:.4;cursor:default}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:2px}a{color:var(--mint)}.layout{display:grid;grid-template-columns:minmax(0,1fr) 206px;gap:16px}.viewer,.cases{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--panel)}.camera{display:grid;grid-template-columns:1fr 1fr;text-align:center;padding:4px 0;font-size:.9rem;color:var(--dim)}video{width:100%;display:block;background:#0b1012;aspect-ratio:2/1}.detail{padding:12px 15px 14px}.detail p{margin-top:4px}.detail #reason{color:var(--mint)}.cases{display:flex;flex-direction:column;min-height:0}.cases h2{padding:11px 12px;border-bottom:1px solid var(--line);font-size:1rem}.case-list{max-height:420px;overflow:auto;padding:4px 6px;display:flex;flex-direction:column;gap:2px}.case-list button{text-align:left;background:transparent;border-color:transparent;border-radius:4px;padding:6px 9px}.case-list button[aria-current=true]{background:#24433e;border-color:#527e72;color:#d8fff2}.player-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}.player-controls a{margin-left:4px}.explain{font-size:.92rem;color:var(--dim);margin-top:12px}#empty{padding:18px;color:var(--dim)}[hidden]{display:none!important}
+@media(max-width:740px){main{padding:20px 12px}.layout{grid-template-columns:1fr}.cases{max-height:200px}.filters{gap:8px}.detail{padding:10px}.camera{font-size:.82rem}}
+</style>
+<main>
+<header><h1>CoRL 모델 · 실패 롤아웃</h1><p>Panda 세 칸 배치 · 좌표 보조 손실 0.1 · 30,000스텝 · 미학습 배치 25개</p></header>
+<div class="filters">
+<label>지시 방향<select id="task"><option value="">모든 방향</option><option value="left">왼쪽</option><option value="center">가운데</option><option value="right">오른쪽</option></select></label>
+<label>재촬영 종료 판정<select id="type"><option value="">모든 실패</option><option value="not_released_or_unsupported">블록 방출·바닥 지지 조건 미충족</option><option value="outside_or_crosses_border">칸 밖 또는 경계 걸침</option><option value="return_failed">놓기는 성공, 복귀 실패</option></select></label>
+<label>재실행 종료 시 블록 가장자리<select id="geometry"><option value="">모든 위치</option><option value="own">지정 칸 경계 넘음</option><option value="outer">세 칸 구역 외곽 넘음</option><option value="inside">지정 칸 안에 들어옴</option></select></label>
+<label class="check"><input type="checkbox" id="baseline">기본 모델은 완주한 경우만</label>
+</div>
+<p id="empty" hidden>이 조건에 해당하는 영상이 없습니다.</p>
+<div class="layout"><section class="viewer" id="viewer"><div class="camera"><span>외부 카메라</span><span>손목 카메라</span></div>
+<video id="video" controls playsinline preload="metadata" width="1024" height="512" aria-label="외부 및 손목 카메라 롤아웃 영상"></video>
+<div class="detail"><h2 id="title"></h2><p id="reason"></p><p id="numbers"></p><p id="spatial"></p><p class="muted" id="compare"></p><a id="pair">같은 배치의 바닐라 영상·거리 비교</a></div></section>
+<aside class="cases"><h2 id="count">실패 영상</h2><div class="case-list" id="list"></div></aside></div>
+<nav class="player-controls" id="controls" aria-label="영상 조작"><button id="previous">이전 영상</button><button id="next">다음 영상</button><button id="end">마지막 5초 보기</button><a id="file">MP4 열기</a></nav>
+<p class="explain">최종 평가 75회 모두 파지 후 들어 올렸습니다. 이 페이지의 29회는 놓기 실패 25회와 놓은 뒤 복귀 실패 4회입니다. 기존 종료 판정은 접촉과 경계 걸침이 동시에 있으면 접촉 조건을 먼저 표시합니다. 같은 체크포인트·배치·추론 시드로 다시 실행해 처음부터 종료까지 녹화했습니다. ‘방출·바닥 지지 조건 미충족’은 종료 시 집게가 블록에서 떨어지고 바닥이 블록을 받치는 두 조건을 모두 확인하지 못한 경우입니다.</p>
+</main>
+<script src="episodes.js"></script><script src="placement.js"></script>
+<script>
+'use strict';
+const clips=window.clips??[], $=id=>document.getElementById(id);
+const names={left:'왼쪽',center:'가운데',right:'오른쪽'};
+const reasons=Object.fromEntries(Array.from($('type').options).map(o=>[o.value,o.textContent]));
+for(const clip of clips){if(!reasons[clip.failure]){const opt=new Option(clip.failure,clip.failure);$('type').add(opt);reasons[clip.failure]=clip.failure;}}
+const params=new URLSearchParams(location.search);
+for(const field of ['task','type','geometry']){
+  const value=params.get(field);
+  if(Array.from($(field).options).some(o=>o.value===value))$(field).value=value;
+}
+$('baseline').checked=params.get('base')==='1';
+const video=$('video');let visible=[],current;
+function pick(id,scroll=false){
+  const c=visible.find(x=>x.id===id)??visible[0];if(!c)return;
+  current=c;video.src=c.src;$('file').href=c.src;
+  $('title').textContent='배치 '+String(c.layout).padStart(2,'0')+' · '+names[c.task]+' 지시';
+  $('reason').textContent='재촬영 종료 판정 · '+reasons[c.failure];
+  const geom=window.placement?.[c.id];
+  $('pair').href='../postgrasp/#'+c.id;
+  const edge=n=>n>0?'선 밖으로 '+n.toFixed(1)+' mm':'선 안쪽 '+Math.abs(n).toFixed(1)+' mm';
+  $('spatial').textContent=geom?'재실행 종료 시 블록 가장자리 · 지정 칸 '+edge(geom.replay)+' / 세 칸 전체 '+edge(geom.outer):'';
+  const rounded=Math.abs(c.lateral).toFixed(1);
+  $('numbers').textContent='최종 수평 거리 오차 '+c.xy.toFixed(1)+' mm · 칸 중심 기준 '+(Math.abs(c.lateral)<.05?'좌우 오차 0.0 mm':(c.lateral>0?'오른쪽 ':'왼쪽 ')+rounded+' mm');
+  $('compare').textContent='기본 모델 '+(c.baseline_success?'완주 성공':'완주 실패')+' · 원평가 실패 유형 '+(c.original===c.failure?'일치':(reasons[c.original]??c.original))+' · 재촬영과 원평가의 최종 블록 위치 차이 '+c.delta_mm.toFixed(2)+' mm';
+  const index=visible.indexOf(c);$('previous').disabled=index===0;$('next').disabled=index===visible.length-1;
+  for(const b of $('list').children){const active=b.dataset.id===c.id;b.setAttribute('aria-current',String(active));if(active&&scroll)b.scrollIntoView({block:'nearest'});}
+  history.replaceState(null,'','#'+c.id);
+}
+function filter(){
+  const requested=location.hash.slice(1),url=new URL(location.href);
+  for(const field of ['task','type','geometry']){if($(field).value)url.searchParams.set(field,$(field).value);else url.searchParams.delete(field);}
+  if($('baseline').checked)url.searchParams.set('base','1');else url.searchParams.delete('base');
+  history.replaceState(null,'',url);
+
+  visible=clips.filter(c=>(!$('task').value||c.task===$('task').value)&&(!$('type').value||c.failure===$('type').value)&&(!$('baseline').checked||c.baseline_success)&&geometryMatches(c));
+  function geometryMatches(c){
+    const mode=$('geometry').value,g=window.placement?.[c.id];if(!mode)return true;if(!g)return false;
+    if(mode==='outer')return g.outer>0;if(mode==='inside')return g.replay<=0;return g.replay>0;
+  }
+  $('list').replaceChildren();$('count').textContent='실패 영상 '+visible.length+' / '+clips.length;
+  $('viewer').hidden=$('controls').hidden=visible.length===0;$('empty').hidden=visible.length!==0;
+  if(!visible.length){video.pause();return;}
+  for(const c of visible){const el=document.createElement('button');el.textContent='배치 '+String(c.layout).padStart(2,'0')+' · '+names[c.task];el.dataset.id=c.id;el.onclick=()=>pick(c.id);$('list').append(el);}
+  pick(requested,true);
+}
+$('previous').onclick=()=>pick(visible[visible.indexOf(current)-1]?.id,true);
+$('next').onclick=()=>pick(visible[visible.indexOf(current)+1]?.id,true);
+$('end').onclick=()=>{const seek=()=>{video.currentTime=Math.max(0,video.duration-5);video.play().catch(()=>{});};if(Number.isFinite(video.duration))seek();else video.addEventListener('loadedmetadata',seek,{once:true});};
+for(const control of ['task','type','geometry','baseline'])$(control).onchange=filter;
+filter();
+</script>
+</html>

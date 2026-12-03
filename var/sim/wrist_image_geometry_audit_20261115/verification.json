@@ -1,0 +1,8 @@
+{
+  "source_ast": "passed",
+  "page_images_decoded": 7,
+  "raw_reference_frames_identical": 24,
+  "recorded_states_identical": 12,
+  "default_config_changes": false,
+  "policy_performance_test": false
+}

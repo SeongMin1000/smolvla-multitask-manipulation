@@ -1,0 +1,104 @@
+{
+  "episode": 353,
+  "base": "var/sim/return_wrist_jointfit_20261112",
+  "x": [
+    -1.2012621947330353,
+    -11.693070722573802,
+    13.345009216530485,
+    10.211127144216862,
+    -1.624764551993061,
+    -0.4460508058174522,
+    42.640720518519224
+  ],
+  "bounds": [
+    [
+      -40,
+      40
+    ],
+    [
+      -35,
+      45
+    ],
+    [
+      -40,
+      40
+    ],
+    [
+      -25,
+      25
+    ],
+    [
+      -25,
+      25
+    ],
+    [
+      -25,
+      25
+    ],
+    [
+      25,
+      65
+    ]
+  ],
+  "best": {
+    "loss": 0.9155487350805257,
+    "corner_px": 8.3910542603508,
+    "edge_px": [
+      3.0024726642713007,
+      0.8114834590289032
+    ],
+    "fixed_iou_160": 0.9114441416893733,
+    "x": [
+      -1.2012621947330353,
+      -11.693070722573802,
+      13.345009216530485,
+      10.211127144216862,
+      -1.624764551993061,
+      -0.4460508058174522,
+      42.640720518519224
+    ]
+  },
+  "optimizer": [
+    {
+      "start": "pooled",
+      "x": [
+        -1.2696734595141872,
+        -11.431405575580794,
+        13.548791635450444,
+        10.26466056157238,
+        -1.6481578772585757,
+        -0.41984021013636613,
+        42.669523527508666
+      ],
+      "fun": 0.9212844516558161,
+      "message": "Optimization terminated successfully.",
+      "nfev": 2346
+    },
+    {
+      "start": "baseline",
+      "x": [
+        0.2746361356237781,
+        -0.012298704995103611,
+        -0.7712004678459018,
+        0.5566142399889965,
+        -0.40839070729878535,
+        2.2770015546805933,
+        38.009974131606455
+      ],
+      "fun": 13.092934127869247,
+      "message": "Optimization terminated successfully.",
+      "nfev": 547
+    }
+  ],
+  "seconds": 40.53208351135254,
+  "fit_frames": [
+    0,
+    311,
+    356
+  ],
+  "check_release_frames": [
+    326,
+    341
+  ],
+  "note": "One fixed camera per episode, fitted only geometric landmarks/contour, no action or rollout objective. Reused historical frames; no independent unseen validation. Initial manual polygon approximate. Image-only guard penalty100*max(0.90-fixed_finger_IoU,0), chosen before rollouts to reject large body intrusion from unconstrained fit."
+}

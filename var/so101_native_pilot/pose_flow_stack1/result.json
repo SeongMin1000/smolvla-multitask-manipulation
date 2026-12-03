@@ -1,0 +1,128 @@
+{
+  "task": "stack",
+  "layout_index": 1,
+  "success": true,
+  "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+  "stable_valid_frames": 150,
+  "stable_required_frames": 150,
+  "drift_m": 2.240730885080657e-10,
+  "destinations": {
+    "red": [
+      0.27,
+      0,
+      0.01
+    ],
+    "yellow": [
+      0.27,
+      0,
+      0.03
+    ]
+  },
+  "events": [
+    {
+      "stage": "block_hover",
+      "color": "red",
+      "tcp": [
+        0.21487871099290728,
+        -0.06482564432932492,
+        0.0650017293328524
+      ]
+    },
+    {
+      "stage": "lift",
+      "color": "red",
+      "success": true
+    },
+    {
+      "stage": "stack_hover",
+      "color": "red",
+      "tcp": [
+        0.2698646005251455,
+        -0.00015631232705889635,
+        0.16925024437057673
+      ],
+      "target_tcp": [
+        0.27,
+        0,
+        0.17
+      ]
+    },
+    {
+      "stage": "red_return_observe",
+      "pose": "observe",
+      "max_joint_error_deg": 0.037242280876178674,
+      "tcp": [
+        0.15496931101771227,
+        -0.012538211804777193,
+        0.2071937519137698
+      ]
+    },
+    {
+      "stage": "block_hover",
+      "color": "yellow",
+      "tcp": [
+        0.21489790885886292,
+        0.08479804020548459,
+        0.0650046511428043
+      ]
+    },
+    {
+      "stage": "lift",
+      "color": "yellow",
+      "success": true
+    },
+    {
+      "stage": "stack_hover",
+      "color": "yellow",
+      "tcp": [
+        0.2699401621564974,
+        0.00012842860016181793,
+        0.1695523892043756
+      ],
+      "target_tcp": [
+        0.27,
+        0,
+        0.17
+      ]
+    },
+    {
+      "stage": "task_complete",
+      "pose": "task_complete",
+      "max_joint_error_deg": 0.03724228094649438,
+      "tcp": [
+        0.15496931064216274,
+        -0.012538212332673418,
+        0.2071937535115041
+      ]
+    }
+  ],
+  "sim_seconds": 61.899999999959945,
+  "max_finger_penetration_m": 0.00013036934644250825,
+  "final_positions": {
+    "red": [
+      0.2700641635450137,
+      -2.110204154799578e-05,
+      0.0098792200918572
+    ],
+    "yellow": [
+      0.27010688322610743,
+      0.00010490043128516318,
+      0.02982476346339098
+    ],
+    "wood": [
+      0.4,
+      -0.14999999999999997,
+      0.009938798431985384
+    ],
+    "green": [
+      0.4,
+      -0.08999999999999997,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.4,
+      -0.030000000000000217,
+      0.009938798431985382
+    ]
+  }
+}

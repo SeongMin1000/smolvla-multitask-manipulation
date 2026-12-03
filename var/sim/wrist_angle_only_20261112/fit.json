@@ -1,0 +1,179 @@
+{
+  "base": "var/sim/return_wrist_jointfit_20261112",
+  "changed": "wrist camera quaternion ONLY, right-multiplied local rotvec in degrees",
+  "delta_rotvec_deg": [
+    10.671729706563609,
+    -3.8003141186291143,
+    -2.472544048105555
+  ],
+  "old_quat_wxyz": [
+    0.9066072160213895,
+    -0.41828111302549575,
+    0.0390819395896052,
+    0.039709801586165404
+  ],
+  "new_quat_wxyz": [
+    0.9430067866658225,
+    -0.3313819446766097,
+    0.003548541155241315,
+    0.030192961103839337
+  ],
+  "position_m_unchanged": [
+    -0.0018095985911466116,
+    0.06779990818630768,
+    -0.03004642494296545
+  ],
+  "fovy_unchanged": 35.69272527899503,
+  "fit_episodes": [
+    0,
+    20,
+    353
+  ],
+  "check_episodes": [
+    48,
+    372,
+    400
+  ],
+  "target_corner_errors": [
+    {
+      "before_px": 173.80375771577076,
+      "after_px": 49.860160880473536,
+      "episode": 0,
+      "split": "fit"
+    },
+    {
+      "before_px": 171.1287087829056,
+      "after_px": 49.385060682577794,
+      "episode": 20,
+      "split": "fit"
+    },
+    {
+      "before_px": 162.73908233943175,
+      "after_px": 52.89010391686156,
+      "episode": 48,
+      "split": "check"
+    },
+    {
+      "before_px": 142.46238802481528,
+      "after_px": 43.521164057036096,
+      "episode": 353,
+      "split": "fit"
+    },
+    {
+      "before_px": 181.32031997893554,
+      "after_px": 50.55551565829507,
+      "episode": 372,
+      "split": "check"
+    },
+    {
+      "before_px": 169.60561940728869,
+      "after_px": 47.26401397598871,
+      "episode": 400,
+      "split": "check"
+    }
+  ],
+  "real_inner_target_points": [
+    [
+      [
+        465.0,
+        228.0
+      ],
+      [
+        64.0,
+        171.0
+      ],
+      [
+        465.0,
+        65.0
+      ]
+    ],
+    [
+      [
+        479.0,
+        232.0
+      ],
+      [
+        81.0,
+        165.0
+      ],
+      [
+        482.0,
+        71.0
+      ]
+    ],
+    [
+      [
+        475.0,
+        192.0
+      ],
+      [
+        60.0,
+        121.0
+      ],
+      [
+        479.0,
+        24.0
+      ]
+    ],
+    [
+      [
+        513.0,
+        229.0
+      ],
+      [
+        110.0,
+        131.0
+      ],
+      [
+        534.0,
+        56.0
+      ]
+    ],
+    [
+      [
+        505.0,
+        256.0
+      ],
+      [
+        113.0,
+        165.0
+      ],
+      [
+        520.0,
+        94.0
+      ]
+    ],
+    [
+      [
+        481.0,
+        230.0
+      ],
+      [
+        79.0,
+        152.0
+      ],
+      [
+        490.0,
+        65.0
+      ]
+    ]
+  ],
+  "world_points": [
+    [
+      0.219635287782,
+      -0.105268642602,
+      0.0003
+    ],
+    [
+      0.219635287782,
+      0.094731357398,
+      0.0003
+    ],
+    [
+      0.319635287782,
+      -0.105268642602,
+      0.0003
+    ]
+  ],
+  "landmark_method": "Manual selection of visually reviewed V>85 contour vertices. Approximate pixel correspondences; ep20 lower-right may be partly block-occluded. No action or task-success optimization. Historical calibration episodes, not unseen data."
+}

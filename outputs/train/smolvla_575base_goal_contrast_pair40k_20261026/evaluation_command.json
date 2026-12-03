@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/home/eslab/miniconda3/envs/lerobot/bin/python",
+    "-m",
+    "lerobot.grad_project.tools.lora_sp_long_evaluate",
+    "--output-dir",
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/evaluation",
+    "--experiment",
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026",
+    "--case-plan",
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/evaluation_cases.json"
+  ],
+  "pid": 1478299
+}

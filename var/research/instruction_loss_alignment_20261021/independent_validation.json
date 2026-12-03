@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "independently_recomputed_focus_episode_axis_time_rows": 7350,
+  "max_discrepancy": {
+    "correct_loss": 4.440892098500626e-16,
+    "wrong_loss": 8.881784197001252e-16,
+    "wrong_not_worse_draw_fraction": 1.1102230246251565e-16
+  },
+  "processor_and_dataset_metadata_files_unchanged": 46,
+  "all_five_native_repeat_identity_controls_exact": true
+}

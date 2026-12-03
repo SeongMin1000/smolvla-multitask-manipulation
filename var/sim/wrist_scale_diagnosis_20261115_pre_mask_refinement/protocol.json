@@ -1,0 +1,11 @@
+{
+  "fit": "Size of red silhouette at ep353 f356 and ep372 f384 only; 12 historical poses checked. Existing calibration already saw these episodes; not unseen validation.",
+  "fixed": "4x4x2cm block size, block XY/yaw, Top camera, camera rotation, jaw conversion, photometry unchanged. Isolated in-memory modifications only.",
+  "parameters": {
+    "fov": "vertical FOV delta deg",
+    "mount_depth": "camera local optical forward translation mm",
+    "joint_offsets": "shoulder_lift, elbow_flex, wrist_flex delta deg",
+    "block_height_control": "red block upward translation mm; deliberately nonphysical floor-resting control, NOT a fix"
+  },
+  "limits": "Actual 3D camera/block position unknown. Red HSV masks and existing manually annotated goal corners approximate. Projected full box used during size fit, occlusion-aware rendered visible box used for reporting. Joint offsets restricted to 3 pitch axes; not exhaustive geometry or lens-distortion calibration."
+}

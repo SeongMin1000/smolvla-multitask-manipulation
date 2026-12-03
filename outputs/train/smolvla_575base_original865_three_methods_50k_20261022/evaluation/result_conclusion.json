@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "steps_each": 50000,
+  "training_seed_count": 1,
+  "physical_evaluation": false,
+  "main_result": "Mixed task/color/phase tradeoffs; no consistent resolution of Task2 slotward bias",
+  "matched_pcgrad_projection_count": 14253,
+  "matched_pcgrad_total_updates": 50000,
+  "pcgrad_task1_release15_planar_reduction_percent": 11.09045224,
+  "pcgrad_task2_common50_slotward_change_percent": 3.3175,
+  "lora_task2_common50_slotward_change_percent": -7.5944,
+  "task2_common50_slotward_ge10_counts": {
+    "OFF": 18,
+    "GLOBAL": 16,
+    "LORASP": 21
+  },
+  "task2_common50_slotward_ge20_counts": {
+    "OFF": 8,
+    "GLOBAL": 7,
+    "LORASP": 8
+  },
+  "denominator_per_task": 25,
+  "additional_training_started": false,
+  "full_report": "result_report.txt"
+}

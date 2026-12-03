@@ -1,0 +1,19 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "all_predictions_finite": true,
+  "models": 10,
+  "expert_fp32": true,
+  "matched_inference_batches": true,
+  "within_pilot_episode_split": true,
+  "held_out_from_all_parent_training": false,
+  "closed_loop": false,
+  "limitations": [
+    "Pilot-validation episodes excluded from all three additional training runs, but may overlap parent865 training.",
+    "One training seed; exploratory intervals exclude training/calibration uncertainty and multiplicity correction.",
+    "Recorded observations, URDF command positions; no motor/contact/block simulation or physical-success claim.",
+    "Task1 command-opening landmarks are not exhaustive manual contact labels; original cohort exclusions retained."
+  ]
+}

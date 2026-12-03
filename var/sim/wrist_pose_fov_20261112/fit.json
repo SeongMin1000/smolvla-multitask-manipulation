@@ -1,0 +1,167 @@
+{
+  "base": "var/sim/return_wrist_jointfit_20261112",
+  "parameters": [
+    "dx_mm",
+    "dy_mm",
+    "dz_mm",
+    "local_rotvec_x_deg",
+    "local_rotvec_y_deg",
+    "local_rotvec_z_deg",
+    "fovy_deg"
+  ],
+  "x": [
+    -1.7661105655741367,
+    -17.55949405127283,
+    10.90499611302053,
+    12.926681913925743,
+    -4.307515575824507,
+    -4.447682159416757,
+    43.50227554292122
+  ],
+  "bounds": [
+    [
+      -40,
+      40
+    ],
+    [
+      -35,
+      45
+    ],
+    [
+      -40,
+      40
+    ],
+    [
+      -25,
+      25
+    ],
+    [
+      -25,
+      25
+    ],
+    [
+      -25,
+      25
+    ],
+    [
+      25,
+      65
+    ]
+  ],
+  "initial_pos": [
+    -0.0018095985911466116,
+    0.06779990818630768,
+    -0.03004642494296545
+  ],
+  "initial_quat": [
+    0.9066072160213895,
+    -0.41828111302549575,
+    0.0390819395896052,
+    0.039709801586165404
+  ],
+  "initial_fovy": 35.69272527899503,
+  "best_objective": {
+    "n": 970,
+    "loss": 0.7167787052135152,
+    "corners_px": 19.22929271238364,
+    "fixed_iou": 0.7624661860926581,
+    "x": [
+      -1.7661105655741367,
+      -17.55949405127283,
+      10.90499611302053,
+      12.926681913925743,
+      -4.307515575824507,
+      -4.447682159416757,
+      43.50227554292122
+    ]
+  },
+  "optimizer": [
+    {
+      "x": [
+        3.7123172079111875,
+        -6.675422959246702,
+        3.889339754239671,
+        7.898630105719168,
+        -2.815722550065305,
+        2.002748027732461,
+        43.72036442320516
+      ],
+      "fun": 0.9571328732512987,
+      "message": "Maximum number of iterations has been exceeded."
+    },
+    {
+      "x": [
+        -1.7661105655741367,
+        -17.55949405127283,
+        10.90499611302053,
+        12.926681913925743,
+        -4.307515575824507,
+        -4.447682159416757,
+        43.50227554292122
+      ],
+      "fun": 0.7167787052135152,
+      "message": "Maximum number of iterations has been exceeded."
+    }
+  ],
+  "fit_episodes": [
+    0,
+    20,
+    353
+  ],
+  "check_episodes": [
+    48,
+    372,
+    400
+  ],
+  "metrics": [
+    {
+      "episode": 0,
+      "split": "fit",
+      "before_corner_px": 173.80375771577076,
+      "before_fixed_iou": 0.5680232558139535,
+      "after_corner_px": 2.5981956041384304,
+      "after_fixed_iou": 0.7554945054945055
+    },
+    {
+      "episode": 20,
+      "split": "fit",
+      "before_corner_px": 171.1287087829056,
+      "before_fixed_iou": 0.6291390728476821,
+      "after_corner_px": 6.8320236909261745,
+      "after_fixed_iou": 0.8076109936575053
+    },
+    {
+      "episode": 48,
+      "split": "check",
+      "before_corner_px": 162.73908233943175,
+      "before_fixed_iou": 0.6291390728476821,
+      "after_corner_px": 19.9917348752381,
+      "after_fixed_iou": 0.8076109936575053
+    },
+    {
+      "episode": 353,
+      "split": "fit",
+      "before_corner_px": 142.46238802481528,
+      "before_fixed_iou": 0.8839226150767178,
+      "after_corner_px": 48.25765884208631,
+      "after_fixed_iou": 0.724293059125964
+    },
+    {
+      "episode": 372,
+      "split": "check",
+      "before_corner_px": 181.32031997893554,
+      "before_fixed_iou": 0.8749163879598663,
+      "after_corner_px": 42.917640601728664,
+      "after_fixed_iou": 0.7398692810457517
+    },
+    {
+      "episode": 400,
+      "split": "check",
+      "before_corner_px": 169.60561940728869,
+      "before_fixed_iou": 0.8043052837573386,
+      "after_corner_px": 8.865696428464043,
+      "after_fixed_iou": 0.8551236749116607
+    }
+  ],
+  "note": "Camera-only candidate; historical calibration episodes. No physics, joints, blocks or policy changes. Initial target and manual fixed-finger contour objective; no block or action objective."
+}

@@ -1,0 +1,5 @@
+{
+  "steps": 150000,
+  "checkpoint": "/mnt/sda1/lerobot_experiments/panda_adaptive500_expertonly_150k_20261120/train/checkpoints/150000/pretrained_model",
+  "smoke_only": false
+}

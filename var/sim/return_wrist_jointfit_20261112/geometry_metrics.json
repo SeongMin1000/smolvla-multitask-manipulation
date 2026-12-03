@@ -1,0 +1,514 @@
+[
+  {
+    "episode": 372,
+    "frame": 339,
+    "camera": "top",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.30637813211845105
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "camera": "top",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.4773267698468983
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "camera": "top",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.2842502696871629
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "camera": "top",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.4681547369304355
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.8547781812280666
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.7390665003610583
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.9178815136476427
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.8459874085315463
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "camera": "top",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.33527851458885943
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "camera": "top",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.48583832954310524
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "camera": "top",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.3269941891178024
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "camera": "top",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.4802302302302302
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.9370174353334708
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.7768205070071276
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.8323197133330016
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.9050033983374287
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "camera": "top",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.35735380980507975
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "camera": "top",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.4851620379951161
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "camera": "top",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.3843861740166865
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "camera": "top",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.48421405242442006
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.811185086551265
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.7738304010861572
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.7395481213816684
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.8991064061375327
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "camera": "top",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.649032992036405
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "camera": "top",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.47218751346460425
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "camera": "top",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.6717773992049971
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "camera": "top",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.4561161022805805
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.699438041989959
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.7505888186438577
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.6876827653129467
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.8710330067217336
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "camera": "top",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.13305736250739209
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "camera": "top",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.3792250342683294
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "camera": "top",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.13681986265187532
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "camera": "top",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.37030417481621364
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.7776582164973468
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.6362821821481229
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.6815334156363435
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.8026789228087929
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "camera": "top",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.2012779552715655
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "camera": "top",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.4157049499443827
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "camera": "top",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.22055674518201285
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "camera": "top",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.40906376251536974
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.6689550775003731
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.7058321901301398
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.6669012088696044
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.8353135098084016
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "camera": "top",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.22548505506030414
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "camera": "top",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.4140313766966332
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "camera": "top",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.245136186770428
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "camera": "top",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.41334048640915594
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.6654741168003505
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.7115681682280247
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.6601826954249862
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.8297732824052064
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "camera": "top",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.3781416603198781
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "camera": "top",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.3953656521140339
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "camera": "top",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.3980806142034549
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "camera": "top",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.38536332179930793
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "red",
+    "iou": 0.7303065048859377
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "camera": "wrist",
+    "condition": "before",
+    "kind": "purple",
+    "iou": 0.7028043105559637
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "red",
+    "iou": 0.6506694639917245
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "camera": "wrist",
+    "condition": "after",
+    "kind": "purple",
+    "iou": 0.8197828785093714
+  }
+]

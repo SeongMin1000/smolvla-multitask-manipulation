@@ -1,0 +1,56 @@
+{
+  "task": "stack",
+  "controller": "scripted IK, not SmolVLA",
+  "success": false,
+  "error": "red failed bilateral-contact lift",
+  "events": [
+    {
+      "color": "red",
+      "stage": "lift",
+      "success": false,
+      "position": [
+        0.2113120367164774,
+        -0.0663852376906933,
+        0.009938798431985378
+      ],
+      "contacts": {
+        "fixed": false,
+        "moving": false,
+        "support": true,
+        "robot": false,
+        "support_names": [
+          "table_collision"
+        ]
+      }
+    }
+  ],
+  "sim_seconds": 10.500000000000828,
+  "max_finger_penetration_m": 0.00023825035974103844,
+  "final_positions": {
+    "red": [
+      0.2113120367164774,
+      -0.0663852376906933,
+      0.009938798431985378
+    ],
+    "yellow": [
+      0.21500000000000008,
+      0.08500000000000003,
+      0.009938798431985382
+    ],
+    "wood": [
+      0.4,
+      -0.14999999999999997,
+      0.009938798431985384
+    ],
+    "green": [
+      0.4,
+      -0.08999999999999997,
+      0.009938798431985385
+    ],
+    "blue": [
+      0.4,
+      -0.030000000000000217,
+      0.009938798431985382
+    ]
+  }
+}

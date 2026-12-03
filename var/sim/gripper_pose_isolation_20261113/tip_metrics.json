@@ -1,0 +1,178 @@
+[
+  {
+    "real_tip_y": 148,
+    "real_tip_x": 285.0,
+    "sim_tip_y": 151,
+    "sim_tip_x": 283.0,
+    "episode": 353,
+    "frame": 0,
+    "stage": "initial",
+    "use_for_report": true,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 148,
+    "real_tip_x": 286.0,
+    "sim_tip_y": 151,
+    "sim_tip_x": 283.0,
+    "episode": 353,
+    "frame": 119,
+    "stage": "pregrasp",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 151,
+    "real_tip_x": 282.0,
+    "sim_tip_y": 151,
+    "sim_tip_x": 283.0,
+    "episode": 353,
+    "frame": 149,
+    "stage": "lifted",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 149,
+    "real_tip_x": 297.0,
+    "sim_tip_y": 151,
+    "sim_tip_x": 283.0,
+    "episode": 353,
+    "frame": 210,
+    "stage": "transport",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 140,
+    "real_tip_x": 299.0,
+    "sim_tip_y": 151,
+    "sim_tip_x": 283.0,
+    "episode": 353,
+    "frame": 250,
+    "stage": "hover",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 147,
+    "real_tip_x": 284.0,
+    "sim_tip_y": 151,
+    "sim_tip_x": 283.0,
+    "episode": 353,
+    "frame": 290,
+    "stage": "descent",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 148,
+    "real_tip_x": 285.5,
+    "sim_tip_y": 151,
+    "sim_tip_x": 283.0,
+    "episode": 353,
+    "frame": 326,
+    "stage": "release",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 148,
+    "real_tip_x": 286.0,
+    "sim_tip_y": 151,
+    "sim_tip_x": 283.0,
+    "episode": 353,
+    "frame": 390,
+    "stage": "return",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 149,
+    "real_tip_x": 285.0,
+    "sim_tip_y": 168,
+    "sim_tip_x": 275.5,
+    "episode": 372,
+    "frame": 0,
+    "stage": "initial",
+    "use_for_report": true,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 149,
+    "real_tip_x": 283.0,
+    "sim_tip_y": 168,
+    "sim_tip_x": 275.5,
+    "episode": 372,
+    "frame": 148,
+    "stage": "pregrasp",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 150,
+    "real_tip_x": 279.0,
+    "sim_tip_y": 168,
+    "sim_tip_x": 275.5,
+    "episode": 372,
+    "frame": 176,
+    "stage": "lifted",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 152,
+    "real_tip_x": 280.0,
+    "sim_tip_y": 168,
+    "sim_tip_x": 275.5,
+    "episode": 372,
+    "frame": 230,
+    "stage": "transport",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 150,
+    "real_tip_x": 282.0,
+    "sim_tip_y": 168,
+    "sim_tip_x": 275.5,
+    "episode": 372,
+    "frame": 280,
+    "stage": "hover",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 149,
+    "real_tip_x": 280.0,
+    "sim_tip_y": 168,
+    "sim_tip_x": 275.5,
+    "episode": 372,
+    "frame": 320,
+    "stage": "descent",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 150,
+    "real_tip_x": 285.5,
+    "sim_tip_y": 168,
+    "sim_tip_x": 275.5,
+    "episode": 372,
+    "frame": 354,
+    "stage": "release",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  },
+  {
+    "real_tip_y": 149,
+    "real_tip_x": 283.0,
+    "sim_tip_y": 168,
+    "sim_tip_x": 275.5,
+    "episode": 372,
+    "frame": 415,
+    "stage": "return",
+    "use_for_report": false,
+    "limitation": "HSV extrema are approximate. Report only manuallyreviewed unobscured initialframe; heldredmaycontaminateextrema."
+  }
+]

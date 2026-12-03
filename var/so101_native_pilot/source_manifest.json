@@ -1,0 +1,5 @@
+{
+  "source": "src/lerobot/grad_project/simulation/so101_native_pilot.py",
+  "sha256": "2a9575770dd19872defe8a41aa0f9bc70e3aeb6c7b7c474f1424a5168c9290a0",
+  "snapshot_applies_to": "yaw-aware final implementation; zero-yaw earlier runs have identical dynamics; development run history retained"
+}

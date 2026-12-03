@@ -1,0 +1,57 @@
+{
+  "base": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_822ep_from865_expertonly_b32_lr5e6_50k/snapshots/e264e0377f624932b8cf43679cc2afd278dfc2bf",
+  "base_sha256": "86ac0449db933021fc359c18aa908ee2da05cb49ca873828958f75355898a698",
+  "historical_config": {
+    "device": "cuda",
+    "dryrun_only": false,
+    "final_lr": "1e-06",
+    "grad_clip_norm": 10,
+    "hub_repo_id": "eslab1234/smolvla_822base_branch247_samecolor_pcgrad_expertonly_lr2e6_15k",
+    "job_name": "smolvla_822base_branch247_samecolor_pcgrad_expertonly_lr2e6_15k",
+    "log_freq": 20,
+    "lr": "2e-06",
+    "micro_batch_size": 8,
+    "microbatch_per_task": 16,
+    "output_dir": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_samecolor_pcgrad_expertonly_lr2e6_15k",
+    "paired_fm_randomness": true,
+    "policy_path": "eslab1234/smolvla_multitask_5blocks_v3_822ep_from865_expertonly_b32_lr5e6_50k",
+    "push_to_hub": true,
+    "sampler_dryrun_steps": 25,
+    "save_freq": 2500,
+    "seed": 42,
+    "steps": 15000,
+    "task1_dataset": "eslab1234/smolvla_task1_hil_575_285k_v4_120ep_trimmed_merged",
+    "task2_dataset": "eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged",
+    "use_pcgrad": true,
+    "use_wandb": true,
+    "wandb_entity": null,
+    "wandb_project": "lerobot-so101-grad",
+    "warmup_steps": 300
+  },
+  "source_sha256": {
+    "train_smolvla_same_color_pcgrad.py": "c6276cfbb2fe819b70ab87980913311572126dfaf69fcebf96a8f1e7ad8d6400",
+    "evaluate_smolvla_descent.py": "3f7bfc2545f23b960cc57ac88f30c14d5d20618cb04b81b990c4a3650c170794",
+    "summarize_smolvla_descent.py": "8806cf54f4f5ae6641093406940a07884ff0acc15d91012ebe8060012cf8ee37",
+    "analyze_smolvla_gradient_conflict.py": "10cc39533eac8c0dfced62b6a66443eb1dc1eb11be462ebacf1e350b555d6f48",
+    "analyze_smolvla_transport_direction.py": "c331f7cfe957aa8c6764acd8cb76711ff84fb2a47303b8c7a1076e65e15e002b",
+    "analyze_smolvla_descent_slot_direction.py": "793f4b2fbb2ae44df4e2696c2236987de8993d60557dc7576bef325dd6d184cd",
+    "compare_smolvla_single_chunk_direction.py": "cf8042f095fa524c50b047526be91b8d3adb26209c2b360bb09133520f522ae3",
+    "analyze_smolvla_chunk_tail_errors.py": "627b5e768223af7d348664b25aabe67f3fddd116b2f28b0d1c9694d4620b5284",
+    "run_smolvla_fp32_pair.py": "1f0bf319ffb665fe531b22b463b3164886ea66d429bdeeb42002aafdeba90c0b"
+  },
+  "changes_from_historical": [
+    "FP32 trainable weights and AdamW moments",
+    "Valid-frame-weighted microbatch accumulation"
+  ],
+  "unchanged": [
+    "Base82250k",
+    "Task1120+Task2127",
+    "Same-color sampling and paired FM",
+    "Seed42",
+    "LR2e-6to1e-6",
+    "Warmup300",
+    "15k schedule"
+  ],
+  "note": "The corrected ON/OFF pair differs only in projection. Comparisons against historical models change precision and loss accumulation together.",
+  "evaluation_precision_note": "Evaluator restores each stored parameter dtype and exact FP32 values after construction, preventing implicit BF16 rounding on reload. Verified bitwise on pilot checkpoint."
+}

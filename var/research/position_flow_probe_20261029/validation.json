@@ -1,0 +1,26 @@
+{
+  "models": [
+    {
+      "model": "OFF",
+      "passive_trace_max_abs": 0.0,
+      "trace_last_update_max_abs": 0.0,
+      "inference_target_independence_max_abs": 0.0,
+      "inverse_normalizer_max_abs": 0.0,
+      "cached_vs_full_velocity_max_abs": 0.046875,
+      "last_estimate_vs_native_max_abs": 0.0007812976837158203
+    },
+    {
+      "model": "ON",
+      "passive_trace_max_abs": 0.0,
+      "trace_last_update_max_abs": 0.0,
+      "inference_target_independence_max_abs": 0.0,
+      "inverse_normalizer_max_abs": 0.0,
+      "cached_vs_full_velocity_max_abs": 0.046875,
+      "last_estimate_vs_native_max_abs": 0.0015625953674316406
+    }
+  ],
+  "all_weights_and_pinned_sources_unchanged": true,
+  "contexts": 275,
+  "no_optimizer_or_backpropagation": true,
+  "physical_evaluation": false
+}

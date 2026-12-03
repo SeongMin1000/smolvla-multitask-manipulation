@@ -1,0 +1,28 @@
+{
+  "independent_episode_noise_entries": 560,
+  "independent_episode_entries": 350,
+  "max_metric_discrepancies": {
+    "planar_rmse_mm": 7.105427357601002e-15,
+    "positive_slot_mm": 1.7763568394002505e-15,
+    "slot_ge10_3frames": 0.0
+  },
+  "parent_weights_unchanged": true,
+  "matched_training_controls": {
+    "same_batches_augmentation_noise_time_lr": true,
+    "initial_loss_identical": true,
+    "steps": 10000,
+    "projection_counts": {
+      "OFF": 0,
+      "GLOBAL": 2532
+    },
+    "actual_projection_observed": true
+  },
+  "interpretation": "No consistent reduction of Task2 slotward descent error from PCGrad in this10k fullFT pair. Task1 mean RMSE and some total planar errors are lower, without proving the target bias was solved.",
+  "limitations": [
+    "Single training seed and10k prefix of150k schedule; no global ineffectiveness claim.",
+    "Bootstrap intervals quantify selected recorded-episode variation, not training-seed or calibration uncertainty; multiple comparisons exploratory.",
+    "Some parent-training overlap and fixed normalizer statistics overlap; not strict unseen evaluation.",
+    "FK predicted commands under recorded observations, not motor/contact/block rollout or physical success.",
+    "Original and later correctedTask2 targets/observation conditions differ; evaluate separately."
+  ]
+}

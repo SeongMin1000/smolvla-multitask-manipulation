@@ -1,0 +1,380 @@
+[
+  {
+    "episode": 180,
+    "task": "slot",
+    "split": "train",
+    "execution_horizon": 10,
+    "start_original_seconds": 30,
+    "duration_seconds": 20,
+    "initial_observation_sha256": "2f175ba5323ea71175fa728ac6a17025a4ccbfd35ac406bebafc71b1ec239e41",
+    "prefix_vs_historical_max_error": 0.0,
+    "replay_error_m": 0.0,
+    "min_home_distance_mm": 214.6504509899168,
+    "end_home_distance_mm": 214.6537244023866,
+    "first_within20mm_home_s": null,
+    "max_yellow_lift_mm": 0.0,
+    "final_geometry": {
+      "positions": {
+        "red": [
+          -0.0705601793120897,
+          0.07166622793581871,
+          0.8100424657209402
+        ],
+        "yellow": [
+          -0.21445129752085124,
+          -0.2816886775452745,
+          0.8098922445797833
+        ],
+        "wood": [
+          -0.06448016029005547,
+          0.15653100751330118,
+          0.8098922445797833
+        ],
+        "green": [
+          0.08749999999963826,
+          0.2167500000007312,
+          0.8098922445797833
+        ],
+        "blue": [
+          -0.2144845810838981,
+          0.15649786673934857,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stack_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": false,
+      "stack": false
+    },
+    "video": "180_n10.mp4",
+    "eef_rise_first2p5s_mm": 0.384668824603418,
+    "eef_rise_20s_mm": 2.585508836083883
+  },
+  {
+    "episode": 180,
+    "task": "slot",
+    "split": "train",
+    "execution_horizon": 50,
+    "start_original_seconds": 30,
+    "duration_seconds": 20,
+    "initial_observation_sha256": "2f175ba5323ea71175fa728ac6a17025a4ccbfd35ac406bebafc71b1ec239e41",
+    "prefix_vs_historical_max_error": 0.0,
+    "replay_error_m": 0.0,
+    "min_home_distance_mm": 145.87515452707066,
+    "end_home_distance_mm": 207.1108013055482,
+    "first_within20mm_home_s": null,
+    "max_yellow_lift_mm": 0.0,
+    "final_geometry": {
+      "positions": {
+        "red": [
+          -0.07182728171356821,
+          0.07176975460289516,
+          0.8098922445797845
+        ],
+        "yellow": [
+          -0.21445129752085124,
+          -0.2816886775452745,
+          0.8098922445797833
+        ],
+        "wood": [
+          -0.06448016029005547,
+          0.15653100751330118,
+          0.8098922445797833
+        ],
+        "green": [
+          0.08749999999963826,
+          0.2167500000007312,
+          0.8098922445797833
+        ],
+        "blue": [
+          -0.2144845810838981,
+          0.15649786673934857,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stack_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": false,
+      "stack": false
+    },
+    "video": "180_n50.mp4",
+    "eef_rise_first2p5s_mm": 78.98226015420119,
+    "eef_rise_20s_mm": 78.98226015420119
+  },
+  {
+    "episode": 390,
+    "task": "slot",
+    "split": "train",
+    "execution_horizon": 10,
+    "start_original_seconds": 30,
+    "duration_seconds": 20,
+    "initial_observation_sha256": "cc7c08ef4c4d697ba6a810c07ef2922fbdc47f27bbfa923cf60a591566da309a",
+    "prefix_vs_historical_max_error": 0.0,
+    "replay_error_m": 0.0,
+    "min_home_distance_mm": 185.31094484175136,
+    "end_home_distance_mm": 200.58261705823844,
+    "first_within20mm_home_s": null,
+    "max_yellow_lift_mm": 0.0,
+    "final_geometry": {
+      "positions": {
+        "red": [
+          -0.07223321023652053,
+          0.07218412757463696,
+          0.8089347275925018
+        ],
+        "yellow": [
+          0.01052279493290563,
+          -0.15655109819583332,
+          0.8098922445797833
+        ],
+        "wood": [
+          -0.21052989049670368,
+          -0.2184055169887168,
+          0.8098922445797833
+        ],
+        "green": [
+          -0.21445129751975345,
+          0.2816886775455357,
+          0.8098922445797833
+        ],
+        "blue": [
+          0.08750000000086651,
+          -0.21675000000023215,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stack_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": false,
+      "stack": false
+    },
+    "video": "390_n10.mp4",
+    "eef_rise_first2p5s_mm": 0.3931118603202055,
+    "eef_rise_20s_mm": 34.77919521684425
+  },
+  {
+    "episode": 390,
+    "task": "slot",
+    "split": "train",
+    "execution_horizon": 50,
+    "start_original_seconds": 30,
+    "duration_seconds": 20,
+    "initial_observation_sha256": "cc7c08ef4c4d697ba6a810c07ef2922fbdc47f27bbfa923cf60a591566da309a",
+    "prefix_vs_historical_max_error": 0.0,
+    "replay_error_m": 0.0,
+    "min_home_distance_mm": 147.70460748888004,
+    "end_home_distance_mm": 208.44531824582452,
+    "first_within20mm_home_s": null,
+    "max_yellow_lift_mm": 0.0,
+    "final_geometry": {
+      "positions": {
+        "red": [
+          -0.07521425195581669,
+          0.0726812540792941,
+          0.8098922445797845
+        ],
+        "yellow": [
+          0.01052279493290563,
+          -0.15655109819583332,
+          0.8098922445797833
+        ],
+        "wood": [
+          -0.21052989049670368,
+          -0.2184055169887168,
+          0.8098922445797833
+        ],
+        "green": [
+          -0.21445129751975345,
+          0.2816886775455357,
+          0.8098922445797833
+        ],
+        "blue": [
+          0.08750000000086651,
+          -0.21675000000023215,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stack_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": false,
+      "stack": false
+    },
+    "video": "390_n50.mp4",
+    "eef_rise_first2p5s_mm": 77.52499777607247,
+    "eef_rise_20s_mm": 77.52499777607247
+  },
+  {
+    "episode": 50,
+    "task": "stack",
+    "split": "validation",
+    "execution_horizon": 10,
+    "start_original_seconds": 30,
+    "duration_seconds": 20,
+    "initial_observation_sha256": "ba1fd1e73dfd99e8a9186b02bf435adbedc138e350261ad162c88cb0e49a39d6",
+    "prefix_vs_historical_max_error": 0.008219003677368164,
+    "replay_error_m": 0.0,
+    "min_home_distance_mm": 67.96778792176218,
+    "end_home_distance_mm": 68.56066744481927,
+    "first_within20mm_home_s": null,
+    "max_yellow_lift_mm": 0.0,
+    "final_geometry": {
+      "positions": {
+        "red": [
+          -0.09919559277461107,
+          0.0005021902505485114,
+          0.8098922445797845
+        ],
+        "yellow": [
+          0.010543960592476549,
+          -0.21916702498184476,
+          0.8098922445797833
+        ],
+        "wood": [
+          0.012499999999938114,
+          -0.03325000000035508,
+          0.8098922445797833
+        ],
+        "green": [
+          -0.2875000000008116,
+          0.21875000000039888,
+          0.8098922445797833
+        ],
+        "blue": [
+          -0.13553372552119677,
+          -0.21838426146248585,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stack_each": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": false,
+      "stack": false
+    },
+    "video": "50_n10.mp4",
+    "eef_rise_first2p5s_mm": 1.277125856022021,
+    "eef_rise_20s_mm": 5.974134708857659
+  },
+  {
+    "episode": 50,
+    "task": "stack",
+    "split": "validation",
+    "execution_horizon": 50,
+    "start_original_seconds": 30,
+    "duration_seconds": 20,
+    "initial_observation_sha256": "ba1fd1e73dfd99e8a9186b02bf435adbedc138e350261ad162c88cb0e49a39d6",
+    "prefix_vs_historical_max_error": 0.008219003677368164,
+    "replay_error_m": 0.0,
+    "min_home_distance_mm": 74.36276556773782,
+    "end_home_distance_mm": 149.13666505512077,
+    "first_within20mm_home_s": null,
+    "max_yellow_lift_mm": 0.0,
+    "final_geometry": {
+      "positions": {
+        "red": [
+          -0.09919559277461107,
+          0.0005021902505485114,
+          0.8098922445797845
+        ],
+        "yellow": [
+          0.010543960592476549,
+          -0.21916702498184476,
+          0.8098922445797833
+        ],
+        "wood": [
+          0.012499999999938114,
+          -0.03325000000035508,
+          0.8098922445797833
+        ],
+        "green": [
+          -0.2875000000008116,
+          0.21875000000039888,
+          0.8098922445797833
+        ],
+        "blue": [
+          -0.13553372552119677,
+          -0.21838426146248585,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stack_each": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": false,
+      "stack": false
+    },
+    "video": "50_n50.mp4",
+    "eef_rise_first2p5s_mm": 0.2820471053859297,
+    "eef_rise_20s_mm": 0.2820471053859297
+  }
+]

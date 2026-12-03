@@ -1,0 +1,29 @@
+{
+  "shadow_on": [
+    1
+  ],
+  "shadow_off": [
+    0
+  ],
+  "only_config_change": "lighting.cast_shadows=false",
+  "frames": {
+    "Observe_top": {
+      "changed_pixels": 165658,
+      "mean_absolute_rgb_change": 0.43349609375
+    },
+    "Observe_wrist": {
+      "changed_pixels": 180441,
+      "mean_absolute_rgb_change": 0.6113259548611111
+    },
+    "865 pre-close 5.67s_top": {
+      "changed_pixels": 164430,
+      "mean_absolute_rgb_change": 0.6420062934027778
+    },
+    "865 pre-close 5.67s_wrist": {
+      "changed_pixels": 279940,
+      "mean_absolute_rgb_change": 5.841063368055556
+    }
+  },
+  "physics_parity_steps": 210,
+  "camera_geometry_controller_unchanged": true
+}

@@ -1,0 +1,13 @@
+{
+  "base_world_m": [
+    0,
+    -0.005,
+    0
+  ],
+  "delta_from_previous_m": [
+    0,
+    -0.01,
+    0
+  ],
+  "other_settings_unchanged": true
+}

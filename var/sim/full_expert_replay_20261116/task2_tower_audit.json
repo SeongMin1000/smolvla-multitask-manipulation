@@ -1,0 +1,129 @@
+[
+  {
+    "episode": 353,
+    "best_stable_physical_tower": 5,
+    "final_stable_bottom_to_top": [
+      "red",
+      "yellow",
+      "wood",
+      "green",
+      "blue"
+    ],
+    "full_five_verified_s": 68.03333333333333,
+    "exact_replay_max_difference": 0.0,
+    "definition": "Any-color contact-supported flat tower, base centre inside target, no finger contact,5s stability. Separately report ordered prefix from original metrics."
+  },
+  {
+    "episode": 378,
+    "best_stable_physical_tower": 2,
+    "final_stable_bottom_to_top": [
+      "yellow",
+      "green"
+    ],
+    "full_five_verified_s": null,
+    "exact_replay_max_difference": 0.0,
+    "definition": "Any-color contact-supported flat tower, base centre inside target, no finger contact,5s stability. Separately report ordered prefix from original metrics."
+  },
+  {
+    "episode": 402,
+    "best_stable_physical_tower": 5,
+    "final_stable_bottom_to_top": [
+      "red",
+      "yellow",
+      "wood",
+      "green",
+      "blue"
+    ],
+    "full_five_verified_s": 72.03333333333333,
+    "exact_replay_max_difference": 0.0,
+    "definition": "Any-color contact-supported flat tower, base centre inside target, no finger contact,5s stability. Separately report ordered prefix from original metrics."
+  },
+  {
+    "episode": 427,
+    "best_stable_physical_tower": 4,
+    "final_stable_bottom_to_top": [
+      "red",
+      "yellow",
+      "wood",
+      "blue"
+    ],
+    "full_five_verified_s": null,
+    "exact_replay_max_difference": 0.0,
+    "definition": "Any-color contact-supported flat tower, base centre inside target, no finger contact,5s stability. Separately report ordered prefix from original metrics."
+  },
+  {
+    "episode": 451,
+    "best_stable_physical_tower": 5,
+    "final_stable_bottom_to_top": [
+      "red",
+      "yellow",
+      "wood",
+      "green",
+      "blue"
+    ],
+    "full_five_verified_s": 69.3,
+    "exact_replay_max_difference": 0.0,
+    "definition": "Any-color contact-supported flat tower, base centre inside target, no finger contact,5s stability. Separately report ordered prefix from original metrics."
+  },
+  {
+    "episode": 476,
+    "best_stable_physical_tower": 4,
+    "final_stable_bottom_to_top": [
+      "yellow",
+      "wood",
+      "green",
+      "blue"
+    ],
+    "full_five_verified_s": null,
+    "exact_replay_max_difference": 0.0,
+    "definition": "Any-color contact-supported flat tower, base centre inside target, no finger contact,5s stability. Separately report ordered prefix from original metrics."
+  },
+  {
+    "episode": 500,
+    "best_stable_physical_tower": 4,
+    "final_stable_bottom_to_top": [
+      "red",
+      "yellow",
+      "green",
+      "blue"
+    ],
+    "full_five_verified_s": null,
+    "exact_replay_max_difference": 0.0,
+    "definition": "Any-color contact-supported flat tower, base centre inside target, no finger contact,5s stability. Separately report ordered prefix from original metrics."
+  },
+  {
+    "episode": 525,
+    "best_stable_physical_tower": 4,
+    "final_stable_bottom_to_top": [
+      "red",
+      "yellow",
+      "wood"
+    ],
+    "full_five_verified_s": null,
+    "exact_replay_max_difference": 0.0,
+    "definition": "Any-color contact-supported flat tower, base centre inside target, no finger contact,5s stability. Separately report ordered prefix from original metrics."
+  },
+  {
+    "episode": 549,
+    "best_stable_physical_tower": 4,
+    "final_stable_bottom_to_top": [
+      "red",
+      "wood",
+      "green",
+      "blue"
+    ],
+    "full_five_verified_s": null,
+    "exact_replay_max_difference": 0.0,
+    "definition": "Any-color contact-supported flat tower, base centre inside target, no finger contact,5s stability. Separately report ordered prefix from original metrics."
+  },
+  {
+    "episode": 574,
+    "best_stable_physical_tower": 2,
+    "final_stable_bottom_to_top": [
+      "yellow"
+    ],
+    "full_five_verified_s": null,
+    "exact_replay_max_difference": 0.0,
+    "definition": "Any-color contact-supported flat tower, base centre inside target, no finger contact,5s stability. Separately report ordered prefix from original metrics."
+  }
+]

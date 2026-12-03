@@ -1,0 +1,147 @@
+{
+  "checkpoint": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+  "checkpoint_hashes": {
+    "model.safetensors": "b8db29ccdad218723b3e32fc10b17849e75b6312b4634f9e1b9dede5d21bc5cd",
+    "train_config.json": "8fedef60297b20f2268567403c700e79081813f57850853065bd7c78f5588837",
+    "policy_preprocessor.json": "922072d52b24a67f894ef692eb71f9f4b8c3c57cabbf3b1c71725b310d5bc335",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "6c8c05125997af344a6ffb879dfcf26e78ece87d5274762b24a682512722e3fb",
+    "config.json": "7ac26e2268effce1c9fe8e7298f550a5674341bacb04a6026cbb8ab5fec4878c",
+    "policy_postprocessor.json": "2b78bb742065288df2ec63b0ee35f97a1f6950171cf2272f7e34b1fe3873b17b",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": "6c8c05125997af344a6ffb879dfcf26e78ece87d5274762b24a682512722e3fb"
+  },
+  "data_root": "/home/eslab/lerobot/eslab1234/smolvla_rwfm_general_masked575_topgrasp_755ep_v1",
+  "args": {
+    "output": "/home/eslab/lerobot/var/research/575_t2_update_smoke_20261117",
+    "eval_episodes": 2,
+    "update_batch": 2,
+    "repeats": 1,
+    "draws": 1,
+    "colors": [
+      "Red"
+    ],
+    "lrs": [
+      2e-06
+    ],
+    "seed": 20261120
+  },
+  "evaluation_episodes": {
+    "Task1": [
+      264,
+      266
+    ],
+    "Task2": [
+      386,
+      444
+    ]
+  },
+  "plans": [
+    {
+      "color": "Red",
+      "repeat": 0,
+      "updates": [
+        {
+          "episode": 370,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 223,
+          "release": 270,
+          "index": 529426
+        },
+        {
+          "episode": 484,
+          "color": "Red",
+          "task": "Task2",
+          "frame": 310,
+          "release": 357,
+          "index": 760609
+        }
+      ]
+    }
+  ],
+  "geometry": {
+    "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+    "rotation_determinants_one": true,
+    "gripper_command_does_not_change_frame": true,
+    "pan_analytical_jacobian_check": true,
+    "urdf": "/mnt/sda1/smolvla_rl/SO-ARM100/Simulation/SO101/so101_new_calib.urdf",
+    "urdf_sha256": "3a65d2d35e68a8d2f0c2cc176d19b884506543c93ba72980145b80abe276022c",
+    "chain": [
+      "shoulder_pan",
+      "shoulder_lift",
+      "elbow_flex",
+      "wrist_flex",
+      "wrist_roll",
+      "gripper_frame_joint"
+    ],
+    "table_plane_normal": [
+      -0.1167995025441052,
+      -0.0074878990130993195,
+      0.993127286692808
+    ],
+    "models": [
+      "865",
+      "822",
+      "initial_PCGrad",
+      "725",
+      "755_ON",
+      "755_OFF",
+      "initial_PCGrad_OFF",
+      "FP32_ON",
+      "FP32_OFF"
+    ],
+    "segments_per_model": 227,
+    "contexts_per_model": 4122,
+    "definition": "Positive dot product of planar FK(prediction)-FK(demonstration) with direction from Task2 demonstration release to same-color Task1 median release position.",
+    "uncertainty": "Episode bootstrap, fixed models and one noise seed per context. Does not cover Task1 slot-reference estimation, calibration, training seed or hardware uncertainty.",
+    "limitations": [
+      "URDF candidate found on this machine; its exact identity with the historical robot-PC URDF has not been established.",
+      "Uses gripper_frame_link; +/-20mm local Z offsets and base XY plane are sensitivity checks, not measured block geometry.",
+      "Direction undefined where Task1/Task2 reference positions are separated by at most 5mm; these rows retain planar magnitude but omit directional scores.",
+      "Recorded observations refreshed every five frames; no predicted actions propagated to the next observation.",
+      "Direction alignment is not proof of cross-task interference or physical block displacement."
+    ],
+    "source_sha256": "793f4b2fbb2ae44df4e2696c2236987de8993d60557dc7576bef325dd6d184cd"
+  },
+  "evaluation_contexts": [
+    {
+      "episode": 264,
+      "color": "Red",
+      "task": "Task1",
+      "frame": 166,
+      "release": 213,
+      "index": 363628
+    },
+    {
+      "episode": 266,
+      "color": "Red",
+      "task": "Task1",
+      "frame": 172,
+      "release": 219,
+      "index": 366124
+    },
+    {
+      "episode": 386,
+      "color": "Red",
+      "task": "Task2",
+      "frame": 265,
+      "release": 312,
+      "index": 560829
+    },
+    {
+      "episode": 444,
+      "color": "Red",
+      "task": "Task2",
+      "frame": 235,
+      "release": 282,
+      "index": 678681
+    }
+  ],
+  "limitations": [
+    "Single fresh AdamW step; historical optimizer moments and original training trajectory are not replayed.",
+    "Same-color near-placement50-frame loss, FP32 eval mode, no augmentation; not original uniform training sampler.",
+    "Evaluation episodes excluded from these updates but included in original575 training.",
+    "Nominal FK commanded gripper positions, no physical feedback, grasp/contact verification, or task success measurement.",
+    "Arm and gripper objectives have different Adam preconditioning; their effects are not additive shares of the full effect.",
+    "Two update batches and eight evaluation episodes per task are exploratory, not confirmatory statistics."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "name": "panda_five_block_discrete_yaw_v1",
+  "table_size": [
+    0.8,
+    0.8,
+    0.05
+  ],
+  "table_z": 0.8,
+  "block_size": [
+    0.04,
+    0.04,
+    0.02
+  ],
+  "target_center": [
+    -0.1,
+    0.0
+  ],
+  "target_inner_size": [
+    0.1,
+    0.2
+  ],
+  "target_border_width": 0.02,
+  "slot_size": [
+    0.048,
+    0.048
+  ],
+  "show_slot_markers": false,
+  "show_stack_marker": false,
+  "colors": {
+    "red": [
+      0.8,
+      0.04,
+      0.04,
+      1.0
+    ],
+    "yellow": [
+      0.95,
+      0.72,
+      0.04,
+      1.0
+    ],
+    "wood": [
+      0.62,
+      0.43,
+      0.25,
+      1.0
+    ],
+    "green": [
+      0.04,
+      0.42,
+      0.12,
+      1.0
+    ],
+    "blue": [
+      0.05,
+      0.1,
+      0.65,
+      1.0
+    ]
+  },
+  "order": [
+    "red",
+    "yellow",
+    "wood",
+    "green",
+    "blue"
+  ],
+  "scenario_order_mode": "fixed",
+  "slot_offsets": [
+    [
+      0.025,
+      0.07
+    ],
+    [
+      0.025,
+      0.0
+    ],
+    [
+      0.025,
+      -0.07
+    ],
+    [
+      -0.025,
+      0.04
+    ],
+    [
+      -0.025,
+      -0.04
+    ]
+  ],
+  "spawn_bounds": [
+    [
+      -0.18,
+      -0.18
+    ],
+    [
+      0.09,
+      0.18
+    ]
+  ],
+  "spawn_min_center_distance": 0.075,
+  "spawn_goal_clearance": 0.045,
+  "yaw_range_degrees": [
+    -15,
+    15
+  ],
+  "prompts": {
+    "slot": "place the red, yellow, wooden, green, and blue blocks in their matching slots without overlap, in that order",
+    "stack": "stack the red, yellow, wooden, green, and blue blocks at the center of the target area, in that order"
+  },
+  "spawn_mode": "grid",
+  "show_zone_overlay": false,
+  "distractor_count": 0,
+  "grid_zones": {
+    "size_factor": 2.0,
+    "camera_names": [
+      "agentview"
+    ],
+    "fov_margin_fraction": 0.02,
+    "max_offset": 0.006,
+    "min_center_distance": 0.075,
+    "layout": "target_border",
+    "target_clearance": 0.005,
+    "reach_sampling": "spawn_envelope",
+    "controller_validation": false,
+    "boundary_padding": 0.0009
+  },
+  "yaw_choices_degrees": [
+    0,
+    20,
+    45,
+    75
+  ],
+  "fixed_grid_file": "project/config/simulation/panda_46_zones.json",
+  "stack_hover_block_center_height_m": 0.15
+}

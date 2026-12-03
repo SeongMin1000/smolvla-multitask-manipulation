@@ -1,0 +1,25 @@
+{
+  "checkpoint": "/mnt/sda1/lerobot_experiments/panda_adaptive500_expertonly_150k_20261120/train/checkpoints/125000/pretrained_model",
+  "checkpoint_step": 125000,
+  "selection_seed": 20361120,
+  "episode_ids": [
+    180,
+    258,
+    390,
+    478,
+    294,
+    47,
+    267,
+    325,
+    415,
+    481
+  ],
+  "selection": "five random training zone groups, one random episode/task/group; no outcome filtering",
+  "split": "train",
+  "max_steps": 3600,
+  "chunk": 50,
+  "replan": 10,
+  "split_sha256": "6a159c3144257524b9c4fc7e42f0edc2bccc3e90f1ba0b6fadb5dcf9213605da",
+  "weights_sha256": "c3688016dcfbb47f6584b0626011bf972deca71364b5c620f55fd606a7820490",
+  "started_at": 1795257989.1132886
+}

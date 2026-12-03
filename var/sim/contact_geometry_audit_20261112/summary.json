@@ -1,0 +1,27 @@
+{
+  "pickup_cases": [
+    {
+      "episode": 353,
+      "frame": 119,
+      "old_to_refit_xy_mm": 11.76017372949931,
+      "initial_refit_to_pickup_refit_xy_mm": 1.5740258030090877,
+      "fixed_box_before_mm": -10.623679058173025,
+      "fixed_box_after_mm": -21.875704611834536,
+      "visible_CAD_vertices_inside_block": 1512,
+      "moving_finger_table_depth_mm": 15.410087542531842
+    },
+    {
+      "episode": 372,
+      "frame": 148,
+      "old_to_refit_xy_mm": 11.235856386764643,
+      "initial_refit_to_pickup_refit_xy_mm": 3.0933186361276634,
+      "fixed_box_before_mm": -26.147149204691,
+      "fixed_box_after_mm": -21.09344872040045,
+      "visible_CAD_vertices_inside_block": 2050,
+      "moving_finger_table_depth_mm": 13.013894978410566
+    }
+  ],
+  "scope": "2historicalTask2episodes,16Topframes;12initial/pick/releaseposes;3978rawrecordedstates;no policy/rollout test",
+  "interpretation": "Block estimates off conditional on fixed Top calibration; contact boxes approximate curvedCAD; native conversion consistently applied but static calibrated poses penetrate tabletop and block. Exact erroneous calibration parameter among robot-to-table transform, offsets, CAD geometry and jaw mapping remains unidentified.",
+  "defaults_modified": false
+}

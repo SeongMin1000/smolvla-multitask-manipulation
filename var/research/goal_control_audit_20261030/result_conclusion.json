@@ -1,0 +1,9 @@
+{
+  "control_discrimination": "Existing directional score separates wrong-task real trajectories from other same-color Task2 trajectories on all sampled pairs",
+  "uniform10mm_recovered_original_mm": 9.99879880077706,
+  "uniform20mm_recovered_original_mm": 19.997784315594508,
+  "all_injections_achieved_within_0p05mm": true,
+  "models_supplement": "Observed opening predictions remain closer to Task2 target prototypes; does not exclude cm-scale placement bias",
+  "physical_validity": "not established",
+  "training_started": false
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "episode": 625,
+    "start_frame": 17,
+    "initial_in_hand_assumption": true,
+    "steps": 175,
+    "simulation_seconds": 5.833333333333432,
+    "mean_arm_tracking_rmse_deg": 1.6294696544749396,
+    "target_block_max_height_m": 0.13681251606790795,
+    "target_block_final_xyz_m": [
+      0.30971198928677446,
+      0.07939224737525338,
+      0.009937577454484908
+    ],
+    "block_above_4cm_at_some_point": true,
+    "height_is_not_pickup_success": true,
+    "reference_video_backend": "FFmpeg libdav1d AV1 RGB visual reference only; not policy observation or numeric state",
+    "ground_truth_resets_after_initialization": 0,
+    "automatic_block_attachment": false,
+    "policy_efficacy_claim": false
+  },
+  {
+    "episode": 745,
+    "start_frame": 41,
+    "initial_in_hand_assumption": true,
+    "steps": 121,
+    "simulation_seconds": 4.03333333333315,
+    "mean_arm_tracking_rmse_deg": 1.7354666314834406,
+    "target_block_max_height_m": 0.2021131234151611,
+    "target_block_final_xyz_m": [
+      0.2942095324137237,
+      -0.018980499039279675,
+      0.00992201230242331
+    ],
+    "block_above_4cm_at_some_point": true,
+    "height_is_not_pickup_success": true,
+    "reference_video_backend": "FFmpeg libdav1d AV1 RGB visual reference only; not policy observation or numeric state",
+    "ground_truth_resets_after_initialization": 0,
+    "automatic_block_attachment": false,
+    "policy_efficacy_claim": false
+  },
+  {
+    "episode": 805,
+    "start_frame": 40,
+    "initial_in_hand_assumption": true,
+    "steps": 162,
+    "simulation_seconds": 5.4000000000000306,
+    "mean_arm_tracking_rmse_deg": 1.2312008944558508,
+    "target_block_max_height_m": 0.20325095895896744,
+    "target_block_final_xyz_m": [
+      0.3070467180020113,
+      -0.01030286921232113,
+      0.04970260857719762
+    ],
+    "block_above_4cm_at_some_point": true,
+    "height_is_not_pickup_success": true,
+    "reference_video_backend": "FFmpeg libdav1d AV1 RGB visual reference only; not policy observation or numeric state",
+    "ground_truth_resets_after_initialization": 0,
+    "automatic_block_attachment": false,
+    "policy_efficacy_claim": false
+  },
+  {
+    "episode": 826,
+    "start_frame": 40,
+    "initial_in_hand_assumption": true,
+    "steps": 142,
+    "simulation_seconds": 4.73333333333326,
+    "mean_arm_tracking_rmse_deg": 1.3845175114316,
+    "target_block_max_height_m": 0.21397310085084334,
+    "target_block_final_xyz_m": [
+      0.30008605109206626,
+      -0.010266492345355425,
+      0.06955172109741824
+    ],
+    "block_above_4cm_at_some_point": true,
+    "height_is_not_pickup_success": true,
+    "reference_video_backend": "FFmpeg libdav1d AV1 RGB visual reference only; not policy observation or numeric state",
+    "ground_truth_resets_after_initialization": 0,
+    "automatic_block_attachment": false,
+    "policy_efficacy_claim": false
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "trainable_parameter_elements_by_dtype": {
+    "torch.float32": 99849312
+  },
+  "trainable_fp32": true,
+  "valid_frame_accumulation": true,
+  "optimizer_moment_dtypes": [
+    "torch.float32"
+  ]
+}

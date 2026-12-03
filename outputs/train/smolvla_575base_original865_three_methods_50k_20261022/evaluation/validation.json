@@ -1,0 +1,16 @@
+{
+  "baseline_forecast_max_abs_vs_prior": 0.0,
+  "all_weights_unchanged": true,
+  "same_contexts_prompts_and_initial_noise": true,
+  "contexts_per_model": 1515,
+  "models_completed": [
+    "BASE575",
+    "OFF_030000",
+    "OFF_050000",
+    "GLOBAL_030000",
+    "GLOBAL_050000",
+    "LORASP_030000",
+    "LORASP_050000"
+  ],
+  "physical_evaluation": false
+}

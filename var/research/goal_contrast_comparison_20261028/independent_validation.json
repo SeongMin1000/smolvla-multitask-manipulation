@@ -1,0 +1,11 @@
+{
+  "physical_episode_window_rows": 300,
+  "metrics_max_abs_difference": {
+    "planar_rmse_mm": 0.0,
+    "positive_toward_mm": 0.0,
+    "peak_toward_mm": 0.0,
+    "peak_planar_mm": 0.0
+  },
+  "raw_forecast_FK_reaggregated": true,
+  "physical_execution_validated": false
+}

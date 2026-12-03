@@ -1,0 +1,247 @@
+{
+  "source": "../meshes/wrist_roll_follower_so101_v1.stl and moving_jaw_so101_v1.stl; transforms from ../cad.xml",
+  "license": "Apache-2.0; see ../LICENSE",
+  "method": "Longitudinal slices at CAD inner-face steps; convex hull per slice;2micrometre end trimming; reduced hull vertices with maximum outward facet residual<50micrometres. Screw holes and concavities within a slice are filled. This is not exact collision of the complete triangle mesh.",
+  "user_material": "User confirmed hard3Dprinted filament; exact polymer, friction and force-displacement unknown",
+  "parts": [
+    {
+      "name": "fixed_pad",
+      "body": "gripper",
+      "mesh": "fixed_0.stl",
+      "source": "fixed",
+      "slice_axis": 2,
+      "slice_bounds": [
+        -0.104426,
+        -0.09442729750000001
+      ],
+      "vertices": 225,
+      "bounds": [
+        [
+          -0.0165389747,
+          -0.0061147729,
+          -0.1044252933
+        ],
+        [
+          -0.0078999996,
+          0.005678326,
+          -0.0944272975
+        ]
+      ],
+      "original_vertices": 2824,
+      "max_convex_plane_residual_m": 4.9501675920604615e-05
+    },
+    {
+      "name": "fixed_pad_1",
+      "body": "gripper",
+      "mesh": "fixed_1.stl",
+      "source": "fixed",
+      "slice_axis": 2,
+      "slice_bounds": [
+        -0.0944232975,
+        -0.0844272975
+      ],
+      "vertices": 154,
+      "bounds": [
+        [
+          -0.0201786769,
+          -0.0074027146,
+          -0.0944232975
+        ],
+        [
+          -0.0098999999,
+          0.0069662907,
+          -0.0844272975
+        ]
+      ],
+      "original_vertices": 845,
+      "max_convex_plane_residual_m": 4.986036780885855e-05
+    },
+    {
+      "name": "fixed_pad_2",
+      "body": "gripper",
+      "mesh": "fixed_2.stl",
+      "source": "fixed",
+      "slice_axis": 2,
+      "slice_bounds": [
+        -0.0844232975,
+        -0.0647726286
+      ],
+      "vertices": 135,
+      "bounds": [
+        [
+          -0.0273323911,
+          -0.0088825689,
+          -0.0844232975
+        ],
+        [
+          -0.0115999999,
+          0.0084602626,
+          -0.0647726286
+        ]
+      ],
+      "original_vertices": 544,
+      "max_convex_plane_residual_m": 4.934344291367479e-05
+    },
+    {
+      "name": "fixed_pad_3",
+      "body": "gripper",
+      "mesh": "fixed_3.stl",
+      "source": "fixed",
+      "slice_axis": 2,
+      "slice_bounds": [
+        -0.0647686286,
+        -0.0489637712
+      ],
+      "vertices": 129,
+      "bounds": [
+        [
+          -0.0330863451,
+          -0.0110072455,
+          -0.0647686286
+        ],
+        [
+          -0.0132999998,
+          0.0105690585,
+          -0.0489637712
+        ]
+      ],
+      "original_vertices": 357,
+      "max_convex_plane_residual_m": 4.265804398159018e-05
+    },
+    {
+      "name": "moving_pad",
+      "body": "moving_jaw_so101_v1",
+      "mesh": "moving_0.stl",
+      "source": "moving",
+      "slice_axis": 1,
+      "slice_bounds": [
+        -0.082001,
+        -0.072001999
+      ],
+      "vertices": 204,
+      "bounds": [
+        [
+          -0.0122999996,
+          -0.0820000023,
+          0.0130549004
+        ],
+        [
+          -0.0024131529,
+          -0.072001999,
+          0.0247450773
+        ]
+      ],
+      "original_vertices": 2743,
+      "max_convex_plane_residual_m": 4.936000788898984e-05
+    },
+    {
+      "name": "moving_pad_1",
+      "body": "moving_jaw_so101_v1",
+      "mesh": "moving_1.stl",
+      "source": "moving",
+      "slice_axis": 1,
+      "slice_bounds": [
+        -0.071997999,
+        -0.062001999
+      ],
+      "vertices": 135,
+      "bounds": [
+        [
+          -0.0103000002,
+          -0.071997999,
+          0.0117870726
+        ],
+        [
+          0.0024746689,
+          -0.062001999,
+          0.0260129185
+        ]
+      ],
+      "original_vertices": 661,
+      "max_convex_plane_residual_m": 4.851626896894973e-05
+    },
+    {
+      "name": "moving_pad_2",
+      "body": "moving_jaw_so101_v1",
+      "mesh": "moving_2.stl",
+      "source": "moving",
+      "slice_axis": 1,
+      "slice_bounds": [
+        -0.061997999,
+        -0.041552096000000004
+      ],
+      "vertices": 125,
+      "bounds": [
+        [
+          -0.0082999999,
+          -0.061997999,
+          0.0103004691
+        ],
+        [
+          0.0056530697,
+          -0.041552096,
+          0.0274857857
+        ]
+      ],
+      "original_vertices": 1020,
+      "max_convex_plane_residual_m": 4.966056308347913e-05
+    },
+    {
+      "name": "moving_pad_3",
+      "body": "moving_jaw_so101_v1",
+      "mesh": "moving_3.stl",
+      "source": "moving",
+      "slice_axis": 1,
+      "slice_bounds": [
+        -0.041548096,
+        -0.015002
+      ],
+      "vertices": 115,
+      "bounds": [
+        [
+          -0.0099999998,
+          -0.041548096,
+          -0.003008276
+        ],
+        [
+          0.0084663517,
+          -0.015002,
+          0.040808276
+        ]
+      ],
+      "original_vertices": 833,
+      "max_convex_plane_residual_m": 4.881939097126087e-05
+    },
+    {
+      "name": "moving_pad_4",
+      "body": "moving_jaw_so101_v1",
+      "mesh": "moving_4.stl",
+      "source": "moving",
+      "slice_axis": 1,
+      "slice_bounds": [
+        -0.014998,
+        0.01
+      ],
+      "vertices": 128,
+      "bounds": [
+        [
+          -0.0099999998,
+          -0.014998,
+          -0.0051000002
+        ],
+        [
+          0.0099979769,
+          0.0099946642,
+          0.0429000002
+        ]
+      ],
+      "original_vertices": 570,
+      "max_convex_plane_residual_m": 4.955916775223768e-05
+    }
+  ],
+  "source_sha256": {
+    "project/assets/simulation/so101/cad.xml": "68e402a3fd6cab221b3fdcd3462da4c0db64c3cb152ab7c73a6cbea10c85d025",
+    "project/assets/simulation/so101/meshes/wrist_roll_follower_so101_v1.stl": "4b17b410a12d64ec39554abc3e8054d8a97384b2dc4a8d95a5ecb2a93670f5f4",
+    "project/assets/simulation/so101/meshes/moving_jaw_so101_v1.stl": "785a9dded2f474bc1d869e0d3dae398a3dcd9c0c345640040472210d2861fa9d"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "before": {
+    "position": [
+      -0.010890695692535953,
+      0.047514337969578276,
+      -0.03051683844358668
+    ],
+    "xyaxes": [
+      0.9948700196163156,
+      0.005803563323560329,
+      0.10099486482678934,
+      0.06314031148087715,
+      0.7443912032947476,
+      -0.6647518616171719
+    ],
+    "fovy": 40.13872784359762,
+    "calibration_status": "24recorded views;3fit episodes/3geometry-check episodes;robot/object/background mask fit with CAD held pose;not independently measured"
+  },
+  "candidate": {
+    "position": [
+      0.0006148466462206773,
+      0.031230985171972352,
+      -0.014526056774631164
+    ],
+    "xyaxes": [
+      0.9907726043018452,
+      0.11549132451347487,
+      0.0709323658639863,
+      -0.0407718421045961,
+      0.7530809091147019,
+      -0.656663385014249
+    ],
+    "fovy": 39.48503444501501,
+    "calibration_status": "Image-derived target-border alignment on clean observe ep0/353; ep20/400 diagnostics; corrected wrist_roll -90 CAD zero; extrinsics not physically measured."
+  },
+  "fit_episodes": [
+    0,
+    353
+  ],
+  "check_episodes": [
+    20,
+    400
+  ],
+  "score_pixels_before": 33.65915740419936,
+  "score_pixels_after": 22.45982001700479,
+  "rows": [
+    {
+      "episode": 0,
+      "before": 37.78289200076435,
+      "after": 23.566837821123205
+    },
+    {
+      "episode": 20,
+      "before": 39.210296200845804,
+      "after": 46.297043310438816
+    },
+    {
+      "episode": 353,
+      "before": 29.535422807634372,
+      "after": 21.352802212886377
+    },
+    {
+      "episode": 400,
+      "before": 24.87864820786633,
+      "after": 26.291774034918323
+    }
+  ],
+  "parameters": [
+    0.0006148466462206773,
+    0.031230985171972352,
+    -0.014526056774631164,
+    -0.7133415857819405,
+    -0.1094801440712423,
+    0.08545776942472341,
+    6.505380331614641
+  ],
+  "scope": "Target-border point-set fit at observe only; subsequent poses still require verification. Not policy efficacy."
+}

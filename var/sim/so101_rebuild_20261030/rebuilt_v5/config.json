@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "status": "DRAFT: executable dataset-guided simulation; no real-world policy-ranking validation",
+  "cad": "project/assets/simulation/so101",
+  "units": "first5 degrees;gripper0..100;positions metres",
+  "jaw_unit_mapping": [
+    -0.17453292519943295,
+    2.1542349624615724
+  ],
+  "jaw_range_rad": [
+    -0.17453292519943295,
+    1.9797020372621394
+  ],
+  "jaw_mapping_status": "Encoder-span prior from saved follower calibration; CAD zero/historical calibration correspondence unverified",
+  "motor_kp": 80,
+  "motor_kv": 4,
+  "motor_status": "Unidentified prior; validate recorded state/action tracking before efficacy",
+  "block_mass_kg": 0.03,
+  "block_friction": [
+    1,
+    0.01,
+    0.001
+  ],
+  "materials": {
+    "board": [
+      0.91,
+      0.91,
+      0.88,
+      1
+    ],
+    "border": [
+      0.035,
+      0.03,
+      0.035,
+      1
+    ],
+    "red": [
+      0.66,
+      0.12,
+      0.1,
+      1
+    ],
+    "yellow": [
+      0.8,
+      0.68,
+      0.07,
+      1
+    ],
+    "wood": [
+      0.6,
+      0.48,
+      0.32,
+      1
+    ],
+    "green": [
+      0.06,
+      0.25,
+      0.12,
+      1
+    ],
+    "blue": [
+      0.04,
+      0.05,
+      0.17,
+      1
+    ]
+  },
+  "initial_state": [
+    -13.186813354492188,
+    63.69230651855469,
+    -60.52747344970703,
+    30.329669952392578,
+    -19.868131637573242,
+    24.145299911499023
+  ],
+  "initial_blocks": {
+    "red": {
+      "position": [
+        0.4502165588848185,
+        0.0878510419773829,
+        0.05692624126300756
+      ],
+      "yaw_rad": 0,
+      "estimated_from_pixel": [
+        417.25994873046875,
+        384.82000732421875
+      ]
+    },
+    "yellow": {
+      "position": [
+        0.19410671444441413,
+        -0.10727147425148394,
+        0.05692624126300756
+      ],
+      "yaw_rad": 0,
+      "estimated_from_pixel": [
+        230.25003051757812,
+        167.75001525878906
+      ]
+    },
+    "wood": {
+      "position": [
+        0.27095567360116285,
+        -0.22339978774807015,
+        0.05692624126300756
+      ],
+      "yaw_rad": 0,
+      "estimated_from_pixel": [
+        121.0,
+        227.5
+      ]
+    },
+    "green": {
+      "position": [
+        0.19536450076114542,
+        0.23838950896895555,
+        0.05692624126300756
+      ],
+      "yaw_rad": 0,
+      "estimated_from_pixel": [
+        530.1390380859375,
+        166.76626586914062
+      ]
+    },
+    "blue": {
+      "position": [
+        0.39774052498280554,
+        0.11697638767702365,
+        0.05692624126300756
+      ],
+      "yaw_rad": 0,
+      "estimated_from_pixel": [
+        441.6999816894531,
+        334.0999755859375
+      ]
+    }
+  },
+  "table": {
+    "height_m": 0.046826241263007565,
+    "target_center_m": [
+      0.304072478486394,
+      -0.005268642601784295,
+      0.047026241263007564
+    ],
+    "target_width_m": 0.1,
+    "target_length_m": 0.2,
+    "border_m": 0.015,
+    "checker": {
+      "back_x_m": 0.4818779492883014,
+      "left_y_m": -0.4,
+      "rows": 4,
+      "columns": 28,
+      "square_m": 0.03
+    },
+    "board_center_x_m": 0.36260897812961934,
+    "board_half_x_m": 0.3373910218703806,
+    "collision_back_x_m": 0.075,
+    "support_plane_status": "Effective URDF-coordinate support plane inferred from185expert placement samples and4x4x2cm assumption;not measured hardwaretableheight"
+  },
+  "cameras": {
+    "top": {
+      "position": [
+        0.6461143578273569,
+        -0.019339108467161303,
+        0.7584851118959913
+      ],
+      "xyaxes": [
+        0.015233853485778548,
+        0.9998144750146036,
+        0.011787504368879986,
+        -0.8881208165024004,
+        0.008114196448245403,
+        0.4595384370334098
+      ],
+      "fovy": 37.10390002144777,
+      "focal_px": 715.128900110675,
+      "principal_point": [
+        320.0,
+        240.0
+      ],
+      "opencv_rvec": [
+        1.9613979951746412,
+        1.9372914181858882,
+        -0.45927081471648723
+      ],
+      "opencv_tvec": [
+        0.0005520625469412029,
+        -0.22543146951899787,
+        0.9707305379209444
+      ],
+      "calibration_status": "Nominal CAD plus training-demo support plane and20x10target corners, approximate base origin pixel;not independentphysicalcalibration"
+    },
+    "wrist": {
+      "position": [
+        -0.010890695692535953,
+        0.047514337969578276,
+        -0.03051683844358668
+      ],
+      "xyaxes": [
+        0.9948700196163156,
+        0.005803563323560329,
+        0.10099486482678934,
+        0.06314031148087715,
+        0.7443912032947476,
+        -0.6647518616171719
+      ],
+      "fovy": 40.13872784359762,
+      "calibration_status": "24recorded views;3fit episodes/3geometry-check episodes;robot/object/background mask fit with CAD held pose;not independently measured"
+    }
+  },
+  "held_object_local_m": [
+    0.012,
+    0.0005,
+    -0.087
+  ],
+  "finger_collision": "cad_pad_boxes",
+  "impratio": 10,
+  "noslip_iterations": 3,
+  "joint_offsets_deg": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "held_pose_status": "CAD pad-center prior, one-time initialization in physics; repeated rigid placement is static-view diagnostics only",
+  "goals": {
+    "stack": [
+      0.304072478486394,
+      -0.005268642601784295,
+      0.05682624126300757
+    ],
+    "red": [
+      0.3259348634986005,
+      0.093717324648869,
+      0.05863177167298041
+    ],
+    "yellow": [
+      0.3280529814387315,
+      -0.009688632899283345,
+      0.05956832695355778
+    ],
+    "wood": [
+      0.3293346324663262,
+      -0.08024177598973108,
+      0.0571453254544365
+    ],
+    "green": [
+      0.2826804414489299,
+      0.04314348131778374,
+      0.048314495701178656
+    ],
+    "blue": [
+      0.2801361677407382,
+      -0.04774409565187655,
+      0.04622571965356233
+    ]
+  },
+  "goal_status": "Training-demo median nominal in-hand positions; CAD mapping, not measured real block coordinates",
+  "physics_status": "CAD pad-box contact approximation;elliptic Newton withimpratio10/noslip3;identification incomplete",
+  "initial_held_color": "red"
+}

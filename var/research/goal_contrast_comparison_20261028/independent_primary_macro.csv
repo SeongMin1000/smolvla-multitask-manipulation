@@ -1,0 +1,13 @@
+model,source,task,protocol,window,planar_rmse_mm,positive_toward_mm
+BASE575,Original865_Task2,Task2,full_descent_refresh,common40_before_release,11.38501261684675,4.377953794592009
+BASE575,Original865_Task2,Task2,full_descent_refresh,common50_before_release,11.460978567640627,4.3931381028466605
+BASE575,Original865_Task2,Task2,release_chunk,release_last15,7.427937311437477,3.2480964058666557
+BASE575,Task1_branch,Task1,release_chunk,release_last15,49.4191338059776,45.408162896143025
+OFF_040000,Original865_Task2,Task2,full_descent_refresh,common40_before_release,7.50836432341986,2.1727921252698494
+OFF_040000,Original865_Task2,Task2,full_descent_refresh,common50_before_release,7.4578981968512394,2.1493752457863313
+OFF_040000,Original865_Task2,Task2,release_chunk,release_last15,6.196732177155172,1.466734483316435
+OFF_040000,Task1_branch,Task1,release_chunk,release_last15,13.788161313262327,7.36575300894373
+ON_040000,Original865_Task2,Task2,full_descent_refresh,common40_before_release,7.190703214728264,1.8709909935439188
+ON_040000,Original865_Task2,Task2,full_descent_refresh,common50_before_release,7.099738621966049,1.8643622169493614
+ON_040000,Original865_Task2,Task2,release_chunk,release_last15,6.52661271587913,1.4636242271270317
+ON_040000,Task1_branch,Task1,release_chunk,release_last15,13.923291989630892,7.8529726546552325

@@ -1,0 +1,6 @@
+{
+  "models": 7,
+  "episode_horizon_rows": 350,
+  "max_abs_discrepancy_mm": 3.552713678800501e-15,
+  "source": "Raw new forecast arrays + recorded actions + audited URDF/plane/slots; independent accumulation arithmetic"
+}

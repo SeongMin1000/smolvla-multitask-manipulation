@@ -1,0 +1,135 @@
+{
+  "conditions": "same official initial-state indices 0..9, same inference seeds, max 400 steps, chunk 50 execute 10, one training seed",
+  "limitations": "10 rollouts per task; exploratory checkpoint comparison; shared train-only normalization; not proof of harmful task interference",
+  "results": [
+    {
+      "model": "A",
+      "stage": "middle",
+      "steps": 1250,
+      "task": "A",
+      "successes": 1,
+      "episodes": 10,
+      "wrong_goal": 0,
+      "success_ids": [
+        5
+      ],
+      "source": "A_mid_eval/summary.json"
+    },
+    {
+      "model": "A",
+      "stage": "final",
+      "steps": 2500,
+      "task": "A",
+      "successes": 5,
+      "episodes": 10,
+      "wrong_goal": 0,
+      "success_ids": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ],
+      "source": "A_eval/summary.json"
+    },
+    {
+      "model": "B",
+      "stage": "middle",
+      "steps": 1250,
+      "task": "B",
+      "successes": 2,
+      "episodes": 10,
+      "wrong_goal": 0,
+      "success_ids": [
+        3,
+        7
+      ],
+      "source": "B_mid_eval/summary.json"
+    },
+    {
+      "model": "B",
+      "stage": "final",
+      "steps": 2500,
+      "task": "B",
+      "successes": 4,
+      "episodes": 10,
+      "wrong_goal": 0,
+      "success_ids": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "source": "B_eval/summary.json"
+    },
+    {
+      "model": "joint",
+      "stage": "middle",
+      "steps": 2500,
+      "task": "A",
+      "successes": 8,
+      "episodes": 10,
+      "wrong_goal": 0,
+      "success_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "source": "joint_mid_eval/summary.json"
+    },
+    {
+      "model": "joint",
+      "stage": "middle",
+      "steps": 2500,
+      "task": "B",
+      "successes": 4,
+      "episodes": 10,
+      "wrong_goal": 0,
+      "success_ids": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "source": "joint_mid_eval/summary.json"
+    },
+    {
+      "model": "joint",
+      "stage": "final",
+      "steps": 5000,
+      "task": "A",
+      "successes": 4,
+      "episodes": 10,
+      "wrong_goal": 0,
+      "success_ids": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "source": "joint_eval/summary.json"
+    },
+    {
+      "model": "joint",
+      "stage": "final",
+      "steps": 5000,
+      "task": "B",
+      "successes": 5,
+      "episodes": 10,
+      "wrong_goal": 0,
+      "success_ids": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "source": "joint_eval/summary.json"
+    }
+  ]
+}

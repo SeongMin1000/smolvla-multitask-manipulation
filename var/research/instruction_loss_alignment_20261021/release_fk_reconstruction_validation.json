@@ -1,0 +1,7 @@
+{
+  "rows": 525,
+  "baseline575_rows_checked": 105,
+  "max_discrepancy_mm": 2.842170943040401e-14,
+  "source": "Previously generated natural-instruction forecasts; no new predictions or physical movement",
+  "window": "15 commands ending at demonstrated opening; FM and generation noise protocols differ"
+}

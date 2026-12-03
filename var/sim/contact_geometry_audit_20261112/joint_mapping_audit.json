@@ -1,0 +1,129 @@
+{
+  "joint_names": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper"
+  ],
+  "recorded_states": 3978,
+  "roundtrip_max_abs_native": 1.4210854715202004e-14,
+  "offsets_deg": [
+    1.2127882262364549,
+    9.096430301194564,
+    -2.239135737044574,
+    5.331521590776053,
+    -70.5387051852157
+  ],
+  "jaw_unit_mapping": [
+    -0.17453292519943295,
+    2.1542349624615724
+  ],
+  "state_outside_ctrlrange_per_joint": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "ctrlrange_rad": [
+    [
+      -2.01283188204,
+      1.94102932487
+    ],
+    [
+      -1.64738456372,
+      1.90409191093
+    ],
+    [
+      -1.72908029101,
+      1.65091970899
+    ],
+    [
+      -1.64493223435,
+      1.75483493201
+    ],
+    [
+      -3.843908685771304,
+      1.741144920618696
+    ],
+    [
+      -0.174532925199,
+      1.97970203726
+    ]
+  ],
+  "joint_range_rad": [
+    [
+      -2.01283188204,
+      1.94102932487
+    ],
+    [
+      -1.64738456372,
+      1.90409191093
+    ],
+    [
+      -1.72908029101,
+      1.65091970899
+    ],
+    [
+      -1.64493223435,
+      1.75483493201
+    ],
+    [
+      -3.843908685771304,
+      1.741144920618696
+    ],
+    [
+      -0.174532925199,
+      1.97970203726
+    ]
+  ],
+  "max_high_excess_rad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "notes": "First5 deg+offset ->rad, gripper native0..100 affine ->rad. Same converter in set_pose and step. Roundtrip only checks implementation, NOT physical calibration. No joint refit performed.",
+  "max_low_excess_rad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "actions_outside_ctrlrange_per_joint": [
+    0,
+    0,
+    0,
+    36,
+    0,
+    0
+  ],
+  "action_max_clip_first5_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.25941279476924234,
+    0.0
+  ],
+  "set_pose_conversion_matches_ctrl": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

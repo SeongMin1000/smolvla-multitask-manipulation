@@ -1,0 +1,70 @@
+[
+  {
+    "name": "slot_000",
+    "task": "slot",
+    "prompt": "put the red block in the red outlined slot",
+    "seed": 0,
+    "success": true,
+    "stable_last_2s": true,
+    "final": {
+      "red_xyz": [
+        0.08039181956016206,
+        -0.06526513305266214,
+        0.8098922445797833
+      ],
+      "green_xyz": [
+        0.08000000000019902,
+        0.04500000000019906,
+        0.8098922445797833
+      ],
+      "slot": true,
+      "stack": false,
+      "finger_contact": false,
+      "table_contact": true,
+      "support_contact": false,
+      "eef_xyz": [
+        0.07964218784356576,
+        -0.06449780664009067,
+        1.0594549584180981
+      ]
+    },
+    "steps": 420,
+    "video": "slot_000.mp4",
+    "initial_state_hash": "4df20c204584559579ae1f94bf0453b4b4cfeafc0681afe1dcab671ae252c55e",
+    "initial_image_hash": "d861f003d740fede0d54b72df0abab4cafa2e95dd2a26ff8858b49856118acfb"
+  },
+  {
+    "name": "stack_000",
+    "task": "stack",
+    "prompt": "stack the red block on the green block",
+    "seed": 0,
+    "success": true,
+    "stable_last_2s": true,
+    "final": {
+      "red_xyz": [
+        0.08072501896092714,
+        0.044826545224400195,
+        0.8296544506217898
+      ],
+      "green_xyz": [
+        0.08018099665281314,
+        0.04500626869551845,
+        0.8098272424548184
+      ],
+      "slot": false,
+      "stack": true,
+      "finger_contact": false,
+      "table_contact": false,
+      "support_contact": true,
+      "eef_xyz": [
+        0.07955650554292762,
+        0.04543461180899391,
+        1.05946413191203
+      ]
+    },
+    "steps": 420,
+    "video": "stack_000.mp4",
+    "initial_state_hash": "4df20c204584559579ae1f94bf0453b4b4cfeafc0681afe1dcab671ae252c55e",
+    "initial_image_hash": "d861f003d740fede0d54b72df0abab4cafa2e95dd2a26ff8858b49856118acfb"
+  }
+]

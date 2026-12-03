@@ -1,0 +1,57 @@
+{
+  "baseline": "wrist_refine_color_guarded_20261112 per-episode color-only scenes",
+  "variable": "One shared five joint-offset delta across two episodes. Cameras, base position, table, gripper affine mapping, geometry, materials and friction fixed. Blocks are independently Top-estimated before fit.",
+  "fit": [
+    [
+      353,
+      0
+    ],
+    [
+      353,
+      119
+    ],
+    [
+      353,
+      311
+    ],
+    [
+      353,
+      356
+    ],
+    [
+      372,
+      0
+    ],
+    [
+      372,
+      148
+    ],
+    [
+      372,
+      339
+    ],
+    [
+      372,
+      384
+    ]
+  ],
+  "check": [
+    [
+      353,
+      326
+    ],
+    [
+      353,
+      341
+    ],
+    [
+      372,
+      354
+    ],
+    [
+      372,
+      369
+    ]
+  ],
+  "limitations": "Historical reused scenes. Check frames excluded only from this objective, not unseen data. Image-derived block and camera assumptions remain. No policy optimization or real-world performance claim."
+}

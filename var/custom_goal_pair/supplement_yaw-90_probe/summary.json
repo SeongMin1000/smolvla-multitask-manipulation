@@ -1,0 +1,734 @@
+[
+  {
+    "name": "slot_ep0020_attempt01",
+    "task": "slot",
+    "seed": 20281118,
+    "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+    "collector_settings": {
+      "grasp_yaw_degrees": -90.0,
+      "grasp_yaw_zones": [
+        "Z01",
+        "Z02"
+      ]
+    },
+    "order": [
+      "red",
+      "yellow",
+      "wood",
+      "green",
+      "blue"
+    ],
+    "episode_plan": {
+      "episode": 20,
+      "task": "slot",
+      "order": [
+        "red",
+        "yellow",
+        "wood",
+        "green",
+        "blue"
+      ],
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "seed": 20281118,
+      "micro_mm": 2.0,
+      "micro_camera": "agentview",
+      "rows": [
+        [
+          20,
+          "Task 1",
+          1,
+          "RED",
+          "Z02",
+          "좌"
+        ],
+        [
+          20,
+          "Task 1",
+          2,
+          "YELLOW",
+          "Z37",
+          "상"
+        ],
+        [
+          20,
+          "Task 1",
+          3,
+          "WOOD",
+          "Z39",
+          "하"
+        ],
+        [
+          20,
+          "Task 1",
+          4,
+          "GREEN",
+          "Z19",
+          "좌"
+        ],
+        [
+          20,
+          "Task 1",
+          5,
+          "BLUE",
+          "Z34",
+          "좌"
+        ]
+      ],
+      "layout": {
+        "red": {
+          "zone_id": "Z02",
+          "xy": [
+            -0.28750000000000003,
+            -0.22075
+          ],
+          "yaw": -0.05205612696707661,
+          "extent": [
+            0.02101356010566369,
+            0.021013560105663687
+          ],
+          "micro_position": "좌",
+          "offset_xy_m": [
+            -0.0,
+            -0.002
+          ]
+        },
+        "yellow": {
+          "zone_id": "Z37",
+          "xy": [
+            0.0855010788286874,
+            0.031315682196051686
+          ],
+          "yaw": 0.21391907930530557,
+          "extent": [
+            0.023789954098703513,
+            0.023789954098703513
+          ],
+          "micro_position": "상",
+          "offset_xy_m": [
+            -0.001998921171312623,
+            6.568219605168496e-05
+          ]
+        },
+        "wood": {
+          "zone_id": "Z39",
+          "xy": [
+            0.08947354188478757,
+            0.15592575868710293
+          ],
+          "yaw": 0.1340302553098844,
+          "extent": [
+            0.02249321420136631,
+            0.022493214201366307
+          ],
+          "micro_position": "하",
+          "offset_xy_m": [
+            0.0019735418847875484,
+            -0.0003242413128970621
+          ]
+        },
+        "green": {
+          "zone_id": "Z19",
+          "xy": [
+            -0.1375,
+            0.21675
+          ],
+          "yaw": 0.11897052274559838,
+          "extent": [
+            0.022232428416993542,
+            0.022232428416993542
+          ],
+          "micro_position": "좌",
+          "offset_xy_m": [
+            -0.0,
+            -0.002
+          ]
+        },
+        "blue": {
+          "zone_id": "Z34",
+          "xy": [
+            0.08750000000000002,
+            -0.15825
+          ],
+          "yaw": 0.04884320092782377,
+          "extent": [
+            0.020952623813921333,
+            0.020952623813921333
+          ],
+          "micro_position": "좌",
+          "offset_xy_m": [
+            -0.0,
+            -0.002
+          ]
+        }
+      }
+    },
+    "success": true,
+    "failure": null,
+    "last_color": "blue",
+    "last_phase": "stability_check",
+    "frames": 2326,
+    "train_end_exclusive": 2226,
+    "events": [
+      {
+        "color": "red",
+        "event": "lift",
+        "frame": 266
+      },
+      {
+        "color": "red",
+        "event": "placed",
+        "frame": 494
+      },
+      {
+        "color": "yellow",
+        "event": "lift",
+        "frame": 728
+      },
+      {
+        "color": "yellow",
+        "event": "placed",
+        "frame": 932
+      },
+      {
+        "color": "wood",
+        "event": "lift",
+        "frame": 1136
+      },
+      {
+        "color": "wood",
+        "event": "placed",
+        "frame": 1354
+      },
+      {
+        "color": "green",
+        "event": "lift",
+        "frame": 1593
+      },
+      {
+        "color": "green",
+        "event": "placed",
+        "frame": 1801
+      },
+      {
+        "color": "blue",
+        "event": "lift",
+        "frame": 2014
+      },
+      {
+        "color": "blue",
+        "event": "placed",
+        "frame": 2226
+      }
+    ],
+    "final": {
+      "positions": {
+        "red": [
+          -0.07510593359400336,
+          0.07050524228187924,
+          0.8098922445797833
+        ],
+        "yellow": [
+          -0.0761638896226822,
+          0.0004264625186334759,
+          0.8098922445797833
+        ],
+        "wood": [
+          -0.07597484788294859,
+          -0.06992868561741729,
+          0.8098922445797833
+        ],
+        "green": [
+          -0.12796325946224923,
+          0.04121541025758,
+          0.8098922445797833
+        ],
+        "blue": [
+          -0.12659886920519872,
+          -0.03878971497226684,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stack_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": true,
+      "stack": false
+    },
+    "stability": {
+      "stable_seconds": 5,
+      "max_block_motion_mm": 3.415236843329339e-15,
+      "retreat_mm": 210.15264645757364
+    },
+    "initial_state_hash": "cc7e63fe3d755c067990b25c724df91f7a5427e686dacf18eb3e45dc2da7d8a1",
+    "initial_image_hash": null,
+    "prefix_end": 266,
+    "start_zone": null,
+    "target_block": null,
+    "spawn_layout": {
+      "red": {
+        "zone_id": "Z02",
+        "xy": [
+          -0.28750000000000003,
+          -0.22075
+        ],
+        "yaw": -0.05205612696707661,
+        "extent": [
+          0.02101356010566369,
+          0.021013560105663687
+        ],
+        "micro_position": "좌",
+        "offset_xy_m": [
+          -0.0,
+          -0.002
+        ]
+      },
+      "yellow": {
+        "zone_id": "Z37",
+        "xy": [
+          0.0855010788286874,
+          0.031315682196051686
+        ],
+        "yaw": 0.21391907930530557,
+        "extent": [
+          0.023789954098703513,
+          0.023789954098703513
+        ],
+        "micro_position": "상",
+        "offset_xy_m": [
+          -0.001998921171312623,
+          6.568219605168496e-05
+        ]
+      },
+      "wood": {
+        "zone_id": "Z39",
+        "xy": [
+          0.08947354188478757,
+          0.15592575868710293
+        ],
+        "yaw": 0.1340302553098844,
+        "extent": [
+          0.02249321420136631,
+          0.022493214201366307
+        ],
+        "micro_position": "하",
+        "offset_xy_m": [
+          0.0019735418847875484,
+          -0.0003242413128970621
+        ]
+      },
+      "green": {
+        "zone_id": "Z19",
+        "xy": [
+          -0.1375,
+          0.21675
+        ],
+        "yaw": 0.11897052274559838,
+        "extent": [
+          0.022232428416993542,
+          0.022232428416993542
+        ],
+        "micro_position": "좌",
+        "offset_xy_m": [
+          -0.0,
+          -0.002
+        ]
+      },
+      "blue": {
+        "zone_id": "Z34",
+        "xy": [
+          0.08750000000000002,
+          -0.15825
+        ],
+        "yaw": 0.04884320092782377,
+        "extent": [
+          0.020952623813921333,
+          0.020952623813921333
+        ],
+        "micro_position": "좌",
+        "offset_xy_m": [
+          -0.0,
+          -0.002
+        ]
+      }
+    },
+    "video": null,
+    "file": "slot_ep0020_attempt01.hdf5"
+  },
+  {
+    "name": "slot_ep0021_attempt01",
+    "task": "slot",
+    "seed": 20282118,
+    "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+    "collector_settings": {
+      "grasp_yaw_degrees": -90.0,
+      "grasp_yaw_zones": [
+        "Z01",
+        "Z02"
+      ]
+    },
+    "order": [
+      "red",
+      "yellow",
+      "wood",
+      "green",
+      "blue"
+    ],
+    "episode_plan": {
+      "episode": 21,
+      "task": "slot",
+      "order": [
+        "red",
+        "yellow",
+        "wood",
+        "green",
+        "blue"
+      ],
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "seed": 20282118,
+      "micro_mm": 2.0,
+      "micro_camera": "agentview",
+      "rows": [
+        [
+          21,
+          "Task 1",
+          1,
+          "RED",
+          "Z01",
+          "좌"
+        ],
+        [
+          21,
+          "Task 1",
+          2,
+          "YELLOW",
+          "Z44",
+          "상"
+        ],
+        [
+          21,
+          "Task 1",
+          3,
+          "WOOD",
+          "Z06",
+          "좌"
+        ],
+        [
+          21,
+          "Task 1",
+          4,
+          "GREEN",
+          "Z36",
+          "상"
+        ],
+        [
+          21,
+          "Task 1",
+          5,
+          "BLUE",
+          "Z31",
+          "우"
+        ]
+      ],
+      "layout": {
+        "red": {
+          "zone_id": "Z01",
+          "xy": [
+            -0.28750000000000003,
+            -0.28325
+          ],
+          "yaw": 0.09190190352321265,
+          "extent": [
+            0.02175105165999248,
+            0.02175105165999248
+          ],
+          "micro_position": "좌",
+          "offset_xy_m": [
+            -0.0,
+            -0.002
+          ]
+        },
+        "yellow": {
+          "zone_id": "Z44",
+          "xy": [
+            0.16050127127522448,
+            0.031321298560693774
+          ],
+          "yaw": 0.0064552449737161136,
+          "extent": [
+            0.02012868730240892,
+            0.02012868730240892
+          ],
+          "micro_position": "상",
+          "offset_xy_m": [
+            -0.001998728724775575,
+            7.129856069377408e-05
+          ]
+        },
+        "wood": {
+          "zone_id": "Z06",
+          "xy": [
+            -0.21250000000000002,
+            -0.22075
+          ],
+          "yaw": 0.1578909669909745,
+          "extent": [
+            0.022895937075702526,
+            0.022895937075702522
+          ],
+          "micro_position": "좌",
+          "offset_xy_m": [
+            -0.0,
+            -0.002
+          ]
+        },
+        "green": {
+          "zone_id": "Z36",
+          "xy": [
+            0.0855010788286874,
+            -0.031315682196051686
+          ],
+          "yaw": -0.007249946162715855,
+          "extent": [
+            0.020144472038134187,
+            0.02014447203813419
+          ],
+          "micro_position": "상",
+          "offset_xy_m": [
+            -0.001998921171312623,
+            -6.568219605168496e-05
+          ]
+        },
+        "blue": {
+          "zone_id": "Z31",
+          "xy": [
+            0.012500000000000011,
+            0.15825
+          ],
+          "yaw": -0.013261768384271908,
+          "extent": [
+            0.020263468873833766,
+            0.020263468873833766
+          ],
+          "micro_position": "우",
+          "offset_xy_m": [
+            -0.0,
+            0.002
+          ]
+        }
+      }
+    },
+    "success": true,
+    "failure": null,
+    "last_color": "blue",
+    "last_phase": "stability_check",
+    "frames": 2348,
+    "train_end_exclusive": 2248,
+    "events": [
+      {
+        "color": "red",
+        "event": "lift",
+        "frame": 288
+      },
+      {
+        "color": "red",
+        "event": "placed",
+        "frame": 531
+      },
+      {
+        "color": "yellow",
+        "event": "lift",
+        "frame": 795
+      },
+      {
+        "color": "yellow",
+        "event": "placed",
+        "frame": 1012
+      },
+      {
+        "color": "wood",
+        "event": "lift",
+        "frame": 1245
+      },
+      {
+        "color": "wood",
+        "event": "placed",
+        "frame": 1445
+      },
+      {
+        "color": "green",
+        "event": "lift",
+        "frame": 1636
+      },
+      {
+        "color": "green",
+        "event": "placed",
+        "frame": 1850
+      },
+      {
+        "color": "blue",
+        "event": "lift",
+        "frame": 2036
+      },
+      {
+        "color": "blue",
+        "event": "placed",
+        "frame": 2248
+      }
+    ],
+    "final": {
+      "positions": {
+        "red": [
+          -0.07498882527791444,
+          0.07048567693929136,
+          0.8098922445797833
+        ],
+        "yellow": [
+          -0.07620631950947539,
+          0.0005182063066186102,
+          0.8098922445797831
+        ],
+        "wood": [
+          -0.07600393796659127,
+          -0.07007865337140042,
+          0.8098922445797833
+        ],
+        "green": [
+          -0.1279308927397462,
+          0.041404048697444636,
+          0.8098922445797833
+        ],
+        "blue": [
+          -0.12669430616560773,
+          -0.039142694393601456,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stack_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": true,
+      "stack": false
+    },
+    "stability": {
+      "stable_seconds": 5,
+      "max_block_motion_mm": 0.0,
+      "retreat_mm": 210.151646522812
+    },
+    "initial_state_hash": "3bb07e957e7f77b58bb8b583e08a5d2fe6794c08bd709bb3110b724c68f17400",
+    "initial_image_hash": null,
+    "prefix_end": 288,
+    "start_zone": null,
+    "target_block": null,
+    "spawn_layout": {
+      "red": {
+        "zone_id": "Z01",
+        "xy": [
+          -0.28750000000000003,
+          -0.28325
+        ],
+        "yaw": 0.09190190352321265,
+        "extent": [
+          0.02175105165999248,
+          0.02175105165999248
+        ],
+        "micro_position": "좌",
+        "offset_xy_m": [
+          -0.0,
+          -0.002
+        ]
+      },
+      "yellow": {
+        "zone_id": "Z44",
+        "xy": [
+          0.16050127127522448,
+          0.031321298560693774
+        ],
+        "yaw": 0.0064552449737161136,
+        "extent": [
+          0.02012868730240892,
+          0.02012868730240892
+        ],
+        "micro_position": "상",
+        "offset_xy_m": [
+          -0.001998728724775575,
+          7.129856069377408e-05
+        ]
+      },
+      "wood": {
+        "zone_id": "Z06",
+        "xy": [
+          -0.21250000000000002,
+          -0.22075
+        ],
+        "yaw": 0.1578909669909745,
+        "extent": [
+          0.022895937075702526,
+          0.022895937075702522
+        ],
+        "micro_position": "좌",
+        "offset_xy_m": [
+          -0.0,
+          -0.002
+        ]
+      },
+      "green": {
+        "zone_id": "Z36",
+        "xy": [
+          0.0855010788286874,
+          -0.031315682196051686
+        ],
+        "yaw": -0.007249946162715855,
+        "extent": [
+          0.020144472038134187,
+          0.02014447203813419
+        ],
+        "micro_position": "상",
+        "offset_xy_m": [
+          -0.001998921171312623,
+          -6.568219605168496e-05
+        ]
+      },
+      "blue": {
+        "zone_id": "Z31",
+        "xy": [
+          0.012500000000000011,
+          0.15825
+        ],
+        "yaw": -0.013261768384271908,
+        "extent": [
+          0.020263468873833766,
+          0.020263468873833766
+        ],
+        "micro_position": "우",
+        "offset_xy_m": [
+          -0.0,
+          0.002
+        ]
+      }
+    },
+    "video": null,
+    "file": "slot_ep0021_attempt01.hdf5"
+  }
+]

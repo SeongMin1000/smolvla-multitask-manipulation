@@ -1,0 +1,245 @@
+{
+  "purpose": "Continue simulator registration/motor/camera calibration, then native865 tests. No model training, physical robot, forced attachment, source-script creation or active-default overwrite.",
+  "recommended_config": "var/sim/pickup_refinement_20261102/recommended/config.json",
+  "previous_check_replay": {
+    "episodes": [
+      48,
+      372,
+      400
+    ],
+    "active_before": 2,
+    "joint_offsets": 11,
+    "joint_offsets_kp40": 11,
+    "joint_and_wrist_new": 10,
+    "denominator": 15
+  },
+  "fresh_check_replay": {
+    "episodes": [
+      30,
+      380,
+      415
+    ],
+    "active_before": 4,
+    "joint_offsets": 13,
+    "joint_offsets_kp40": 13,
+    "joint_and_wrist_new": 12,
+    "denominator": 15
+  },
+  "combined_replay": {
+    "active_before": 6,
+    "joint_offsets": 24,
+    "joint_offsets_kp40": 24,
+    "joint_and_wrist_new": 22,
+    "denominator": 30,
+    "Task1_joint_offsets": "9/10 vs2/10",
+    "Task2_joint_offsets": "15/20 vs4/20",
+    "scope": "Pickup stage only of uninterrupted recorded-action replay, not slot/stack completion. Original3checks reused; new3checks frozen before first sweep, then reused for geometric candidate diagnosis. No model held-out generalization claim."
+  },
+  "motor_sweep": [
+    {
+      "case": "kp80_kv4",
+      "fit_stable_lifts": 14,
+      "fit_n": 15,
+      "mean_preclose_rmse_deg_first5": [
+        0.7407641844615116,
+        1.055981805726278,
+        3.0338842400227946,
+        0.9374039764732633,
+        0.9180030351210441
+      ],
+      "mean_preclose_jaw_rmse": 0.3426588789650131,
+      "failed": [
+        [
+          0,
+          "blue"
+        ]
+      ]
+    },
+    {
+      "case": "kp40_kv4",
+      "fit_stable_lifts": 15,
+      "fit_n": 15,
+      "mean_preclose_rmse_deg_first5": [
+        0.6025995383252032,
+        1.6291962254276764,
+        2.20378305315605,
+        0.665468948869994,
+        0.3939219773489286
+      ],
+      "mean_preclose_jaw_rmse": 0.22167471552548407,
+      "failed": []
+    },
+    {
+      "case": "kp80_kv8",
+      "fit_stable_lifts": 14,
+      "fit_n": 15,
+      "mean_preclose_rmse_deg_first5": [
+        0.6410843688172032,
+        1.6725324466650733,
+        2.497900174893678,
+        0.6645267553419656,
+        0.4166918903212161
+      ],
+      "mean_preclose_jaw_rmse": 0.24895307147084575,
+      "failed": [
+        [
+          0,
+          "blue"
+        ]
+      ]
+    },
+    {
+      "case": "kp80_kv12",
+      "fit_stable_lifts": 13,
+      "fit_n": 15,
+      "mean_preclose_rmse_deg_first5": [
+        0.5574363755850196,
+        2.663197826776198,
+        2.049415429559437,
+        0.6740533386876795,
+        0.6273708721453237
+      ],
+      "mean_preclose_jaw_rmse": 0.20057717416543544,
+      "failed": [
+        [
+          0,
+          "yellow"
+        ],
+        [
+          0,
+          "blue"
+        ]
+      ]
+    },
+    {
+      "case": "kp80_kv20",
+      "fit_stable_lifts": 13,
+      "fit_n": 15,
+      "mean_preclose_rmse_deg_first5": [
+        0.4418775017780015,
+        4.487343866841965,
+        1.6197830795615609,
+        1.002952368240356,
+        1.479334745703195
+      ],
+      "mean_preclose_jaw_rmse": 0.19637812122567044,
+      "failed": [
+        [
+          0,
+          "red"
+        ],
+        [
+          0,
+          "blue"
+        ]
+      ]
+    },
+    {
+      "case": "kp120_kv8",
+      "fit_stable_lifts": 12,
+      "fit_n": 15,
+      "mean_preclose_rmse_deg_first5": [
+        0.7262976854755536,
+        1.2334965810847998,
+        2.9223603698696405,
+        0.8382864822791732,
+        0.754515942217321
+      ],
+      "mean_preclose_jaw_rmse": 0.3160011704661033,
+      "failed": [
+        [
+          0,
+          "yellow"
+        ],
+        [
+          0,
+          "blue"
+        ],
+        [
+          353,
+          "yellow"
+        ]
+      ]
+    },
+    {
+      "case": "kp40_kv8",
+      "fit_stable_lifts": 14,
+      "fit_n": 15,
+      "mean_preclose_rmse_deg_first5": [
+        0.4896367469821886,
+        3.5217346620958954,
+        1.5497289420519826,
+        0.8981119388224352,
+        1.130780506825632
+      ],
+      "mean_preclose_jaw_rmse": 0.1795165644782036,
+      "failed": [
+        [
+          0,
+          "red"
+        ]
+      ]
+    }
+  ],
+  "native865_task2_same_scene_90s": [
+    {
+      "case": "old_offsets",
+      "seed": 1030,
+      "stable_lifts": 1,
+      "goal_release_proxies": 1
+    },
+    {
+      "case": "old_offsets",
+      "seed": 1031,
+      "stable_lifts": 1,
+      "goal_release_proxies": 1
+    },
+    {
+      "case": "old_offsets",
+      "seed": 1032,
+      "stable_lifts": 0,
+      "goal_release_proxies": 0
+    },
+    {
+      "case": "joint_wrist20",
+      "seed": 1030,
+      "stable_lifts": 1,
+      "goal_release_proxies": 1
+    },
+    {
+      "case": "joint_wrist20",
+      "seed": 1031,
+      "stable_lifts": 2,
+      "goal_release_proxies": 2
+    },
+    {
+      "case": "joint_wrist20",
+      "seed": 1032,
+      "stable_lifts": 1,
+      "goal_release_proxies": 1
+    }
+  ],
+  "native_findings": "Old joint-only offsets: redpickup in2/3noise seeds, each one released inside target by proxy. New joint+wrist constraints: pickup in3/3seeds; one seed reachedyellow, totals4lifts/releases across3runs. No5block stack achieved; scene/noise repeats are not physical evaluation trials. New geometry candidate replays22/30 vs24/30, so keep experimental separately.",
+  "camera_findings": "Camera-only target-corner fits substantially worsen hand silhouette, rejected. Joint+wrist fit improves calibration corner92->42px while lowering full replay robustness.",
+  "selected_offsets_deg": [
+    1.2127882262364549,
+    9.096430301194564,
+    -2.239135737044574,
+    0.7523288279054131,
+    -86.02887478175475
+  ],
+  "default_config_unchanged": true,
+  "task_metadata_correction": "Source root name says task2 but includes mixed data:0/20/30/48Task1,353/372/380/400/415Task2.",
+  "limitations": [
+    "Initial block centers/yaws inferred from real RGB/nominal plane; four background detections manually corrected in total across old/new sets.",
+    "CAD contacts, jaw mapping, masses, motor response, Top/Wrist extrinsics still approximate.",
+    "Policy synchronous35command refresh, not historical async weighted queue.",
+    "Do not treat improved recorded replay as learned model/HIL improvement or reproduced real interference."
+  ],
+  "artifacts": {
+    "before_after_image": "var/sim/pickup_refinement_20261102/model_before_after.jpg",
+    "fresh_checks": "var/sim/pickup_refinement_20261102/fresh_checks/results.json",
+    "new_joint_candidate": "var/sim/pickup_refinement_20261102/joint_wrist_fit/pixelscale20/config.json",
+    "paired_model_trials": "var/sim/pickup_refinement_20261102/joint_wrist_native865/results.json"
+  }
+}

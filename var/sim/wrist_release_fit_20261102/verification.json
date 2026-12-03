@@ -1,0 +1,15 @@
+{
+  "baseline_source_json_semantically_identical": true,
+  "baseline_source_exact_bytes_unchanged_from_previous_diagnosis": true,
+  "baseline_source_sha256": "dc4571b448beca034f86467aedd0c79f33d9823a1087af184613f57cda4c96eb",
+  "active_project_config_unchanged": true,
+  "new_policy_or_environment_source_changes": false,
+  "new_model_training": false,
+  "new_source_scripts": false,
+  "finite_static_chunks": 200,
+  "finite_closed_loop_runs": 5,
+  "closed_loop_steps_each": 5400,
+  "physics_mapping_unchanged_in_camera_comparison": true,
+  "counterfactual_caveat": "Modified gripper command during replay only, explicitly diagnostic; not native policy/model success.",
+  "counterfactual_first5_commands_exact": true
+}

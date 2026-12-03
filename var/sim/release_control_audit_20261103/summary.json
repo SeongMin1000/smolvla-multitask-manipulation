@@ -1,0 +1,239 @@
+{
+  "scope": "Native865 Task2 180s; cap from current robot script, not verified historical run; synchronous35 refresh; no scripted actions",
+  "rows": [
+    {
+      "name": "capNone_seed1030",
+      "cap": null,
+      "seed": 1030,
+      "wall_s": 29.813940986059606,
+      "changed_fraction": 0.0,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.5,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 5.417870968042657
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "name": "capNone_seed1031",
+      "cap": null,
+      "seed": 1031,
+      "wall_s": 29.80800046911463,
+      "changed_fraction": 0.0,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.733333333333333,
+          "first_release_proxy_s": 33.8,
+          "final_goal_cm": 4.248005972243614
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "name": "capNone_seed1032",
+      "cap": null,
+      "seed": 1032,
+      "wall_s": 30.086935569066554,
+      "changed_fraction": 0.0,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.933333333333334,
+          "first_release_proxy_s": 143.5,
+          "final_goal_cm": 2.7020027287803803
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "name": "cap1.75_seed1030",
+      "cap": 1.75,
+      "seed": 1030,
+      "wall_s": 30.28422664408572,
+      "changed_fraction": 0.24944444444444444,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.5,
+          "first_release_proxy_s": 120.1,
+          "final_goal_cm": 3.3547835288047057
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "name": "cap1.75_seed1031",
+      "cap": 1.75,
+      "seed": 1031,
+      "wall_s": 29.837282224092633,
+      "changed_fraction": 0.1862962962962963,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.733333333333333,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 5.574081377017965
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "name": "cap1.75_seed1032",
+      "cap": 1.75,
+      "seed": 1032,
+      "wall_s": 30.283136445097625,
+      "changed_fraction": 0.21888888888888888,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 7.566666666666666,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 1.5385127917657722
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    }
+  ]
+}

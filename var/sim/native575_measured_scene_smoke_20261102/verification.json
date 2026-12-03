@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "model_and_processor": "native575285k",
+  "native_chunk": 50,
+  "refresh": 35,
+  "actual_predictions": 3,
+  "steps": 72,
+  "sim_seconds": 2.4,
+  "queries_match_live_trace": true,
+  "all_trace_transitions_continuous": true,
+  "both_cameras_all_query_hashes_unique": true,
+  "video_frames": 72,
+  "video_fps": 30.0,
+  "physical_success_claim": false
+}

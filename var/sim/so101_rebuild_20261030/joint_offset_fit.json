@@ -1,0 +1,186 @@
+{
+  "offsets_degrees": [
+    -4.556893254658294,
+    -5.5664394978034215,
+    15.553530585463742,
+    -1.809372927124721,
+    -22.448262894389572
+  ],
+  "fit_episodes": [
+    625,
+    745,
+    805
+  ],
+  "evaluations": 830,
+  "rows": [
+    {
+      "episode": 625,
+      "frame": 0,
+      "fit": true,
+      "before_IoU": 0.4642289348171701,
+      "after_IoU": 0.3685990338164251
+    },
+    {
+      "episode": 625,
+      "frame": 97,
+      "fit": true,
+      "before_IoU": 0.4794238683127572,
+      "after_IoU": 0.47408431237042153
+    },
+    {
+      "episode": 625,
+      "frame": 147,
+      "fit": true,
+      "before_IoU": 0.4781474233529028,
+      "after_IoU": 0.50580997949419
+    },
+    {
+      "episode": 625,
+      "frame": 186,
+      "fit": true,
+      "before_IoU": 0.4799749687108886,
+      "after_IoU": 0.4961089494163424
+    },
+    {
+      "episode": 705,
+      "frame": 0,
+      "fit": false,
+      "before_IoU": 0.3203315455875183,
+      "after_IoU": 0.5209251101321586
+    },
+    {
+      "episode": 705,
+      "frame": 67,
+      "fit": false,
+      "before_IoU": 0.3452520515826495,
+      "after_IoU": 0.4813624678663239
+    },
+    {
+      "episode": 705,
+      "frame": 117,
+      "fit": false,
+      "before_IoU": 0.35720375106564367,
+      "after_IoU": 0.43214285714285716
+    },
+    {
+      "episode": 705,
+      "frame": 156,
+      "fit": false,
+      "before_IoU": 0.3881578947368421,
+      "after_IoU": 0.45858761987794244
+    },
+    {
+      "episode": 685,
+      "frame": 0,
+      "fit": false,
+      "before_IoU": 0.28941865328314514,
+      "after_IoU": 0.37782909930715936
+    },
+    {
+      "episode": 685,
+      "frame": 78,
+      "fit": false,
+      "before_IoU": 0.2505813953488372,
+      "after_IoU": 0.37492391965916005
+    },
+    {
+      "episode": 685,
+      "frame": 128,
+      "fit": false,
+      "before_IoU": 0.39070048309178745,
+      "after_IoU": 0.4367213114754098
+    },
+    {
+      "episode": 685,
+      "frame": 167,
+      "fit": false,
+      "before_IoU": 0.3892576946288473,
+      "after_IoU": 0.4496021220159151
+    },
+    {
+      "episode": 745,
+      "frame": 0,
+      "fit": true,
+      "before_IoU": 0.3112745098039216,
+      "after_IoU": 0.5035460992907801
+    },
+    {
+      "episode": 745,
+      "frame": 67,
+      "fit": true,
+      "before_IoU": 0.2987630827783064,
+      "after_IoU": 0.4308560677328316
+    },
+    {
+      "episode": 745,
+      "frame": 117,
+      "fit": true,
+      "before_IoU": 0.33848953594176523,
+      "after_IoU": 0.47076023391812866
+    },
+    {
+      "episode": 745,
+      "frame": 156,
+      "fit": true,
+      "before_IoU": 0.3881578947368421,
+      "after_IoU": 0.5297891842346472
+    },
+    {
+      "episode": 826,
+      "frame": 0,
+      "fit": false,
+      "before_IoU": 0.37235612395474665,
+      "after_IoU": 0.4205508474576271
+    },
+    {
+      "episode": 826,
+      "frame": 87,
+      "fit": false,
+      "before_IoU": 0.28824049513704686,
+      "after_IoU": 0.40644038294168844
+    },
+    {
+      "episode": 826,
+      "frame": 137,
+      "fit": false,
+      "before_IoU": 0.3333333333333333,
+      "after_IoU": 0.43529411764705883
+    },
+    {
+      "episode": 826,
+      "frame": 176,
+      "fit": false,
+      "before_IoU": 0.3159937888198758,
+      "after_IoU": 0.43137254901960786
+    },
+    {
+      "episode": 805,
+      "frame": 0,
+      "fit": true,
+      "before_IoU": 0.3215087561742254,
+      "after_IoU": 0.4259168704156479
+    },
+    {
+      "episode": 805,
+      "frame": 96,
+      "fit": true,
+      "before_IoU": 0.27123050259965337,
+      "after_IoU": 0.4010327022375215
+    },
+    {
+      "episode": 805,
+      "frame": 146,
+      "fit": true,
+      "before_IoU": 0.3035190615835777,
+      "after_IoU": 0.44637223974763407
+    },
+    {
+      "episode": 805,
+      "frame": 185,
+      "fit": true,
+      "before_IoU": 0.3290273556231003,
+      "after_IoU": 0.46568627450980393
+    }
+  ],
+  "status": "Image-derived CAD/encoder alignment; not uniquely identified physical joint zeros or policy efficacy"
+}

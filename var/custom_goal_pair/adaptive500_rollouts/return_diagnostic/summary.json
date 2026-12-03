@@ -1,0 +1,278 @@
+[
+  {
+    "folder": "rollout_train_125000",
+    "episode": 180,
+    "task": "slot",
+    "home_xyz": [
+      -0.1027682938989812,
+      -5.6448632335819905e-12,
+      1.0110438715851893
+    ],
+    "replay_max_block_position_error_m": 0.0,
+    "first_red_goal_s": 17.6,
+    "first_after_red_within20mm_home_s": null,
+    "min_after_red_home_distance_mm": 175.34100163559626,
+    "late_median_home_distance_mm": 220.67500658887764,
+    "late_close_command_fraction": 0.9925,
+    "late_red_contact_fraction": 1.0,
+    "late_median_action": [
+      0.005091751227155328,
+      -0.001159613544587046,
+      -0.0018984030466526747,
+      3.6477285902947187e-06,
+      0.0007096299668774009,
+      0.0003069068043259904,
+      0.9621500372886658
+    ],
+    "snapshots": [
+      {
+        "step": 400,
+        "eef_xyz": [
+          -0.07382716821317806,
+          0.07002247735522546,
+          0.8180050010953891
+        ],
+        "home_distance_mm": 207.37584625913618,
+        "gripper_qpos": [
+          0.019581480030190796,
+          -0.019472081109110615
+        ],
+        "gripper_command": -1.0068726539611816,
+        "red_contact": true,
+        "red_goal": false
+      },
+      {
+        "step": 600,
+        "eef_xyz": [
+          -0.06771489649058578,
+          0.0715599115153514,
+          0.8099101620688351
+        ],
+        "home_distance_mm": 216.34308565464448,
+        "gripper_qpos": [
+          0.027709445256536878,
+          -0.027725050661067435
+        ],
+        "gripper_command": -0.029015354812145233,
+        "red_contact": false,
+        "red_goal": true
+      },
+      {
+        "step": 1200,
+        "eef_xyz": [
+          -0.06289291406605588,
+          0.07169844616095875,
+          0.8157116098812299
+        ],
+        "home_distance_mm": 211.86176049941028,
+        "gripper_qpos": [
+          0.01977716875164089,
+          -0.019680713109908946
+        ],
+        "gripper_command": -0.9766165018081665,
+        "red_contact": true,
+        "red_goal": false
+      },
+      {
+        "step": 3000,
+        "eef_xyz": [
+          -0.047385753596479244,
+          0.07140417418846887,
+          0.809847291094597
+        ],
+        "home_distance_mm": 220.55803287073672,
+        "gripper_qpos": [
+          0.01957752077849869,
+          -0.019539649238661975
+        ],
+        "gripper_command": 0.9596280455589294,
+        "red_contact": true,
+        "red_goal": false
+      }
+    ]
+  },
+  {
+    "folder": "rollout_train_125000",
+    "episode": 390,
+    "task": "slot",
+    "home_xyz": [
+      -0.1027682938989812,
+      -5.6448632335819905e-12,
+      1.0110438715851893
+    ],
+    "replay_max_block_position_error_m": 0.0,
+    "first_red_goal_s": 21.1,
+    "first_after_red_within20mm_home_s": null,
+    "min_after_red_home_distance_mm": 183.59690323531612,
+    "late_median_home_distance_mm": 186.06786694727623,
+    "late_close_command_fraction": 1.0,
+    "late_red_contact_fraction": 0.0,
+    "late_median_action": [
+      0.0017039375379681587,
+      -0.0004962479579262435,
+      0.0003443131718086079,
+      1.539987715659663e-05,
+      0.00041437262552790344,
+      -0.0010571109014563262,
+      1.0075966715812683
+    ],
+    "snapshots": [
+      {
+        "step": 400,
+        "eef_xyz": [
+          -0.07485617500384091,
+          0.07247036513051457,
+          0.8343128043082948
+        ],
+        "home_distance_mm": 193.04121410987582,
+        "gripper_qpos": [
+          0.019465611971694635,
+          -0.01946792840432868
+        ],
+        "gripper_command": 0.9918443560600281,
+        "red_contact": true,
+        "red_goal": false
+      },
+      {
+        "step": 600,
+        "eef_xyz": [
+          -0.07021052469454522,
+          0.07262610178142175,
+          0.8098029124517974
+        ],
+        "home_distance_mm": 216.4081390088695,
+        "gripper_qpos": [
+          0.019443895378882626,
+          -0.019461882004354877
+        ],
+        "gripper_command": -0.9372832775115967,
+        "red_contact": true,
+        "red_goal": false
+      },
+      {
+        "step": 1200,
+        "eef_xyz": [
+          -0.11957996452618141,
+          -0.008547199006121827,
+          0.8250432255688296
+        ],
+        "home_distance_mm": 186.95434522506923,
+        "gripper_qpos": [
+          0.00047219017691002953,
+          -0.0005275805936065101
+        ],
+        "gripper_command": 1.023094654083252,
+        "red_contact": false,
+        "red_goal": true
+      },
+      {
+        "step": 3000,
+        "eef_xyz": [
+          -0.11824678874463647,
+          -0.00596012570173797,
+          0.8248553780712369
+        ],
+        "home_distance_mm": 186.92581955951215,
+        "gripper_qpos": [
+          0.00046975473951476297,
+          -0.0005300401433835003
+        ],
+        "gripper_command": 1.0165295600891113,
+        "red_contact": false,
+        "red_goal": true
+      }
+    ]
+  },
+  {
+    "folder": "rollout_125000",
+    "episode": 50,
+    "task": "stack",
+    "home_xyz": [
+      -0.1027682938989812,
+      -5.6448632335819905e-12,
+      1.0110438715851893
+    ],
+    "replay_max_block_position_error_m": 0.0,
+    "first_red_goal_s": 18.95,
+    "first_after_red_within20mm_home_s": null,
+    "min_after_red_home_distance_mm": 67.66314341548329,
+    "late_median_home_distance_mm": 68.71492880700907,
+    "late_close_command_fraction": 1.0,
+    "late_red_contact_fraction": 0.0,
+    "late_median_action": [
+      0.0009959295275621116,
+      -0.0020514801144599915,
+      0.0018790255417115986,
+      0.00020468748698476702,
+      0.00016371942911064252,
+      0.00046696135541424155,
+      0.9919922947883606
+    ],
+    "snapshots": [
+      {
+        "step": 400,
+        "eef_xyz": [
+          -0.1008132230673541,
+          0.0005635375672687241,
+          0.8162853770324685
+        ],
+        "home_distance_mm": 194.76912249377446,
+        "gripper_qpos": [
+          0.03055716381140409,
+          -0.030558735450172715
+        ],
+        "gripper_command": -0.005063183605670929,
+        "red_contact": false,
+        "red_goal": true
+      },
+      {
+        "step": 600,
+        "eef_xyz": [
+          -0.11622629896964504,
+          -0.01357947473250001,
+          0.9388356300833461
+        ],
+        "home_distance_mm": 74.69638662698358,
+        "gripper_qpos": [
+          0.0004883228025913008,
+          -0.0005114655024072063
+        ],
+        "gripper_command": 1.0213587284088135,
+        "red_contact": false,
+        "red_goal": true
+      },
+      {
+        "step": 1200,
+        "eef_xyz": [
+          -0.11279596781201645,
+          -0.011556096909567163,
+          0.9446947730379608
+        ],
+        "home_distance_mm": 68.09038476751947,
+        "gripper_qpos": [
+          0.0004909585990734692,
+          -0.0005088187022912579
+        ],
+        "gripper_command": 1.0009177923202515,
+        "red_contact": false,
+        "red_goal": true
+      },
+      {
+        "step": 3000,
+        "eef_xyz": [
+          -0.11406046261637588,
+          -0.011780940486402467,
+          0.9438872440190696
+        ],
+        "home_distance_mm": 69.110898265091,
+        "gripper_qpos": [
+          0.0004902855588320483,
+          -0.0005094955264533166
+        ],
+        "gripper_command": 1.0042717456817627,
+        "red_contact": false,
+        "red_goal": true
+      }
+    ]
+  }
+]

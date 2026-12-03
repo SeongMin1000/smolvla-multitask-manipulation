@@ -1,0 +1,19 @@
+{
+  "episodes": 75,
+  "layouts": 25,
+  "frames": 26850,
+  "per_task": {
+    "left": 25,
+    "center": 25,
+    "right": 25
+  },
+  "fps": 20,
+  "resolution": [
+    512,
+    512
+  ],
+  "calculated_eval_coordinate_overlap": 0,
+  "all_actions_and_states_match_raw": true,
+  "checked_camera_frames": 450,
+  "max_checked_image_mae_0_255": 0.3836517333984375
+}

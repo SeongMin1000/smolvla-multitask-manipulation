@@ -1,0 +1,11 @@
+{
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "prompt": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+  "seeds": [
+    1030,
+    1031,
+    1032
+  ],
+  "comparison": "Corrected geometry before/after wrist camera only; real-wrist substitution at release diagnostic. Identical raw states, blocks, Top, seed. Baseline fixed common FK for all conditions.",
+  "selection": "Require release MAE and commonFK height error not worsen, inspect initial/pickup; no inference-based camera refit. Static predictions only, not closed-loop success."
+}

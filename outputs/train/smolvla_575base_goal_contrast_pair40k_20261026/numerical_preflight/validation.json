@@ -1,0 +1,37 @@
+{
+  "native_fm_scalar_max_diff": 0.0,
+  "selected_native_gradient_max_diff": 0.0,
+  "selected_gradient_names": [
+    "model.vlm_with_expert.vlm.model.text_model.layers.15.input_layernorm.weight",
+    "model.state_proj.weight",
+    "model.action_out_proj.weight"
+  ],
+  "native_forecast_max_diff": 0.0,
+  "query_change_under_action_noise_time_corruption": 0.0,
+  "query_change_when_instruction_swapped": 0.06005848944187164,
+  "native_fm_grad_norms": {
+    "vision": 41.45619006359733,
+    "fusion": 5.264734883094899,
+    "action_expert": 14.708613039771006,
+    "state": 9.395990366449045
+  },
+  "unweighted_aux_grad_norms": {
+    "vision": 8.602779731897032,
+    "fusion": 2.766217142534781,
+    "action_expert": 0.0,
+    "state": 1.3858344092406
+  },
+  "weighted_aux_to_fm_fusion_gradient_ratio_at_peak_lambda": 0.005254238255029943,
+  "auxiliary_updates_actual_fusion": true,
+  "auxiliary_only_update_normalized_action_max_change": 0.4684906005859375,
+  "native_save_reload_forecast_max_diff": 0.0,
+  "peak_allocated_gib": 6.883242607116699,
+  "efficacy_result": false,
+  "training_weights_reused": false,
+  "plan_sha256": "189673196ba4206ad083e98f7e1a611fdf7269068eea70827283f1a166c735a4",
+  "limits": [
+    "Small execution smoke, not proof of reduced placement bias",
+    "Full-image targets include arm/background",
+    "Pre-release goals do not establish successful block placement"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "BASE575": {
+    "unchanged_weights": true,
+    "native_scalar_max": 0.0,
+    "repeat_max": 0.0,
+    "identical_prompt_control_max": 0.0,
+    "paired_sensor_action_noise_checks": 23,
+    "seconds": 11.540724616032094
+  }
+}

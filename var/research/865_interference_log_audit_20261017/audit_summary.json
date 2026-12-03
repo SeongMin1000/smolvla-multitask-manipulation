@@ -1,0 +1,30 @@
+{
+  "original_run": "eslabtailscale-eslab/lerobot-so101-grad/z3vv2w8b",
+  "history_rows": 750,
+  "logging_interval_steps": 200,
+  "task_specific_loss_logged": false,
+  "task_specific_gradient_logged": false,
+  "module_gradient_logged": false,
+  "physical_success_logged": false,
+  "model_artifacts_steps": [
+    10000,
+    20000,
+    30000,
+    40000,
+    50000,
+    60000,
+    70000,
+    80000,
+    90000,
+    100000,
+    110000,
+    120000,
+    130000,
+    140000,
+    150000
+  ],
+  "artifact_contents": "model.safetensors only; no optimizer/RNG/processor artifacts",
+  "local_867_runs_are_distinct": true,
+  "module_screen_scope": "Retrospective865 expert-only gradients on later correctedPlacement branch,30 conditions,not original historical training and not spatial-bias causality.",
+  "module_screen_source": "outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/module_pcgrad_screen_v1_20261016/module_geometry.csv"
+}

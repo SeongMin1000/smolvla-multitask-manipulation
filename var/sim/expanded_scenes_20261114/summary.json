@@ -1,0 +1,34 @@
+{
+  "denominator_each": 8,
+  "totals": {
+    "model_current": {
+      "red_grasp_s": 6,
+      "red_placed_s": 3,
+      "clearance_s": 3,
+      "yellow_approach_s": 3,
+      "yellow_bilateral_lift_s": 3
+    },
+    "model_cumulative": {
+      "red_grasp_s": 6,
+      "red_placed_s": 5,
+      "clearance_s": 5,
+      "yellow_approach_s": 4,
+      "yellow_bilateral_lift_s": 4
+    },
+    "replay_current": {
+      "red_grasp_s": 6,
+      "red_placed_s": 6,
+      "clearance_s": 6,
+      "yellow_approach_s": 6,
+      "yellow_bilateral_lift_s": 5
+    },
+    "replay_cumulative": {
+      "red_grasp_s": 6,
+      "red_placed_s": 6,
+      "clearance_s": 6,
+      "yellow_approach_s": 6,
+      "yellow_bilateral_lift_s": 5
+    }
+  },
+  "limitations": "One seed,35s diagnostic; clearance not exactobserve; nofive-stack/realperformance claim."
+}

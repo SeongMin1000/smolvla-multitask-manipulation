@@ -1,0 +1,127 @@
+{
+  "samples": [
+    {
+      "frame": 311,
+      "camera": "top",
+      "finger": 0,
+      "samples": 1024
+    },
+    {
+      "frame": 311,
+      "camera": "top",
+      "finger": 1,
+      "samples": 272
+    },
+    {
+      "frame": 311,
+      "camera": "wrist",
+      "finger": 0,
+      "samples": 53883
+    },
+    {
+      "frame": 311,
+      "camera": "wrist",
+      "finger": 1,
+      "samples": 0
+    },
+    {
+      "frame": 326,
+      "camera": "top",
+      "finger": 0,
+      "samples": 1075
+    },
+    {
+      "frame": 326,
+      "camera": "top",
+      "finger": 1,
+      "samples": 373
+    },
+    {
+      "frame": 326,
+      "camera": "wrist",
+      "finger": 0,
+      "samples": 54937
+    },
+    {
+      "frame": 326,
+      "camera": "wrist",
+      "finger": 1,
+      "samples": 0
+    },
+    {
+      "frame": 341,
+      "camera": "top",
+      "finger": 0,
+      "samples": 995
+    },
+    {
+      "frame": 341,
+      "camera": "top",
+      "finger": 1,
+      "samples": 327
+    },
+    {
+      "frame": 341,
+      "camera": "wrist",
+      "finger": 0,
+      "samples": 54946
+    },
+    {
+      "frame": 341,
+      "camera": "wrist",
+      "finger": 1,
+      "samples": 0
+    },
+    {
+      "frame": 356,
+      "camera": "top",
+      "finger": 0,
+      "samples": 1217
+    },
+    {
+      "frame": 356,
+      "camera": "top",
+      "finger": 1,
+      "samples": 613
+    },
+    {
+      "frame": 356,
+      "camera": "wrist",
+      "finger": 0,
+      "samples": 55171
+    },
+    {
+      "frame": 356,
+      "camera": "wrist",
+      "finger": 1,
+      "samples": 0
+    }
+  ],
+  "fit_episode": 353,
+  "heldout_episode": 372,
+  "method": "32x32 UV log RGB gain bins; Gaussian sigma1.2; zero-gain prior count25/bin; gain clamp .5..2; both cameras; unaligned overlap masks, approximate appearance only",
+  "total_samples_per_finger": [
+    223248.0,
+    1585.0
+  ],
+  "red_material": {
+    "old": [
+      0.435217391304,
+      0.131538461538,
+      0.132558139535,
+      1.0
+    ],
+    "new": [
+      0.511936608209661,
+      0.12781848242210633,
+      0.14850764830258023,
+      1.0
+    ],
+    "gain": [
+      1.1762779209621992,
+      0.9717194570135747,
+      1.1203208556149733
+    ],
+    "note": "Color correction only, existing face lighting and edges preserved; no geometry or contact change."
+  }
+}

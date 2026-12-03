@@ -1,0 +1,7 @@
+{
+  "command": "check-expert",
+  "output": "var/custom_goal_pair/three_slot_pilot_20261123/eval",
+  "layouts": 10,
+  "offset": 0,
+  "image_size": 512
+}

@@ -1,0 +1,67 @@
+{
+  "episodes": [
+    {
+      "episode": 2,
+      "task": "slot",
+      "success": false,
+      "steps": 2,
+      "placed_order": [],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            0.16249999999998072,
+            0.029250000000253087,
+            0.8097816794972423
+          ],
+          "yellow": [
+            0.08750000000002692,
+            -0.21674999999977276,
+            0.8097816794972423
+          ],
+          "wood": [
+            -0.2875000000002555,
+            -0.28125000000019446,
+            0.8097816794972423
+          ],
+          "green": [
+            0.010522794932907413,
+            0.15655109819574312,
+            0.8097816794972423
+          ],
+          "blue": [
+            -0.13948257818437182,
+            -0.15651340794492086,
+            0.8097816794972423
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 0,
+      "video": "slot_002.mp4"
+    }
+  ],
+  "max_steps": 2,
+  "chunk": 50,
+  "replan": 10,
+  "criterion": "all five correct goals continuously 5s, <=2mm motion, >=10cm final retreat, first goal arrivals in prescribed color order",
+  "scope": "validation layouts; not independent final test",
+  "rates": {
+    "slot": 0.0,
+    "stack": 0.0
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "status": "draft calibration; not policy-valid or real-world validated",
+  "cad": "project/assets/simulation/so101",
+  "units": "first5 degrees;gripper0..100;positions metres",
+  "jaw_unit_mapping": [
+    -0.17453292519943295,
+    2.1542349624615724
+  ],
+  "jaw_range_rad": [
+    -0.17453292519943295,
+    1.9797020372621394
+  ],
+  "jaw_mapping_status": "Encoder-span prior from saved follower calibration; CAD zero/historical calibration correspondence unverified",
+  "motor_kp": 80,
+  "motor_kv": 4,
+  "motor_status": "Unidentified prior; validate recorded state/action tracking before efficacy",
+  "block_mass_kg": 0.03,
+  "block_friction": [
+    1,
+    0.01,
+    0.001
+  ],
+  "materials": {
+    "board": [
+      0.91,
+      0.91,
+      0.88,
+      1
+    ],
+    "border": [
+      0.035,
+      0.03,
+      0.035,
+      1
+    ],
+    "red": [
+      0.66,
+      0.12,
+      0.1,
+      1
+    ],
+    "yellow": [
+      0.8,
+      0.68,
+      0.07,
+      1
+    ],
+    "wood": [
+      0.6,
+      0.48,
+      0.32,
+      1
+    ],
+    "green": [
+      0.06,
+      0.25,
+      0.12,
+      1
+    ],
+    "blue": [
+      0.04,
+      0.05,
+      0.17,
+      1
+    ]
+  },
+  "initial_state": [
+    -13.186813354492188,
+    63.69230651855469,
+    -60.52747344970703,
+    30.329669952392578,
+    -19.868131637573242,
+    24.145299911499023
+  ],
+  "initial_blocks": {
+    "red": {
+      "position": [
+        0.39026229589694506,
+        0.09855371823969818,
+        0.0101
+      ],
+      "yaw_rad": 0,
+      "estimated_from_pixel": [
+        417.25994873046875,
+        384.82000732421875
+      ]
+    },
+    "yellow": {
+      "position": [
+        0.12130097638228232,
+        -0.10172028427831509,
+        0.0101
+      ],
+      "yaw_rad": 0,
+      "estimated_from_pixel": [
+        230.25003051757812,
+        167.75001525878906
+      ]
+    },
+    "wood": {
+      "position": [
+        0.20727241881395397,
+        -0.2179010135038959,
+        0.0101
+      ],
+      "yaw_rad": 0,
+      "estimated_from_pixel": [
+        121.0,
+        227.5
+      ]
+    },
+    "green": {
+      "position": [
+        0.11797729299437831,
+        0.25879402643073507,
+        0.0101
+      ],
+      "yaw_rad": 0,
+      "estimated_from_pixel": [
+        530.1390380859375,
+        166.76626586914062
+      ]
+    },
+    "blue": {
+      "position": [
+        0.3366766516882116,
+        0.12823149945474213,
+        0.0101
+      ],
+      "yaw_rad": 0,
+      "estimated_from_pixel": [
+        441.6999816894531,
+        334.0999755859375
+      ]
+    }
+  },
+  "table": {
+    "height_m": 0,
+    "target_center_m": [
+      0.23812655616456357,
+      0.005565790160150949,
+      0.0002
+    ],
+    "target_width_m": 0.1,
+    "target_length_m": 0.2,
+    "border_m": 0.015,
+    "checker": {
+      "back_x_m": 0.46,
+      "left_y_m": -0.4,
+      "rows": 4,
+      "columns": 28,
+      "square_m": 0.03
+    }
+  },
+  "cameras": {
+    "top": {
+      "position": [
+        0.6070159662078969,
+        -0.006004272214856087,
+        0.6231195289046174
+      ],
+      "xyaxes": [
+        0.006245181858674953,
+        0.9998828433787446,
+        0.013974878188693807,
+        -0.8437139836167593,
+        -0.0022326660641450724,
+        0.5367883466057966
+      ],
+      "fovy": 40.92281555024645,
+      "focal_px": 643.2296056136516,
+      "principal_point": [
+        320.0,
+        240.0
+      ],
+      "opencv_rvec": [
+        1.8967403454940592,
+        1.8926166573329384,
+        -0.5366821492826039
+      ],
+      "opencv_tvec": [
+        -0.006495375838915621,
+        -0.1776511517749345,
+        0.8515751641424258
+      ]
+    },
+    "wrist": {
+      "position": [
+        0,
+        -0.055,
+        0.015
+      ],
+      "xyaxes": [
+        0.9913,
+        0.0875,
+        0.0988,
+        -0.0552,
+        0.955,
+        -0.2914
+      ],
+      "fovy": 70,
+      "status": "Unfitted prior; must compare dataset"
+    }
+  }
+}

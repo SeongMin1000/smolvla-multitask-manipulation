@@ -1,0 +1,17 @@
+{
+  "pid": 1124524,
+  "output": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019",
+  "seeds": [
+    1001,
+    1002
+  ],
+  "completed_training_runs": 4,
+  "total_training_runs": 4,
+  "state": "complete",
+  "updated": "2026-10-20T22:45:42+0900",
+  "tool": "summarize_smolvla_575_seed_replication.py",
+  "child_pid": 2324661,
+  "log": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/aggregation.log",
+  "seed": null,
+  "arm": null
+}

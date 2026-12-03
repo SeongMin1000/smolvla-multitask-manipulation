@@ -1,0 +1,11 @@
+{
+  "state": "complete",
+  "report": "diagnostic_report.txt",
+  "plot": "proxy_native_denoising_curves.png",
+  "new_source_and_pinned_inputs_unchanged": true,
+  "new_tests": 4,
+  "position_geometry_and_trace_tests_passed": 14,
+  "training_performed": false,
+  "primary_added_scene_forecasts_exactly_reproduced": true,
+  "clean_task2_nonbitwise_difference_documented": true
+}

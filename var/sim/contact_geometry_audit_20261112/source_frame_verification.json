@@ -1,0 +1,22 @@
+[
+  {
+    "episode": 353,
+    "frame": 0,
+    "matches_previous_exact_frame": true
+  },
+  {
+    "episode": 372,
+    "frame": 0,
+    "matches_previous_exact_frame": true
+  },
+  {
+    "episode": 353,
+    "frame": 119,
+    "matches_previous_exact_frame": true
+  },
+  {
+    "episode": 372,
+    "frame": 148,
+    "matches_previous_exact_frame": true
+  }
+]

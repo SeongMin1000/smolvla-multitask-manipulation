@@ -1,0 +1,37 @@
+{
+  "updated": "2026-10-28T12:23:41+0900",
+  "new_and_goal_contrast_tests_passed": 21,
+  "runtime_and_mock_robot_tests_passed": 10,
+  "ruff_check_and_format": "passed",
+  "project_python_memory_compile": 66,
+  "json_configs_valid": 26,
+  "shell_syntax_valid": 20,
+  "native_evaluation_wiring": "3models56contexts; baseline max difference0; all weights unchanged",
+  "runtime_diagnostic": {
+    "PASS": 15,
+    "SKIP": 3,
+    "FAIL": 0,
+    "report": "var/diagnostics/regression_20261028_122156/report.json"
+  },
+  "setup_checker": "Known preexisting active.env missing; explicit plan used",
+  "all_pinned_sources_and_inputs": "unchanged",
+  "training_status_at_verification": {
+    "state": "training",
+    "mode": "ON",
+    "pid": 1948381,
+    "step": 150,
+    "total": 40000,
+    "elapsed_seconds": 140.6421994138509,
+    "mean_step_seconds": 0.9376146627590061,
+    "remaining_seconds": 37363.94431094639,
+    "updated": "2026-10-28T12:23:35+0900",
+    "fm_loss": 0.06653354922309518,
+    "position_loss": 1.67970609664917,
+    "proxy_planar_rmse_mm": 10.636981010437012,
+    "position_samples": 8,
+    "position_points": 195,
+    "phase_mask_fingerprint": "ae464874b26e7c8957e4f893e7ea055c",
+    "peak_vram_gib": 10.146295547485352
+  },
+  "hardware_or_upload_performed": false
+}

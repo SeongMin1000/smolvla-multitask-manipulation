@@ -1,0 +1,22 @@
+[
+  {
+    "episode": 379,
+    "task": "put the bowl on the plate",
+    "frames": 112,
+    "task_ids": [
+      10
+    ],
+    "frame_and_global_indices_match_metadata": true,
+    "finite": true
+  },
+  {
+    "episode": 392,
+    "task": "put the bowl on the stove",
+    "frames": 103,
+    "task_ids": [
+      17
+    ],
+    "frame_and_global_indices_match_metadata": true,
+    "finite": true
+  }
+]

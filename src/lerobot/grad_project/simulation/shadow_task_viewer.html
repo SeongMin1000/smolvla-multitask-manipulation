@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>865 · 조명 전후 비교</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10151e;color:#e7edf5;font:15px system-ui,sans-serif}main{max-width:1560px;margin:auto;padding:26px}h1{font-size:27px;margin:0 0 8px}p{color:#aebbd0;line-height:1.6}a{color:#83baff}button,select{background:#253247;border:1px solid #496079;color:#fff;border-radius:7px;padding:9px 12px;font:inherit;cursor:pointer}button:disabled{opacity:.4;cursor:wait}button:hover{background:#34455d}label{display:inline-flex;align-items:center;gap:8px}.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:14px;background:#192332;border-radius:10px;margin:18px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}article{background:#192332;border-radius:12px;overflow:hidden}article header{padding:13px 16px;font-size:19px;font-weight:650}article small{display:block;font-size:13px;font-weight:400;color:#aebbd0;margin-top:4px}canvas{width:100%;display:block;background:#090d13;aspect-ratio:4/3}.stats{padding:12px 16px;color:#bcd1e9;min-height:74px;line-height:1.7}.timeline{display:flex;gap:12px;align-items:center;background:#192332;padding:14px;border-radius:10px;margin:16px 0}#seek{flex:1}#clock{font-variant-numeric:tabular-nums;min-width:105px}#status{color:#9ddfc6;min-height:23px}.error{color:#ff9999}details{margin:16px 0;padding:14px;background:#192332;border-radius:9px}summary{cursor:pointer}#layouts{width:100%;margin-top:16px}.table{overflow-x:auto}table{width:100%;border-collapse:collapse;margin:12px 0}th,td{padding:11px;border-bottom:1px solid #2b384c;text-align:center}th{color:#9fb5d1}tr[data-layout]{cursor:pointer}tr[data-layout]:hover{background:#253247}.selected{background:#253247}.links{display:flex;gap:16px;margin-top:10px}#overlay{max-width:800px;margin:12px auto}footer{color:#92a3bc;font-size:13px;line-height:1.8;padding-top:20px}video{display:none}@media(max-width:800px){main{padding:14px}.pair{grid-template-columns:1fr}h1{font-size:22px}}
+</style>
+<main>
+<h1>865 모델 · 부드러운 음영 적용 전후</h1>
+<p>같은 배치·모델·물리 조건에서 <b>기존 조명 / 부드러운 음영</b> 비교. 두 조건 모두 GPU 렌더링으로 새로 실행 · 각 90초 · 모델의 실제 예측으로 동작.</p>
+<div class="controls">
+<label>작업 <select id="task"><option value="1">Task1 · 분리 배치</option><option value="2">Task2 · 적층</option></select></label><label>배치 <select id="layout"></select></label>
+<button id="prev">← 이전</button><button id="next">다음 →</button>
+<label>카메라 <select id="camera"><option value="top">Top</option><option value="wrist">손목</option><option value="both">Top + 손목</option></select></label>
+<label>속도 <select id="speed"><option>.5</option><option selected>1</option><option>2</option><option>4</option></select>배</label>
+<button id="refresh">결과 새로고침</button><span id="progress"></span>
+</div>
+<div id="status">결과 확인 중…</div><div id="aggregate" class="stats" hidden></div><div id="orientation" class="stats" hidden></div>
+<div class="pair">
+<article><header>기존 조명<small>그림자 없는 기존 화면</small></header><canvas id="canvas1" width="640" height="480"></canvas><div class="stats" id="stats1"></div></article>
+<article><header>부드러운 음영<small>약한 그림자와 면 방향에 따른 밝기</small></header><canvas id="canvas2" width="640" height="480"></canvas><div class="stats" id="stats2"></div></article>
+</div>
+<div class="timeline"><button id="play" disabled>▶ 동시 재생</button><button id="restart" disabled>처음</button><input id="seek" type="range" min="0" max="89.9" step=".1" value="0" aria-label="재생 시점"><span id="clock">0.0 / 90.0초</span></div>
+<div class="links"><a id="download1">기존 영상</a><a id="download2">음영 적용 영상</a><a href="protocol.json">실행 조건</a><a href="cases.json">배치 좌표</a><a href="results.csv">결과 CSV</a></div>
+<details><summary>조명 전후를 투명하게 겹쳐 보기</summary><p>동일한 초기 배치에서 이후 움직임이 얼마나 달라지는지 비교해. 실제 시연과의 비교는 아님.</p><label>음영 적용 투명도 <input id="alpha" type="range" min="0" max="1" step=".01" value=".5"></label><canvas id="overlay" width="640" height="480"></canvas></details>
+<details><summary>초기 블록 배치 10개 보기</summary><img id="layouts" src="../random_tasks/layouts.jpg" alt="랜덤 배치 10개 Top 화면"></details>
+<div class="table"><table><thead><tr><th>배치</th><th>기존: 들어 올린 색상</th><th>음영: 들어 올린 색상</th><th>기존: 안정 배치/적층</th><th>음영: 안정 배치/적층</th></tr></thead><tbody id="rows"></tbody></table></div>
+<footer>
+들어 올리기: 양쪽 집게 접촉 상태로 블록 중심 높이 3.5cm 이상, 0.33초 유지.<br>
+안정 배치: 블록 전체가 목표 구역 내부에서 바닥과 접촉하고 집게 접촉 없이 5초 안정 유지. 같은 시점의 최대 개수이며, 색상별 슬롯 정확도를 뜻하지 않아. 이 기존 지표에는 옆으로 선 블록도 포함될 수 있어.<br>
+안정 적층: 빨강부터 색상 순서대로 블록 간 접촉·수직 간격을 확인하고 집게 접촉 없이 5초 안정 유지. 1단은 빨강만 놓인 상태.<br>
+현재 카메라·관절 보정·마찰 0.5 유지. 청크 50 / latest_only / 80% 소비 뒤 요청 / 응답 지연 가정 120ms.<br>
+약한 음영의 GPU 반복 렌더링 검사에서 일부 픽셀에 최대 1/255 차이가 관찰됐어. 초기 관절값·배치는 동일하며 완전한 픽셀 재현성은 보장하지 않아.<br>
+90초 진단 결과이며 공식 제한시간(Task1 180초·Task2 300초)의 성능이나 실물 성공률을 뜻하지 않아.
+<a href="../real_sim_compare/">기존 실제 시연 / 시뮬레이션 비교</a>
+</footer>
+<video id="video1" muted playsinline preload="auto"></video><video id="video2" muted playsinline preload="auto"></video>
+</main>
+<script>
+const $=id=>document.getElementById(id), videos=[$('video1'),$('video2')], canvases=[$('canvas1'),$('canvas2')],conditions=['current','soft'];
+const colors=['red','yellow','wood','green','blue'],names={red:'빨강',yellow:'노랑',wood:'나무',green:'초록',blue:'파랑'};
+let results={},ready=false,urls=[],generation=0,controller=null;
+for(let i=1;i<=10;i++)$('layout').add(new Option(`배치 ${String(i).padStart(2,'0')}`,i));
+const params=new URLSearchParams(location.search);$('layout').value=params.get('layout')||'1';$('task').value=params.get('task')||'1';
+function stem(n,t){return `layout${String(n).padStart(2,'0')}_task${t}`}
+function key(c,n,t){return `${c}-${n}-${t}`}
+function pause(){videos.forEach(v=>v.pause());$('play').textContent='▶ 동시 재생'}
+function crop(ctx,source){let mode=$('camera').value;ctx.drawImage(source,mode==='wrist'?640:0,0,mode==='both'?1280:640,480,0,0,ctx.canvas.width,480)}
+function size(){[...canvases,$('overlay')].forEach(c=>{c.width=$('camera').value==='both'?1280:640;c.style.aspectRatio=`${c.width}/480`})}
+function draw(){for(let i=0;i<2;i++)if(videos[i].readyState>=2)crop(canvases[i].getContext('2d'),videos[i]);let ctx=$('overlay').getContext('2d');ctx.globalAlpha=1;ctx.drawImage(canvases[0],0,0);ctx.globalAlpha=Number($('alpha').value);ctx.drawImage(canvases[1],0,0);ctx.globalAlpha=1;if(ready){let t=videos[0].currentTime;if(!videos[0].paused&&Math.abs(videos[1].currentTime-t)>.12)videos[1].currentTime=t;$('seek').value=t;$('clock').textContent=`${t.toFixed(1)} / 90.0초`;if(videos[0].ended)pause()}requestAnimationFrame(draw)}
+function seek(t){if(ready)videos.forEach(v=>v.currentTime=Math.min(89.9,Math.max(0,t)))}
+function score(r){return r?(r.task===1?r.best_stable_separate_count+'개':r.best_stable_ordered_tower+'단'):'실행 중'}
+function description(r){if(!r)return '아직 실행 중';let lifted=colors.filter(c=>r.lift_s[c]!=null).map(c=>`${names[c]} ${r.lift_s[c].toFixed(1)}초`).join(' · ')||'없음';return `들어 올리기: ${lifted}<br>${r.task===1?'최대 안정 배치 ':'최대 안정 적층 '}${score(r)}`}
+async function refresh(){let entries=await Promise.all(conditions.flatMap(c=>Array.from({length:20},async(_,i)=>{let n=Math.floor(i/2)+1,t=i%2+1;try{let r=await fetch(`${c}/${stem(n,t)}_result.json`,{cache:'no-store'});if(r.ok)return [key(c,n,t),await r.json()]}catch(e){}return null})));results=Object.fromEntries(entries.filter(Boolean));$('progress').textContent=`완료 ${entries.filter(Boolean).length} / 40회`;if(entries.filter(Boolean).length===40){try{let response=await fetch('summary.json',{cache:'no-store'});if(response.ok){let s=await response.json();$('aggregate').hidden=false;$('aggregate').innerHTML=[1,2].map(t=>{let r=s['task'+t];return `<b>Task${t}</b> · 평균 최대 안정 ${t===1?'배치':'적층'} ${r.mean_current.toFixed(1)} → ${r.mean_soft.toFixed(1)}${t===1?'개':'단'} · 개선 ${r.improved_layouts.length} / 동일 ${r.tied_layouts.length} / 악화 ${r.worse_layouts.length} 배치 · ${t===1?'5개 구역 내 유지':'5단 유지'} ${r.five_current} → ${r.five_soft}회`}).join('<br>')}}catch(e){}}try{let r=await fetch('orientation_audit.json',{cache:'no-store'});if(r.ok){let s=await r.json();$('orientation').hidden=false;$('orientation').innerHTML=`추가 자세 검사 · Task1에서 평평하게 놓인 블록(기울기 15° 이하)만 포함하면 평균 최대 안정 배치 <b>${s.current.mean_best.toFixed(1)} → ${s.soft.mean_best.toFixed(1)}개</b> · 5개 모두 평평한 경우 ${s.current.five_flat_runs} → ${s.soft.five_flat_runs}회. 옆으로 선 블록을 확인한 뒤 추가한 보조 지표이며, 정확한 색상별 슬롯 판정은 아님.`}}catch(e){}let t=$('task').value;
+$('rows').innerHTML=Array.from({length:10},(_,i)=>{let n=i+1,a=results[key('current',n,t)],b=results[key('soft',n,t)];return `<tr data-layout="${n}" class="${n==$('layout').value?'selected':''}"><td>${n}</td><td>${a?a.lifted_colors+' / 5':'실행 중'}</td><td>${b?b.lifted_colors+' / 5':'실행 중'}</td><td>${score(a)}</td><td>${score(b)}</td></tr>`}).join('');document.querySelectorAll('tr[data-layout]').forEach(row=>row.onclick=()=>{$('layout').value=row.dataset.layout;load()});conditions.forEach((c,i)=>$('stats'+(i+1)).innerHTML=description(results[key(c,$('layout').value,t)]));}
+async function load(){let token=++generation;pause();ready=false;$('play').disabled=$('restart').disabled=true;controller?.abort();controller=new AbortController();let signal=controller.signal;urls.forEach(URL.revokeObjectURL);urls=[];videos.forEach(v=>{v.removeAttribute('src');v.load()});let n=$('layout').value,t=$('task').value;canvases.forEach(c=>c.getContext('2d').clearRect(0,0,c.width,c.height));history.replaceState(null,'',`?layout=${n}&task=${t}`);$('status').className='';$('status').textContent=`배치 ${n} · Task${t} 영상 불러오는 중…`;await refresh();
+try{await Promise.all(conditions.map(async(c,i)=>{let link=`${c}/${stem(n,t)}.mp4`;$('download'+(i+1)).href=link;$('download'+(i+1)).download=`${c}_${stem(n,t)}.mp4`;if(!results[key(c,n,t)])throw Error('이 배치의 조명 전후 실행이 아직 모두 완료되지 않았어. 완료 후 새로고침해 줘.');let response=await fetch(link,{signal});if(!response.ok)throw Error('영상 읽기 실패');let blob=await response.blob();if(token!==generation)return;let url=URL.createObjectURL(blob);urls.push(url);let v=videos[i];await new Promise((resolve,reject)=>{v.onloadeddata=resolve;v.onerror=()=>reject(Error('영상 디코딩 실패'));v.src=url;v.load()});v.playbackRate=Number($('speed').value)}));if(token!==generation)return;ready=true;$('play').disabled=$('restart').disabled=false;$('status').textContent=`배치 ${n} · Task${t} · 기존 / 음영 적용 준비 완료`;seek(0)}catch(e){if(token!==generation)return;$('status').className='error';$('status').textContent=e.message}}
+$('task').onchange=load;$('layout').onchange=load;$('prev').onclick=()=>{$('layout').value=String(Math.max(1,Number($('layout').value)-1));load()};$('next').onclick=()=>{$('layout').value=String(Math.min(10,Number($('layout').value)+1));load()};$('camera').onchange=size;$('speed').onchange=()=>videos.forEach(v=>v.playbackRate=Number($('speed').value));$('seek').oninput=e=>seek(Number(e.target.value));$('restart').onclick=()=>{pause();seek(0)};$('refresh').onclick=load;$('play').onclick=async()=>{if(!ready)return;if(videos[0].paused){if(videos[0].currentTime>89.8)seek(0);try{await Promise.all(videos.map(v=>v.play()));$('play').textContent='❚❚ 일시정지'}catch(e){pause();$('status').textContent=e.message}}else pause()};
+document.addEventListener('keydown',e=>{if(['SELECT','INPUT'].includes(e.target.tagName))return;if(e.code==='Space'){e.preventDefault();$('play').click()}if(e.code==='ArrowRight')seek(videos[0].currentTime+5);if(e.code==='ArrowLeft')seek(videos[0].currentTime-5)});size();draw();load();setInterval(refresh,30000);
+</script></html>

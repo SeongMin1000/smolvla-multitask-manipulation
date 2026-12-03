@@ -1,0 +1,792 @@
+[
+  {
+    "episode": 0,
+    "secondary_analysis": true,
+    "exact_replay_max_difference": 0.0,
+    "best_simultaneous_counts": {
+      "boundary_20mm": 4,
+      "boundary_20mm_flat": 3,
+      "slot_10mm": 1,
+      "slot_15mm": 1,
+      "slot_20mm": 2
+    },
+    "full_five_verified_s": {
+      "boundary_20mm": null,
+      "boundary_20mm_flat": null,
+      "slot_10mm": null,
+      "slot_15mm": null,
+      "slot_20mm": null
+    },
+    "final_stable": {
+      "boundary_20mm": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "boundary_20mm_flat": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "slot_10mm": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "slot_15mm": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "slot_20mm": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    "final_boundary_overhang_mm": {
+      "red": [
+        0.0,
+        0.0
+      ],
+      "yellow": [
+        4.8021081858120045,
+        179.9453113174617
+      ],
+      "wood": [
+        5.142108180440051,
+        0.0
+      ],
+      "green": [
+        5.014332031972976,
+        0.0
+      ],
+      "blue": [
+        16.935519472853876,
+        0.0
+      ]
+    },
+    "definition": "Boundary crossing <=20mm based on oriented full block AABB; table support, no finger contact, <3mm motion range for5s. Flat variant requires tilt<=15deg. Slots use image-derived original endpoints without full-footprint restriction."
+  },
+  {
+    "episode": 39,
+    "secondary_analysis": true,
+    "exact_replay_max_difference": 0.0,
+    "best_simultaneous_counts": {
+      "boundary_20mm": 4,
+      "boundary_20mm_flat": 4,
+      "slot_10mm": 3,
+      "slot_15mm": 4,
+      "slot_20mm": 4
+    },
+    "full_five_verified_s": {
+      "boundary_20mm": null,
+      "boundary_20mm_flat": null,
+      "slot_10mm": null,
+      "slot_15mm": null,
+      "slot_20mm": null
+    },
+    "final_stable": {
+      "boundary_20mm": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "boundary_20mm_flat": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "slot_10mm": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "slot_15mm": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "slot_20mm": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    "final_boundary_overhang_mm": {
+      "red": [
+        0.0,
+        1.240191532333651
+      ],
+      "yellow": [
+        0.0,
+        0.0
+      ],
+      "wood": [
+        15.37417136090137,
+        0.0
+      ],
+      "green": [
+        11.112541277467816,
+        0.0
+      ],
+      "blue": [
+        28.627264201134402,
+        0.0
+      ]
+    },
+    "definition": "Boundary crossing <=20mm based on oriented full block AABB; table support, no finger contact, <3mm motion range for5s. Flat variant requires tilt<=15deg. Slots use image-derived original endpoints without full-footprint restriction."
+  },
+  {
+    "episode": 78,
+    "secondary_analysis": true,
+    "exact_replay_max_difference": 0.0,
+    "best_simultaneous_counts": {
+      "boundary_20mm": 4,
+      "boundary_20mm_flat": 3,
+      "slot_10mm": 1,
+      "slot_15mm": 3,
+      "slot_20mm": 3
+    },
+    "full_five_verified_s": {
+      "boundary_20mm": null,
+      "boundary_20mm_flat": null,
+      "slot_10mm": null,
+      "slot_15mm": null,
+      "slot_20mm": null
+    },
+    "final_stable": {
+      "boundary_20mm": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "boundary_20mm_flat": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "slot_10mm": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot_15mm": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "slot_20mm": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    "final_boundary_overhang_mm": {
+      "red": [
+        0.0,
+        0.0
+      ],
+      "yellow": [
+        0.3156888546190714,
+        0.0
+      ],
+      "wood": [
+        4.392196278403447,
+        0.0
+      ],
+      "green": [
+        0.0,
+        0.0
+      ],
+      "blue": [
+        7.46396088220521,
+        185.64409060889477
+      ]
+    },
+    "definition": "Boundary crossing <=20mm based on oriented full block AABB; table support, no finger contact, <3mm motion range for5s. Flat variant requires tilt<=15deg. Slots use image-derived original endpoints without full-footprint restriction."
+  },
+  {
+    "episode": 117,
+    "secondary_analysis": true,
+    "exact_replay_max_difference": 0.0,
+    "best_simultaneous_counts": {
+      "boundary_20mm": 5,
+      "boundary_20mm_flat": 5,
+      "slot_10mm": 3,
+      "slot_15mm": 3,
+      "slot_20mm": 4
+    },
+    "full_five_verified_s": {
+      "boundary_20mm": 49.7,
+      "boundary_20mm_flat": 49.7,
+      "slot_10mm": null,
+      "slot_15mm": null,
+      "slot_20mm": null
+    },
+    "final_stable": {
+      "boundary_20mm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "boundary_20mm_flat": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "slot_10mm": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "slot_15mm": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "slot_20mm": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    "final_boundary_overhang_mm": {
+      "red": [
+        16.456552078964513,
+        0.0
+      ],
+      "yellow": [
+        3.279039946652164,
+        0.0
+      ],
+      "wood": [
+        10.144859824827297,
+        0.0
+      ],
+      "green": [
+        0.0,
+        0.0
+      ],
+      "blue": [
+        13.589827435000867,
+        0.0
+      ]
+    },
+    "definition": "Boundary crossing <=20mm based on oriented full block AABB; table support, no finger contact, <3mm motion range for5s. Flat variant requires tilt<=15deg. Slots use image-derived original endpoints without full-footprint restriction."
+  },
+  {
+    "episode": 156,
+    "secondary_analysis": true,
+    "exact_replay_max_difference": 0.0,
+    "best_simultaneous_counts": {
+      "boundary_20mm": 3,
+      "boundary_20mm_flat": 3,
+      "slot_10mm": 1,
+      "slot_15mm": 2,
+      "slot_20mm": 3
+    },
+    "full_five_verified_s": {
+      "boundary_20mm": null,
+      "boundary_20mm_flat": null,
+      "slot_10mm": null,
+      "slot_15mm": null,
+      "slot_20mm": null
+    },
+    "final_stable": {
+      "boundary_20mm": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "boundary_20mm_flat": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "slot_10mm": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "slot_15mm": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "slot_20mm": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    "final_boundary_overhang_mm": {
+      "red": [
+        100.61536091886315,
+        0.6846031676399911
+      ],
+      "yellow": [
+        9.843283541671001,
+        0.0
+      ],
+      "wood": [
+        32.42074034196309,
+        0.0
+      ],
+      "green": [
+        13.208822741149332,
+        0.0
+      ],
+      "blue": [
+        0.0028427771237224397,
+        0.0
+      ]
+    },
+    "definition": "Boundary crossing <=20mm based on oriented full block AABB; table support, no finger contact, <3mm motion range for5s. Flat variant requires tilt<=15deg. Slots use image-derived original endpoints without full-footprint restriction."
+  },
+  {
+    "episode": 196,
+    "secondary_analysis": true,
+    "exact_replay_max_difference": 0.0,
+    "best_simultaneous_counts": {
+      "boundary_20mm": 5,
+      "boundary_20mm_flat": 3,
+      "slot_10mm": 0,
+      "slot_15mm": 1,
+      "slot_20mm": 3
+    },
+    "full_five_verified_s": {
+      "boundary_20mm": 45.96666666666667,
+      "boundary_20mm_flat": null,
+      "slot_10mm": null,
+      "slot_15mm": null,
+      "slot_20mm": null
+    },
+    "final_stable": {
+      "boundary_20mm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "boundary_20mm_flat": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "slot_10mm": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot_15mm": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot_20mm": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    "final_boundary_overhang_mm": {
+      "red": [
+        0.0,
+        0.0
+      ],
+      "yellow": [
+        0.0,
+        0.0
+      ],
+      "wood": [
+        4.871014703770382,
+        0.0
+      ],
+      "green": [
+        7.449608847199314,
+        0.0
+      ],
+      "blue": [
+        0.0,
+        0.0
+      ]
+    },
+    "definition": "Boundary crossing <=20mm based on oriented full block AABB; table support, no finger contact, <3mm motion range for5s. Flat variant requires tilt<=15deg. Slots use image-derived original endpoints without full-footprint restriction."
+  },
+  {
+    "episode": 235,
+    "secondary_analysis": true,
+    "exact_replay_max_difference": 0.0,
+    "best_simultaneous_counts": {
+      "boundary_20mm": 3,
+      "boundary_20mm_flat": 2,
+      "slot_10mm": 0,
+      "slot_15mm": 2,
+      "slot_20mm": 2
+    },
+    "full_five_verified_s": {
+      "boundary_20mm": null,
+      "boundary_20mm_flat": null,
+      "slot_10mm": null,
+      "slot_15mm": null,
+      "slot_20mm": null
+    },
+    "final_stable": {
+      "boundary_20mm": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "boundary_20mm_flat": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "slot_10mm": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot_15mm": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "slot_20mm": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "final_boundary_overhang_mm": {
+      "red": [
+        0.0,
+        0.0
+      ],
+      "yellow": [
+        0.0681162944341368,
+        0.0
+      ],
+      "wood": [
+        24.992906646915294,
+        150.05413711866512
+      ],
+      "green": [
+        0.0,
+        0.0
+      ],
+      "blue": [
+        40.688502744994125,
+        80.13480675690457
+      ]
+    },
+    "definition": "Boundary crossing <=20mm based on oriented full block AABB; table support, no finger contact, <3mm motion range for5s. Flat variant requires tilt<=15deg. Slots use image-derived original endpoints without full-footprint restriction."
+  },
+  {
+    "episode": 274,
+    "secondary_analysis": true,
+    "exact_replay_max_difference": 0.0,
+    "best_simultaneous_counts": {
+      "boundary_20mm": 2,
+      "boundary_20mm_flat": 1,
+      "slot_10mm": 1,
+      "slot_15mm": 1,
+      "slot_20mm": 1
+    },
+    "full_five_verified_s": {
+      "boundary_20mm": null,
+      "boundary_20mm_flat": null,
+      "slot_10mm": null,
+      "slot_15mm": null,
+      "slot_20mm": null
+    },
+    "final_stable": {
+      "boundary_20mm": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "boundary_20mm_flat": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "slot_10mm": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "slot_15mm": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "slot_20mm": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    "final_boundary_overhang_mm": {
+      "red": [
+        37.4045930903044,
+        21.304022874274658
+      ],
+      "yellow": [
+        66.77076491080535,
+        0.0
+      ],
+      "wood": [
+        8.24341271362948,
+        0.0
+      ],
+      "green": [
+        107.64424316755759,
+        8.034589314238616
+      ],
+      "blue": [
+        0.0,
+        0.0
+      ]
+    },
+    "definition": "Boundary crossing <=20mm based on oriented full block AABB; table support, no finger contact, <3mm motion range for5s. Flat variant requires tilt<=15deg. Slots use image-derived original endpoints without full-footprint restriction."
+  },
+  {
+    "episode": 313,
+    "secondary_analysis": true,
+    "exact_replay_max_difference": 0.0,
+    "best_simultaneous_counts": {
+      "boundary_20mm": 0,
+      "boundary_20mm_flat": 0,
+      "slot_10mm": 0,
+      "slot_15mm": 0,
+      "slot_20mm": 0
+    },
+    "full_five_verified_s": {
+      "boundary_20mm": null,
+      "boundary_20mm_flat": null,
+      "slot_10mm": null,
+      "slot_15mm": null,
+      "slot_20mm": null
+    },
+    "final_stable": {
+      "boundary_20mm": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "boundary_20mm_flat": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot_10mm": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot_15mm": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot_20mm": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "final_boundary_overhang_mm": {
+      "red": [
+        0.0,
+        232.1336685171975
+      ],
+      "yellow": [
+        51.761561293459586,
+        167.47761156134763
+      ],
+      "wood": [
+        24.80060350684307,
+        94.89321906849857
+      ],
+      "green": [
+        29.46188758315997,
+        197.65770997984382
+      ],
+      "blue": [
+        29.309905739333438,
+        0.0
+      ]
+    },
+    "definition": "Boundary crossing <=20mm based on oriented full block AABB; table support, no finger contact, <3mm motion range for5s. Flat variant requires tilt<=15deg. Slots use image-derived original endpoints without full-footprint restriction."
+  },
+  {
+    "episode": 352,
+    "secondary_analysis": true,
+    "exact_replay_max_difference": 0.0,
+    "best_simultaneous_counts": {
+      "boundary_20mm": 5,
+      "boundary_20mm_flat": 5,
+      "slot_10mm": 0,
+      "slot_15mm": 0,
+      "slot_20mm": 3
+    },
+    "full_five_verified_s": {
+      "boundary_20mm": 48.766666666666666,
+      "boundary_20mm_flat": 48.766666666666666,
+      "slot_10mm": null,
+      "slot_15mm": null,
+      "slot_20mm": null
+    },
+    "final_stable": {
+      "boundary_20mm": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "boundary_20mm_flat": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "slot_10mm": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot_15mm": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot_20mm": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    "final_boundary_overhang_mm": {
+      "red": [
+        2.629109086019668,
+        10.636246272459418
+      ],
+      "yellow": [
+        5.136974184573956,
+        0.0
+      ],
+      "wood": [
+        2.060629261121702,
+        0.0
+      ],
+      "green": [
+        0.0,
+        0.0
+      ],
+      "blue": [
+        0.0,
+        0.0
+      ]
+    },
+    "definition": "Boundary crossing <=20mm based on oriented full block AABB; table support, no finger contact, <3mm motion range for5s. Flat variant requires tilt<=15deg. Slots use image-derived original endpoints without full-footprint restriction."
+  }
+]

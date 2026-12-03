@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "mode": "original_commands",
+      "first_loss_contact_s": 1.8333333333333333,
+      "red_height_at3s_mm": 9.93879843198537,
+      "bilateral_at3s": false,
+      "jaw_command_at_first_loss": 24.077075958251953
+    },
+    {
+      "mode": "same_arm_gripper_zero",
+      "first_loss_contact_s": null,
+      "red_height_at3s_mm": 141.17886396505398,
+      "bilateral_at3s": true,
+      "jaw_command_at_first_loss": null
+    }
+  ],
+  "interpretation": "Diagnostic counterfactual ONLY: same cachedfirst5commands, overridejaw0 for3seconds. Not policyrolloutsuccess or justified deployment controller. No global gain/friction/camera changes."
+}

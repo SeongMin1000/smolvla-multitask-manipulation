@@ -1,0 +1,52 @@
+{
+  "current": {
+    "top": {
+      "iou_mean": 0.3880773924836417,
+      "boundary_mean_px": 38.156201892428925
+    },
+    "wrist": {
+      "iou_mean": 0.6290285906391042,
+      "boundary_mean_px": 34.383108880784775
+    }
+  },
+  "flex2.75": {
+    "top": {
+      "iou_mean": 0.3892371096035723,
+      "boundary_mean_px": 38.066503047943115
+    },
+    "wrist": {
+      "iou_mean": 0.6255241917437241,
+      "boundary_mean_px": 34.18886947631836
+    }
+  },
+  "before_recent_jointfit": {
+    "top": {
+      "iou_mean": 0.38690656996281997,
+      "boundary_mean_px": 38.04032897949219
+    },
+    "wrist": {
+      "iou_mean": 0.630154648812458,
+      "boundary_mean_px": 33.837773137622406
+    }
+  },
+  "undo_parallel20": {
+    "top": {
+      "iou_mean": 0.3855395788837406,
+      "boundary_mean_px": 38.276114569769966
+    },
+    "wrist": {
+      "iou_mean": 0.6206554789801061,
+      "boundary_mean_px": 37.19812538888719
+    }
+  },
+  "before_parallel_and_jointfit": {
+    "top": {
+      "iou_mean": 0.38724569638455825,
+      "boundary_mean_px": 38.046344174279106
+    },
+    "wrist": {
+      "iou_mean": 0.640908716028203,
+      "boundary_mean_px": 33.600346763928734
+    }
+  }
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3칸 배치 · 성공 롤아웃</title><link rel="stylesheet" href="gallery.css">
+<script defer src="data.js"></script><script defer src="gallery.js"></script>
+</head>
+<body>
+<header><div class="head"><div class="model">Panda <i></i> SmolVLA <i></i> PCGrad OFF</div><div class="mono">30,000 steps</div></div></header>
+<main>
+<h1>성공 롤아웃 비교</h1>
+<p class="lede">같은 배치에서 지시만 바꾼 세 영상을 비교하세요. 각 영상의 왼쪽은 외부캠, 오른쪽은 손목캠입니다.</p>
+<div class="grid">
+<aside><div class="labelrow"><h2>평가 배치</h2><span>25개</span></div><label for="filter">영상 범위</label><select id="filter"><option value="success">배치·복귀 성공 (46)</option><option value="placed">복귀 실패까지 포함 (50)</option></select><div id="layouts" aria-label="배치 선택"></div><p class="hint">번호 아래 막대는 왼쪽·가운데·오른쪽 순입니다. 색이 있는 칸에 영상이 있습니다.</p></aside>
+<section><div class="toolbar"><h2 id="title"></h2><div class="actions"><button id="sync">함께 재생</button><button id="last">최종 장면</button><button id="restart">처음으로</button></div></div>
+<div id="cards"></div><p id="scope"></p>
+<p class="hint">좌우 오차는 원 평가에서 잰 최종 블록 중심과 지시한 칸 중심의 차이입니다. 영상은 같은 모델·초기 배치·시드로 다시 촬영했습니다.</p>
+</section></div>
+</main></body></html>

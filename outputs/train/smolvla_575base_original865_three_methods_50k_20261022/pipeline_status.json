@@ -1,0 +1,9 @@
+{
+  "state": "complete",
+  "completed": [
+    "OFF",
+    "GLOBAL",
+    "LORASP"
+  ],
+  "stop_limit": 50000
+}

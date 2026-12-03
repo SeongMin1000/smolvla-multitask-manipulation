@@ -1,0 +1,11 @@
+task,source,metric,on_minus_off_auc,ci_low,ci_high,interpretation
+T1,branch,planar_rmse_mm,-0.008981463847505925,-0.014075370691246083,-0.0039055262282190065,Step-normalized AUC; paired physical-episode bootstrap; one training seed; exploratory.
+T1,branch,arm_rmse_deg,-0.0025887489094458807,-0.003332084118998578,-0.0018346283378199353,Step-normalized AUC; paired physical-episode bootstrap; one training seed; exploratory.
+T1,clean,planar_rmse_mm,0.03320622712599398,0.024898115679253832,0.04125676260123586,Step-normalized AUC; paired physical-episode bootstrap; one training seed; exploratory.
+T1,clean,arm_rmse_deg,0.0012210846543699275,0.0001415836168931023,0.002251117257789419,Step-normalized AUC; paired physical-episode bootstrap; one training seed; exploratory.
+T2,branch,planar_rmse_mm,0.0009049427336675993,-0.00384338674793848,0.00560750707095159,Step-normalized AUC; paired physical-episode bootstrap; one training seed; exploratory.
+T2,branch,arm_rmse_deg,-0.00104069037893505,-0.001754754944410964,-0.00032433333015916504,Step-normalized AUC; paired physical-episode bootstrap; one training seed; exploratory.
+T2,branch,along_slot_mae_mm,0.0001267130834791172,-0.004193281767384828,0.004607705045765689,Step-normalized AUC; paired physical-episode bootstrap; one training seed; exploratory.
+T2,clean,planar_rmse_mm,0.014332057942423088,0.011317105821079629,0.017295687679660637,Step-normalized AUC; paired physical-episode bootstrap; one training seed; exploratory.
+T2,clean,arm_rmse_deg,-0.00019747590025266697,-0.0009459751782318189,0.0006538362366457719,Step-normalized AUC; paired physical-episode bootstrap; one training seed; exploratory.
+T2,clean,along_slot_mae_mm,0.009770902758664508,0.006720991483964931,0.012461323574025905,Step-normalized AUC; paired physical-episode bootstrap; one training seed; exploratory.

@@ -1,0 +1,225 @@
+{
+  "predictions": 96,
+  "dataset_state_action_matches": [
+    {
+      "episode": 353,
+      "frame": 311,
+      "state_dataset_max_error": 0.0,
+      "gt_dataset_max_error": 0.0
+    },
+    {
+      "episode": 353,
+      "frame": 326,
+      "state_dataset_max_error": 0.0,
+      "gt_dataset_max_error": 0.0
+    },
+    {
+      "episode": 353,
+      "frame": 341,
+      "state_dataset_max_error": 0.0,
+      "gt_dataset_max_error": 0.0
+    },
+    {
+      "episode": 353,
+      "frame": 356,
+      "state_dataset_max_error": 0.0,
+      "gt_dataset_max_error": 0.0
+    },
+    {
+      "episode": 372,
+      "frame": 339,
+      "state_dataset_max_error": 0.0,
+      "gt_dataset_max_error": 0.0
+    },
+    {
+      "episode": 372,
+      "frame": 354,
+      "state_dataset_max_error": 0.0,
+      "gt_dataset_max_error": 0.0
+    },
+    {
+      "episode": 372,
+      "frame": 369,
+      "state_dataset_max_error": 0.0,
+      "gt_dataset_max_error": 0.0
+    },
+    {
+      "episode": 372,
+      "frame": 384,
+      "state_dataset_max_error": 0.0,
+      "gt_dataset_max_error": 0.0
+    }
+  ],
+  "previous_real_prediction_max_error": 0.0,
+  "paired_inputs": [
+    {
+      "case": "ep353_f311",
+      "seed": 1030,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f311",
+      "seed": 1031,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f311",
+      "seed": 1032,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f326",
+      "seed": 1030,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f326",
+      "seed": 1031,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f326",
+      "seed": 1032,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f341",
+      "seed": 1030,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f341",
+      "seed": 1031,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f341",
+      "seed": 1032,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f356",
+      "seed": 1030,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f356",
+      "seed": 1031,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep353_f356",
+      "seed": 1032,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f339",
+      "seed": 1030,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f339",
+      "seed": 1031,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f339",
+      "seed": 1032,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f354",
+      "seed": 1030,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f354",
+      "seed": 1031,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f354",
+      "seed": 1032,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f369",
+      "seed": 1030,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f369",
+      "seed": 1031,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f369",
+      "seed": 1032,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f384",
+      "seed": 1030,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f384",
+      "seed": 1031,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    },
+    {
+      "case": "ep372_f384",
+      "seed": 1032,
+      "same_state_noise": true,
+      "real_top_equal": true,
+      "real_wrist_equal": true
+    }
+  ],
+  "frozen_files_unchanged": true
+}

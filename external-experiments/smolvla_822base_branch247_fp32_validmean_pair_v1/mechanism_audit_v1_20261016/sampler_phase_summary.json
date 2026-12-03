@@ -1,0 +1,34 @@
+{
+  "Task1": {
+    "anchors": 240000,
+    "known": 237600,
+    "near": 26792,
+    "release_in_chunk": 93590,
+    "after": 3417,
+    "near_targets": 1429843.0,
+    "valid_targets": 9994237,
+    "near_release_anchor_fraction_known": 0.11276094276094276,
+    "release_in_future50_fraction_known": 0.3938973063973064,
+    "post_release_anchor_fraction_known": 0.014381313131313132,
+    "near_release_target_fraction_known": 0.1430667493676606
+  },
+  "Task2": {
+    "anchors": 240000,
+    "known": 240000,
+    "near": 19923,
+    "release_in_chunk": 68735,
+    "after": 2604,
+    "near_targets": 1046705.0,
+    "valid_targets": 10614972,
+    "near_release_anchor_fraction_known": 0.0830125,
+    "release_in_future50_fraction_known": 0.28639583333333335,
+    "post_release_anchor_fraction_known": 0.01085,
+    "near_release_target_fraction_known": 0.09860647771845277
+  },
+  "pairing": {
+    "normalized_episode_progress_gap_mean": 0.33327048766994544,
+    "same_episode_progress_quintile_fraction": 0.20010416666666667,
+    "note": "Progress is normalized episode time, not a validated physical-phase alignment measure."
+  },
+  "limitations": "Deterministic sampler replay and saved reference opening landmarks only. Near-release target counts are valid time frames, not measured gradient contributions; Task1 episode56 has no >=35 reference opening. These counts do not establish causality."
+}

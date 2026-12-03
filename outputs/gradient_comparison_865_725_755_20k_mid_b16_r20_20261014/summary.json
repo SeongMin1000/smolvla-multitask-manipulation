@@ -1,0 +1,33 @@
+{
+  "scope": "In-sample post-grasp MID diagnostic; temporal middle third; 20 paired batch/noise draws per condition; B16; no optimizer updates",
+  "validated_rows": 900,
+  "macro": [
+    {
+      "model": "725",
+      "cosine_mean": -0.123605961077863,
+      "negative_fraction": 0.63,
+      "task1_loss": 0.03358397433883506,
+      "task2_loss": 0.06550059592584144
+    },
+    {
+      "model": "755",
+      "cosine_mean": -0.03045877073188482,
+      "negative_fraction": 0.54,
+      "task1_loss": 0.03414519857149566,
+      "task2_loss": 0.05388554958393792
+    },
+    {
+      "model": "865",
+      "cosine_mean": 0.00047156397903641014,
+      "negative_fraction": 0.49000000000000005,
+      "task1_loss": 0.032473315438255615,
+      "task2_loss": 0.18270569900982075
+    }
+  ],
+  "limitations": [
+    "Overlapping training episodes; not unseen generalization",
+    "20 draws are not independent robot trials or training runs",
+    "MID boundaries are temporal thirds, not manually verified semantic stages",
+    "865/725/755 differ in training data/objectives/cadence; not a PCGrad-only ablation"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "microbatch": 4,
+  "effective_batch": 16,
+  "peak_device_used_mib": 15015,
+  "min_device_free_mib": 9236,
+  "stable_two_job_candidate": true,
+  "returncodes": {
+    "OFF": 0
+  },
+  "profiles": {
+    "OFF": {
+      "max_allocated_gib": 13.612656116485596,
+      "max_reserved_gib": 14.021484375,
+      "steps_run": 40,
+      "microbatch": 4
+    }
+  },
+  "failure": null,
+  "original_checkpoints_modified": false,
+  "note": "Disposable40-update real-data probes, not efficacy training. No model checkpoint written.",
+  "single": "OFF"
+}

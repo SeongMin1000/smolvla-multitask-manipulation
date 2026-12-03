@@ -1,0 +1,1082 @@
+[
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "action.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "action.max",
+    "same": false,
+    "max_abs_delta": 5.274726867675781
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "action.mean",
+    "same": false,
+    "max_abs_delta": 0.9706192016601562
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "action.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "action.q01",
+    "same": false,
+    "max_abs_delta": 3.28009033203125
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "action.q10",
+    "same": false,
+    "max_abs_delta": 2.763946533203125
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "action.q50",
+    "same": false,
+    "max_abs_delta": 1.0599212646484375
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "action.q90",
+    "same": false,
+    "max_abs_delta": 1.1300125122070312
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "action.q99",
+    "same": false,
+    "max_abs_delta": 2.1641502380371094
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "action.std",
+    "same": false,
+    "max_abs_delta": 0.2612419128417969
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "episode_index.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "episode_index.max",
+    "same": false,
+    "max_abs_delta": 15.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "episode_index.mean",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "episode_index.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "episode_index.q01",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "episode_index.q10",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "episode_index.q50",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "episode_index.q90",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "episode_index.q99",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "episode_index.std",
+    "same": false,
+    "max_abs_delta": 0.3155202865600586
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "frame_index.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "frame_index.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "frame_index.mean",
+    "same": false,
+    "max_abs_delta": 37.6787109375
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "frame_index.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "frame_index.q01",
+    "same": false,
+    "max_abs_delta": 0.7544307708740234
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "frame_index.q10",
+    "same": false,
+    "max_abs_delta": 7.53546142578125
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "frame_index.q50",
+    "same": false,
+    "max_abs_delta": 37.68597412109375
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "frame_index.q90",
+    "same": false,
+    "max_abs_delta": 67.822998046875
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "frame_index.q99",
+    "same": false,
+    "max_abs_delta": 74.602783203125
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "frame_index.std",
+    "same": false,
+    "max_abs_delta": 13.0380859375
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "index.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "index.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "index.mean",
+    "same": false,
+    "max_abs_delta": 510.8603515625
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "index.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "index.q01",
+    "same": false,
+    "max_abs_delta": 473.935546875
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "index.q10",
+    "same": false,
+    "max_abs_delta": 480.7158203125
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "index.q50",
+    "same": false,
+    "max_abs_delta": 510.8671875
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "index.q90",
+    "same": false,
+    "max_abs_delta": 541.00390625
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "index.q99",
+    "same": false,
+    "max_abs_delta": 547.783203125
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "index.std",
+    "same": false,
+    "max_abs_delta": 96.888671875
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.top.count",
+    "same": false,
+    "max_abs_delta": 28672.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.top.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.top.mean",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.top.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.top.q01",
+    "same": false,
+    "max_abs_delta": 1.1175870895385742e-08
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.top.q10",
+    "same": false,
+    "max_abs_delta": 1.4901161193847656e-08
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.top.q50",
+    "same": false,
+    "max_abs_delta": 5.960464477539063e-08
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.top.q90",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.top.q99",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.top.std",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.wrist.count",
+    "same": false,
+    "max_abs_delta": 28672.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.wrist.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.wrist.mean",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.wrist.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.wrist.q01",
+    "same": false,
+    "max_abs_delta": 1.4901161193847656e-08
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.wrist.q10",
+    "same": false,
+    "max_abs_delta": 7.450580596923828e-08
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.wrist.q50",
+    "same": false,
+    "max_abs_delta": 3.5762786865234375e-07
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.wrist.q90",
+    "same": false,
+    "max_abs_delta": 5.960464477539063e-08
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.wrist.q99",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.images.wrist.std",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.state.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.state.max",
+    "same": false,
+    "max_abs_delta": 5.362636566162109
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.state.mean",
+    "same": false,
+    "max_abs_delta": 1.0295257568359375
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.state.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.state.q01",
+    "same": false,
+    "max_abs_delta": 3.434478759765625
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.state.q10",
+    "same": false,
+    "max_abs_delta": 2.9719924926757812
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.state.q50",
+    "same": false,
+    "max_abs_delta": 0.7571444511413574
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.state.q90",
+    "same": false,
+    "max_abs_delta": 1.0741157531738281
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.state.q99",
+    "same": false,
+    "max_abs_delta": 2.1494827270507812
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "observation.state.std",
+    "same": false,
+    "max_abs_delta": 0.25125885009765625
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "task_index.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "task_index.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "task_index.mean",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "task_index.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "task_index.q01",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "task_index.q10",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "task_index.q50",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "task_index.q90",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "task_index.q99",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "task_index.std",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "timestamp.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "timestamp.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "timestamp.mean",
+    "same": false,
+    "max_abs_delta": 1.2559566497802734
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "timestamp.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "timestamp.q01",
+    "same": false,
+    "max_abs_delta": 0.025147676467895508
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "timestamp.q10",
+    "same": false,
+    "max_abs_delta": 0.25118255615234375
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "timestamp.q50",
+    "same": false,
+    "max_abs_delta": 1.2560596466064453
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "timestamp.q90",
+    "same": false,
+    "max_abs_delta": 2.2607650756835938
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "timestamp.q99",
+    "same": false,
+    "max_abs_delta": 2.4867591857910156
+  },
+  {
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "key": "timestamp.std",
+    "same": false,
+    "max_abs_delta": 0.4346027374267578
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "action.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "action.max",
+    "same": false,
+    "max_abs_delta": 5.274726867675781
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "action.mean",
+    "same": false,
+    "max_abs_delta": 0.9706192016601562
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "action.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "action.q01",
+    "same": false,
+    "max_abs_delta": 3.28009033203125
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "action.q10",
+    "same": false,
+    "max_abs_delta": 2.763946533203125
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "action.q50",
+    "same": false,
+    "max_abs_delta": 1.0599212646484375
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "action.q90",
+    "same": false,
+    "max_abs_delta": 1.1300125122070312
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "action.q99",
+    "same": false,
+    "max_abs_delta": 2.1641502380371094
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "action.std",
+    "same": false,
+    "max_abs_delta": 0.2612419128417969
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "episode_index.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "episode_index.max",
+    "same": false,
+    "max_abs_delta": 15.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "episode_index.mean",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "episode_index.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "episode_index.q01",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "episode_index.q10",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "episode_index.q50",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "episode_index.q90",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "episode_index.q99",
+    "same": false,
+    "max_abs_delta": 0.24019479751586914
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "episode_index.std",
+    "same": false,
+    "max_abs_delta": 0.3155202865600586
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "frame_index.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "frame_index.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "frame_index.mean",
+    "same": false,
+    "max_abs_delta": 37.6787109375
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "frame_index.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "frame_index.q01",
+    "same": false,
+    "max_abs_delta": 0.7544307708740234
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "frame_index.q10",
+    "same": false,
+    "max_abs_delta": 7.53546142578125
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "frame_index.q50",
+    "same": false,
+    "max_abs_delta": 37.68597412109375
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "frame_index.q90",
+    "same": false,
+    "max_abs_delta": 67.822998046875
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "frame_index.q99",
+    "same": false,
+    "max_abs_delta": 74.602783203125
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "frame_index.std",
+    "same": false,
+    "max_abs_delta": 13.0380859375
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "index.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "index.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "index.mean",
+    "same": false,
+    "max_abs_delta": 510.8603515625
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "index.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "index.q01",
+    "same": false,
+    "max_abs_delta": 473.935546875
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "index.q10",
+    "same": false,
+    "max_abs_delta": 480.7158203125
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "index.q50",
+    "same": false,
+    "max_abs_delta": 510.8671875
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "index.q90",
+    "same": false,
+    "max_abs_delta": 541.00390625
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "index.q99",
+    "same": false,
+    "max_abs_delta": 547.783203125
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "index.std",
+    "same": false,
+    "max_abs_delta": 96.888671875
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.top.count",
+    "same": false,
+    "max_abs_delta": 28672.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.top.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.top.mean",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.top.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.top.q01",
+    "same": false,
+    "max_abs_delta": 1.1175870895385742e-08
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.top.q10",
+    "same": false,
+    "max_abs_delta": 1.4901161193847656e-08
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.top.q50",
+    "same": false,
+    "max_abs_delta": 5.960464477539063e-08
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.top.q90",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.top.q99",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.top.std",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.wrist.count",
+    "same": false,
+    "max_abs_delta": 28672.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.wrist.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.wrist.mean",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.wrist.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.wrist.q01",
+    "same": false,
+    "max_abs_delta": 1.4901161193847656e-08
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.wrist.q10",
+    "same": false,
+    "max_abs_delta": 7.450580596923828e-08
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.wrist.q50",
+    "same": false,
+    "max_abs_delta": 3.5762786865234375e-07
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.wrist.q90",
+    "same": false,
+    "max_abs_delta": 5.960464477539063e-08
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.wrist.q99",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.images.wrist.std",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.state.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.state.max",
+    "same": false,
+    "max_abs_delta": 5.362636566162109
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.state.mean",
+    "same": false,
+    "max_abs_delta": 1.0295257568359375
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.state.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.state.q01",
+    "same": false,
+    "max_abs_delta": 3.434478759765625
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.state.q10",
+    "same": false,
+    "max_abs_delta": 2.9719924926757812
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.state.q50",
+    "same": false,
+    "max_abs_delta": 0.7571444511413574
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.state.q90",
+    "same": false,
+    "max_abs_delta": 1.0741157531738281
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.state.q99",
+    "same": false,
+    "max_abs_delta": 2.1494827270507812
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "observation.state.std",
+    "same": false,
+    "max_abs_delta": 0.25125885009765625
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "task_index.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "task_index.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "task_index.mean",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "task_index.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "task_index.q01",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "task_index.q10",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "task_index.q50",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "task_index.q90",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "task_index.q99",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "task_index.std",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "timestamp.count",
+    "same": false,
+    "max_abs_delta": 49406.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "timestamp.max",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "timestamp.mean",
+    "same": false,
+    "max_abs_delta": 1.2559566497802734
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "timestamp.min",
+    "same": true,
+    "max_abs_delta": 0.0
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "timestamp.q01",
+    "same": false,
+    "max_abs_delta": 0.025147676467895508
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "timestamp.q10",
+    "same": false,
+    "max_abs_delta": 0.25118255615234375
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "timestamp.q50",
+    "same": false,
+    "max_abs_delta": 1.2560596466064453
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "timestamp.q90",
+    "same": false,
+    "max_abs_delta": 2.2607650756835938
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "timestamp.q99",
+    "same": false,
+    "max_abs_delta": 2.4867591857910156
+  },
+  {
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "key": "timestamp.std",
+    "same": false,
+    "max_abs_delta": 0.4346027374267578
+  }
+]

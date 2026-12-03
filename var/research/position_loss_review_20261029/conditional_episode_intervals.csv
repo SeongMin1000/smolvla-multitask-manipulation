@@ -1,0 +1,7 @@
+measure,delta_mm,low_mm,high_mm,draws,meaning
+Task1 release planar,0.5908247933858102,-0.9560280915781695,2.032594355055741,20000,Conditional episode uncertainty for fixed single-seed models; not training-seed confidence or a confirmatory test
+Task1 release centerward,0.9069505037125538,-0.5666188180023188,2.2950121052050525,20000,Conditional episode uncertainty for fixed single-seed models; not training-seed confidence or a confirmatory test
+Task2 long50 slotward,0.20431922966808752,-0.10871426357573478,0.4933438705487443,20000,Conditional episode uncertainty for fixed single-seed models; not training-seed confidence or a confirmatory test
+Task2 long50 planar,0.5163189972408762,0.03629930918334352,0.9457555479616043,20000,Conditional episode uncertainty for fixed single-seed models; not training-seed confidence or a confirmatory test
+Task2 release slotward,0.18014894737517978,-0.3653280812185325,0.7451099273102251,20000,Conditional episode uncertainty for fixed single-seed models; not training-seed confidence or a confirmatory test
+Task2 release planar,0.32257468973229303,-0.4740796117983119,1.1160568653714467,20000,Conditional episode uncertainty for fixed single-seed models; not training-seed confidence or a confirmatory test

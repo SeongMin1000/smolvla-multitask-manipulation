@@ -1,0 +1,98 @@
+{
+  "definition": {
+    "return": "TCP >5cm above initial and >7cm XY from red for .5s",
+    "yellow_near": "TCP within5cm Euclidean of yellow center for .2s",
+    "yellow_lift": "yellow center >2cm above initial for .5s",
+    "close_cycles": "state jaw >40 then <30 while TCP XY within5cm red; proxy only, not proven regrasp"
+  },
+  "rows": [
+    {
+      "condition": "constant",
+      "episode": 353,
+      "return_clearance_time_s": 3.9,
+      "yellow_near_time_s": 7.466666666666667,
+      "yellow_lift_time_s": null,
+      "yellow_max_lift_cm": 1.2967234879321623,
+      "max_tcp_rise_cm": 17.1479291815896,
+      "red_near_close_cycles": 0,
+      "red_max_lift_cm": 0.0
+    },
+    {
+      "condition": "constant",
+      "episode": 372,
+      "return_clearance_time_s": null,
+      "yellow_near_time_s": null,
+      "yellow_lift_time_s": null,
+      "yellow_max_lift_cm": 0.01633406481407907,
+      "max_tcp_rise_cm": 1.501675391950206,
+      "red_near_close_cycles": 1,
+      "red_max_lift_cm": 0.7381454205045416
+    },
+    {
+      "condition": "surface",
+      "episode": 353,
+      "return_clearance_time_s": 2.2,
+      "yellow_near_time_s": 6.0,
+      "yellow_lift_time_s": 9.2,
+      "yellow_max_lift_cm": 6.756877311722562,
+      "max_tcp_rise_cm": 16.874502103345176,
+      "red_near_close_cycles": 0,
+      "red_max_lift_cm": 0.0
+    },
+    {
+      "condition": "surface",
+      "episode": 372,
+      "return_clearance_time_s": null,
+      "yellow_near_time_s": null,
+      "yellow_lift_time_s": null,
+      "yellow_max_lift_cm": 0.01633406481407907,
+      "max_tcp_rise_cm": 2.1691392540568817,
+      "red_near_close_cycles": 2,
+      "red_max_lift_cm": 1.2514946124473616
+    },
+    {
+      "condition": "gripper",
+      "episode": 353,
+      "return_clearance_time_s": 3.066666666666667,
+      "yellow_near_time_s": 6.766666666666667,
+      "yellow_lift_time_s": 9.366666666666667,
+      "yellow_max_lift_cm": 6.974799268795998,
+      "max_tcp_rise_cm": 17.212215525466252,
+      "red_near_close_cycles": 0,
+      "red_max_lift_cm": 0.0
+    },
+    {
+      "condition": "gripper",
+      "episode": 372,
+      "return_clearance_time_s": null,
+      "yellow_near_time_s": null,
+      "yellow_lift_time_s": null,
+      "yellow_max_lift_cm": 0.01633406481407907,
+      "max_tcp_rise_cm": 1.8970231959690818,
+      "red_near_close_cycles": 2,
+      "red_max_lift_cm": 0.8800183918908614
+    },
+    {
+      "condition": "red",
+      "episode": 353,
+      "return_clearance_time_s": 2.933333333333333,
+      "yellow_near_time_s": 6.8,
+      "yellow_lift_time_s": 10.8,
+      "yellow_max_lift_cm": 6.9432633294220825,
+      "max_tcp_rise_cm": 17.011868612338077,
+      "red_near_close_cycles": 0,
+      "red_max_lift_cm": 0.0
+    },
+    {
+      "condition": "red",
+      "episode": 372,
+      "return_clearance_time_s": null,
+      "yellow_near_time_s": null,
+      "yellow_lift_time_s": null,
+      "yellow_max_lift_cm": 0.01633406481407907,
+      "max_tcp_rise_cm": 1.1715051110516592,
+      "red_near_close_cycles": 1,
+      "red_max_lift_cm": 1.248724089104116
+    }
+  ]
+}

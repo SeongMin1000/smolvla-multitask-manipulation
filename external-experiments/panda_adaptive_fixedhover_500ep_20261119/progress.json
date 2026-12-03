@@ -1,0 +1,17 @@
+{
+  "state": "complete",
+  "current": null,
+  "updated": "2026-11-20 12:40:04",
+  "target_per_task": 250,
+  "successful_counts": {
+    "slot": 250,
+    "stack": 250
+  },
+  "accepted_count": 500,
+  "attempts": 505,
+  "missing_episodes": {
+    "slot": [],
+    "stack": []
+  },
+  "free_gib": 61.02
+}

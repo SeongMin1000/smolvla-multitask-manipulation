@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Panda · 풀파인튜닝 10만 스텝 롤아웃</title>
+  <link rel="stylesheet" href="../50k/style.css"><link rel="stylesheet" href="../100k/viewer.css">
+  <script defer src="original.js"></script><script defer src="catalog.js"></script><script defer src="../100k/app.js"></script>
+</head>
+<body>
+  <header><div class="wrap top"><span class="brand"><i aria-hidden="true">▦</i> Panda</span><span class="slash">/</span> 롤아웃 평가 <a href="../100k/">Expert-only 10만 보기</a></div></header>
+  <main class="wrap">
+    <div class="intro"><div><p class="model">SmolVLA · 풀파인튜닝</p><h1>10만 스텝 롤아웃</h1></div>
+      <div class="totals" aria-label="원 평가 결과"><div><span>미학습 배치</span><strong>30<small>개</small></strong></div><div><span>슬롯 완주</span><strong id="total-slot"></strong></div><div><span>적층 완주</span><strong id="total-stack"></strong></div></div>
+    </div>
+    <nav class="mode" aria-label="기록 선택"><a aria-current="page" href="index.html">카메라 재촬영</a><a id="other" href="original.html">원 평가 좌표 재생</a></nav>
+    <p class="mode-note">같은 10만 모델과 시드로 다시 촬영한 영상입니다. 완주 수와 배치 필터는 원 평가 기준입니다.</p>
+    <section aria-labelledby="layout-title" class="layouts">
+      <div class="layout-header"><h2 id="layout-title">초기 배치</h2><label>원 평가 기준 <select id="filter"><option value="all">전체 배치</option><option value="fail">한 과제 이상 미완주</option><option value="both">두 과제 모두 완주</option><option value="slotFail">슬롯 미완주</option><option value="stackFail">적층 미완주</option><option value="lifted">세 블록을 모두 집은 배치</option></select></label></div>
+      <nav aria-label="초기 배치 시드" id="seeds"></nav>
+    </section>
+    <section aria-labelledby="seed-title" class="comparison">
+      <div class="compare-header"><h2 id="seed-title"></h2><span>각 영상의 왼쪽은 고정 카메라, 오른쪽은 손목 카메라</span></div>
+      <div id="cards"></div>
+      <div id="controls">
+        <button id="play" type="button" disabled>동시 재생</button>
+        <label class="sr" for="timeline">두 영상의 재생 위치</label><input type="range" id="timeline" min="0" max="90" value="0" step="0.05" disabled>
+        <output id="time">0:00 / 1:30</output>
+        <label class="sr" for="speed">재생 속도</label><select id="speed"><option value="1">1배속</option><option value="2">2배속</option><option value="4">4배속</option></select>
+      </div>
+      <p id="status" role="status"></p>
+    </section>
+    <details class="conditions"><summary>평가 및 촬영 조건</summary>
+      <p>학습에 쓰지 않은 시드 126~155에서 슬롯 배치와 중앙 적층을 각각 실행했다. 색의 초기 순서 6가지는 각각 5개 배치에 등장한다. 완주는 세 블록을 빨강·노랑·초록 순서로 들어 올리고 목표에 놓은 뒤, 팔이 시작 위치로 돌아와 정해진 조건을 유지한 경우다.</p>
+      <p>영상은 원 평가와 같은 100,000스텝 체크포인트와 시드로 다시 실행해 촬영했다. 매 시뮬레이션 스텝을 20fps로 녹화했고, 모델은 10스텝마다 행동을 다시 예측한다. 완주하면 해당 영상이 먼저 끝나며 제한시간은 90초다.</p>
+    </details>
+  </main>
+  <template id="card"><article><div class="card-top"><h3></h3><span class="outcome"></span></div>
+    <div class="screen"><video muted playsinline preload="metadata"></video><span class="pending" hidden>영상 녹화 중</span></div>
+    <div class="caption"><span class="duration"></span><a class="expand" target="_blank" rel="noopener">영상 크게 보기</a></div>
+    <dl></dl><details class="difference" hidden><summary>재촬영에서 달라진 항목</summary><div></div></details>
+  </article></template>
+</body></html>

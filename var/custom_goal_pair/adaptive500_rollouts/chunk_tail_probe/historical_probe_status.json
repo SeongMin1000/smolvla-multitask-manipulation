@@ -1,0 +1,11 @@
+{
+  "exact_episodes": [
+    180,
+    390
+  ],
+  "exact_chunks": 16,
+  "validation_episode50_rejected_at_step400": true,
+  "validation_prefix_max_error": 0.001826450228691101,
+  "full_original_three_episode_probe_passed": false,
+  "note": "Original assertion preserved. Paired execution uses identical new50-action predictions in both conditions and records differences vs historical actions."
+}

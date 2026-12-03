@@ -1,0 +1,28 @@
+{
+  "loss": {
+    "previous_aggregate_checks": 0,
+    "max_abs": null,
+    "own_scalar_reductions": 4,
+    "own_scalar_max_abs": 9.317110594153633e-08
+  },
+  "fk": {
+    "previous_fk_episode_checks": 500,
+    "max_abs": {
+      "positive_slot_mm": 3.552713678800501e-15,
+      "signed_slot_mm": 3.552713678800501e-15,
+      "planar_rmse_mm": 7.105427357601002e-15,
+      "peak_positive_slot_mm": 7.105427357601002e-15
+    }
+  },
+  "loss_phase_reconstruction": {
+    "checks": 1440,
+    "max_abs": 5.551115123125783e-17
+  },
+  "fk_phase_reconstruction": {
+    "checks": 720,
+    "max_abs": 7.105427357601002e-14
+  },
+  "fm_fk_phase_frame_counts_identical": true,
+  "scope": "Loss axis decomposition is exact; FK from previously saved forecasts. Phase alignment is not causal attribution.",
+  "limitations": "One training seed, reused diagnostic episodes/statistics, exploratory intervals without multiple-comparison correction; no physical rollout."
+}

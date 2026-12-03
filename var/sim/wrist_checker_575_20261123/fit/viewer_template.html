@@ -1,0 +1,17 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>575 손목 영상 보정 비교</title>
+<style>*{box-sizing:border-box}body{margin:24px auto;padding:0 18px;max-width:1240px;font:16px/1.55 system-ui,sans-serif;background:#151b20;color:#eee}h1{font-size:26px}label{display:inline-flex;gap:7px;align-items:center;margin:3px 15px 6px 0}select{padding:6px;font:inherit}section{display:flex;gap:12px}article{width:50%}h2{font-size:17px;margin:12px 0 4px}canvas{width:100%;height:auto;background:#222}small{color:#ccc}.meas{color:#6bff81}.pred{color:#ffac4f}@media(max-width:750px){section{display:block}article{width:100%}}</style>
+<h1>575 실물 손목 영상과 MuJoCo 투영 비교</h1>
+<label>에피소드 <select id="ep"></select></label><label>동작 <select id="stage"></select></label><label>보정 설정 <select id="cfg"><option value="tip_locked">렌즈·장착 보정 + 집게 끝 위치 고정</option><option value="tip_locked_mount_only">기존 렌즈 + 집게 끝 위치 고정</option><option value="lens_mount">렌즈·장착 보정</option><option value="mount_only">기존 렌즈 + 장착 보정</option><option value="free_center_mount">렌즈 중심도 추정한 보정</option></select></label>
+<label>투영선 농도 <input id="opacity" type="range" min="0" max="100" value="90"></label>
+<p>두 화면의 배경은 같은 실물 영상이다. <span class="meas">초록 점</span>은 영상에서 측정한 목표선과 집게 끝이고, <span class="pred">주황 선과 십자</span>는 관절값으로 계산한 시뮬 목표선과 집게 끝이다. 가려진 목표선도 투영된다.</p>
+<section><article><h2>기존 설정</h2><canvas width="640" height="480" id="a"></canvas><small id="ma"></small></article><article><h2>선택한 보정</h2><canvas width="640" height="480" id="b"></canvas><small id="mb"></small></article></section>
+<script>
+const rows=/*DATA*/[], $=id=>document.getElementById(id), stages={start:"시작",grasp:"빨강 파지",carry:"운반",down:"하강",release:"놓기 명령 시점",retreat:"놓기 명령 후"};
+for(const ep of new Set(rows.map(r=>r.ep)))$('ep').add(new Option('Task'+(ep<353?1:2)+' · EP'+ep,ep));
+for(const s in stages)$('stage').add(new Option(stages[s],s));$('stage').value='release';
+function val(x){return x==null?'측정점 없음':x.toFixed(1)+' px'}
+let version=0;
+function draw(){let ticket=++version;let r=rows.find(r=>r.ep==$('ep').value&&r.stage==$('stage').value);let img=new Image();img.onload=()=>{if(ticket!==version)return;for(const [canvas,info,key] of [['a','ma','current'],['b','mb',$('cfg').value]]){let ctx=$(canvas).getContext('2d'),c=r.candidates[key];ctx.drawImage(img,0,0);ctx.save();ctx.globalAlpha=$('opacity').value/100;ctx.strokeStyle='#ff9d36';ctx.lineWidth=2.4;for(let pts of c.lines){ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke()}let [x,y]=c.tip;ctx.beginPath();ctx.moveTo(x-8,y);ctx.lineTo(x+8,y);ctx.moveTo(x,y-8);ctx.lineTo(x,y+8);ctx.stroke();ctx.fillStyle='#66ff76';for(let [x,y] of [...r.labels,...(r.tip?[r.tip]:[])]){ctx.beginPath();ctx.arc(x,y,2.6,0,2*Math.PI);ctx.fill()}ctx.restore();$(info).textContent='프레임 '+r.frame+' · 목표 테두리 '+val(c.goalError)+' · 집게 끝 '+val(c.tipError)}};img.src='fit/poses/'+r.ep+'_'+r.stage+'.jpg'}
+for(const id of ['ep','stage','cfg','opacity'])$(id).oninput=draw;draw();
+</script></html>

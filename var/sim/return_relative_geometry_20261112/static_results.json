@@ -1,0 +1,146 @@
+[
+  {
+    "frame": 339,
+    "condition": "fitted_realtop",
+    "seed": 1030,
+    "end_dz_mm": 17.33154625022798
+  },
+  {
+    "frame": 339,
+    "condition": "fitted_realtop",
+    "seed": 1031,
+    "end_dz_mm": 38.31475639984767
+  },
+  {
+    "frame": 339,
+    "condition": "fitted_realtop",
+    "seed": 1032,
+    "end_dz_mm": 14.051695201159218
+  },
+  {
+    "frame": 339,
+    "condition": "fitted_simtop",
+    "seed": 1030,
+    "end_dz_mm": 3.101181965899702
+  },
+  {
+    "frame": 339,
+    "condition": "fitted_simtop",
+    "seed": 1031,
+    "end_dz_mm": 1.9648763637693454
+  },
+  {
+    "frame": 339,
+    "condition": "fitted_simtop",
+    "seed": 1032,
+    "end_dz_mm": -1.8639172551441416
+  },
+  {
+    "frame": 354,
+    "condition": "fitted_realtop",
+    "seed": 1030,
+    "end_dz_mm": 110.54687673062192
+  },
+  {
+    "frame": 354,
+    "condition": "fitted_realtop",
+    "seed": 1031,
+    "end_dz_mm": 113.46971701783673
+  },
+  {
+    "frame": 354,
+    "condition": "fitted_realtop",
+    "seed": 1032,
+    "end_dz_mm": 92.30537752821635
+  },
+  {
+    "frame": 354,
+    "condition": "fitted_simtop",
+    "seed": 1030,
+    "end_dz_mm": 15.556648798286464
+  },
+  {
+    "frame": 354,
+    "condition": "fitted_simtop",
+    "seed": 1031,
+    "end_dz_mm": 22.98512658621945
+  },
+  {
+    "frame": 354,
+    "condition": "fitted_simtop",
+    "seed": 1032,
+    "end_dz_mm": 8.533233968150505
+  },
+  {
+    "frame": 369,
+    "condition": "fitted_realtop",
+    "seed": 1030,
+    "end_dz_mm": 136.66829988757502
+  },
+  {
+    "frame": 369,
+    "condition": "fitted_realtop",
+    "seed": 1031,
+    "end_dz_mm": 134.95738933738383
+  },
+  {
+    "frame": 369,
+    "condition": "fitted_realtop",
+    "seed": 1032,
+    "end_dz_mm": 124.562374156915
+  },
+  {
+    "frame": 369,
+    "condition": "fitted_simtop",
+    "seed": 1030,
+    "end_dz_mm": 58.69213865688001
+  },
+  {
+    "frame": 369,
+    "condition": "fitted_simtop",
+    "seed": 1031,
+    "end_dz_mm": 61.778631330707505
+  },
+  {
+    "frame": 369,
+    "condition": "fitted_simtop",
+    "seed": 1032,
+    "end_dz_mm": 40.56446244857069
+  },
+  {
+    "frame": 384,
+    "condition": "fitted_realtop",
+    "seed": 1030,
+    "end_dz_mm": -16.1913501482214
+  },
+  {
+    "frame": 384,
+    "condition": "fitted_realtop",
+    "seed": 1031,
+    "end_dz_mm": -8.980519466324381
+  },
+  {
+    "frame": 384,
+    "condition": "fitted_realtop",
+    "seed": 1032,
+    "end_dz_mm": -18.559809630777615
+  },
+  {
+    "frame": 384,
+    "condition": "fitted_simtop",
+    "seed": 1030,
+    "end_dz_mm": -18.344124503852505
+  },
+  {
+    "frame": 384,
+    "condition": "fitted_simtop",
+    "seed": 1031,
+    "end_dz_mm": -12.682693379857627
+  },
+  {
+    "frame": 384,
+    "condition": "fitted_simtop",
+    "seed": 1032,
+    "end_dz_mm": -20.216620264628407
+  }
+]

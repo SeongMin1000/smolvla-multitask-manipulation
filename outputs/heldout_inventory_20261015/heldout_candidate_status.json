@@ -1,0 +1,26 @@
+{
+  "repo": "eslab1234/smolvla_task2_hil_285k_v1_53ep_stack_only_trimmed",
+  "reviewed_episodes": 53,
+  "boundary_candidates": 50,
+  "excluded_episode_ids": [
+    12,
+    19,
+    33
+  ],
+  "qualitative_issue_episode_ids": [
+    14
+  ],
+  "color_counts": {
+    "Yellow": 12,
+    "Red": 10,
+    "Wood": 10,
+    "Green": 9,
+    "Blue": 9
+  },
+  "model_evaluation_performed": false,
+  "reference_hover": "historical -5.8021978022 shoulder_pan",
+  "scope": "Recovery/intervention demonstrations; block order and initial stack configuration can differ from standard clean five-block sequences.",
+  "leakage_evidence": "No rounded-0.001 action+state or state-only row match against the identified fine-tuning dataset union; no intervention timestamp overlap; broader unknown training sources are not covered.",
+  "visual_review_limitation": "Landmark images verify color and plausibility, not continuous trajectory quality or final stacking success.",
+  "release_limitation": "Command threshold crossing is not physical release or success."
+}

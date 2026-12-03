@@ -1,0 +1,206 @@
+{
+  "camera": "wrist",
+  "camera_parameters": {
+    "position": [
+      -0.010890695692535953,
+      0.047514337969578276,
+      -0.03051683844358668
+    ],
+    "xyaxes": [
+      0.9948700196163156,
+      0.005803563323560329,
+      0.10099486482678934,
+      0.06314031148087715,
+      0.7443912032947476,
+      -0.6647518616171719
+    ],
+    "fovy": 40.13872784359762
+  },
+  "evaluations": 1712,
+  "fit_episodes": [
+    625,
+    625,
+    625,
+    625,
+    745,
+    745,
+    745,
+    745,
+    805,
+    805,
+    805,
+    805
+  ],
+  "diagnostics": [
+    {
+      "episode": 625,
+      "frame": 0,
+      "fit": true,
+      "purple_IoU_before": 0.03515318146111548,
+      "purple_IoU_after": 0.5631686194600102
+    },
+    {
+      "episode": 625,
+      "frame": 97,
+      "fit": true,
+      "purple_IoU_before": 0.05362621180512946,
+      "purple_IoU_after": 0.5846492838780757
+    },
+    {
+      "episode": 625,
+      "frame": 147,
+      "fit": true,
+      "purple_IoU_before": 0.14117941029485256,
+      "purple_IoU_after": 0.45633669609079447
+    },
+    {
+      "episode": 625,
+      "frame": 186,
+      "fit": true,
+      "purple_IoU_before": 0.14500202894630054,
+      "purple_IoU_after": 0.4710700592540955
+    },
+    {
+      "episode": 705,
+      "frame": 0,
+      "fit": false,
+      "purple_IoU_before": 0.03056768558951965,
+      "purple_IoU_after": 0.5531037827352085
+    },
+    {
+      "episode": 705,
+      "frame": 67,
+      "fit": false,
+      "purple_IoU_before": 0.029715165511932255,
+      "purple_IoU_after": 0.513160805131608
+    },
+    {
+      "episode": 705,
+      "frame": 117,
+      "fit": false,
+      "purple_IoU_before": 0.09877384196185286,
+      "purple_IoU_after": 0.5374672161858374
+    },
+    {
+      "episode": 705,
+      "frame": 156,
+      "fit": false,
+      "purple_IoU_before": 0.04957644771559506,
+      "purple_IoU_after": 0.6396319280975818
+    },
+    {
+      "episode": 685,
+      "frame": 0,
+      "fit": false,
+      "purple_IoU_before": 0.03482025221155656,
+      "purple_IoU_after": 0.538676844783715
+    },
+    {
+      "episode": 685,
+      "frame": 78,
+      "fit": false,
+      "purple_IoU_before": 0.04426470588235294,
+      "purple_IoU_after": 0.45977011494252873
+    },
+    {
+      "episode": 685,
+      "frame": 128,
+      "fit": false,
+      "purple_IoU_before": 0.03978479399688518,
+      "purple_IoU_after": 0.6792704626334519
+    },
+    {
+      "episode": 685,
+      "frame": 167,
+      "fit": false,
+      "purple_IoU_before": 0.040352907144923345,
+      "purple_IoU_after": 0.6578218735579142
+    },
+    {
+      "episode": 745,
+      "frame": 0,
+      "fit": true,
+      "purple_IoU_before": 0.029769736842105262,
+      "purple_IoU_after": 0.589058524173028
+    },
+    {
+      "episode": 745,
+      "frame": 67,
+      "fit": true,
+      "purple_IoU_before": 0.058867251375055746,
+      "purple_IoU_after": 0.5726862787202062
+    },
+    {
+      "episode": 745,
+      "frame": 117,
+      "fit": true,
+      "purple_IoU_before": 0.026911764705882354,
+      "purple_IoU_after": 0.6297640653357531
+    },
+    {
+      "episode": 745,
+      "frame": 156,
+      "fit": true,
+      "purple_IoU_before": 0.027777777777777776,
+      "purple_IoU_after": 0.6682464454976303
+    },
+    {
+      "episode": 826,
+      "frame": 0,
+      "fit": false,
+      "purple_IoU_before": 0.08513554675601584,
+      "purple_IoU_after": 0.5697975010771219
+    },
+    {
+      "episode": 826,
+      "frame": 87,
+      "fit": false,
+      "purple_IoU_before": 0.04732235573357069,
+      "purple_IoU_after": 0.6329422182864733
+    },
+    {
+      "episode": 826,
+      "frame": 137,
+      "fit": false,
+      "purple_IoU_before": 0.05822649572649573,
+      "purple_IoU_after": 0.6257644505819688
+    },
+    {
+      "episode": 826,
+      "frame": 176,
+      "fit": false,
+      "purple_IoU_before": 0.03248548520873652,
+      "purple_IoU_after": 0.6968556244464128
+    },
+    {
+      "episode": 805,
+      "frame": 0,
+      "fit": true,
+      "purple_IoU_before": 0.03169734151329243,
+      "purple_IoU_after": 0.5008534503779566
+    },
+    {
+      "episode": 805,
+      "frame": 96,
+      "fit": true,
+      "purple_IoU_before": 0.07131159743933303,
+      "purple_IoU_after": 0.5515582514118386
+    },
+    {
+      "episode": 805,
+      "frame": 146,
+      "fit": true,
+      "purple_IoU_before": 0.027450416786432882,
+      "purple_IoU_after": 0.6733907524932004
+    },
+    {
+      "episode": 805,
+      "frame": 185,
+      "fit": true,
+      "purple_IoU_before": 0.027889591719378954,
+      "purple_IoU_after": 0.6708918062471707
+    }
+  ],
+  "status": "Geometric silhouette fit, not full photometric/physical/digital-twin validation",
+  "seconds": 37.227510975906625
+}

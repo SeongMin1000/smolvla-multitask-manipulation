@@ -1,0 +1,51 @@
+{
+  "layout": 3,
+  "task": 2,
+  "seconds": 90,
+  "seed": 1030,
+  "requests": 121,
+  "lift_s": {
+    "red": 7.0,
+    "yellow": null,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "stable_table_place_s": {
+    "red": null,
+    "yellow": null,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "lifted_colors": 1,
+  "best_stable_separate_count": 0,
+  "best_stable_ordered_tower": 0,
+  "final_positions": {
+    "red": [
+      0.20948008183320502,
+      -0.1605265833735929,
+      0.009938798431985382
+    ],
+    "yellow": [
+      0.2695570589473911,
+      0.14987016374184145,
+      0.009938798431985385
+    ],
+    "wood": [
+      0.15858658250871394,
+      0.178868202436965,
+      0.009938798431985382
+    ],
+    "green": [
+      0.15946395482188566,
+      0.0750715165647126,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.09928271991986752,
+      -0.07821099879173475,
+      0.009947506493982081
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "objective_before": 10.832291318119943,
+  "objective_after": 7.206336392019234,
+  "x": [
+    -4.55874488587068,
+    -13.928397922641118,
+    -7.341635716381318,
+    3.325656342113822,
+    -0.2691741411664746,
+    -2.8187280534432264,
+    42.17848935614806
+  ],
+  "calls": 839,
+  "seconds": 88.43490958213806,
+  "optimizer_message": "Optimization terminated successfully.",
+  "baseline": "var/sim/wrist_refine_color_guarded_20261112/ep353/color_only_scene.xml",
+  "one_camera_shared_across_episodes_and_stages": true
+}

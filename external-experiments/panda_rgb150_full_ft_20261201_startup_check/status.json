@@ -1,0 +1,20 @@
+{
+  "step": 1,
+  "target": 100000,
+  "conflicts": {
+    "vision": 0,
+    "connector": 0,
+    "language": 0,
+    "expert": 0,
+    "projections": 0,
+    "vlm": 0,
+    "action": 0,
+    "all": 0
+  },
+  "losses": [
+    2.6158275604248047,
+    2.206596851348877
+  ],
+  "seconds_per_step": 4.300919215194881,
+  "peak_reserved_gib": 10.025390625
+}

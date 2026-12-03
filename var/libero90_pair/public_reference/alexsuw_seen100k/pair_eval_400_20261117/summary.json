@@ -1,0 +1,246 @@
+{
+  "model": "alexsuw/smolvla-libero-fewshot-seen-expert-100k",
+  "revision": "96b6cfc66acf1c40c1d243961f88bbf13eb9efa9",
+  "weights_sha256": "2cd510a594a87580f7368b782ca9b37332c0e5002d807093c759e95fbfb57c88",
+  "normalization_sha256": "c94365b890de21d4201d0ae15cdc3811b7cbe0ed9a243f078a022aa43f2f5076",
+  "strict_cpu_load": true,
+  "pre_post_roundtrip": true,
+  "gripper_mapping": "dataset [0 closed,1 open] -> env [+1 close,-1 open], threshold 0.5",
+  "image_size": 256,
+  "raw_image_transform": "LiberoProcessorStep rot180 exactly once",
+  "state_dim": 8,
+  "action_dim": 7,
+  "chunk_size": 50,
+  "execute_steps": 10,
+  "flow_steps": 10,
+  "gpu_used": true,
+  "policy_forward_tested": true,
+  "rollout_tested": true,
+  "comparison_role": "90-task public reference, not controlled A-only/B-only baseline",
+  "episodes": [
+    {
+      "task": "A",
+      "language": "put the middle black bowl on the plate",
+      "init_state": 0,
+      "seed": 20261116,
+      "success": true,
+      "steps": 94,
+      "video": "A_init00.mp4"
+    },
+    {
+      "task": "A",
+      "language": "put the middle black bowl on the plate",
+      "init_state": 1,
+      "seed": 20261117,
+      "success": true,
+      "steps": 108,
+      "video": "A_init01.mp4"
+    },
+    {
+      "task": "A",
+      "language": "put the middle black bowl on the plate",
+      "init_state": 2,
+      "seed": 20261118,
+      "success": false,
+      "steps": 400,
+      "video": "A_init02.mp4"
+    },
+    {
+      "task": "A",
+      "language": "put the middle black bowl on the plate",
+      "init_state": 3,
+      "seed": 20261119,
+      "success": true,
+      "steps": 101,
+      "video": "A_init03.mp4"
+    },
+    {
+      "task": "A",
+      "language": "put the middle black bowl on the plate",
+      "init_state": 4,
+      "seed": 20261120,
+      "success": false,
+      "steps": 400,
+      "video": "A_init04.mp4"
+    },
+    {
+      "task": "A",
+      "language": "put the middle black bowl on the plate",
+      "init_state": 5,
+      "seed": 20261121,
+      "success": true,
+      "steps": 98,
+      "video": "A_init05.mp4"
+    },
+    {
+      "task": "A",
+      "language": "put the middle black bowl on the plate",
+      "init_state": 6,
+      "seed": 20261122,
+      "success": true,
+      "steps": 95,
+      "video": "A_init06.mp4"
+    },
+    {
+      "task": "A",
+      "language": "put the middle black bowl on the plate",
+      "init_state": 7,
+      "seed": 20261123,
+      "success": false,
+      "steps": 400,
+      "video": "A_init07.mp4"
+    },
+    {
+      "task": "A",
+      "language": "put the middle black bowl on the plate",
+      "init_state": 8,
+      "seed": 20261124,
+      "success": false,
+      "steps": 400,
+      "video": "A_init08.mp4"
+    },
+    {
+      "task": "A",
+      "language": "put the middle black bowl on the plate",
+      "init_state": 9,
+      "seed": 20261125,
+      "success": true,
+      "steps": 91,
+      "video": "A_init09.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 0,
+      "seed": 20261116,
+      "success": false,
+      "steps": 400,
+      "video": "B_init00.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 1,
+      "seed": 20261117,
+      "success": false,
+      "steps": 400,
+      "video": "B_init01.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 2,
+      "seed": 20261118,
+      "success": true,
+      "steps": 88,
+      "video": "B_init02.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 3,
+      "seed": 20261119,
+      "success": true,
+      "steps": 162,
+      "video": "B_init03.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 4,
+      "seed": 20261120,
+      "success": true,
+      "steps": 110,
+      "video": "B_init04.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 5,
+      "seed": 20261121,
+      "success": true,
+      "steps": 107,
+      "video": "B_init05.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 6,
+      "seed": 20261122,
+      "success": false,
+      "steps": 400,
+      "video": "B_init06.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 7,
+      "seed": 20261123,
+      "success": true,
+      "steps": 110,
+      "video": "B_init07.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 8,
+      "seed": 20261124,
+      "success": true,
+      "steps": 93,
+      "video": "B_init08.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 9,
+      "seed": 20261125,
+      "success": true,
+      "steps": 79,
+      "video": "B_init09.mp4"
+    }
+  ],
+  "max_steps": 400,
+  "criterion": "official LIBERO first-success termination; 400-step cap, extra 300-step counts from same traces",
+  "results": {
+    "A": {
+      "success_400": 6,
+      "success_300": 6,
+      "total": 10,
+      "success_ids": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        9
+      ],
+      "failed_ids": [
+        2,
+        4,
+        7,
+        8
+      ]
+    },
+    "B": {
+      "success_400": 7,
+      "success_300": 7,
+      "total": 10,
+      "success_ids": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "failed_ids": [
+        0,
+        1,
+        6
+      ]
+    }
+  },
+  "published_protocol_difference": "Our task A/B, init0..9, seeds20261116+init, horizon400; not replication of publisher 3-probe24/30",
+  "task_text_verified_against_public_dataset": true
+}

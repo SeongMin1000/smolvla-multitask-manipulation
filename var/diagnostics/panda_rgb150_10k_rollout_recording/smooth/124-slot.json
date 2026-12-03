@@ -1,0 +1,16 @@
+{
+  "seed": 124,
+  "task": "slot",
+  "steps": 1800,
+  "lifted": [
+    "red",
+    "yellow"
+  ],
+  "placed_order": [],
+  "final_at_goal": [
+    false,
+    false,
+    false
+  ],
+  "success": false
+}

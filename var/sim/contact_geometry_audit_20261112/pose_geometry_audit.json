@@ -1,0 +1,756 @@
+[
+  {
+    "episode": 353,
+    "frame": 0,
+    "stage": "initial",
+    "blocks_source": "Top-refit",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": 325.06837235478815,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      },
+      "moving_pad": {
+        "box_distance_mm": 393.0277901124715,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": 188.82723268737675,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      },
+      "moving_pad": {
+        "min_world_z_mm": 207.5907623285792,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      }
+    }
+  },
+  {
+    "episode": 353,
+    "frame": 119,
+    "stage": "pickup",
+    "blocks_source": "Top-refit",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": -21.875704611834536,
+        "cad_vertices_inside_block": 1512,
+        "cad_vertex_max_depth_mm": 9.571500798115053
+      },
+      "moving_pad": {
+        "box_distance_mm": 17.931925820127848,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": -7.1591089798698775,
+        "vertices_below_collision_table_top": 2511,
+        "max_depth_below_table_mm": 7.1591089798698775
+      },
+      "moving_pad": {
+        "min_world_z_mm": -15.410087542531842,
+        "vertices_below_collision_table_top": 3063,
+        "max_depth_below_table_mm": 15.410087542531842
+      }
+    },
+    "block_in_fixed_pad_local_mm": [
+      10.269359169795,
+      -5.591066162543213,
+      -2.2532047469450918
+    ],
+    "moving_pad_in_fixed_pad_local_mm": [
+      63.63311544545343,
+      -0.09978145460958843,
+      0.10276884466229978
+    ],
+    "block_minus_pad_center_midpoint_mm": [
+      -21.54719855293171,
+      -5.541175435238419,
+      -2.3045891692762415
+    ],
+    "sensitivity_only": [
+      {
+        "joint": 0,
+        "delta_deg": -2,
+        "min_fixed_z_mm": -7.159111199705498,
+        "min_moving_z_mm": -15.410086068064363,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -14.359831843788193,
+            "cad_vertices_inside_block": 1511,
+            "cad_vertex_max_depth_mm": 9.151720407983857
+          },
+          "moving_pad": {
+            "box_distance_mm": 10.239564373666395,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 0,
+        "delta_deg": 2,
+        "min_fixed_z_mm": -7.159107796943578,
+        "min_moving_z_mm": -15.410089950354983,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -17.467482287463156,
+            "cad_vertices_inside_block": 1394,
+            "cad_vertex_max_depth_mm": 9.524449032905519
+          },
+          "moving_pad": {
+            "box_distance_mm": 25.785853509059553,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 1,
+        "delta_deg": -2,
+        "min_fixed_z_mm": 3.063274901437346,
+        "min_moving_z_mm": -6.348031436273889,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -17.64442256607707,
+            "cad_vertices_inside_block": 3384,
+            "cad_vertex_max_depth_mm": 9.99143008614737
+          },
+          "moving_pad": {
+            "box_distance_mm": 16.38561152468394,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 1,
+        "delta_deg": 2,
+        "min_fixed_z_mm": -17.23296543854074,
+        "min_moving_z_mm": -24.31217637462475,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -25.85241228645534,
+            "cad_vertices_inside_block": 1169,
+            "cad_vertex_max_depth_mm": 9.63852988748988
+          },
+          "moving_pad": {
+            "box_distance_mm": 0.0,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 2,
+        "delta_deg": -2,
+        "min_fixed_z_mm": -0.5933683025273057,
+        "min_moving_z_mm": -10.004674640238486,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -17.292562163846927,
+            "cad_vertices_inside_block": 3048,
+            "cad_vertex_max_depth_mm": 9.659417322765394
+          },
+          "moving_pad": {
+            "box_distance_mm": 14.610759278029416,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 2,
+        "delta_deg": 2,
+        "min_fixed_z_mm": -13.517870489424675,
+        "min_moving_z_mm": -20.597081425508673,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -26.29463031439491,
+            "cad_vertices_inside_block": 1411,
+            "cad_vertex_max_depth_mm": 9.966848403352852
+          },
+          "moving_pad": {
+            "box_distance_mm": 21.422346346309567,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 3,
+        "delta_deg": -2,
+        "min_fixed_z_mm": -5.287187910967536,
+        "min_moving_z_mm": -14.69849424867875,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -18.554098399758228,
+            "cad_vertices_inside_block": 1603,
+            "cad_vertex_max_depth_mm": 9.991572228925008
+          },
+          "moving_pad": {
+            "box_distance_mm": 14.834997447072023,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 3,
+        "delta_deg": 2,
+        "min_fixed_z_mm": -8.841403967554937,
+        "min_moving_z_mm": -15.920614903638928,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -25.149380352210503,
+            "cad_vertices_inside_block": 1492,
+            "cad_vertex_max_depth_mm": 9.998721822260308
+          },
+          "moving_pad": {
+            "box_distance_mm": 21.039045504204,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 4,
+        "delta_deg": -2,
+        "min_fixed_z_mm": -7.092296049959174,
+        "min_moving_z_mm": -15.706664806484833,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -22.037305003738588,
+            "cad_vertices_inside_block": 1513,
+            "cad_vertex_max_depth_mm": 9.686080624518668
+          },
+          "moving_pad": {
+            "box_distance_mm": 17.59031975543489,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 4,
+        "delta_deg": 2,
+        "min_fixed_z_mm": -7.227697843701475,
+        "min_moving_z_mm": -15.10366460023667,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -22.179343514961673,
+            "cad_vertices_inside_block": 1511,
+            "cad_vertex_max_depth_mm": 9.598138885440816
+          },
+          "moving_pad": {
+            "box_distance_mm": 18.18500673355315,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "stage": "release",
+    "blocks_source": "prior release Top estimate",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": -6.899734052204831,
+        "cad_vertices_inside_block": 2659,
+        "cad_vertex_max_depth_mm": 6.611553965979554
+      },
+      "moving_pad": {
+        "box_distance_mm": 4.089461119338636,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": 9.43646510656837,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      },
+      "moving_pad": {
+        "min_world_z_mm": 8.255120841320844,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      }
+    }
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "stage": "release",
+    "blocks_source": "prior release Top estimate",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": -6.899734052204831,
+        "cad_vertices_inside_block": 2659,
+        "cad_vertex_max_depth_mm": 6.611553965979554
+      },
+      "moving_pad": {
+        "box_distance_mm": 32.501025621614765,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": 9.43646510656837,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      },
+      "moving_pad": {
+        "min_world_z_mm": 23.721626859360573,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      }
+    }
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "stage": "release",
+    "blocks_source": "prior release Top estimate",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": -6.962688202743462,
+        "cad_vertices_inside_block": 2835,
+        "cad_vertex_max_depth_mm": 6.700564484259956
+      },
+      "moving_pad": {
+        "box_distance_mm": 32.63842844233746,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": 7.840950104564204,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      },
+      "moving_pad": {
+        "min_world_z_mm": 23.424828183259763,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      }
+    }
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "stage": "release",
+    "blocks_source": "prior release Top estimate",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": 18.821970188471294,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      },
+      "moving_pad": {
+        "box_distance_mm": 56.5659153588452,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": 41.18637303869455,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      },
+      "moving_pad": {
+        "min_world_z_mm": 56.15271627968199,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      }
+    }
+  },
+  {
+    "episode": 372,
+    "frame": 0,
+    "stage": "initial",
+    "blocks_source": "Top-refit",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": 389.05010453080905,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      },
+      "moving_pad": {
+        "box_distance_mm": 325.878016248363,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": 188.1424437656533,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      },
+      "moving_pad": {
+        "min_world_z_mm": 206.67133199262193,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      }
+    }
+  },
+  {
+    "episode": 372,
+    "frame": 148,
+    "stage": "pickup",
+    "blocks_source": "Top-refit",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": -21.09344872040045,
+        "cad_vertices_inside_block": 2050,
+        "cad_vertex_max_depth_mm": 9.975408090300254
+      },
+      "moving_pad": {
+        "box_distance_mm": 17.38771971329835,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": -2.8970464492143604,
+        "vertices_below_collision_table_top": 1849,
+        "max_depth_below_table_mm": 2.8970464492143604
+      },
+      "moving_pad": {
+        "min_world_z_mm": -13.042545049008556,
+        "vertices_below_collision_table_top": 752,
+        "max_depth_below_table_mm": 13.013894978410566
+      }
+    },
+    "block_in_fixed_pad_local_mm": [
+      13.27477343148206,
+      1.3088896532418892,
+      -6.925126139016868
+    ],
+    "moving_pad_in_fixed_pad_local_mm": [
+      64.81484451196947,
+      -0.09978332476342708,
+      0.6119030109238474
+    ],
+    "block_minus_pad_center_midpoint_mm": [
+      -19.13264882450267,
+      1.3587813156236026,
+      -7.231077644478791
+    ],
+    "sensitivity_only": [
+      {
+        "joint": 0,
+        "delta_deg": -2,
+        "min_fixed_z_mm": -2.897047502746025,
+        "min_moving_z_mm": -13.042550217487959,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -11.996296163426484,
+            "cad_vertices_inside_block": 1479,
+            "cad_vertex_max_depth_mm": 6.530829842857435
+          },
+          "moving_pad": {
+            "box_distance_mm": 7.764804656364003,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 0,
+        "delta_deg": 2,
+        "min_fixed_z_mm": -2.8970442517189805,
+        "min_moving_z_mm": -13.04253882592711,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -26.14714732249812,
+            "cad_vertices_inside_block": 2050,
+            "cad_vertex_max_depth_mm": 9.830648909133966
+          },
+          "moving_pad": {
+            "box_distance_mm": 27.289283899533316,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 1,
+        "delta_deg": -2,
+        "min_fixed_z_mm": 8.473487610373754,
+        "min_moving_z_mm": -2.5151206052337685,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -14.972403836757833,
+            "cad_vertices_inside_block": 2967,
+            "cad_vertex_max_depth_mm": 9.999094798108555
+          },
+          "moving_pad": {
+            "box_distance_mm": 17.02991504615629,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 1,
+        "delta_deg": 2,
+        "min_fixed_z_mm": -14.125864219210492,
+        "min_moving_z_mm": -23.41525932143156,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -22.470183633305776,
+            "cad_vertices_inside_block": 1287,
+            "cad_vertex_max_depth_mm": 8.788221593232132
+          },
+          "moving_pad": {
+            "box_distance_mm": 19.37624036540896,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 2,
+        "delta_deg": -2,
+        "min_fixed_z_mm": 4.570058645887276,
+        "min_moving_z_mm": -6.418549569720225,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -16.396998281541656,
+            "cad_vertices_inside_block": 3375,
+            "cad_vertex_max_depth_mm": 9.982691151714365
+          },
+          "moving_pad": {
+            "box_distance_mm": 15.794614677532778,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 2,
+        "delta_deg": 2,
+        "min_fixed_z_mm": -10.187268792562708,
+        "min_moving_z_mm": -19.476663894783808,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -23.111563246307906,
+            "cad_vertices_inside_block": 1570,
+            "cad_vertex_max_depth_mm": 9.990914772544095
+          },
+          "moving_pad": {
+            "box_distance_mm": 0.0,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 3,
+        "delta_deg": -2,
+        "min_fixed_z_mm": -0.14206339315507577,
+        "min_moving_z_mm": -11.130671608762576,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -17.84589784106731,
+            "cad_vertices_inside_block": 3525,
+            "cad_vertex_max_depth_mm": 9.998098766207306
+          },
+          "moving_pad": {
+            "box_distance_mm": 15.13700859404255,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 3,
+        "delta_deg": 2,
+        "min_fixed_z_mm": -5.477391040351748,
+        "min_moving_z_mm": -14.766786142572812,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -24.26602091791538,
+            "cad_vertices_inside_block": 1630,
+            "cad_vertex_max_depth_mm": 9.987269527735258
+          },
+          "moving_pad": {
+            "box_distance_mm": 19.852556361856145,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 4,
+        "delta_deg": -2,
+        "min_fixed_z_mm": -2.7705033917754944,
+        "min_moving_z_mm": -13.622268815800718,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -20.75732537872093,
+            "cad_vertices_inside_block": 2096,
+            "cad_vertex_max_depth_mm": 9.926329578248023
+          },
+          "moving_pad": {
+            "box_distance_mm": 17.674352702192785,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      },
+      {
+        "joint": 4,
+        "delta_deg": 2,
+        "min_fixed_z_mm": -3.0257186029302856,
+        "min_moving_z_mm": -12.450981519966202,
+        "contacts": {
+          "fixed_pad": {
+            "box_distance_mm": -21.437255175266124,
+            "cad_vertices_inside_block": 2013,
+            "cad_vertex_max_depth_mm": 9.977427095191134
+          },
+          "moving_pad": {
+            "box_distance_mm": 17.082382391886373,
+            "cad_vertices_inside_block": 0,
+            "cad_vertex_max_depth_mm": 0.0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "stage": "release",
+    "blocks_source": "prior release Top estimate",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": -2.306222805898692,
+        "cad_vertices_inside_block": 1104,
+        "cad_vertex_max_depth_mm": 1.8073549798535566
+      },
+      "moving_pad": {
+        "box_distance_mm": -0.522004827138414,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": 10.308630617874348,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      },
+      "moving_pad": {
+        "min_world_z_mm": 7.95479155555448,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      }
+    }
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "stage": "release",
+    "blocks_source": "prior release Top estimate",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": -2.306222805898692,
+        "cad_vertices_inside_block": 1104,
+        "cad_vertex_max_depth_mm": 1.8073549798535566
+      },
+      "moving_pad": {
+        "box_distance_mm": 27.495468720811914,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": 10.308630617874348,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      },
+      "moving_pad": {
+        "min_world_z_mm": 21.01801554144722,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      }
+    }
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "stage": "release",
+    "blocks_source": "prior release Top estimate",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": -6.873998039805868,
+        "cad_vertices_inside_block": 2571,
+        "cad_vertex_max_depth_mm": 6.111716725659066
+      },
+      "moving_pad": {
+        "box_distance_mm": 31.13926446879776,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": 9.346429302872231,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      },
+      "moving_pad": {
+        "min_world_z_mm": 21.108707682477217,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      }
+    }
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "stage": "release",
+    "blocks_source": "prior release Top estimate",
+    "contacts": {
+      "fixed_pad": {
+        "box_distance_mm": 11.26121379679299,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      },
+      "moving_pad": {
+        "box_distance_mm": 49.89046454339442,
+        "cad_vertices_inside_block": 0,
+        "cad_vertex_max_depth_mm": 0.0
+      }
+    },
+    "fingers": {
+      "fixed_pad": {
+        "min_world_z_mm": 34.18027090481419,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      },
+      "moving_pad": {
+        "min_world_z_mm": 46.517208860931625,
+        "vertices_below_collision_table_top": 0,
+        "max_depth_below_table_mm": 0.0
+      }
+    }
+  }
+]

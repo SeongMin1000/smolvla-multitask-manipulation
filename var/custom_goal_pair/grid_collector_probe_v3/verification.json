@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "episodes": [
+    {
+      "name": "slot_000000",
+      "frames": 2349,
+      "success": true,
+      "replayed": true,
+      "max_physics_error": 0.0,
+      "max_state_error": 0.0,
+      "max_object_error": 0.0
+    },
+    {
+      "name": "stack_000000",
+      "frames": 2212,
+      "success": true,
+      "replayed": true,
+      "max_physics_error": 0.0,
+      "max_state_error": 0.0,
+      "max_object_error": 0.0
+    },
+    {
+      "name": "slot_000001",
+      "frames": 2343,
+      "success": true,
+      "replayed": true,
+      "max_physics_error": 0.0,
+      "max_state_error": 0.0,
+      "max_object_error": 0.0
+    },
+    {
+      "name": "stack_000001",
+      "frames": 2209,
+      "success": true,
+      "replayed": true,
+      "max_physics_error": 0.0,
+      "max_state_error": 0.0,
+      "max_object_error": 0.0
+    }
+  ],
+  "pairs": [
+    {
+      "seed": 0,
+      "common_prefix_frames": 307
+    },
+    {
+      "seed": 1,
+      "common_prefix_frames": 264
+    }
+  ],
+  "accepted_count": 0
+}

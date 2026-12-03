@@ -1,0 +1,8 @@
+{
+  "state": "complete",
+  "mode": "ON",
+  "step": 40000,
+  "total": 40000,
+  "elapsed_seconds": 34986.7883543768,
+  "peak_vram_gib": 10.146295547485352
+}

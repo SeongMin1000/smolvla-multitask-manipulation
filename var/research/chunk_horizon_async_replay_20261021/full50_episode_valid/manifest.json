@@ -1,0 +1,482 @@
+{
+  "started": "2026-10-21T20:37:43+0900",
+  "horizons_frames": [
+    5,
+    15,
+    30,
+    40,
+    50
+  ],
+  "fps": 30,
+  "cases": [
+    {
+      "cohort": "natural_prompt_fp32_bf16",
+      "model": "BASE575",
+      "prediction_files": {
+        "Task1": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE575_Task1_actions.npz",
+        "Task2": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE575_Task2_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "natural_prompt_fp32_bf16",
+      "model": "BASE865",
+      "prediction_files": {
+        "Task1": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE865_Task1_actions.npz",
+        "Task2": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE865_Task2_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "natural_prompt_fp32_bf16",
+      "model": "BASE822",
+      "prediction_files": {
+        "Task1": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE822_Task1_actions.npz",
+        "Task2": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE822_Task2_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "natural_prompt_fp32_bf16",
+      "model": "OFF10K",
+      "prediction_files": {
+        "Task1": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_OFF10K_Task1_actions.npz",
+        "Task2": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_OFF10K_Task2_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "natural_prompt_fp32_bf16",
+      "model": "ON10K",
+      "prediction_files": {
+        "Task1": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_ON10K_Task1_actions.npz",
+        "Task2": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_ON10K_Task2_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "natural_prompt_native",
+      "model": "BASE575",
+      "prediction_files": {
+        "Task1": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE575_Task1_actions.npz",
+        "Task2": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE575_Task2_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "natural_prompt_native",
+      "model": "BASE865",
+      "prediction_files": {
+        "Task1": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE865_Task1_actions.npz",
+        "Task2": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE865_Task2_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "natural_prompt_native",
+      "model": "BASE822",
+      "prediction_files": {
+        "Task1": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE822_Task1_actions.npz",
+        "Task2": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE822_Task2_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "natural_prompt_native",
+      "model": "OFF10K",
+      "prediction_files": {
+        "Task1": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_OFF10K_Task1_actions.npz",
+        "Task2": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_OFF10K_Task2_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "natural_prompt_native",
+      "model": "ON10K",
+      "prediction_files": {
+        "Task1": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_ON10K_Task1_actions.npz",
+        "Task2": "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_ON10K_Task2_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "legacy_task2",
+      "model": "865",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/865_actions.npy"
+      },
+      "contexts": 4122,
+      "async_replay": false
+    },
+    {
+      "cohort": "legacy_task2",
+      "model": "822",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/822_actions.npy"
+      },
+      "contexts": 4122,
+      "async_replay": false
+    },
+    {
+      "cohort": "legacy_task2",
+      "model": "initial_PCGrad",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/initial_PCGrad_actions.npy"
+      },
+      "contexts": 4122,
+      "async_replay": false
+    },
+    {
+      "cohort": "legacy_task2",
+      "model": "725",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/725_actions.npy"
+      },
+      "contexts": 4122,
+      "async_replay": false
+    },
+    {
+      "cohort": "legacy_task2",
+      "model": "755_ON",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/755_ON_actions.npy"
+      },
+      "contexts": 4122,
+      "async_replay": false
+    },
+    {
+      "cohort": "legacy_task2",
+      "model": "755_OFF",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/755_OFF_actions.npy"
+      },
+      "contexts": 4122,
+      "async_replay": false
+    },
+    {
+      "cohort": "legacy_task2",
+      "model": "initial_PCGrad_OFF",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/initial_PCGrad_OFF_actions.npy"
+      },
+      "contexts": 4122,
+      "async_replay": false
+    },
+    {
+      "cohort": "legacy_task2",
+      "model": "FP32_ON",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/FP32_ON_actions.npy"
+      },
+      "contexts": 4122,
+      "async_replay": false
+    },
+    {
+      "cohort": "legacy_task2",
+      "model": "FP32_OFF",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/FP32_OFF_actions.npy"
+      },
+      "contexts": 4122,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1000_OFF_005000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_original865_fullft_pcgrad_pair_10k_20261019/evaluation/OFF_005000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1000_OFF_010000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_original865_fullft_pcgrad_pair_10k_20261019/evaluation/OFF_010000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1000_GLOBAL_005000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_original865_fullft_pcgrad_pair_10k_20261019/evaluation/GLOBAL_005000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1000_GLOBAL_010000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_original865_fullft_pcgrad_pair_10k_20261019/evaluation/GLOBAL_010000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1001_OFF_005000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/evaluation/OFF_005000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1001_OFF_010000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/evaluation/OFF_010000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1001_GLOBAL_005000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/evaluation/GLOBAL_005000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1001_GLOBAL_010000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/evaluation/GLOBAL_010000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1002_OFF_005000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1002/evaluation/OFF_005000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1002_OFF_010000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1002/evaluation/OFF_010000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1002_GLOBAL_005000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1002/evaluation/GLOBAL_005000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "matched_575base",
+      "model": "seed1002_GLOBAL_010000",
+      "prediction_files": {
+        "all": "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1002/evaluation/GLOBAL_010000_actions.npz"
+      },
+      "contexts": 1515,
+      "async_replay": false
+    },
+    {
+      "cohort": "native_historical_lineage",
+      "model": "575",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/var/research/865_history_probe_20261017/575_actions.npz"
+      },
+      "contexts": 987,
+      "async_replay": false
+    },
+    {
+      "cohort": "native_historical_lineage",
+      "model": "865_010000",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/var/research/865_history_probe_20261017/865_010000_actions.npz"
+      },
+      "contexts": 987,
+      "async_replay": false
+    },
+    {
+      "cohort": "native_historical_lineage",
+      "model": "865_050000",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/var/research/865_history_probe_20261017/865_050000_actions.npz"
+      },
+      "contexts": 987,
+      "async_replay": false
+    },
+    {
+      "cohort": "native_historical_lineage",
+      "model": "865_100000",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/var/research/865_history_probe_20261017/865_100000_actions.npz"
+      },
+      "contexts": 987,
+      "async_replay": false
+    },
+    {
+      "cohort": "native_historical_lineage",
+      "model": "865_150000",
+      "prediction_files": {
+        "all": "/home/eslab/lerobot/var/research/865_history_probe_20261017/865_150000_actions.npz"
+      },
+      "contexts": 987,
+      "async_replay": false
+    }
+  ],
+  "runtime": {
+    "actions_per_chunk": 50,
+    "threshold_is_remaining_fraction": true,
+    "thresholds": [
+      0.2,
+      0.3,
+      0.5,
+      0.75
+    ],
+    "assumed_latency_frames": [
+      0,
+      5,
+      10
+    ],
+    "modes": [
+      "latest_only",
+      "weighted_average"
+    ],
+    "weighted_average_old_new": [
+      0.3,
+      0.7
+    ],
+    "historical_actual_settings_recovered": false,
+    "saved_task2_wrapper_default": {
+      "actions_per_chunk": 50,
+      "threshold": 0.75,
+      "mode": "weighted_average"
+    },
+    "observation_grid_frames": 5,
+    "one_outstanding_request": true,
+    "queue_merger": "Unmodified actual RobotClient._aggregate_action_queues AST",
+    "request_predicate": "Unmodified actual RobotClient._ready_to_send_observation AST",
+    "executed": false
+  },
+  "panels": {
+    "common50_episode_valid": "Same anchors with50 valid commands within the episode; may extend beyond demonstration release. Every horizon uses the same anchors.",
+    "episode_valid_clipped": "All saved anchors; horizon clipped only to episode end, not demonstration release. May include post-release motion; actual frame counts reported."
+  },
+  "limitations": [
+    "Recorded demonstrations supply every observation; no predicted camera/state propagation or physical execution.",
+    "No block contact, motor tracking or controller clamp simulation.",
+    "Actual historical thresholds/latencies not recovered; replay is explicitly a parameter sensitivity study.",
+    "Requests quantized to saved5-frame observation grid; continuous server requests and observation-similarity rejection not reproduced.",
+    "Task1 has only release-anchor forecasts, so multi-chunk replay is unavailable there.",
+    "In-sample/previously inspected observations; no new held-out physical success evidence.",
+    "Overlapping anchors/noise draws are not independent robot trials.",
+    "Native legacy, native history and FP32 cohorts are separate; no isolated PCGrad claim across cohorts.",
+    "Scored commands may extend beyond GT release; common50 uses only anchors with50 real in-episode labels. Task1 release anchors usually include2 post-release frames."
+  ],
+  "source_sha256": {
+    "/home/eslab/lerobot/project/scripts/tools/analyze_smolvla_descent_slot_direction.py": "793f4b2fbb2ae44df4e2696c2236987de8993d60557dc7576bef325dd6d184cd",
+    "/home/eslab/lerobot/src/lerobot/async_inference/robot_client.py": "0afa0db52683ef583c446201d37a430cb4e9857c5b55f78e78df7b4a70b17768",
+    "/home/eslab/lerobot/src/lerobot/async_inference/helpers.py": "7c715e4b93ff151124b1023f64c8c8ef5ff9222a57b3b8b00ba651955b1ba8fd",
+    "/home/eslab/lerobot/src/lerobot/async_inference/configs.py": "fa3412ded7bb26ad7fb4edb904bcd87625fd9cf6359e2a0d90d26e564fde921d",
+    "/mnt/sda1/smolvla_rl/SO-ARM100/Simulation/SO101/so101_new_calib.urdf": "3a65d2d35e68a8d2f0c2cc176d19b884506543c93ba72980145b80abe276022c",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/manifest.json": "5ab79dc46d30b844d6264c5759c2e00fc52c5e1c23f9ff69718d6be18173070e",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/manifest.json": "efc0a54d3f7896a9b478b2a7d6ebbdef4db274211cea37dd0a8fa8f4bb2a5acf",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_original865_fullft_pcgrad_pair_10k_20261019/evaluation/fixed_evaluation_plan.json": "205f4cc4eef23953b96ddc998b07af1f95262d44730548dec4d30130e53cd180",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/evaluation/fixed_evaluation_plan.json": "668dc1c771c110f60ef44737438f1986576a6506614c1f9dd5aa5a7c23e113a5",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1002/evaluation/fixed_evaluation_plan.json": "668dc1c771c110f60ef44737438f1986576a6506614c1f9dd5aa5a7c23e113a5",
+    "/home/eslab/lerobot/var/research/865_history_probe_20261017/manifest.json": "9484b8fc02154e05f0ad37f01fc67b3ae65c67d96ae98d1f36c52e7ffad0ed71",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE575_Task1_actions.npz": "5b85e99ee7dacf53233d801ab72670dfa32966c4db9d50055c81d497ac7f62a0",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE575_Task2_actions.npz": "b89befdffda370ccfe3a51a0a5ce56e1767366556757f4e5070c96b420f71a2c",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE865_Task1_actions.npz": "c9bfd34681316211304d9d1617d3e326731fcaf3716f120427026b1de483cfa1",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE865_Task2_actions.npz": "0d2750fdf072def9c7893a350041dc6b7ef36daf0f0fafb7f82bd6d572f1f27d",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE822_Task1_actions.npz": "9831731fa087f94051a56cac737121a957160432fdeef64dcb2575f9440361e5",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE822_Task2_actions.npz": "e2d25967a5e9c47c88101323dd94a5e7d492c46ee41e5cc73793ed4f4f5cb353",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_OFF10K_Task1_actions.npz": "50a29fce9adbc3a990e973e77814c491e66b7817852adaaeb3d92677199bb05d",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_OFF10K_Task2_actions.npz": "3a61b76504bfd9ed5756e3feae33728ba4434c211533ea07f7161b56ba7d0909",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_ON10K_Task1_actions.npz": "2e8b570eaebec3fb237fd2f492b5d25ac653f690c6f83c089441dd013ce13e14",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_ON10K_Task2_actions.npz": "4290ba755ea41c3b8c2d15de19a93d09bc011c42e5d2ed963bd46ea1b7d208b3",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE575_Task1_actions.npz": "4b334fd3a4b3e98bef270c20ce975b24eca1536fc61230a020b3c5ef7f2d09d5",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE575_Task2_actions.npz": "468aef335add93013862107324a69e6e86c305d9f53598ef9efcb072d263fbb9",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE865_Task1_actions.npz": "6843cdfec5f9b44dce3bf905efb3ee374f09a23ca71f82ff77c895b05737a6a8",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE865_Task2_actions.npz": "b44887e42fde0be9f18a6fa21fb3f6dad66a882849e539870b9f9881d647d052",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE822_Task1_actions.npz": "a2966bff6f2e357fb23827131b5cb775d014d5168c79ccfdf4a2c5b18f580e2c",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE822_Task2_actions.npz": "aa5107e1fb7ff11ef96ab9827687c5afd940bc9c03d682bda626c1c316796644",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_OFF10K_Task1_actions.npz": "45e7a10f291f9a05e3c4ff4311aba0a6a10589972d5725311dbd0931ca3211c1",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_OFF10K_Task2_actions.npz": "a0a929c099c48a82819fe7cde63dd5f88c82fd088c3d89d1927d6fe79a21348c",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_ON10K_Task1_actions.npz": "4b44a043a077f41e399e4ac7a8d88904eab07f7984d690fb7b50d4ac01a9205d",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_ON10K_Task2_actions.npz": "addb5761a4d765ee693bee9a3d56dbeee8c068bc55058c2adc0f49cd68abd15d",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/865_actions.npy": "bbdc2ef340769a2a4af8b695c29e9113c30dcad230b3df779e89a5a7cd36b986",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/822_actions.npy": "99612c7112036536dcc5798d055363df51110fba88b0a1ed757f26e579113b73",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/initial_PCGrad_actions.npy": "dbf48d06d90351140bdee87431e77e77cc0690fe539866f7b64fff4367bcf1d0",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/725_actions.npy": "1c866333dc7a5e4ffb3d4a2acfdf2fa97322f77c22344b8f4e341189ca7bf12e",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/755_ON_actions.npy": "c9224154ba461eadc85753964ba8871799099e7f7f017e5266eb72f37cd5e912",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/755_OFF_actions.npy": "23e59324c53c2949c3e8f72ad8eead2cba157f8b37c99781c39f135d4069aa6d",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/initial_PCGrad_OFF_actions.npy": "4b56dde5434e859675dc5a16c9a130eadfe9157e2e5cfbc369027c94bcf23c39",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/FP32_ON_actions.npy": "9d249c9d58bfc296df1c1273ee1b9f794be9d098e51acb87e8c997bfdf864ac9",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/evaluation/FP32_OFF_actions.npy": "42c7eaf51f0ce8a31e5ad7d441ac32e742e7dbb63b08c810d04539e7197c6755",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_original865_fullft_pcgrad_pair_10k_20261019/evaluation/OFF_005000_actions.npz": "01ad458e16cd79a3340d38b348558b84c9e5267cc4e701e3b606c8bba867ea7b",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_original865_fullft_pcgrad_pair_10k_20261019/evaluation/OFF_010000_actions.npz": "c57853ff99676d1866fbadf2bdb1b3dd67fc30763fb2fe7e32670c47341437df",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_original865_fullft_pcgrad_pair_10k_20261019/evaluation/GLOBAL_005000_actions.npz": "9a125a925f559b64a59b308e986a0d50b74c77d991c15fb380b56982360c4f44",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_original865_fullft_pcgrad_pair_10k_20261019/evaluation/GLOBAL_010000_actions.npz": "72cc7420c1cb4d607fd497654c7aab554975a6e018da9d0d781a50a36663aa61",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/evaluation/OFF_005000_actions.npz": "6a965b3266fce40879a9486279bc86264d40274f63f1aadfd1223686cb54db18",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/evaluation/OFF_010000_actions.npz": "fd346790b5a7d0af844fad59d07016df36b77b1ec5aedd5c8165c736fdefdad4",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/evaluation/GLOBAL_005000_actions.npz": "81d2b526f0fead586e92022347bbfc1d7a6ba667a32739a7ddf7ec50b09964f7",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1001/evaluation/GLOBAL_010000_actions.npz": "1e103297b290f837bcac7e74ddb6c08bd050d320e31328877993f71105c1893c",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1002/evaluation/OFF_005000_actions.npz": "db77c4dc884952f27835045fc4946d48af74938c368cde0ad99690db6d90280a",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1002/evaluation/OFF_010000_actions.npz": "bf7502790d1fcca30a23d8e8223b0d6dc320a34ad069761cace47c75b8bbc607",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1002/evaluation/GLOBAL_005000_actions.npz": "e0aaaa9be8c7d8772109b647cf21e8cfd1db8fe7cad90ed8b6a2eb44e9acff3d",
+    "/mnt/sda1/lerobot_experiments/smolvla_575base_pcgrad_seeds1001_1002_10k_20261019/seed1002/evaluation/GLOBAL_010000_actions.npz": "bd6b65c3be333def3544ef3f6cc574029c52d62304828490f2ce1f604d07cd2e",
+    "/home/eslab/lerobot/var/research/865_history_probe_20261017/575_actions.npz": "6ea5ed5e5310f9a354a12a0df53e67b7aa7a1b8f9f64e95b9ecf9b14491e37d5",
+    "/home/eslab/lerobot/var/research/865_history_probe_20261017/865_010000_actions.npz": "22ced7856a090b358e5101da107972e42a1e7c78984bd2551fb07caa32e864a2",
+    "/home/eslab/lerobot/var/research/865_history_probe_20261017/865_050000_actions.npz": "172db158b9713ab2ba51c37e9cbb9e017df236a727124fda5a8d1b1326add617",
+    "/home/eslab/lerobot/var/research/865_history_probe_20261017/865_100000_actions.npz": "ad3a26a38757f558e2d1cbd825ae43fba82d7d869c25f1e189b78ad09eab609b",
+    "/home/eslab/lerobot/var/research/865_history_probe_20261017/865_150000_actions.npz": "60ed737a726b02ba4a07dd8f03fdf93595ef8e515c572c783bc8a450be4abc78",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-000.parquet": "5eee08caa5f8e583c9103a8750fe03cade17fbb0c69b88d3c3f3ef91fa468e6c",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-006.parquet": "668cd672989a9ac0190498eae6b652be71b86cddbdfb639cdbf5940f3e662469",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-007.parquet": "18ca8923f9159d0da0b6cd93c4977c1ce1765f62134ff00130080a9ccfe2d39a",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-009.parquet": "8dde643d25a44d51500c51f8b31d85b0aedc8d0bfa044d6080267e18a5b9288d",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-010.parquet": "381014d35551f56c914a020625f6b2c11c9e9d1465348a22d208e9c4aa6e7023",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-011.parquet": "ee07ed15dc57f75a0074c8d709f170e6c83622752734e8a4761ce547ed1b5e22",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-012.parquet": "cb527ee6f106b8fc181ba589153d76b642ec5b3f3f41bba3479d67e841eb2252",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-013.parquet": "18d45858a5378a8d56fb6149a2b66c51ec62392e1be578b8bc08f485f593a094",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-014.parquet": "3c2cca434a3ff0700c52864548a60c46401282cce30b798a1e72860ca7fa877f",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-015.parquet": "fe3ff6d19440f826c30b28b9af69cedd63327bed8b59d76c863486884a1450e4",
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/data/chunk-000/file-016.parquet": "ceb7fbd741325e89355349f69ddc21e69ac9e2cbf8264816ecd3dc4e63f2b736",
+    "/home/eslab/.cache/huggingface/lerobot/eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged/data/chunk-000/file-000.parquet": "9449c5b598306125fea3b9c4c211a3e30f92d99afa8bb2937a8f5b5aad3ed97b",
+    "/home/eslab/.cache/huggingface/lerobot/eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged/data/chunk-000/file-001.parquet": "90c9cf51cf2c9ed4477ce937778c2aa6cc52e77caf787b5a43f39abf4937a20e",
+    "/home/eslab/.cache/huggingface/lerobot/eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged/data/chunk-000/file-002.parquet": "b705a934e23fba30d8fefd240c40be176ada88485e202d5fe6cdd61c14b3611d",
+    "/home/eslab/.cache/huggingface/lerobot/eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged/data/chunk-000/file-003.parquet": "b9250560246edd59abd9655507c49f971d26dbd1d863336df7d9d4432d028d5b",
+    "/home/eslab/.cache/huggingface/lerobot/eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged/data/chunk-000/file-004.parquet": "541b8a6a476d60a5f82b61083eaeccd4e8c03e393a1969dd8c4e05ebc656bf91",
+    "/home/eslab/.cache/huggingface/lerobot/eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged/data/chunk-000/file-005.parquet": "d74a42157969c39f1025eefb2e5b500d54b7ea122da2cfdac63a9d3d6490ec77",
+    "/home/eslab/.cache/huggingface/lerobot/eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged/data/chunk-000/file-006.parquet": "632f515eaa2b399ff95105928f29950dc621cbe51cbe19ebf38fee26418bdb24",
+    "/home/eslab/lerobot/eslab1234/smolvla_rwfm_general_masked575_topgrasp_755ep_v1/data/chunk-000/file-000.parquet": "5eee08caa5f8e583c9103a8750fe03cade17fbb0c69b88d3c3f3ef91fa468e6c"
+  },
+  "synthetic_queue_and_threshold_checks": true,
+  "fk_checks": {
+    "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+    "rotation_determinants_one": true,
+    "gripper_command_does_not_change_frame": true,
+    "pan_analytical_jacobian_check": true
+  },
+  "horizon_only": true
+}

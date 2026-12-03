@@ -1,0 +1,61 @@
+{
+  "task": "slot",
+  "controller": "scripted IK, not SmolVLA",
+  "success": true,
+  "stable_valid_frames": 150,
+  "stable_required_frames": 150,
+  "drift_m": 0.0,
+  "destination": [
+    0.27,
+    -0.05,
+    0.01
+  ],
+  "events": [
+    {
+      "color": "red",
+      "stage": "lift",
+      "success": true,
+      "position": [
+        0.18990360686461102,
+        -0.08488393259754885,
+        0.07342451132875834
+      ],
+      "contacts": {
+        "fixed": true,
+        "moving": true,
+        "support": false,
+        "robot": true,
+        "support_names": []
+      }
+    }
+  ],
+  "sim_seconds": 27.49999999999123,
+  "max_finger_penetration_m": 9.520598230123514e-05,
+  "final_positions": {
+    "red": [
+      0.2699658301819557,
+      -0.050179112628766606,
+      0.009938798431985387
+    ],
+    "yellow": [
+      0.1900000000000001,
+      0.06500000000000006,
+      0.009938798431985382
+    ],
+    "wood": [
+      0.4,
+      -0.14999999999999997,
+      0.009938798431985384
+    ],
+    "green": [
+      0.4,
+      -0.08999999999999997,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.4,
+      -0.030000000000000217,
+      0.009938798431985382
+    ]
+  }
+}

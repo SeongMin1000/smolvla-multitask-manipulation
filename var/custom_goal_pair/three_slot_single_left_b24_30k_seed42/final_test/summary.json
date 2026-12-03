@@ -1,0 +1,22 @@
+{
+  "left": {
+    "n": 25,
+    "success_rate": 0.4,
+    "placement_rate": 0.48,
+    "mean_distance_mm": 34.80041132529916,
+    "mean_signed_lateral_mm": 1.5389484743672401,
+    "failures": {
+      "outside_or_crosses_border": 8,
+      "grasp_failed": 1,
+      "return_failed": 2,
+      "not_released_or_unsupported": 4
+    },
+    "destinations": {
+      "unassigned": 13,
+      "left": 12
+    },
+    "placed_count": 12,
+    "mean_inward_mm_among_placed": 3.173763199368801,
+    "inward_ge10mm_count_among_placed": 1
+  }
+}

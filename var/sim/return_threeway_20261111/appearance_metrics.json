@@ -1,0 +1,514 @@
+[
+  {
+    "ep": 353,
+    "fr": 311,
+    "cam": "top",
+    "cond": "constant",
+    "purple_mae": 24.166563813218136,
+    "red_mae": 14.011851851851851
+  },
+  {
+    "ep": 353,
+    "fr": 311,
+    "cam": "top",
+    "cond": "surface",
+    "purple_mae": 24.171027515931048,
+    "red_mae": 14.011851851851851
+  },
+  {
+    "ep": 353,
+    "fr": 311,
+    "cam": "top",
+    "cond": "gripper",
+    "purple_mae": 23.41970738586286,
+    "red_mae": 14.011851851851851
+  },
+  {
+    "ep": 353,
+    "fr": 311,
+    "cam": "top",
+    "cond": "red",
+    "purple_mae": 24.164330424050075,
+    "red_mae": 16.84148148148148
+  },
+  {
+    "ep": 353,
+    "fr": 311,
+    "cam": "wrist",
+    "cond": "constant",
+    "purple_mae": 28.53863429763114,
+    "red_mae": 18.993642180469827
+  },
+  {
+    "ep": 353,
+    "fr": 311,
+    "cam": "wrist",
+    "cond": "surface",
+    "purple_mae": 17.53944848603428,
+    "red_mae": 18.984109752622366
+  },
+  {
+    "ep": 353,
+    "fr": 311,
+    "cam": "wrist",
+    "cond": "gripper",
+    "purple_mae": 12.984341278311396,
+    "red_mae": 18.989554364783288
+  },
+  {
+    "ep": 353,
+    "fr": 311,
+    "cam": "wrist",
+    "cond": "red",
+    "purple_mae": 28.53863429763114,
+    "red_mae": 17.783820570214115
+  },
+  {
+    "ep": 353,
+    "fr": 326,
+    "cam": "top",
+    "cond": "constant",
+    "purple_mae": 23.770903010033443,
+    "red_mae": 12.832955404383975
+  },
+  {
+    "ep": 353,
+    "fr": 326,
+    "cam": "top",
+    "cond": "surface",
+    "purple_mae": 23.726465017825312,
+    "red_mae": 12.81859410430839
+  },
+  {
+    "ep": 353,
+    "fr": 326,
+    "cam": "top",
+    "cond": "gripper",
+    "purple_mae": 22.93279277773134,
+    "red_mae": 12.832199546485262
+  },
+  {
+    "ep": 353,
+    "fr": 326,
+    "cam": "top",
+    "cond": "red",
+    "purple_mae": 23.768589743589743,
+    "red_mae": 13.569160997732427
+  },
+  {
+    "ep": 353,
+    "fr": 326,
+    "cam": "wrist",
+    "cond": "constant",
+    "purple_mae": 29.471871552886384,
+    "red_mae": 17.48581187319395
+  },
+  {
+    "ep": 353,
+    "fr": 326,
+    "cam": "wrist",
+    "cond": "surface",
+    "purple_mae": 17.693764095033302,
+    "red_mae": 17.47474280491434
+  },
+  {
+    "ep": 353,
+    "fr": 326,
+    "cam": "wrist",
+    "cond": "gripper",
+    "purple_mae": 12.856695804195803,
+    "red_mae": 17.481525157232703
+  },
+  {
+    "ep": 353,
+    "fr": 326,
+    "cam": "wrist",
+    "cond": "red",
+    "purple_mae": 29.471871552886384,
+    "red_mae": 13.486704275029746
+  },
+  {
+    "ep": 353,
+    "fr": 341,
+    "cam": "top",
+    "cond": "constant",
+    "purple_mae": 23.694900825742742,
+    "red_mae": 13.128682170542636
+  },
+  {
+    "ep": 353,
+    "fr": 341,
+    "cam": "top",
+    "cond": "surface",
+    "purple_mae": 23.673218742909008,
+    "red_mae": 13.11937984496124
+  },
+  {
+    "ep": 353,
+    "fr": 341,
+    "cam": "top",
+    "cond": "gripper",
+    "purple_mae": 22.852778486937282,
+    "red_mae": 13.128682170542636
+  },
+  {
+    "ep": 353,
+    "fr": 341,
+    "cam": "top",
+    "cond": "red",
+    "purple_mae": 23.689995742869307,
+    "red_mae": 13.996124031007753
+  },
+  {
+    "ep": 353,
+    "fr": 341,
+    "cam": "wrist",
+    "cond": "constant",
+    "purple_mae": 29.456160314653687,
+    "red_mae": 17.696755014289224
+  },
+  {
+    "ep": 353,
+    "fr": 341,
+    "cam": "wrist",
+    "cond": "surface",
+    "purple_mae": 17.718233782579055,
+    "red_mae": 17.686212411025053
+  },
+  {
+    "ep": 353,
+    "fr": 341,
+    "cam": "wrist",
+    "cond": "gripper",
+    "purple_mae": 12.8638662611148,
+    "red_mae": 17.692491758227405
+  },
+  {
+    "ep": 353,
+    "fr": 341,
+    "cam": "wrist",
+    "cond": "red",
+    "purple_mae": 29.456160314653687,
+    "red_mae": 13.71047998202745
+  },
+  {
+    "ep": 353,
+    "fr": 356,
+    "cam": "top",
+    "cond": "constant",
+    "purple_mae": 20.07610177851278,
+    "red_mae": 13.30110775427996
+  },
+  {
+    "ep": 353,
+    "fr": 356,
+    "cam": "top",
+    "cond": "surface",
+    "purple_mae": 19.96787008844425,
+    "red_mae": 13.301779120510238
+  },
+  {
+    "ep": 353,
+    "fr": 356,
+    "cam": "top",
+    "cond": "gripper",
+    "purple_mae": 19.116206886548895,
+    "red_mae": 13.30110775427996
+  },
+  {
+    "ep": 353,
+    "fr": 356,
+    "cam": "top",
+    "cond": "red",
+    "purple_mae": 20.075985725476542,
+    "red_mae": 11.604565290365894
+  },
+  {
+    "ep": 353,
+    "fr": 356,
+    "cam": "wrist",
+    "cond": "constant",
+    "purple_mae": 34.2538869432393,
+    "red_mae": 26.502624548905658
+  },
+  {
+    "ep": 353,
+    "fr": 356,
+    "cam": "wrist",
+    "cond": "surface",
+    "purple_mae": 22.036337386282593,
+    "red_mae": 26.487005172925752
+  },
+  {
+    "ep": 353,
+    "fr": 356,
+    "cam": "wrist",
+    "cond": "gripper",
+    "purple_mae": 17.006937556193623,
+    "red_mae": 26.50060927028167
+  },
+  {
+    "ep": 353,
+    "fr": 356,
+    "cam": "wrist",
+    "cond": "red",
+    "purple_mae": 34.2538869432393,
+    "red_mae": 21.0196528721626
+  },
+  {
+    "ep": 372,
+    "fr": 339,
+    "cam": "top",
+    "cond": "constant",
+    "purple_mae": 19.482426254331557,
+    "red_mae": 16.08084577114428
+  },
+  {
+    "ep": 372,
+    "fr": 339,
+    "cam": "top",
+    "cond": "surface",
+    "purple_mae": 19.72959599487717,
+    "red_mae": 16.06151914626491
+  },
+  {
+    "ep": 372,
+    "fr": 339,
+    "cam": "top",
+    "cond": "gripper",
+    "purple_mae": 18.821540880503143,
+    "red_mae": 16.073383084577113
+  },
+  {
+    "ep": 372,
+    "fr": 339,
+    "cam": "top",
+    "cond": "red",
+    "purple_mae": 19.48200244626944,
+    "red_mae": 17.238981998758536
+  },
+  {
+    "ep": 372,
+    "fr": 339,
+    "cam": "wrist",
+    "cond": "constant",
+    "purple_mae": 27.52793806060828,
+    "red_mae": 18.345704758015906
+  },
+  {
+    "ep": 372,
+    "fr": 339,
+    "cam": "wrist",
+    "cond": "surface",
+    "purple_mae": 18.349004984218674,
+    "red_mae": 18.324378486966587
+  },
+  {
+    "ep": 372,
+    "fr": 339,
+    "cam": "wrist",
+    "cond": "gripper",
+    "purple_mae": 13.617750642830158,
+    "red_mae": 18.33600268393722
+  },
+  {
+    "ep": 372,
+    "fr": 339,
+    "cam": "wrist",
+    "cond": "red",
+    "purple_mae": 27.52793806060828,
+    "red_mae": 18.186678910136816
+  },
+  {
+    "ep": 372,
+    "fr": 354,
+    "cam": "top",
+    "cond": "constant",
+    "purple_mae": 20.063853918566405,
+    "red_mae": 13.645799892990905
+  },
+  {
+    "ep": 372,
+    "fr": 354,
+    "cam": "top",
+    "cond": "surface",
+    "purple_mae": 20.350223884826843,
+    "red_mae": 13.614886731391586
+  },
+  {
+    "ep": 372,
+    "fr": 354,
+    "cam": "top",
+    "cond": "gripper",
+    "purple_mae": 19.3952538912988,
+    "red_mae": 13.640449438202246
+  },
+  {
+    "ep": 372,
+    "fr": 354,
+    "cam": "top",
+    "cond": "red",
+    "purple_mae": 20.06255494115979,
+    "red_mae": 13.901333333333334
+  },
+  {
+    "ep": 372,
+    "fr": 354,
+    "cam": "wrist",
+    "cond": "constant",
+    "purple_mae": 29.629265767311384,
+    "red_mae": 17.069032032112933
+  },
+  {
+    "ep": 372,
+    "fr": 354,
+    "cam": "wrist",
+    "cond": "surface",
+    "purple_mae": 18.460844586270515,
+    "red_mae": 17.04353358567069
+  },
+  {
+    "ep": 372,
+    "fr": 354,
+    "cam": "wrist",
+    "cond": "gripper",
+    "purple_mae": 13.68108965691312,
+    "red_mae": 17.057591876990735
+  },
+  {
+    "ep": 372,
+    "fr": 354,
+    "cam": "wrist",
+    "cond": "red",
+    "purple_mae": 29.629265767311384,
+    "red_mae": 14.181682579172119
+  },
+  {
+    "ep": 372,
+    "fr": 369,
+    "cam": "top",
+    "cond": "constant",
+    "purple_mae": 19.648726259524622,
+    "red_mae": 14.701845444059977
+  },
+  {
+    "ep": 372,
+    "fr": 369,
+    "cam": "top",
+    "cond": "surface",
+    "purple_mae": 20.000880856988605,
+    "red_mae": 14.701845444059977
+  },
+  {
+    "ep": 372,
+    "fr": 369,
+    "cam": "top",
+    "cond": "gripper",
+    "purple_mae": 19.009009777171443,
+    "red_mae": 14.701845444059977
+  },
+  {
+    "ep": 372,
+    "fr": 369,
+    "cam": "top",
+    "cond": "red",
+    "purple_mae": 19.646421564445962,
+    "red_mae": 14.902130109383995
+  },
+  {
+    "ep": 372,
+    "fr": 369,
+    "cam": "wrist",
+    "cond": "constant",
+    "purple_mae": 29.75257688585973,
+    "red_mae": 17.019987241036286
+  },
+  {
+    "ep": 372,
+    "fr": 369,
+    "cam": "wrist",
+    "cond": "surface",
+    "purple_mae": 18.51589115891159,
+    "red_mae": 17.00726836153609
+  },
+  {
+    "ep": 372,
+    "fr": 369,
+    "cam": "wrist",
+    "cond": "gripper",
+    "purple_mae": 13.745909459094591,
+    "red_mae": 17.0154675403313
+  },
+  {
+    "ep": 372,
+    "fr": 369,
+    "cam": "wrist",
+    "cond": "red",
+    "purple_mae": 29.75257688585973,
+    "red_mae": 13.767467886337096
+  },
+  {
+    "ep": 372,
+    "fr": 384,
+    "cam": "top",
+    "cond": "constant",
+    "purple_mae": 23.306487899793265,
+    "red_mae": 13.899555555555555
+  },
+  {
+    "ep": 372,
+    "fr": 384,
+    "cam": "top",
+    "cond": "surface",
+    "purple_mae": 23.419606770595923,
+    "red_mae": 13.899555555555555
+  },
+  {
+    "ep": 372,
+    "fr": 384,
+    "cam": "top",
+    "cond": "gripper",
+    "purple_mae": 22.638886356037812,
+    "red_mae": 13.899555555555555
+  },
+  {
+    "ep": 372,
+    "fr": 384,
+    "cam": "top",
+    "cond": "red",
+    "purple_mae": 23.306427094734282,
+    "red_mae": 11.936101295641931
+  },
+  {
+    "ep": 372,
+    "fr": 384,
+    "cam": "wrist",
+    "cond": "constant",
+    "purple_mae": 31.812863016765043,
+    "red_mae": 24.17546856765231
+  },
+  {
+    "ep": 372,
+    "fr": 384,
+    "cam": "wrist",
+    "cond": "surface",
+    "purple_mae": 19.855599849479056,
+    "red_mae": 24.159141735938224
+  },
+  {
+    "ep": 372,
+    "fr": 384,
+    "cam": "wrist",
+    "cond": "gripper",
+    "purple_mae": 14.73905783296879,
+    "red_mae": 24.173071244780022
+  },
+  {
+    "ep": 372,
+    "fr": 384,
+    "cam": "wrist",
+    "cond": "red",
+    "purple_mae": 31.812863016765043,
+    "red_mae": 18.48170723133814
+  }
+]

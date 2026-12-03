@@ -1,0 +1,167 @@
+[
+  {
+    "episode": 353,
+    "frame": 356,
+    "mode": "baseline",
+    "block_bottom_mm": 0.0999999999999994,
+    "top_red_boundary_px": 6.488548278808594,
+    "top_red_iou": 0.7221869040050858,
+    "wrist_red_boundary_px": 15.608341217041016,
+    "wrist_red_iou": 0.7417428094002204,
+    "wrist_visible_size_error_pct": 17.069764337712577
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "mode": "free_block",
+    "block_bottom_mm": 15.344370344544537,
+    "top_red_boundary_px": 7.853935241699219,
+    "top_red_iou": 0.5661434977578476,
+    "wrist_red_boundary_px": 2.8147995471954346,
+    "wrist_red_iou": 0.9388641022549138,
+    "wrist_visible_size_error_pct": 2.806452011014432
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "mode": "supported_block",
+    "block_bottom_mm": 0.0999999999999994,
+    "top_red_boundary_px": 7.2605390548706055,
+    "top_red_iou": 0.622554660529344,
+    "wrist_red_boundary_px": 7.727960109710693,
+    "wrist_red_iou": 0.8594046752693516,
+    "wrist_visible_size_error_pct": 10.325992460574351
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "mode": "face_only_joints",
+    "block_bottom_mm": 0.0999999999999994,
+    "top_red_boundary_px": 6.488548278808594,
+    "top_red_iou": 0.7221869040050858,
+    "wrist_red_boundary_px": 3.26579213142395,
+    "wrist_red_iou": 0.9344744765062075,
+    "wrist_visible_size_error_pct": 0.9840041452547577
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "mode": "guarded_joints",
+    "block_bottom_mm": 0.0999999999999994,
+    "top_red_boundary_px": 6.488548278808594,
+    "top_red_iou": 0.7221869040050858,
+    "wrist_red_boundary_px": 5.64129638671875,
+    "wrist_red_iou": 0.900591266433243,
+    "wrist_visible_size_error_pct": 0.21965019355983384
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "mode": "baseline",
+    "block_bottom_mm": 0.10000000000000113,
+    "top_red_boundary_px": 11.82901668548584,
+    "top_red_iou": 0.7654892877822814,
+    "wrist_red_boundary_px": 25.078453063964844,
+    "wrist_red_iou": 0.6346852850305931,
+    "wrist_visible_size_error_pct": 22.42559491221782
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "mode": "free_block",
+    "block_bottom_mm": 16.83115356306788,
+    "top_red_boundary_px": 12.227964401245117,
+    "top_red_iou": 0.7246061922868007,
+    "wrist_red_boundary_px": 3.6386585235595703,
+    "wrist_red_iou": 0.9313658721150208,
+    "wrist_visible_size_error_pct": 4.022078297357795
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "mode": "supported_block",
+    "block_bottom_mm": 0.0999999999999994,
+    "top_red_boundary_px": 12.431221961975098,
+    "top_red_iou": 0.7284768211920529,
+    "wrist_red_boundary_px": 14.552175521850586,
+    "wrist_red_iou": 0.7709448902507471,
+    "wrist_visible_size_error_pct": 13.6359915318503
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "mode": "face_only_joints",
+    "block_bottom_mm": 0.10000000000000113,
+    "top_red_boundary_px": 11.848800659179688,
+    "top_red_iou": 0.7663768115942029,
+    "wrist_red_boundary_px": 6.419667720794678,
+    "wrist_red_iou": 0.8908880645209738,
+    "wrist_visible_size_error_pct": 6.00769710963463
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "mode": "guarded_joints",
+    "block_bottom_mm": 0.10000000000000113,
+    "top_red_boundary_px": 11.848800659179688,
+    "top_red_iou": 0.7663768115942029,
+    "wrist_red_boundary_px": 6.824603080749512,
+    "wrist_red_iou": 0.8852495877679508,
+    "wrist_visible_size_error_pct": 5.910196705643927
+  },
+  {
+    "episode": 372,
+    "frame": 420,
+    "mode": "baseline",
+    "block_bottom_mm": 0.0999999999999994,
+    "top_red_boundary_px": 8.89188003540039,
+    "top_red_iou": 0.7070949185043145,
+    "wrist_red_boundary_px": 2.6128807067871094,
+    "wrist_red_iou": 0.8516540917005223,
+    "wrist_visible_size_error_pct": 6.215877643827144
+  },
+  {
+    "episode": 372,
+    "frame": 420,
+    "mode": "free_block",
+    "block_bottom_mm": -12.01729292325873,
+    "top_red_boundary_px": 13.083900451660156,
+    "top_red_iou": 0.5454959053685169,
+    "wrist_red_boundary_px": 4.099215507507324,
+    "wrist_red_iou": 0.7973722275795564,
+    "wrist_visible_size_error_pct": 12.468026693707701
+  },
+  {
+    "episode": 372,
+    "frame": 420,
+    "mode": "supported_block",
+    "block_bottom_mm": 0.0999999999999994,
+    "top_red_boundary_px": 9.330656051635742,
+    "top_red_iou": 0.6707547169811321,
+    "wrist_red_boundary_px": 1.253265380859375,
+    "wrist_red_iou": 0.9191484272216242,
+    "wrist_visible_size_error_pct": 5.199709099272665
+  },
+  {
+    "episode": 372,
+    "frame": 420,
+    "mode": "face_only_joints",
+    "block_bottom_mm": 0.0999999999999994,
+    "top_red_boundary_px": 8.89188003540039,
+    "top_red_iou": 0.7070949185043145,
+    "wrist_red_boundary_px": 17.267715454101562,
+    "wrist_red_iou": 0.4472824217406261,
+    "wrist_visible_size_error_pct": 2.5402211294905106
+  },
+  {
+    "episode": 372,
+    "frame": 420,
+    "mode": "guarded_joints",
+    "block_bottom_mm": 0.0999999999999994,
+    "top_red_boundary_px": 8.89188003540039,
+    "top_red_iou": 0.7070949185043145,
+    "wrist_red_boundary_px": 25.657241821289062,
+    "wrist_red_iou": 0.28875495880378393,
+    "wrist_visible_size_error_pct": 2.0548506057646687
+  }
+]

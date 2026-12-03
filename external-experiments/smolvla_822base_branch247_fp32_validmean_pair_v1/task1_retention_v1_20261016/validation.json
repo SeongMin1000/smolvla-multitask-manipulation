@@ -1,0 +1,28 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "all_predictions_finite": true,
+  "dense_phase_frames_scored_exactly_once": true,
+  "contexts_per_model": 5528,
+  "segments_per_model": 220,
+  "release_segments_per_model": 214,
+  "primary_noise_repeats": 3,
+  "bootstrap": "5000 paired physical-episode draws; average noise draws first; branch macro stratified by color; exploratory intervals, no multiplicity correction",
+  "task1_only": true,
+  "held_out": false,
+  "closed_loop": false,
+  "score_invariants_passed": true,
+  "limitations": [
+    "Training-domain observations; no unseen-generalization or physical-success claim.",
+    "URDF gripper frame, not measured block center/contact; historical robot URDF identity remains unverified.",
+    "No predicted action is propagated to a subsequent recorded observation.",
+    "One training seed; noise repeats are not independent robot trials.",
+    "Missing opening is censored by a finite forecast; conditional opening-position subsets may differ.",
+    "Fixed >=35 opening threshold excludes some lower-amplitude releases from primary scores; all such segments remain in dense scores."
+  ],
+  "preprocessing_identical_across_models": true,
+  "all_context_indices_match_exact_dataset_episode_frame": true,
+  "independent_score_perturbation_checks_passed": true
+}

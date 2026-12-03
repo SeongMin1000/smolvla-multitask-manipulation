@@ -1,0 +1,249 @@
+{
+  "total_zones": 14,
+  "zone_size_m": 0.08,
+  "block_size_m": [
+    0.04,
+    0.04,
+    0.02
+  ],
+  "size_factor": 2.0,
+  "axis_mapping": "grid X=world Y (left/right); grid Y=world X (depth)",
+  "mirror_axis": "world Y=0.0",
+  "cameras": [
+    "agentview"
+  ],
+  "candidate_count": 66,
+  "rejected": {
+    "camera_fov": 38,
+    "ik_or_joint_limit": 13,
+    "mirror_partner_invalid": 1
+  },
+  "target_center": [
+    -0.1,
+    0.0
+  ],
+  "target_inner_size": [
+    0.1,
+    0.2
+  ],
+  "settings": {
+    "size_factor": 2.0,
+    "camera_names": [
+      "agentview"
+    ],
+    "fov_margin_fraction": 0.06,
+    "boundary_padding": 0.004,
+    "target_clearance": 0.01,
+    "table_margin": 0.02,
+    "joint_margin_degrees": 4.0,
+    "min_jacobian_sigma": 0.008,
+    "max_offset": 0.006,
+    "min_center_distance": 0.075,
+    "ik_samples_per_axis": 3,
+    "max_ik_iterations": 100
+  },
+  "zones": [
+    {
+      "id": "Z01",
+      "row": -2,
+      "column": -3,
+      "center": [
+        -0.26,
+        -0.24
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z02",
+      "row": -2,
+      "column": 3,
+      "center": [
+        -0.26,
+        0.24
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z03",
+      "row": -1,
+      "column": -3,
+      "center": [
+        -0.18,
+        -0.24
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z04",
+      "row": -1,
+      "column": 3,
+      "center": [
+        -0.18,
+        0.24
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z05",
+      "row": 0,
+      "column": -3,
+      "center": [
+        -0.1,
+        -0.24
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z06",
+      "row": 0,
+      "column": 3,
+      "center": [
+        -0.1,
+        0.24
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z07",
+      "row": 2,
+      "column": -2,
+      "center": [
+        0.06,
+        -0.16
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z08",
+      "row": 2,
+      "column": -1,
+      "center": [
+        0.06,
+        -0.08
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z09",
+      "row": 2,
+      "column": 0,
+      "center": [
+        0.06,
+        0.0
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z10",
+      "row": 2,
+      "column": 1,
+      "center": [
+        0.06,
+        0.08
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z11",
+      "row": 2,
+      "column": 2,
+      "center": [
+        0.06,
+        0.16
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z12",
+      "row": 3,
+      "column": -1,
+      "center": [
+        0.13999999999999999,
+        -0.08
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z13",
+      "row": 3,
+      "column": 0,
+      "center": [
+        0.13999999999999999,
+        0.0
+      ],
+      "size": 0.08
+    },
+    {
+      "id": "Z14",
+      "row": 3,
+      "column": 1,
+      "center": [
+        0.13999999999999999,
+        0.08
+      ],
+      "size": 0.08
+    }
+  ],
+  "rows": [
+    {
+      "grid_y_world_x": -0.26,
+      "row": -2,
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "ids": [
+        "Z01",
+        "Z02"
+      ]
+    },
+    {
+      "grid_y_world_x": -0.18,
+      "row": -1,
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "ids": [
+        "Z03",
+        "Z04"
+      ]
+    },
+    {
+      "grid_y_world_x": -0.1,
+      "row": 0,
+      "left": 1,
+      "center": 0,
+      "right": 1,
+      "ids": [
+        "Z05",
+        "Z06"
+      ]
+    },
+    {
+      "grid_y_world_x": 0.06,
+      "row": 2,
+      "left": 2,
+      "center": 1,
+      "right": 2,
+      "ids": [
+        "Z07",
+        "Z08",
+        "Z09",
+        "Z10",
+        "Z11"
+      ]
+    },
+    {
+      "grid_y_world_x": 0.13999999999999999,
+      "row": 3,
+      "left": 1,
+      "center": 1,
+      "right": 1,
+      "ids": [
+        "Z12",
+        "Z13",
+        "Z14"
+      ]
+    }
+  ],
+  "limitations": "Sampled IK, joint margin, Jacobian and static collision checks; not a continuous path or occlusion guarantee. Fixed-size target-anchored lattice, maximal valid symmetric subset, not a global packing optimum."
+}

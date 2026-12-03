@@ -1,0 +1,10 @@
+{
+  "delta_deg": 0.0,
+  "wrist_offset_deg": -86.02887478175475,
+  "fit_corner_mean_px_before": 92.39914559052737,
+  "fit_corner_mean_px_after": 92.39914559052737,
+  "check_corner_mean_px_before": 93.3598842431656,
+  "check_corner_mean_px_after": 93.3598842431656,
+  "scope": "Wrist-roll motor/CAD zero only; camera and all other axes fixed. Fit observe target corners0/353; check20/400. Requires independent pickup replay; no default adoption.",
+  "disposition": "Superseded numerical trial: Float32 pose copies lost finite-difference increments. Use roll_only_float64_fit.json instead; not adopted."
+}

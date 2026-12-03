@@ -1,0 +1,26 @@
+{
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "task": 2,
+  "seeds": [
+    1030
+  ],
+  "conditions": [
+    "expert",
+    "current",
+    "raw_wrist",
+    "previous_camera"
+  ],
+  "fork": "Replay initial real actions until after natural grasp, then red table contact, no finger contact, motion<0.5mm/tick, z<15mm and jaw command>=35 for 3 ticks. Save full integration state.",
+  "controls": "Same physical model and complete initial integration state; Top unchanged; current=response profile ON; raw_wrist=profile OFF; previous_camera=only wrist camera intrinsics/extrinsics from previous calibration, current response ON.",
+  "duration_s": 20,
+  "chunk": 50,
+  "remaining_threshold": 0.2,
+  "assumed_response_ms": 120,
+  "criteria": {
+    "clearance": "TCP >=8cm above fork TCP and >10cm from red for 10 ticks; NOT exact observe pose",
+    "yellow_approach": "TCP XY within4cm and Z within6cm of yellow center for10ticks",
+    "red_regrasp": "bilateral red contact and center Z>35mm for5ticks",
+    "red_touch": "any renewed finger contact"
+  },
+  "limits": "Two diagnostic scenes, one seed screening. No full task success or real robot validation. Natural release fork differs from earlier manual reset pilot. No default settings changed."
+}

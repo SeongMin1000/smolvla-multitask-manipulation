@@ -1,0 +1,10 @@
+{
+  "checkpoints_from_exact_WB_run": "z3vv2w8b",
+  "local_final_matches_WB150k": true,
+  "matched_FP32_old865_prediction_max_difference_deg": 0.0,
+  "native_vs_previous_FP32_max_difference_deg": 0.31368064880371094,
+  "all_predictions_finite": true,
+  "all_dense_frames_covered_once": true,
+  "no_training_updates": true,
+  "models": 5
+}

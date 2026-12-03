@@ -1,0 +1,20 @@
+{
+  "delta_world_m": [
+    0,
+    0.005,
+    0
+  ],
+  "old_base": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "new_base": [
+    0.0,
+    0.005,
+    0.0
+  ],
+  "robot_descendants_shifted": true,
+  "camera_local_and_top_world_unchanged": true,
+  "blocks_and_motor_settings_unchanged": true
+}

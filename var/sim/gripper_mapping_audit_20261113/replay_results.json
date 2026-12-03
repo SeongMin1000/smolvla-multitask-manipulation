@@ -1,0 +1,74 @@
+[
+  {
+    "episode": 353,
+    "condition": "baseline",
+    "strong_median_state": 23.896516799926758,
+    "hold_median_state": 23.896514892578125,
+    "state_change_native": -1.9073486328125e-06,
+    "strong_mae_native": 2.386545944213867,
+    "hold_mae_native": 0.828312837440549,
+    "red_max_height_mm": 157.47185271671827,
+    "final_red_height_mm": 9.938798431985374,
+    "final_red_goal_xy_mm": 2.950109564431367
+  },
+  {
+    "episode": 353,
+    "condition": "offset_only",
+    "strong_median_state": 21.82688331604004,
+    "hold_median_state": 22.006202697753906,
+    "state_change_native": 0.1793193817138672,
+    "strong_mae_native": 0.316912841796875,
+    "hold_mae_native": 1.0571688004122435,
+    "red_max_height_mm": 158.24578935366762,
+    "final_red_height_mm": 9.938798431985385,
+    "final_red_goal_xy_mm": 2.9054031447314905
+  },
+  {
+    "episode": 353,
+    "condition": "offset_gain10",
+    "strong_median_state": 21.43267059326172,
+    "hold_median_state": 21.528339385986328,
+    "state_change_native": 0.09566879272460938,
+    "strong_mae_native": 0.07729962666829428,
+    "hold_mae_native": 1.5612717839597745,
+    "red_max_height_mm": 88.52934722574294,
+    "final_red_height_mm": 9.938798431985392,
+    "final_red_goal_xy_mm": 374.6639333490498
+  },
+  {
+    "episode": 372,
+    "condition": "baseline",
+    "strong_median_state": 23.74517250061035,
+    "hold_median_state": 23.74535369873047,
+    "state_change_native": 0.0001811981201171875,
+    "strong_mae_native": 2.3776512145996094,
+    "hold_mae_native": 0.8902629164398693,
+    "red_max_height_mm": 152.76015299547484,
+    "final_red_height_mm": 9.938798431985388,
+    "final_red_goal_xy_mm": 4.067502795825843
+  },
+  {
+    "episode": 372,
+    "condition": "offset_only",
+    "strong_median_state": 21.525827407836914,
+    "hold_median_state": 21.7439022064209,
+    "state_change_native": 0.21807479858398438,
+    "strong_mae_native": 0.1583056131998698,
+    "hold_mae_native": 1.1342899603921859,
+    "red_max_height_mm": 153.60563378490363,
+    "final_red_height_mm": 9.938798431985381,
+    "final_red_goal_xy_mm": 4.194722812550377
+  },
+  {
+    "episode": 372,
+    "condition": "offset_gain10",
+    "strong_median_state": 22.946691513061523,
+    "hold_median_state": 23.17716121673584,
+    "state_change_native": 0.2304697036743164,
+    "strong_mae_native": 1.579168701171875,
+    "hold_mae_native": 0.312142903687524,
+    "red_max_height_mm": 157.8284657312948,
+    "final_red_height_mm": 9.93879843198537,
+    "final_red_goal_xy_mm": 4.72145071608191
+  }
+]

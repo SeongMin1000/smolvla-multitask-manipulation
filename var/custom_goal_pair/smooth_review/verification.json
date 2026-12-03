@@ -1,0 +1,30 @@
+[
+  {
+    "task": "slot",
+    "physics_and_video_identical": {
+      "action": true,
+      "state": true,
+      "physics": true,
+      "phase": true,
+      "color": true
+    },
+    "frames": 2266,
+    "fps": 20.0,
+    "width": 1024,
+    "height": 512
+  },
+  {
+    "task": "stack",
+    "physics_and_video_identical": {
+      "action": true,
+      "state": true,
+      "physics": true,
+      "phase": true,
+      "color": true
+    },
+    "frames": 2256,
+    "fps": 20.0,
+    "width": 1024,
+    "height": 512
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "cases": 3,
+  "independent_episode_noise_scores": 615,
+  "maximum_metric_difference": 2.842170943040401e-14,
+  "all_forecasts_finite": true,
+  "full_descent_frame_coverage_exact": true
+}

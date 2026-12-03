@@ -1,0 +1,5 @@
+{
+  "source": "/mnt/sda1/smolvla_rl/SO-ARM100/Simulation/SO101",
+  "license": "Apache-2.0; copied LICENSE retained",
+  "reuse": "CAD meshes, inertias and joint transforms only; new scene/cameras/control/jaw mapping"
+}

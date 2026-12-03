@@ -1,0 +1,23 @@
+[
+  {
+    "step": 10000,
+    "artifact": "eslabtailscale-eslab/lerobot-so101-grad/policy_smolvla-seed_1000-dataset_eslab1234_multitask_5blocks_v3_865ep_trimmed_merged-010000:v0",
+    "weight_digest": "5B2g9sG5F+dsH+nH6lM6vQ==",
+    "sidecars": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+    "note": "Inference config and fixed865 normalizers copied from the final checkpoint of the same training run. No optimizer state available in these model artifacts."
+  },
+  {
+    "step": 50000,
+    "artifact": "eslabtailscale-eslab/lerobot-so101-grad/policy_smolvla-seed_1000-dataset_eslab1234_multitask_5blocks_v3_865ep_trimmed_merged-050000:v0",
+    "weight_digest": "2ijEYXBq5H13IVdzdtk1ow==",
+    "sidecars": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+    "note": "Inference config and fixed865 normalizers copied from the final checkpoint of the same training run. No optimizer state available in these model artifacts."
+  },
+  {
+    "step": 100000,
+    "artifact": "eslabtailscale-eslab/lerobot-so101-grad/policy_smolvla-seed_1000-dataset_eslab1234_multitask_5blocks_v3_865ep_trimmed_merged-100000:v0",
+    "weight_digest": "Y5EOIdCZVIcAnMAoKdu+VQ==",
+    "sidecars": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+    "note": "Inference config and fixed865 normalizers copied from the final checkpoint of the same training run. No optimizer state available in these model artifacts."
+  }
+]

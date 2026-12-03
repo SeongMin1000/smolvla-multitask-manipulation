@@ -1,0 +1,43 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "contexts_per_model": 869,
+  "models": 13,
+  "all_predictions_finite": true,
+  "exact_prior_plan_reuse": true,
+  "prior_endpoint_metric_max_error": 1.7763568394002505e-15,
+  "original_checkpoint_hashes_unchanged": true,
+  "training_batch_matched": true,
+  "held_out": false,
+  "closed_loop": false,
+  "limitations": [
+    "Exploratory question posed after final-checkpoint results were seen.",
+    "Training-domain episodes, one training seed, no closed-loop execution or unseen-generalization claim.",
+    "URDF command positions; block/contact/motor dynamics not simulated; historical calibration identity unverified.",
+    "Task1 release landmark uses sustained command>=35, is not universal contact ground truth, and excludes six unqualified segments.",
+    "Noise draws are not independent physical trials; bootstrap intervals exclude training/calibration uncertainty.",
+    "Pointwise exploratory intervals are not multiplicity-adjusted; inspect all checkpoints, tasks and cohorts.",
+    "Logged step time is descriptive; sequential runs do not establish end-to-end wall-clock speedup."
+  ],
+  "initial_expert_fp32_matches_training": true,
+  "all_checkpoints_same_inference_batches": true,
+  "endpoint_recomputed": true,
+  "finalization_source_sha256": "f509b11f843addf4a4b602f7d21cdd7217de94af482931db8b818b1cc56087d0",
+  "finalization_weight_identities": {
+    "MATCHED_BASE_000000": {
+      "path": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_822ep_from865_expertonly_b32_lr5e6_50k/snapshots/e264e0377f624932b8cf43679cc2afd278dfc2bf",
+      "sha256": "86ac0449db933021fc359c18aa908ee2da05cb49ca873828958f75355898a698"
+    },
+    "MATCHED_ON_015000": {
+      "path": "/mnt/sda1/lerobot_experiments/smolvla_822base_branch247_fp32_validmean_pair_v1/ON/checkpoints/015000/pretrained_model",
+      "sha256": "2d211c845c944a14b6b69ee66ac378b4f67382f2e4ada3a047e6a0869254521f"
+    },
+    "MATCHED_OFF_015000": {
+      "path": "/mnt/sda1/lerobot_experiments/smolvla_822base_branch247_fp32_validmean_pair_v1/OFF/checkpoints/015000/pretrained_model",
+      "sha256": "8c099e9695a2c35e98906e661e5f412f7002f06660d9011ceb9b12ba1a982a6a"
+    }
+  },
+  "primary_scores": "matched_forecast_scores.csv; supersedes cached endpoints in forecast_scores.csv"
+}

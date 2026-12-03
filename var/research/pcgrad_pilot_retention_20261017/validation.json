@@ -1,0 +1,39 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "max_prior_score_difference": 7.105427357601002e-15,
+  "forecasts": 8690,
+  "segments_per_model": 441,
+  "same_prior_scores_reproduced": true,
+  "ground_truth_sustained_open_rate": 0.8964326812428078,
+  "forecast_input_sha256": {
+    "BASE_000000_actions.npy": "9d760ed008478f6bcc9c8179827cf781ff5ce9bc0917a9fa19609e76dd28a845",
+    "OFF_000250_actions.npy": "f445b122a0a6ea4461bd0e3033b35d3583f0387cc8a3b079c41cb6885198c200",
+    "GLOBAL_000250_actions.npy": "bff816cb3515cfa2157a8084853821b084f24a6ce81f82f33dc2379cf976d1bd",
+    "MODULE_000250_actions.npy": "256759e96fd3a5f7607ada5e5ad8403f9db341b194ad34224d80f59435d7d1ea",
+    "OFF_000500_actions.npy": "dc577bdf6804077de2044cf7efaff8f661af322615531a7d2dded40067fb3b31",
+    "GLOBAL_000500_actions.npy": "fb86457612eeb6abc162f8a6199e5c6c4daa2043262c8092b1ea6c79c92423c4",
+    "MODULE_000500_actions.npy": "548c8127abbdbdeae26594637253c522a8f3251f9c175cf1d4caf1197c80641a",
+    "OFF_001000_actions.npy": "e6e6c28923ba4e29147a3f22a6a2f90591ca83a7f26710443fc44cee81e696cd",
+    "GLOBAL_001000_actions.npy": "79e923aec5acfa77fff4157f41521ae406f34f549962ae088929228a067e0fd7",
+    "MODULE_001000_actions.npy": "4b1f125427add1c135542345fd118625a2af6b0cc84d2fa8b67ea16d3486db5b"
+  },
+  "source_sha256": "140bee3cf8ae0fb93f580962800924f4b114e84eb0d2d64377380853427ed653",
+  "source_experiment": "outputs/train/smolvla_865base_branch247_split25_fp32_pcgrad_pilot_1000step_seed42_20261016",
+  "source_manifest_sha256": "79b5b9fc01e04de20e80e6461774fd4f2a2f4a294c08ba74051cf15d4fc2aaca",
+  "protocol": "Single recorded-observation forecast; last15 frames through demonstration opening. No observation refresh.",
+  "aggregation": "Noise averaged within segment, then segments within color, then colors equally; quantiles separately pooled across segments.",
+  "thresholds": "Any frame in the last15 with URDF gripper-frame planar command error >=10/20mm. Not a physical failure threshold.",
+  "opening": "Predicted gripper >=35 anywhere in finite chunk; sustained >=35 for3 consecutive frames. 25/30/40 sensitivity also saved.",
+  "comparisons": "Paired episode bootstrap3000; Clean episodes clustered across colors; branch episodes stratified by color. One training seed; exploratory, no multiplicity correction.",
+  "limitations": [
+    "Pilot validation may overlap parent865 training.",
+    "Finite-forecast missing opening is right-censored, not evidence of no eventual release.",
+    "Conditional opening positions involve different subsets; not used as primary model rankings.",
+    "URDF command geometry is not measured arm or block motion; calibration/contact/tracking uncertainty excluded.",
+    "Only selected existing Clean episodes and release-detected segments; no full-task or real-world success claim.",
+    "No causal attribution of data-goal correction versus sampling, freeze scope or extra training."
+  ]
+}

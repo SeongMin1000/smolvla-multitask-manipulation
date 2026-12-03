@@ -1,0 +1,15 @@
+step,parameter,changed_fraction,mean_abs_update,max_abs_update
+1,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9996151328086853,6.836644139696091e-09,7.450580596923828e-09
+2,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.961164653301239,7.657329881283204e-09,1.4901161193847656e-08
+3,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9665943384170532,9.480246809800974e-09,2.2351741790771484e-08
+4,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9718316197395325,1.1338680216965713e-08,2.7008354663848877e-08
+5,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9732522964477539,1.28392407816591e-08,3.3527612686157227e-08
+6,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9776678085327148,1.5168707179213925e-08,4.0978193283081055e-08
+7,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9793460369110107,1.6486596976506007e-08,4.6100467443466187e-08
+8,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9790465831756592,1.7813270858368924e-08,5.21540641784668e-08
+9,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9798234701156616,1.8274365132242565e-08,5.774199962615967e-08
+10,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9772019386291504,1.7826648601726447e-08,6.332993507385254e-08
+20,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9895413517951965,3.604475296015153e-08,1.1688098311424255e-07
+30,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9903486967086792,4.71768117904503e-08,1.7136335372924805e-07
+40,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9931061863899231,5.995912744083398e-08,2.2351741790771484e-07
+50,model.vlm_with_expert.lm_expert.layers.0.self_attn.q_proj.weight,0.9947091937065125,8.376808580123907e-08,3.050081431865692e-07

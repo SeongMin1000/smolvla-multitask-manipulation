@@ -1,0 +1,140 @@
+[
+  {
+    "task": "A",
+    "demo": 0,
+    "steps": 108,
+    "initial_state_max_abs_error": 0.005870379138577894,
+    "camera_mae_by_transform": {
+      "agentview_rgb": {
+        "raw": 2.4200439453125,
+        "rotate180": 105.22664388020833,
+        "vertical_flip": 86.76236979166667,
+        "horizontal_flip": 40.447672526041664
+      },
+      "eye_in_hand_rgb": {
+        "raw": 5.752827962239583,
+        "rotate180": 54.68609619140625,
+        "vertical_flip": 53.644307454427086,
+        "horizontal_flip": 14.314310709635416
+      }
+    },
+    "success_any": true,
+    "success_final": true,
+    "video": "A_demo0_replay.mp4"
+  },
+  {
+    "task": "A",
+    "demo": 24,
+    "steps": 101,
+    "initial_state_max_abs_error": 0.0021742691993363525,
+    "camera_mae_by_transform": {
+      "agentview_rgb": {
+        "raw": 2.2048136393229165,
+        "rotate180": 105.11830647786458,
+        "vertical_flip": 87.18817138671875,
+        "horizontal_flip": 37.15081787109375
+      },
+      "eye_in_hand_rgb": {
+        "raw": 3.6117350260416665,
+        "rotate180": 57.439860026041664,
+        "vertical_flip": 56.718098958333336,
+        "horizontal_flip": 19.32080078125
+      }
+    },
+    "success_any": true,
+    "success_final": true,
+    "video": "A_demo24_replay.mp4"
+  },
+  {
+    "task": "A",
+    "demo": 49,
+    "steps": 98,
+    "initial_state_max_abs_error": 0.002173360408143296,
+    "camera_mae_by_transform": {
+      "agentview_rgb": {
+        "raw": 2.3951416015625,
+        "rotate180": 106.19889322916667,
+        "vertical_flip": 87.52412923177083,
+        "horizontal_flip": 38.395426432291664
+      },
+      "eye_in_hand_rgb": {
+        "raw": 5.102315266927083,
+        "rotate180": 60.027364095052086,
+        "vertical_flip": 59.26519775390625,
+        "horizontal_flip": 20.591206868489582
+      }
+    },
+    "success_any": true,
+    "success_final": true,
+    "video": "A_demo49_replay.mp4"
+  },
+  {
+    "task": "B",
+    "demo": 0,
+    "steps": 137,
+    "initial_state_max_abs_error": 0.006017173695292061,
+    "camera_mae_by_transform": {
+      "agentview_rgb": {
+        "raw": 1.7384236653645833,
+        "rotate180": 105.38026936848958,
+        "vertical_flip": 86.27931722005208,
+        "horizontal_flip": 40.093119303385414
+      },
+      "eye_in_hand_rgb": {
+        "raw": 6.428365071614583,
+        "rotate180": 61.176289876302086,
+        "vertical_flip": 60.393046061197914,
+        "horizontal_flip": 25.52508544921875
+      }
+    },
+    "success_any": true,
+    "success_final": true,
+    "video": "B_demo0_replay.mp4"
+  },
+  {
+    "task": "B",
+    "demo": 24,
+    "steps": 118,
+    "initial_state_max_abs_error": 0.0053383237172049056,
+    "camera_mae_by_transform": {
+      "agentview_rgb": {
+        "raw": 3.3631591796875,
+        "rotate180": 105.91556803385417,
+        "vertical_flip": 87.63387044270833,
+        "horizontal_flip": 37.7979736328125
+      },
+      "eye_in_hand_rgb": {
+        "raw": 7.25372314453125,
+        "rotate180": 60.95306396484375,
+        "vertical_flip": 59.359151204427086,
+        "horizontal_flip": 20.816019694010418
+      }
+    },
+    "success_any": true,
+    "success_final": true,
+    "video": "B_demo24_replay.mp4"
+  },
+  {
+    "task": "B",
+    "demo": 49,
+    "steps": 143,
+    "initial_state_max_abs_error": 0.002175869678166943,
+    "camera_mae_by_transform": {
+      "agentview_rgb": {
+        "raw": 1.7714640299479167,
+        "rotate180": 105.67897542317708,
+        "vertical_flip": 87.41896565755208,
+        "horizontal_flip": 38.311136881510414
+      },
+      "eye_in_hand_rgb": {
+        "raw": 3.334716796875,
+        "rotate180": 58.822672526041664,
+        "vertical_flip": 57.050455729166664,
+        "horizontal_flip": 18.939534505208332
+      }
+    },
+    "success_any": true,
+    "success_final": false,
+    "video": "B_demo49_replay.mp4"
+  }
+]

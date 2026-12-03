@@ -1,0 +1,17 @@
+{
+  "arrays": {
+    "body_pos": true,
+    "body_quat": true,
+    "body_mass": true,
+    "body_inertia": true,
+    "jnt_range": true,
+    "geom_friction": true,
+    "actuator_gainprm": true,
+    "actuator_biasprm": true,
+    "cam_pos": true,
+    "cam_quat": true,
+    "cam_fovy": true
+  },
+  "max_qpos_difference_50_commands": 0.0,
+  "normal_handling": "Shared OBJ vertices; explicit original STL per-face normals; visual meshes only"
+}

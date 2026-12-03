@@ -1,0 +1,26 @@
+{
+  "recorded": "2026-10-29T16:00:16.036124+09:00",
+  "unit_tests": "16 passed: six pilot guards plus ten existing position-loss guards",
+  "ruff": "passed on both new files",
+  "controls": {
+    "updates_each": 8,
+    "global_range": [
+      40001,
+      40008
+    ],
+    "same_core_optimizer_rng_checkpoint": true,
+    "same_batches_augmentation_noise_times_lr_lambda_phase_masks": true,
+    "first_fm_abs_diff": 0.0,
+    "B_mean_time_weight": 2.30112237483263,
+    "bitwise_backward_reproduction_claim": false
+  },
+  "source_sha256": {
+    "src/lerobot/grad_project/training/position_late_pilot.py": "7888986f3a1b69c3d6e5bba98a2ed3e69ef2bf6f185590ccdab8e7b74f1031a3",
+    "tests/grad_project/test_position_late_pilot.py": "515235d6f90e2fafb17f62b7fdc3a410ddc16705dbbbc5033f022722538d8589"
+  },
+  "native_evaluation_wiring": "passed: four native exports x56 recorded contexts; fixed baseline parity and preserved weight hashes",
+  "main_training": "A actually updating",
+  "main_verified_step": 40055,
+  "main_first8_controls_equal_smoke": true,
+  "main_checked": "2026-10-29T16:02:24.060740+09:00"
+}

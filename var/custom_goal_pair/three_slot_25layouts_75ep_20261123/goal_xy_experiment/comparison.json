@@ -1,0 +1,41 @@
+{
+  "baseline": {
+    "rollouts": 75,
+    "placed": 50,
+    "successes": 46,
+    "lateral_ge10mm_among_placed": 14,
+    "mean_abs_lateral_mm_among_placed": 6.815013238256098,
+    "common_placed": 40,
+    "common_left_right_layouts": [
+      13,
+      14,
+      15,
+      19,
+      20,
+      25,
+      26,
+      29
+    ],
+    "mean_abs_shared_shift_mm": 5.260163098206389
+  },
+  "goal_xy": {
+    "rollouts": 75,
+    "placed": 50,
+    "successes": 46,
+    "lateral_ge10mm_among_placed": 15,
+    "mean_abs_lateral_mm_among_placed": 7.2805910497835455,
+    "common_placed": 40,
+    "common_left_right_layouts": [
+      13,
+      14,
+      15,
+      19,
+      20,
+      25,
+      26,
+      29
+    ],
+    "mean_abs_shared_shift_mm": 5.100478909158127,
+    "mean_initial_localization_mm": 12.179695134982467
+  }
+}

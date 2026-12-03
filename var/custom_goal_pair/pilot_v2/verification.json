@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "episodes": [
+    {
+      "name": "slot_000",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "slot_001",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "slot_002",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "slot_003",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "slot_004",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "slot_005",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "slot_006",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "slot_007",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "slot_008",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "slot_009",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "stack_000",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "stack_001",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "stack_002",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "stack_003",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "stack_004",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "stack_005",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "stack_006",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "stack_007",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "stack_008",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    },
+    {
+      "name": "stack_009",
+      "replay_physics_max_abs": 0.0,
+      "pre_action_state_max_abs": 0.0,
+      "decoded_frames": 420,
+      "unsupported_target_rejected": true
+    }
+  ],
+  "paired_prefix_checks": 10,
+  "note": "Implementation and scripted expert checks, not learned policy performance"
+}

@@ -1,0 +1,161 @@
+{
+  "scope": "Mechanism evidence for this seed42 822base Placement247 FP32/valid-mean pair; not universal PCGrad ineffectiveness or physical rollout diagnosis.",
+  "log_geometry": {
+    "steps": 15000,
+    "projection_count": 3378,
+    "projection_fraction": 0.2252,
+    "negative_cosine": {
+      "min": -0.6729,
+      "p25": -0.16517500000000002,
+      "median": -0.0897,
+      "p75": -0.0387,
+      "p95": -0.0078,
+      "max": -0.0001
+    },
+    "rotation_conflicts_deg": {
+      "min": 0.0,
+      "p25": 0.3052877011642702,
+      "median": 1.0452242838627517,
+      "p75": 2.7278217509745226,
+      "p95": 8.14629692226117,
+      "max": 27.19037722575449
+    },
+    "rotation_all_steps_mean_deg": 0.4776026238172262,
+    "all_steps_rotation_below_1deg_fraction": 0.8842666666666666,
+    "projected_steps_rotation_below_5deg_fraction": 0.8780343398460627,
+    "aggregate_norm_ratio_conflicts": {
+      "min": 1.0000961086572175,
+      "p25": 1.035684876436661,
+      "median": 1.0812996265001686,
+      "p75": 1.148715572696395,
+      "p95": 1.2857110052575345,
+      "max": 1.5783279919780384
+    },
+    "clipping_threshold": 10,
+    "clipping_count": 0,
+    "limitation": "Approximate reconstruction from rounded logged norms/cosines; pre-Adam geometry only."
+  },
+  "same_state_adam_probe": {
+    "checkpoint_step": 7500,
+    "replay_steps": 10,
+    "replay_matches_original_rounded_logs": true,
+    "actual_query_update_formula_max_abs_error": 0.0,
+    "conflict_probe_count": 4,
+    "gradient_angle_conflicts": {
+      "min": 0.046629080346344394,
+      "p25": 1.341955570838278,
+      "median": 2.8204291444901033,
+      "p75": 3.906799784229671,
+      "p95": 4.002013935233799,
+      "max": 4.025817472984831
+    },
+    "adam_update_angle_conflicts": {
+      "min": 0.65612229836543,
+      "p25": 1.0686700147306467,
+      "median": 2.465618267924985,
+      "p75": 4.02144120676974,
+      "p95": 4.732778625422912,
+      "max": 4.910612980086206
+    },
+    "adam_update_relative_difference_conflicts": {
+      "min": 0.011773922763536945,
+      "p25": 0.020283989549075145,
+      "median": 0.045287402763246644,
+      "p75": 0.07518652016633634,
+      "p95": 0.09374426364817054,
+      "max": 0.0983836995186291
+    },
+    "note": "Ten sequential steps replayed on an in-memory ON-path copy. Counterfactual OFF update uses the same current ON weights/moments, not the independently trained OFF trajectory. This is a local mechanism diagnostic, not a generalization or performance test."
+  },
+  "checkpoint_distance": {
+    "base_norm_sq": 66080.92458775503,
+    "on_minus_base_sq": 6.23710396646422,
+    "off_minus_base_sq": 6.22747326290696,
+    "on_minus_off_sq": 0.0012875299798754205,
+    "selected_elements": 99849312,
+    "on_off_different_fraction": 0.9996222307470681,
+    "on_off_distance_relative_to_off_training_movement": 0.014378803189947883,
+    "off_movement_relative_to_base_norm": 0.009707734280857484,
+    "limitation": "Selected action-expert/projection weights; Euclidean checkpoint distance is not a performance metric."
+  },
+  "sampler": {
+    "Task1": {
+      "anchors": 240000,
+      "known": 237600,
+      "near": 26792,
+      "release_in_chunk": 93590,
+      "after": 3417,
+      "near_targets": 1429843.0,
+      "valid_targets": 9994237,
+      "near_release_anchor_fraction_known": 0.11276094276094276,
+      "release_in_future50_fraction_known": 0.3938973063973064,
+      "post_release_anchor_fraction_known": 0.014381313131313132,
+      "near_release_target_fraction_known": 0.1430667493676606
+    },
+    "Task2": {
+      "anchors": 240000,
+      "known": 240000,
+      "near": 19923,
+      "release_in_chunk": 68735,
+      "after": 2604,
+      "near_targets": 1046705.0,
+      "valid_targets": 10614972,
+      "near_release_anchor_fraction_known": 0.0830125,
+      "release_in_future50_fraction_known": 0.28639583333333335,
+      "post_release_anchor_fraction_known": 0.01085,
+      "near_release_target_fraction_known": 0.09860647771845277
+    },
+    "pairing": {
+      "normalized_episode_progress_gap_mean": 0.33327048766994544,
+      "same_episode_progress_quintile_fraction": 0.20010416666666667,
+      "note": "Progress is normalized episode time, not a validated physical-phase alignment measure."
+    },
+    "limitations": "Deterministic sampler replay and saved reference opening landmarks only. Near-release target counts are valid time frames, not measured gradient contributions; Task1 episode56 has no >=35 reference opening. These counts do not establish causality."
+  },
+  "full_descent_sampling": {
+    "Task2_sampled_anchors": 240000,
+    "hover_departure_through_opening_anchor_fraction": 0.5368375,
+    "hover_departure_through_opening_target_fraction": 0.6116827251169386,
+    "note": "Sustained departure from exact taught hover landmark through reference opening, same landmarks as prior Task2 evaluation. Valid action-time counts, not gradient importance."
+  },
+  "near_release_probe": {
+    "replayed_steps": 10,
+    "decision_mismatch_count": 4,
+    "global_aligned_but_near_release_conflicting_count": 3,
+    "examples": [
+      {
+        "step": 7505,
+        "color": "Yellow",
+        "global_cosine": 0.1406776529785104,
+        "near_release_cosine": -0.4329585573275537
+      },
+      {
+        "step": 7508,
+        "color": "Green",
+        "global_cosine": 0.3420641790414877,
+        "near_release_cosine": -0.4619590324992951
+      },
+      {
+        "step": 7510,
+        "color": "Wood",
+        "global_cosine": 0.0504554293836047,
+        "near_release_cosine": -0.1744996641336927
+      }
+    ],
+    "limitations": "10 sequential steps at one checkpoint, exploratory. Target is masked FM MSE over last15 command frames, not differentiable FK or block-placement success. Local first-order loss changes do not establish final policy performance."
+  },
+  "interpretation": {
+    "supported": [
+      "Aggregate projection often changes direction very little.",
+      "Whole-placement and near-release gradient conflict decisions can differ.",
+      "No Clean examples enter the additional-training objective, so PCGrad does not explicitly constrain old Clean losses.",
+      "New ON/OFF final expert weights remain close compared to their total fine-tuning movement."
+    ],
+    "not_established": [
+      "Adam cancels all PCGrad effects: disproved by nonzero actual update differences.",
+      "Insufficient descent examples alone explain null effect: descent comprises about61% of Task2 valid targets; only final0.5s is about10%.",
+      "Negative gradients cause the remembered physical slot bias.",
+      "No effect in unseen demonstrations or closed-loop rollouts."
+    ]
+  }
+}

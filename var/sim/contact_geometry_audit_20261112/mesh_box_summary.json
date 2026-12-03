@@ -1,0 +1,24 @@
+{
+  "fixed_pad": {
+    "face_toward_other_finger_axis": "+x",
+    "sampled_face_grid": 81,
+    "rays_hit": 72,
+    "box_beyond_cad_surface_mm_min_median_max": [
+      -2.0000000006820118e-06,
+      3.699999,
+      7.294967
+    ],
+    "interpretation": "Axis-directed CAD triangle ray intersections within pad footprint. Approximation fills curved edge and holes; not a measured real robot error."
+  },
+  "moving_pad": {
+    "face_toward_other_finger_axis": "-x",
+    "sampled_face_grid": 81,
+    "rays_hit": 71,
+    "box_beyond_cad_surface_mm_min_median_max": [
+      0.0,
+      4.0,
+      4.2036180000000005
+    ],
+    "interpretation": "Axis-directed CAD triangle ray intersections within pad footprint. Approximation fills curved edge and holes; not a measured real robot error."
+  }
+}

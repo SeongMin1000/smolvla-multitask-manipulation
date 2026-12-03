@@ -1,0 +1,55 @@
+{
+  "train": {
+    "lifted": 75,
+    "placed": 75,
+    "returned_success": 75,
+    "placed_lateral_mae": 1.8878884605247284,
+    "placed_lateral_ge_10": 0,
+    "all_xy_median": 1.8130800680421992,
+    "outside": 0,
+    "not_released": 0,
+    "return_failed": 0,
+    "wrong_goal": 0,
+    "each_placed": {
+      "left": 25,
+      "center": 25,
+      "right": 25
+    }
+  },
+  "heldout": {
+    "lifted": 75,
+    "placed": 50,
+    "returned_success": 46,
+    "placed_lateral_mae": 6.815013238256098,
+    "placed_lateral_ge_10": 14,
+    "all_xy_median": 14.501787609587637,
+    "outside": 11,
+    "not_released": 14,
+    "return_failed": 4,
+    "wrong_goal": 0,
+    "each_placed": {
+      "left": 15,
+      "center": 18,
+      "right": 17
+    }
+  },
+  "initial_observation_check_maxima": {
+    "state_max_abs": 0.0,
+    "block_max_abs_m": 0.0,
+    "agentview_mae": 0.5448519388834635,
+    "robot0_eye_in_hand_mae": 0.1773859659830729,
+    "agentview_max": 76,
+    "robot0_eye_in_hand_max": 63
+  },
+  "task_direction_match": true,
+  "placed_gap_pp": [
+    33.333333333333336,
+    18.666666666666668,
+    49.333333333333336
+  ],
+  "success_gap_pp": [
+    38.66666666666667,
+    24.0,
+    54.66666666666667
+  ]
+}

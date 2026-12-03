@@ -1,0 +1,8 @@
+{
+  "core_unit_tests_passed": 12,
+  "masked_accumulation_matches_joint_mean": true,
+  "pilot_inference_complete": true,
+  "checkpoint_reload_exact_and_fp32": true,
+  "combined_trainer_suite": "Not run successfully: existing test imports removed CLEAN_RANGE constant; unrelated to this trainer change.",
+  "full_retraining_started": true
+}

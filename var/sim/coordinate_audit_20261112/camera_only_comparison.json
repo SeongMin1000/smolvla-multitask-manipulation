@@ -1,0 +1,290 @@
+[
+  {
+    "index": 0,
+    "episode": 0,
+    "frame": 0,
+    "initial": true,
+    "before": 0.15821042750544922,
+    "prior_camera": 0.1635726159046781
+  },
+  {
+    "index": 1,
+    "episode": 20,
+    "frame": 0,
+    "initial": true,
+    "before": 0.4306790337271806,
+    "prior_camera": 0.6264632943121516
+  },
+  {
+    "index": 2,
+    "episode": 48,
+    "frame": 0,
+    "initial": true,
+    "before": 0.4260751334474771,
+    "prior_camera": 0.57275069411441
+  },
+  {
+    "index": 3,
+    "episode": 353,
+    "frame": 0,
+    "initial": true,
+    "before": 0.47178544156835855,
+    "prior_camera": 0.37383997993478807
+  },
+  {
+    "index": 4,
+    "episode": 372,
+    "frame": 0,
+    "initial": true,
+    "before": 0.48252037502297934,
+    "prior_camera": 0.37795698100479863
+  },
+  {
+    "index": 5,
+    "episode": 400,
+    "frame": 0,
+    "initial": true,
+    "before": 0.5154514764065197,
+    "prior_camera": 0.5183613728682553
+  },
+  {
+    "index": 6,
+    "episode": 0,
+    "frame": 112,
+    "initial": false,
+    "before": 0.23262048756156867,
+    "prior_camera": 0.17643722825516184
+  },
+  {
+    "index": 7,
+    "episode": 0,
+    "frame": 379,
+    "initial": false,
+    "before": 0.2540234710809892,
+    "prior_camera": 0.23101357804260267
+  },
+  {
+    "index": 8,
+    "episode": 0,
+    "frame": 673,
+    "initial": false,
+    "before": 0.26968282377253355,
+    "prior_camera": 0.30504330106979116
+  },
+  {
+    "index": 9,
+    "episode": 0,
+    "frame": 938,
+    "initial": false,
+    "before": 0.13392785731424459,
+    "prior_camera": 0.11785029599511239
+  },
+  {
+    "index": 10,
+    "episode": 0,
+    "frame": 1227,
+    "initial": false,
+    "before": 0.27803525373771065,
+    "prior_camera": 0.29639744819246966
+  },
+  {
+    "index": 11,
+    "episode": 20,
+    "frame": 124,
+    "initial": false,
+    "before": 0.5177950906811799,
+    "prior_camera": 0.5275642565457602
+  },
+  {
+    "index": 12,
+    "episode": 20,
+    "frame": 403,
+    "initial": false,
+    "before": 0.5107679358864107,
+    "prior_camera": 0.6313525307206225
+  },
+  {
+    "index": 13,
+    "episode": 20,
+    "frame": 706,
+    "initial": false,
+    "before": 0.3226796805678793,
+    "prior_camera": 0.3490833928950876
+  },
+  {
+    "index": 14,
+    "episode": 20,
+    "frame": 1074,
+    "initial": false,
+    "before": 0.605231762517983,
+    "prior_camera": 0.7294362429406519
+  },
+  {
+    "index": 15,
+    "episode": 20,
+    "frame": 1371,
+    "initial": false,
+    "before": 0.5079207920792079,
+    "prior_camera": 0.5135957092990158
+  },
+  {
+    "index": 16,
+    "episode": 353,
+    "frame": 119,
+    "initial": false,
+    "before": 0.4152626174266915,
+    "prior_camera": 0.22785944523943744
+  },
+  {
+    "index": 17,
+    "episode": 353,
+    "frame": 543,
+    "initial": false,
+    "before": 0.2945861063336574,
+    "prior_camera": 0.16436314720544404
+  },
+  {
+    "index": 18,
+    "episode": 353,
+    "frame": 945,
+    "initial": false,
+    "before": 0.38428868879359085,
+    "prior_camera": 0.23287040158205802
+  },
+  {
+    "index": 19,
+    "episode": 353,
+    "frame": 1323,
+    "initial": false,
+    "before": 0.43571616135092006,
+    "prior_camera": 0.35818767698466947
+  },
+  {
+    "index": 20,
+    "episode": 353,
+    "frame": 1725,
+    "initial": false,
+    "before": 0.36173929736993665,
+    "prior_camera": 0.1966185962667907
+  },
+  {
+    "index": 21,
+    "episode": 48,
+    "frame": 110,
+    "initial": false,
+    "before": 0.5996629213483146,
+    "prior_camera": 0.6547370114202992
+  },
+  {
+    "index": 22,
+    "episode": 48,
+    "frame": 376,
+    "initial": false,
+    "before": 0.5994153007259468,
+    "prior_camera": 0.7571006762548814
+  },
+  {
+    "index": 23,
+    "episode": 48,
+    "frame": 611,
+    "initial": false,
+    "before": 0.5100645251788469,
+    "prior_camera": 0.5621347130401456
+  },
+  {
+    "index": 24,
+    "episode": 48,
+    "frame": 895,
+    "initial": false,
+    "before": 0.6076412556053812,
+    "prior_camera": 0.6664915762032606
+  },
+  {
+    "index": 25,
+    "episode": 48,
+    "frame": 1185,
+    "initial": false,
+    "before": 0.5085332592967614,
+    "prior_camera": 0.6756280637254902
+  },
+  {
+    "index": 26,
+    "episode": 372,
+    "frame": 148,
+    "initial": false,
+    "before": 0.5246510189087815,
+    "prior_camera": 0.3068099188270735
+  },
+  {
+    "index": 27,
+    "episode": 372,
+    "frame": 547,
+    "initial": false,
+    "before": 0.43597791108815703,
+    "prior_camera": 0.3134850156106863
+  },
+  {
+    "index": 28,
+    "episode": 372,
+    "frame": 976,
+    "initial": false,
+    "before": 0.5104261952321392,
+    "prior_camera": 0.2843900066865236
+  },
+  {
+    "index": 29,
+    "episode": 372,
+    "frame": 1365,
+    "initial": false,
+    "before": 0.45614176140475005,
+    "prior_camera": 0.32127268719229923
+  },
+  {
+    "index": 30,
+    "episode": 372,
+    "frame": 1712,
+    "initial": false,
+    "before": 0.3171371520300693,
+    "prior_camera": 0.1921706301601863
+  },
+  {
+    "index": 31,
+    "episode": 400,
+    "frame": 113,
+    "initial": false,
+    "before": 0.6369310158470041,
+    "prior_camera": 0.5822739862225694
+  },
+  {
+    "index": 32,
+    "episode": 400,
+    "frame": 499,
+    "initial": false,
+    "before": 0.47041769408951656,
+    "prior_camera": 0.41940087757921746
+  },
+  {
+    "index": 33,
+    "episode": 400,
+    "frame": 930,
+    "initial": false,
+    "before": 0.6042807725569328,
+    "prior_camera": 0.5407366071428571
+  },
+  {
+    "index": 34,
+    "episode": 400,
+    "frame": 1343,
+    "initial": false,
+    "before": 0.7240927350718322,
+    "prior_camera": 0.66785313174946
+  },
+  {
+    "index": 35,
+    "episode": 400,
+    "frame": 1762,
+    "initial": false,
+    "before": 0.6615536038764385,
+    "prior_camera": 0.6634003726787895
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "mode": "GLOBAL",
+  "policy_path": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "output_dir": "/mnt/sda1/lerobot_experiments/smolvla_865base_branch247_split25_fp32_pcgrad_pilot_1000step_seed42_20261016/GLOBAL",
+  "split": "/mnt/sda1/lerobot_experiments/smolvla_865base_branch247_split25_fp32_pcgrad_pilot_1000step_seed42_20261016/episode_split.json",
+  "steps": 1000,
+  "schedule_steps": 15000,
+  "stop_after": null,
+  "save_steps": [
+    250,
+    500,
+    1000
+  ],
+  "seed": 42,
+  "task1_dataset": "eslab1234/smolvla_task1_hil_575_285k_v4_120ep_trimmed_merged",
+  "task2_dataset": "eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged",
+  "microbatch_per_task": 16,
+  "micro_batch_size": 8,
+  "lr": 2e-06,
+  "final_lr": 1e-06,
+  "warmup_steps": 300,
+  "grad_clip_norm": 10.0,
+  "paired_fm_randomness": true,
+  "trainable_fp32": true,
+  "valid_frame_accumulation": true,
+  "image_augmentation": "Color transforms only;max3;no affine",
+  "validation_episodes": {
+    "Task1": [
+      3,
+      17,
+      25,
+      29,
+      44,
+      53,
+      70,
+      79,
+      94,
+      99,
+      102,
+      109
+    ],
+    "Task2": [
+      8,
+      10,
+      23,
+      38,
+      55,
+      61,
+      63,
+      72,
+      81,
+      92,
+      103,
+      122,
+      126
+    ]
+  },
+  "use_wandb": false,
+  "push_to_hub": false
+}

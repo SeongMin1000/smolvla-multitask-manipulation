@@ -1,0 +1,602 @@
+[
+  {
+    "episode": 372,
+    "split": "fit",
+    "case": "baseline",
+    "length": 2004,
+    "stable_lifts": 4,
+    "held_before_open_count": 2,
+    "colors": [
+      {
+        "color": "red",
+        "close": 150,
+        "opening": 343,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 3.0333495140075684,
+        "final_xyz": [
+          0.019527310970008423,
+          -0.32822150730361305,
+          0.009938798431985378
+        ]
+      },
+      {
+        "color": "yellow",
+        "close": 549,
+        "opening": 756,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 0.6668548583984375,
+        "final_xyz": [
+          0.28182728210490016,
+          -0.01661147963667725,
+          0.009823191723205844
+        ]
+      },
+      {
+        "color": "wood",
+        "close": 978,
+        "opening": 1147,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 6.101649761199951,
+        "final_xyz": [
+          0.2734726050980368,
+          -0.014928949211687048,
+          0.029737950702658927
+        ]
+      },
+      {
+        "color": "green",
+        "close": 1367,
+        "opening": 1525,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 3.2645328044891357,
+        "final_xyz": [
+          0.27904964187537934,
+          -0.018009866072799263,
+          0.0497105330675878
+        ]
+      },
+      {
+        "color": "blue",
+        "close": 1714,
+        "opening": 1908,
+        "stable_lift": false,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 7.031676769256592,
+        "final_xyz": [
+          0.16441014456229297,
+          -0.25271219590272787,
+          0.00993879843198539
+        ]
+      }
+    ]
+  },
+  {
+    "episode": 372,
+    "split": "fit",
+    "case": "span1.8",
+    "length": 2004,
+    "stable_lifts": 4,
+    "held_before_open_count": 4,
+    "colors": [
+      {
+        "color": "red",
+        "close": 150,
+        "opening": 343,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 1.672605037689209,
+        "final_xyz": [
+          0.27842557412652585,
+          -0.0007729751189710167,
+          0.009825439265665387
+        ]
+      },
+      {
+        "color": "yellow",
+        "close": 549,
+        "opening": 756,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 3.8403992652893066,
+        "final_xyz": [
+          0.2809598685163856,
+          -0.01461625394345151,
+          0.029654856292534486
+        ]
+      },
+      {
+        "color": "wood",
+        "close": 978,
+        "opening": 1147,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 0.5573315024375916,
+        "final_xyz": [
+          0.2832425001051051,
+          -0.010378484582444211,
+          0.05964201165220004
+        ]
+      },
+      {
+        "color": "green",
+        "close": 1367,
+        "opening": 1525,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 7.7190093994140625,
+        "final_xyz": [
+          0.16182675293141677,
+          -0.006027215531001664,
+          0.009938798431985382
+        ]
+      },
+      {
+        "color": "blue",
+        "close": 1714,
+        "opening": 1908,
+        "stable_lift": false,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 7.002869606018066,
+        "final_xyz": [
+          0.16221521754500998,
+          -0.25453720939746843,
+          0.009938798431985378
+        ]
+      }
+    ]
+  },
+  {
+    "episode": 20,
+    "split": "check",
+    "case": "baseline",
+    "length": 1568,
+    "stable_lifts": 5,
+    "held_before_open_count": 4,
+    "colors": [
+      {
+        "color": "red",
+        "close": 126,
+        "opening": 219,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 5.744491100311279,
+        "final_xyz": [
+          0.33831156955393477,
+          0.06910539142051965,
+          0.009938798431985389
+        ]
+      },
+      {
+        "color": "yellow",
+        "close": 405,
+        "opening": 634,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 2.415419578552246,
+        "final_xyz": [
+          0.30907493477159026,
+          -0.02356290323900311,
+          0.009929867911926274
+        ]
+      },
+      {
+        "color": "wood",
+        "close": 708,
+        "opening": 833,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 3.275775909423828,
+        "final_xyz": [
+          0.30993259472143875,
+          -0.08676872593061748,
+          0.009938798431985377
+        ]
+      },
+      {
+        "color": "green",
+        "close": 1076,
+        "opening": 1176,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 20.625797271728516,
+        "final_xyz": [
+          0.24256921715677815,
+          0.05684288370159136,
+          0.009938798431985382
+        ]
+      },
+      {
+        "color": "blue",
+        "close": 1373,
+        "opening": 1487,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 2.125584363937378,
+        "final_xyz": [
+          0.270881198123153,
+          -0.05280900961775612,
+          0.019953587887417114
+        ]
+      }
+    ]
+  },
+  {
+    "episode": 20,
+    "split": "check",
+    "case": "span1.8",
+    "length": 1568,
+    "stable_lifts": 4,
+    "held_before_open_count": 3,
+    "colors": [
+      {
+        "color": "red",
+        "close": 126,
+        "opening": 219,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 1.3565915822982788,
+        "final_xyz": [
+          0.33772343807586264,
+          0.0667929286285169,
+          0.009938798431985366
+        ]
+      },
+      {
+        "color": "yellow",
+        "close": 405,
+        "opening": 634,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 0.6619014739990234,
+        "final_xyz": [
+          0.3102208213265552,
+          -0.0211761416034507,
+          0.009938798431985384
+        ]
+      },
+      {
+        "color": "wood",
+        "close": 708,
+        "opening": 833,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 0.9866548776626587,
+        "final_xyz": [
+          0.31444282150216635,
+          -0.09363222559824777,
+          0.009938798431985373
+        ]
+      },
+      {
+        "color": "green",
+        "close": 1076,
+        "opening": 1176,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 19.87310028076172,
+        "final_xyz": [
+          0.24217483094639292,
+          0.056971996812763596,
+          0.009938798431985382
+        ]
+      },
+      {
+        "color": "blue",
+        "close": 1373,
+        "opening": 1487,
+        "stable_lift": false,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 23.5404052734375,
+        "final_xyz": [
+          -0.004901990903697622,
+          0.1355503137080293,
+          0.009950638919606273
+        ]
+      }
+    ]
+  },
+  {
+    "episode": 380,
+    "split": "check",
+    "case": "baseline",
+    "length": 2054,
+    "stable_lifts": 3,
+    "held_before_open_count": 2,
+    "colors": [
+      {
+        "color": "red",
+        "close": 139,
+        "opening": 345,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 1.669773817062378,
+        "final_xyz": [
+          0.30338689984938383,
+          0.02739969970417443,
+          0.009900086862372343
+        ]
+      },
+      {
+        "color": "yellow",
+        "close": 579,
+        "opening": 804,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 5.245637893676758,
+        "final_xyz": [
+          0.27712274439514206,
+          -0.0007358092038627653,
+          0.021867306356972236
+        ]
+      },
+      {
+        "color": "wood",
+        "close": 999,
+        "opening": 1181,
+        "stable_lift": false,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 9.132251739501953,
+        "final_xyz": [
+          0.3788105992692004,
+          -0.20916524087900573,
+          0.009938798431985385
+        ]
+      },
+      {
+        "color": "green",
+        "close": 1373,
+        "opening": 1567,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 4.253201007843018,
+        "final_xyz": [
+          0.27267652839169865,
+          -0.009612646562677626,
+          0.04012711597273562
+        ]
+      },
+      {
+        "color": "blue",
+        "close": 1776,
+        "opening": 1969,
+        "stable_lift": false,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 9.319520950317383,
+        "final_xyz": [
+          0.4031461554447441,
+          0.11399022932069963,
+          0.009938798431985378
+        ]
+      }
+    ]
+  },
+  {
+    "episode": 380,
+    "split": "check",
+    "case": "span1.8",
+    "length": 2054,
+    "stable_lifts": 4,
+    "held_before_open_count": 2,
+    "colors": [
+      {
+        "color": "red",
+        "close": 139,
+        "opening": 345,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 3.0627267360687256,
+        "final_xyz": [
+          0.37628793970783114,
+          0.13139938848490093,
+          0.009938798431985373
+        ]
+      },
+      {
+        "color": "yellow",
+        "close": 579,
+        "opening": 804,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 10.778083801269531,
+        "final_xyz": [
+          0.2808506547747351,
+          0.0010016727267776991,
+          0.009879390164736653
+        ]
+      },
+      {
+        "color": "wood",
+        "close": 999,
+        "opening": 1181,
+        "stable_lift": false,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 9.103954315185547,
+        "final_xyz": [
+          0.36276773220523284,
+          -0.22482705616343954,
+          0.009938798431985382
+        ]
+      },
+      {
+        "color": "green",
+        "close": 1373,
+        "opening": 1567,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 9.87206745147705,
+        "final_xyz": [
+          0.2791044911571503,
+          -0.005591239740640253,
+          0.029825762614587126
+        ]
+      },
+      {
+        "color": "blue",
+        "close": 1776,
+        "opening": 1969,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 7.360999584197998,
+        "final_xyz": [
+          0.38941881778551557,
+          0.0848545271679485,
+          0.009938798431985392
+        ]
+      }
+    ]
+  },
+  {
+    "episode": 415,
+    "split": "check",
+    "case": "baseline",
+    "length": 2060,
+    "stable_lifts": 5,
+    "held_before_open_count": 3,
+    "colors": [
+      {
+        "color": "red",
+        "close": 118,
+        "opening": 307,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 5.245270729064941,
+        "final_xyz": [
+          0.2824296996138985,
+          -0.003230357054597513,
+          0.009825351937989798
+        ]
+      },
+      {
+        "color": "yellow",
+        "close": 537,
+        "opening": 731,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 3.498091697692871,
+        "final_xyz": [
+          0.2951005852770908,
+          -0.005452301060560968,
+          0.029657136277106515
+        ]
+      },
+      {
+        "color": "wood",
+        "close": 958,
+        "opening": 1156,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 3.8025426864624023,
+        "final_xyz": [
+          0.3676391829630388,
+          0.04714922650551862,
+          0.009938798431985385
+        ]
+      },
+      {
+        "color": "green",
+        "close": 1413,
+        "opening": 1572,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 1.2914115190505981,
+        "final_xyz": [
+          0.2931397681689382,
+          -0.007066110781450544,
+          0.04963939014018819
+        ]
+      },
+      {
+        "color": "blue",
+        "close": 1788,
+        "opening": 1979,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 8.511445999145508,
+        "final_xyz": [
+          -0.011472177271083586,
+          0.16590144412801514,
+          0.009933624845593077
+        ]
+      }
+    ]
+  },
+  {
+    "episode": 415,
+    "split": "check",
+    "case": "span1.8",
+    "length": 2060,
+    "stable_lifts": 5,
+    "held_before_open_count": 3,
+    "colors": [
+      {
+        "color": "red",
+        "close": 118,
+        "opening": 307,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 10.817364692687988,
+        "final_xyz": [
+          0.2821397882674127,
+          -0.0034946168493169877,
+          0.009938798431985373
+        ]
+      },
+      {
+        "color": "yellow",
+        "close": 537,
+        "opening": 731,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 8.55327320098877,
+        "final_xyz": [
+          0.3139208206279972,
+          -0.004708263763342048,
+          0.01993879843198536
+        ]
+      },
+      {
+        "color": "wood",
+        "close": 958,
+        "opening": 1156,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 3.1954610347747803,
+        "final_xyz": [
+          0.36816380376916397,
+          0.0477546264959247,
+          0.00993879843198538
+        ]
+      },
+      {
+        "color": "green",
+        "close": 1413,
+        "opening": 1572,
+        "stable_lift": true,
+        "held_at_open_minus45": false,
+        "carry_jaw_rmse": 3.766387462615967,
+        "final_xyz": [
+          0.09922166447493459,
+          -0.17939793200754317,
+          0.019938798431985393
+        ]
+      },
+      {
+        "color": "blue",
+        "close": 1788,
+        "opening": 1979,
+        "stable_lift": true,
+        "held_at_open_minus45": true,
+        "carry_jaw_rmse": 1.780221939086914,
+        "final_xyz": [
+          0.3482465493532691,
+          0.002051609817971442,
+          0.0199387984319854
+        ]
+      }
+    ]
+  }
+]

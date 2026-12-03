@@ -1,0 +1,9 @@
+episode,split,case,stable_lifts,held_before_open_count
+372,fit,baseline,4,2
+372,fit,span1.8,4,4
+20,check,baseline,5,4
+20,check,span1.8,4,3
+380,check,baseline,3,2
+380,check,span1.8,4,2
+415,check,baseline,5,3
+415,check,span1.8,5,3

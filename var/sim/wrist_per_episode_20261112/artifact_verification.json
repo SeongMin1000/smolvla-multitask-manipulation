@@ -1,0 +1,85 @@
+{
+  "all_12_runs_1200_steps": true,
+  "frozen_files_unchanged": true,
+  "paired_initial_state_and_top_equal": true,
+  "six_40s_comparison_videos": {
+    "ep353_s1030_comparison.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 264,
+          "nb_frames": "400"
+        }
+      ],
+      "format": {
+        "duration": "40.000000"
+      }
+    },
+    "ep353_s1031_comparison.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 264,
+          "nb_frames": "400"
+        }
+      ],
+      "format": {
+        "duration": "40.000000"
+      }
+    },
+    "ep353_s1032_comparison.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 264,
+          "nb_frames": "400"
+        }
+      ],
+      "format": {
+        "duration": "40.000000"
+      }
+    },
+    "ep372_s1030_comparison.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 264,
+          "nb_frames": "400"
+        }
+      ],
+      "format": {
+        "duration": "40.000000"
+      }
+    },
+    "ep372_s1031_comparison.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 264,
+          "nb_frames": "400"
+        }
+      ],
+      "format": {
+        "duration": "40.000000"
+      }
+    },
+    "ep372_s1032_comparison.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "width": 1280,
+          "height": 264,
+          "nb_frames": "400"
+        }
+      ],
+      "format": {
+        "duration": "40.000000"
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "episode": 353,
+  "recorded_real_pickup_visually_verified": true,
+  "real_visual_evidence_frames": [
+    121,
+    160,
+    210,
+    250
+  ],
+  "steps": 360,
+  "physics_seconds": 12.000000000001062,
+  "model_used": false,
+  "initialization": "Recorded state frame0; five free blocks estimated from real f0Top; no held-object initialization",
+  "GT_resets_after_initialization": 0,
+  "automatic_attachment": false,
+  "block_positions_independently_measured": false,
+  "real_blocked_jaw_median_f125_160": 21.509971618652344,
+  "sim_jaw_median_f125_160": 0.03132687881588936,
+  "arm_state_rmse_per_joint_deg": [
+    1.8305706617851796,
+    2.388360168774476,
+    2.4230913970996517,
+    1.3394367390181972,
+    1.1259087667118868
+  ],
+  "arm_state_rmse_first110frames_per_joint_deg": [
+    2.408930155152261,
+    1.742948297137416,
+    3.7444795077998054,
+    1.6436546263930636,
+    1.213594032452987
+  ],
+  "red_robot_contact_substeps": 0,
+  "red_contact_geoms": [],
+  "both_pad_contact_frames": 0,
+  "red_center_max_height_cm": 1.01,
+  "red_max_xy_displacement_cm": 1.9570338077320566e-12,
+  "red_final_xyz_cm": [
+    3.2417477295420745,
+    30.23415523141233,
+    0.9938798431985384
+  ],
+  "closest_approx_tcp": {
+    "frame": 131,
+    "recorded_state": [
+      -93.18681335449219,
+      42.41758346557617,
+      -41.71428680419922,
+      61.71428680419922,
+      -56.79121017456055,
+      21.509971618652344
+    ],
+    "sim_before": [
+      -92.65377044677734,
+      41.189056396484375,
+      -44.13503646850586,
+      63.76479721069336,
+      -55.02109909057617,
+      0.05261017382144928
+    ],
+    "command": [
+      -92.61538696289062,
+      39.912086486816406,
+      -44.57143020629883,
+      65.31867980957031,
+      -53.89011001586914,
+      0.0
+    ],
+    "sim_after": [
+      -92.65308380126953,
+      40.918697357177734,
+      -44.18156051635742,
+      64.48412322998047,
+      -54.4931640625,
+      0.04230456426739693
+    ],
+    "red_before_xyz": [
+      0.032417477295420744,
+      0.3023415523141233,
+      0.009938798431985384
+    ],
+    "red_after_xyz": [
+      0.032417477295420744,
+      0.3023415523141233,
+      0.009938798431985384
+    ],
+    "approx_tcp_before_xyz": [
+      0.03082547649538676,
+      0.3236786093600329,
+      0.0608958945865022
+    ],
+    "approx_tcp_red_distance_cm": 5.526689893985714,
+    "simultaneous_finger_contact": false
+  },
+  "source_config_sha256": "6c6f32b9c529da6b6eccc830fec27fd65069e838ba5bd328b522d529de455f8b",
+  "reference_initial_top_max_pixel_difference_from_prior_extraction": 0,
+  "recorded_commands_rechecked_exact": true,
+  "active_config_unchanged": true,
+  "static_exact_recorded_states_result": {
+    "scope": "Separate static diagnostic at exact recorded joint states; initial observed red pose kept fixed only over90..121 pre-grasp/closure. Not a physical rollout or held-object initialization.",
+    "minimum_surface_gap_cm_by_pad": {
+      "fixed_pad": 2.924414104509158,
+      "moving_pad": -0.36609475629242294
+    },
+    "frame110": {
+      "frame": 110,
+      "jaw_recorded": 44.658119201660156,
+      "pad_distances": {
+        "fixed_pad": {
+          "surface_gap_cm": 3.4160507768431545,
+          "closest_points_cm": [
+            3.1762605870986524,
+            33.061824136035845,
+            2.01,
+            1.5735802513960613,
+            34.740796463457535,
+            4.516366009838777
+          ]
+        },
+        "moving_pad": {
+          "surface_gap_cm": 0.7839193671641946,
+          "closest_points_cm": [
+            4.184635926322264,
+            28.325491079051744,
+            2.0100000000000002,
+            4.709019680144352,
+            27.824846379067687,
+            2.308171322095931
+          ]
+        }
+      }
+    },
+    "frame121": {
+      "frame": 121,
+      "jaw_recorded": 22.150997161865234,
+      "pad_distances": {
+        "fixed_pad": {
+          "surface_gap_cm": 3.0293558341720974,
+          "closest_points_cm": [
+            3.1762605870986524,
+            33.06182413603585,
+            2.01,
+            1.7256797447901466,
+            34.696768364736485,
+            4.107562718728232
+          ]
+        },
+        "moving_pad": {
+          "surface_gap_cm": -0.23783909040446355,
+          "closest_points_cm": [
+            4.048412141643015,
+            29.295786920126044,
+            2.01,
+            4.048412141643015,
+            29.295786920126044,
+            1.7721609095955364
+          ]
+        }
+      }
+    },
+    "conclusion": "At exact recorded joint states, fixed finger remains >=2.92cm from estimated red block over frames90..121; moving finger can intersect it at closure. Thus two-finger alignment is inconsistent even without controller tracking error. Camera/object/table/joint-zero/gripper contact mapping remain confounded."
+  },
+  "interpretation": "Known real pickup fails with no policy in the current simulator. This invalidates attributing these simulator failures to865/HIL. Calibration/contact/controller/initial pose correspondence must be validated first; object poses are image-inferred, so no unique physical root cause identified."
+}

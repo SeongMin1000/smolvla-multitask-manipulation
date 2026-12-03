@@ -1,0 +1,64 @@
+{
+  "steps": 72,
+  "physics_seconds": 2.3999999999999884,
+  "prediction_calls": [
+    {
+      "call": 0,
+      "state": [
+        -13.186813354492188,
+        63.69230651855469,
+        -60.52747344970703,
+        30.329669952392578,
+        -19.868131637573242,
+        24.145299911499023
+      ],
+      "image_hashes": {
+        "observation.images.top": "0c06f45f0a3a0d6a5c1625a9f28c4f4b6a8a9a239adb347d454df60278d768ae",
+        "observation.images.wrist": "8174fda0c9c8a5f1e494d2c202a3ab3b836dd50a1e9474551f6eddddd0547b31"
+      }
+    },
+    {
+      "call": 1,
+      "state": [
+        -8.454092025756836,
+        32.39640426635742,
+        -49.18500900268555,
+        40.588478088378906,
+        -20.589271545410156,
+        24.893333435058594
+      ],
+      "image_hashes": {
+        "observation.images.top": "9167e3a5e171bc3d9fd02d06549be914d6cbd9d5f40fce7a7195c7a4868be568",
+        "observation.images.wrist": "b9df11e0a7c9f5cf5ae597ebfd0eca995b3219de80c92d6fe8dc7699dc8751a9"
+      }
+    },
+    {
+      "call": 2,
+      "state": [
+        -3.388711452484131,
+        25.520919799804688,
+        -37.72410202026367,
+        42.37745666503906,
+        -17.17465591430664,
+        24.838563919067383
+      ],
+      "image_hashes": {
+        "observation.images.top": "1f9d71985da9bcdc0fde6c5c65b4249f022898e2d9814b35b87e1be56795617b",
+        "observation.images.wrist": "34920019834173c782904921d278811bec988dce123fc9268229c5a155b2bd79"
+      }
+    }
+  ],
+  "refresh": 35,
+  "policy": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+  "processor": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "task": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+  "scene_status": "DRAFT: executable dataset-guided simulation; no real-world policy-ranking validation",
+  "GT_observations_in_loop": false,
+  "GT_resets_after_initialization": 0,
+  "automatic_block_attachment": false,
+  "native_chunk": 50,
+  "native_denoising_steps": 10,
+  "asynchronous_latency_or_weighted_mixing_emulated": false,
+  "root": "/home/eslab/lerobot",
+  "interpretation": "Integration smoke only; draft geometry/physics and no real-world efficacy claim"
+}

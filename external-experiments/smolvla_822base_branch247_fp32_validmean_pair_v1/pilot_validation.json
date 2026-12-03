@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "controls": {
+    "steps": 50,
+    "identical_color_and_lr_sequences": true,
+    "initial_losses_identical": true,
+    "first_projection_step": 3,
+    "on_projection_count": 25,
+    "off_projection_count": 0,
+    "fp32_weights_and_optimizer_moments_verified": true,
+    "valid_frame_accumulation": true,
+    "last_probe_update_fraction_on": 0.9944603443145752,
+    "last_probe_update_fraction_off": 0.9947091937065125,
+    "on_off_probe_different_fraction": 0.9950578808784485,
+    "on_probe_changed_from_base_fraction": 0.9996961951255798,
+    "off_probe_changed_from_base_fraction": 0.999683141708374
+  },
+  "decision": "Retraining warranted: current FP32 expert updates are represented in weights; previous BF16 rounding limits comparison. Pilot does not establish a performance gain."
+}

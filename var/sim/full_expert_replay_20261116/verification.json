@@ -1,0 +1,514 @@
+{
+  "all20_source_actions_exact": true,
+  "single_initial_reset_only_source_review": true,
+  "frozen_layouts_and_calibration_hashes": true,
+  "complete_60_videos_decoded": [
+    {
+      "file": "ep0_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "54.900000",
+      "nb_frames": "549"
+    },
+    {
+      "file": "ep0_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "49.900000",
+      "nb_frames": "499"
+    },
+    {
+      "file": "ep0_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "49.900000",
+      "nb_frames": "499"
+    },
+    {
+      "file": "ep39_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "49.700000",
+      "nb_frames": "497"
+    },
+    {
+      "file": "ep39_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "44.700000",
+      "nb_frames": "447"
+    },
+    {
+      "file": "ep39_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "44.700000",
+      "nb_frames": "447"
+    },
+    {
+      "file": "ep78_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "49.300000",
+      "nb_frames": "493"
+    },
+    {
+      "file": "ep78_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "44.300000",
+      "nb_frames": "443"
+    },
+    {
+      "file": "ep78_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "44.300000",
+      "nb_frames": "443"
+    },
+    {
+      "file": "ep117_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "51.700000",
+      "nb_frames": "517"
+    },
+    {
+      "file": "ep117_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "46.700000",
+      "nb_frames": "467"
+    },
+    {
+      "file": "ep117_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "46.700000",
+      "nb_frames": "467"
+    },
+    {
+      "file": "ep156_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "50.100000",
+      "nb_frames": "501"
+    },
+    {
+      "file": "ep156_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "45.100000",
+      "nb_frames": "451"
+    },
+    {
+      "file": "ep156_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "45.100000",
+      "nb_frames": "451"
+    },
+    {
+      "file": "ep196_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "47.700000",
+      "nb_frames": "477"
+    },
+    {
+      "file": "ep196_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "42.700000",
+      "nb_frames": "427"
+    },
+    {
+      "file": "ep196_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "42.700000",
+      "nb_frames": "427"
+    },
+    {
+      "file": "ep235_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "57.100000",
+      "nb_frames": "571"
+    },
+    {
+      "file": "ep235_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "52.100000",
+      "nb_frames": "521"
+    },
+    {
+      "file": "ep235_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "52.100000",
+      "nb_frames": "521"
+    },
+    {
+      "file": "ep274_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "46.200000",
+      "nb_frames": "462"
+    },
+    {
+      "file": "ep274_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "41.200000",
+      "nb_frames": "412"
+    },
+    {
+      "file": "ep274_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "41.200000",
+      "nb_frames": "412"
+    },
+    {
+      "file": "ep313_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "54.100000",
+      "nb_frames": "541"
+    },
+    {
+      "file": "ep313_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "49.100000",
+      "nb_frames": "491"
+    },
+    {
+      "file": "ep313_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "49.100000",
+      "nb_frames": "491"
+    },
+    {
+      "file": "ep352_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "51.200000",
+      "nb_frames": "512"
+    },
+    {
+      "file": "ep352_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "46.200000",
+      "nb_frames": "462"
+    },
+    {
+      "file": "ep352_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "46.200000",
+      "nb_frames": "462"
+    },
+    {
+      "file": "ep353_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "70.800000",
+      "nb_frames": "708"
+    },
+    {
+      "file": "ep353_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "65.800000",
+      "nb_frames": "658"
+    },
+    {
+      "file": "ep353_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "65.800000",
+      "nb_frames": "658"
+    },
+    {
+      "file": "ep378_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "71.600000",
+      "nb_frames": "716"
+    },
+    {
+      "file": "ep378_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "66.600000",
+      "nb_frames": "666"
+    },
+    {
+      "file": "ep378_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "66.600000",
+      "nb_frames": "666"
+    },
+    {
+      "file": "ep402_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "74.900000",
+      "nb_frames": "749"
+    },
+    {
+      "file": "ep402_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "69.900000",
+      "nb_frames": "699"
+    },
+    {
+      "file": "ep402_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "69.900000",
+      "nb_frames": "699"
+    },
+    {
+      "file": "ep427_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "74.600000",
+      "nb_frames": "746"
+    },
+    {
+      "file": "ep427_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "69.600000",
+      "nb_frames": "696"
+    },
+    {
+      "file": "ep427_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "69.600000",
+      "nb_frames": "696"
+    },
+    {
+      "file": "ep451_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "72.300000",
+      "nb_frames": "723"
+    },
+    {
+      "file": "ep451_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "67.300000",
+      "nb_frames": "673"
+    },
+    {
+      "file": "ep451_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "67.300000",
+      "nb_frames": "673"
+    },
+    {
+      "file": "ep476_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "67.800000",
+      "nb_frames": "678"
+    },
+    {
+      "file": "ep476_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "62.800000",
+      "nb_frames": "628"
+    },
+    {
+      "file": "ep476_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "62.800000",
+      "nb_frames": "628"
+    },
+    {
+      "file": "ep500_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "68.000000",
+      "nb_frames": "680"
+    },
+    {
+      "file": "ep500_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "63.000000",
+      "nb_frames": "630"
+    },
+    {
+      "file": "ep500_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "63.000000",
+      "nb_frames": "630"
+    },
+    {
+      "file": "ep525_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "64.800000",
+      "nb_frames": "648"
+    },
+    {
+      "file": "ep525_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "59.800000",
+      "nb_frames": "598"
+    },
+    {
+      "file": "ep525_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "59.800000",
+      "nb_frames": "598"
+    },
+    {
+      "file": "ep549_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "66.700000",
+      "nb_frames": "667"
+    },
+    {
+      "file": "ep549_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "61.700000",
+      "nb_frames": "617"
+    },
+    {
+      "file": "ep549_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "61.700000",
+      "nb_frames": "617"
+    },
+    {
+      "file": "ep574_sim.mp4",
+      "width": 1280,
+      "height": 480,
+      "duration": "63.900000",
+      "nb_frames": "639"
+    },
+    {
+      "file": "ep574_real_top.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "58.900000",
+      "nb_frames": "589"
+    },
+    {
+      "file": "ep574_real_wrist.mp4",
+      "width": 640,
+      "height": 480,
+      "duration": "58.900000",
+      "nb_frames": "589"
+    }
+  ],
+  "reference_video_frame_alignment": [
+    {
+      "episode": 0,
+      "reference_video_initial_frame_mae": 0.9326942274305555
+    },
+    {
+      "episode": 39,
+      "reference_video_initial_frame_mae": 0.8539995659722223
+    },
+    {
+      "episode": 78,
+      "reference_video_initial_frame_mae": 0.8532345920138888
+    },
+    {
+      "episode": 117,
+      "reference_video_initial_frame_mae": 0.8971799045138888
+    },
+    {
+      "episode": 156,
+      "reference_video_initial_frame_mae": 0.9069867621527777
+    },
+    {
+      "episode": 196,
+      "reference_video_initial_frame_mae": 0.9150661892361112
+    },
+    {
+      "episode": 235,
+      "reference_video_initial_frame_mae": 0.8370171440972223
+    },
+    {
+      "episode": 274,
+      "reference_video_initial_frame_mae": 0.879775390625
+    },
+    {
+      "episode": 313,
+      "reference_video_initial_frame_mae": 0.8824858940972222
+    },
+    {
+      "episode": 352,
+      "reference_video_initial_frame_mae": 0.9221017795138889
+    },
+    {
+      "episode": 353,
+      "reference_video_initial_frame_mae": 0.8939409722222222
+    },
+    {
+      "episode": 378,
+      "reference_video_initial_frame_mae": 0.8712879774305555
+    },
+    {
+      "episode": 402,
+      "reference_video_initial_frame_mae": 0.8639713541666667
+    },
+    {
+      "episode": 427,
+      "reference_video_initial_frame_mae": 0.9212369791666667
+    },
+    {
+      "episode": 451,
+      "reference_video_initial_frame_mae": 0.926259765625
+    },
+    {
+      "episode": 476,
+      "reference_video_initial_frame_mae": 0.9603363715277777
+    },
+    {
+      "episode": 500,
+      "reference_video_initial_frame_mae": 0.8825900607638889
+    },
+    {
+      "episode": 525,
+      "reference_video_initial_frame_mae": 0.870439453125
+    },
+    {
+      "episode": 549,
+      "reference_video_initial_frame_mae": 0.9171571180555556
+    },
+    {
+      "episode": 574,
+      "reference_video_initial_frame_mae": 0.9225499131944445
+    }
+  ],
+  "all_metrics_recalculated": true,
+  "source_sha256": {
+    "/home/eslab/lerobot/src/lerobot/grad_project/simulation/report_full_expert_replay.py": "01ce081e263910d9c3778c88b512f096a127ff12f04736372e1c8e5d70ad6a42",
+    "/home/eslab/lerobot/src/lerobot/grad_project/simulation/full_expert_replay.py": "20bc9e7325e0f1ea7f766893f34300f76bf340648f75ffd8d8d1b2c29a0acd16"
+  }
+}

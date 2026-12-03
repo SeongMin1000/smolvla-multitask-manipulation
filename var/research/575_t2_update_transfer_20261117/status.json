@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "conditions": 60,
+  "elapsed_seconds": 408.0215638531372,
+  "checkpoint_files_unchanged": true,
+  "parameters_restored_exactly": true,
+  "no_op_repeat_passed": true,
+  "peak_gpu_gb": 7.098541568
+}

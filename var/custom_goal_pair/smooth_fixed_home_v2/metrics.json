@@ -1,0 +1,136 @@
+{
+  "episodes": [
+    {
+      "name": "slot_000_random",
+      "task": "slot",
+      "success": true,
+      "frames": 2173,
+      "orientation_deviation_degrees_max": 1.27803374393168,
+      "block_tilt_descent_degrees_max": 0.6627626268159044,
+      "preclose_contact_frames": 0,
+      "slot_other_contact_frames": 0,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 3.9099040845258504e-14,
+        "min_final_retreat_mm": 202.97361298236618
+      }
+    },
+    {
+      "name": "stack_000_random",
+      "task": "stack",
+      "success": true,
+      "frames": 2189,
+      "orientation_deviation_degrees_max": 1.2393122200979727,
+      "block_tilt_descent_degrees_max": 0.6217468333452325,
+      "preclose_contact_frames": 0,
+      "slot_other_contact_frames": null,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.06590701774686107,
+        "min_final_retreat_mm": 123.12366457213243
+      }
+    },
+    {
+      "name": "slot_001_random",
+      "task": "slot",
+      "success": true,
+      "frames": 2263,
+      "orientation_deviation_degrees_max": 1.7313292070272228,
+      "block_tilt_descent_degrees_max": 0.7500737046630741,
+      "preclose_contact_frames": 0,
+      "slot_other_contact_frames": 0,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 4.743384504624082e-14,
+        "min_final_retreat_mm": 202.9789293222114
+      }
+    },
+    {
+      "name": "stack_001_random",
+      "task": "stack",
+      "success": true,
+      "frames": 2269,
+      "orientation_deviation_degrees_max": 1.754060307956896,
+      "block_tilt_descent_degrees_max": 0.896004526726896,
+      "preclose_contact_frames": 0,
+      "slot_other_contact_frames": null,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.06410065194880585,
+        "min_final_retreat_mm": 123.11347705585467
+      }
+    },
+    {
+      "name": "slot_002_random",
+      "task": "slot",
+      "success": true,
+      "frames": 2252,
+      "orientation_deviation_degrees_max": 1.5810065203900123,
+      "block_tilt_descent_degrees_max": 0.6527672672224711,
+      "preclose_contact_frames": 0,
+      "slot_other_contact_frames": 0,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 3.548051609458813e-14,
+        "min_final_retreat_mm": 202.96843268666325
+      }
+    },
+    {
+      "name": "stack_002_random",
+      "task": "stack",
+      "success": true,
+      "frames": 2235,
+      "orientation_deviation_degrees_max": 1.5955206956777281,
+      "block_tilt_descent_degrees_max": 0.8100882273676636,
+      "preclose_contact_frames": 0,
+      "slot_other_contact_frames": null,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.06397173275692603,
+        "min_final_retreat_mm": 123.1277062385464
+      }
+    }
+  ],
+  "edge_probes": [
+    {
+      "name": "slot_000_Z01",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "stack_000_Z01",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "slot_000_Z04",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "stack_000_Z04",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "slot_000_Z41",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "stack_000_Z41",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "slot_000_Z46",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "stack_000_Z46",
+      "success": true,
+      "preclose_contact_frames": 0
+    }
+  ]
+}

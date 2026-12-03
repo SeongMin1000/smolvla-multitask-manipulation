@@ -1,0 +1,7 @@
+{
+  "seek80": true,
+  "real_ends_without_stopping_sim": true,
+  "camera_switch_preserves75": true,
+  "35s_switch_clamps_time": true,
+  "replay35_preserved": true
+}

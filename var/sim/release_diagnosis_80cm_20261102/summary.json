@@ -1,0 +1,129 @@
+{
+  "model": "Original865150k with native processors",
+  "scene": "80x80cm corrected board; frozen recommended joint offsets; exact saved config",
+  "task": 2,
+  "seed": 1030,
+  "physics_seconds": 180,
+  "synchronous_refresh": 35,
+  "GUI_state_available": false,
+  "interpretation_scope": "Reproduction of frozen startup conditions; exact user GUI episode cannot be reconstructed because GUI does not save per-step trace.",
+  "findings": {
+    "expert_replay": "OriginalTask2ep353 red pickup/placement replay fromframe0 through420: releases supported block normally, recorded opening36.74->47.63 maps simulated34.09->47.69. No attachment or repeated state reset.",
+    "native_model": "Picks red then hovers/descends, repeatsclose/open/contacts, pushes red from central stack target. Other4blocks never move in180s; no5block completion.",
+    "opening_command_tracking_mae_0to100": 0.14858477367183853,
+    "red_goal_center_error_cm_at30s": 3.8311649418537534,
+    "red_goal_center_error_cm_at90s": 11.364553277855668,
+    "visual_probe": "4realTask2red placement states(ep353frames269/295/315/335), exact same recorded joint state/task and paired3flow noise seeds, four real/synthetic RGB conditions=48forwardpasses. Rendering uses block poses from teacher action replay; approximate object geometry/camera; fixed-state diagnostic, not a policy rollout.",
+    "matched_visual_conditions": [
+      {
+        "frame": 269,
+        "real_both": {
+          "gripper_first15_mean": 20.96905008951823,
+          "min_seed_mean": 20.877321243286133,
+          "max_seed_mean": 21.019046783447266
+        },
+        "sim_both": {
+          "gripper_first15_mean": 20.801547368367512,
+          "min_seed_mean": 20.69622230529785,
+          "max_seed_mean": 20.987119674682617
+        },
+        "real_top_sim_wrist": {
+          "gripper_first15_mean": 21.08734893798828,
+          "min_seed_mean": 21.00773048400879,
+          "max_seed_mean": 21.216495513916016
+        },
+        "sim_top_real_wrist": {
+          "gripper_first15_mean": 20.627127329508465,
+          "min_seed_mean": 20.528400421142578,
+          "max_seed_mean": 20.6942081451416
+        }
+      },
+      {
+        "frame": 295,
+        "real_both": {
+          "gripper_first15_mean": 21.957388559977215,
+          "min_seed_mean": 21.61766815185547,
+          "max_seed_mean": 22.16453742980957
+        },
+        "sim_both": {
+          "gripper_first15_mean": 10.838724136352539,
+          "min_seed_mean": 10.606308937072754,
+          "max_seed_mean": 10.982311248779297
+        },
+        "real_top_sim_wrist": {
+          "gripper_first15_mean": 17.44435691833496,
+          "min_seed_mean": 17.14580535888672,
+          "max_seed_mean": 17.623558044433594
+        },
+        "sim_top_real_wrist": {
+          "gripper_first15_mean": 20.0602970123291,
+          "min_seed_mean": 19.85517692565918,
+          "max_seed_mean": 20.32778549194336
+        }
+      },
+      {
+        "frame": 315,
+        "real_both": {
+          "gripper_first15_mean": 45.799041748046875,
+          "min_seed_mean": 45.35530090332031,
+          "max_seed_mean": 46.05081558227539
+        },
+        "sim_both": {
+          "gripper_first15_mean": 28.754756291707356,
+          "min_seed_mean": 28.68585205078125,
+          "max_seed_mean": 28.86925506591797
+        },
+        "real_top_sim_wrist": {
+          "gripper_first15_mean": 34.68921661376953,
+          "min_seed_mean": 33.95830535888672,
+          "max_seed_mean": 35.069969177246094
+        },
+        "sim_top_real_wrist": {
+          "gripper_first15_mean": 43.26191711425781,
+          "min_seed_mean": 42.142398834228516,
+          "max_seed_mean": 44.07615280151367
+        }
+      },
+      {
+        "frame": 335,
+        "real_both": {
+          "gripper_first15_mean": 47.284828186035156,
+          "min_seed_mean": 47.20350646972656,
+          "max_seed_mean": 47.34153747558594
+        },
+        "sim_both": {
+          "gripper_first15_mean": 47.20269648234049,
+          "min_seed_mean": 47.13943862915039,
+          "max_seed_mean": 47.24470901489258
+        },
+        "real_top_sim_wrist": {
+          "gripper_first15_mean": 47.234598795572914,
+          "min_seed_mean": 47.16853332519531,
+          "max_seed_mean": 47.27912139892578
+        },
+        "sim_top_real_wrist": {
+          "gripper_first15_mean": 47.46338653564453,
+          "min_seed_mean": 47.270957946777344,
+          "max_seed_mean": 47.57362365722656
+        }
+      }
+    ],
+    "most_supported_diagnosis": "In the tested opening-transition scene, synthetic imagery suppresses opening commands, with particularly strong wrist-image contribution. Jaw mechanics can release and follow open commands. This supports simulator visual/pose mismatch affecting release, not a proven single camera/material cause or evidence real865cannot place.",
+    "next_focus": "Calibrate wrist view/object pose/goal relation at hover,contact and opening together. Preserve successful pickup registration; do not infer a real model/HIL defect or force-open at a fixed height."
+  },
+  "scene_or_policy_code_changed": false,
+  "model_training": false,
+  "forced_release": false,
+  "verification": {
+    "native_trace_finite": true,
+    "matched_chunks_finite": true,
+    "config_unchanged_sha256": "dc4571b448beca034f86467aedd0c79f33d9823a1087af184613f57cda4c96eb"
+  },
+  "artifacts": {
+    "comparison": "release_comparison.jpg",
+    "paired_real_synthetic": "matched_visual_probe/comparison.jpg",
+    "raw_native_trace": "trace.json",
+    "expert_trace": "expert353_trace.json",
+    "paired_predictions": "matched_visual_probe/results.json"
+  }
+}

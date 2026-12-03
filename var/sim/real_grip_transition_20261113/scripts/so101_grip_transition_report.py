@@ -1,0 +1,25 @@
+import json,shutil,base64
+from pathlib import Path
+import numpy as np, cv2,matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+P=Path('/home/eslab/lerobot/var/sim/real_grip_transition_20261113');j={(r['episode'],r['frame']):r for r in json.loads((P/'recorded_joints.json').read_text())};summ=json.loads((P/'patch_summary.json').read_text());sections=[]
+for s in summ:
+ ep=s['episode'];event=172 if ep==353 else 209;rows=json.loads((P/f'ep{ep}_patch_tracking.json').read_text());t=np.array([(r['frame']-event)/30 for r in rows]);xy=np.array([r['relative_xy_px'] for r in rows]);valid=np.array([r['finger']['count']>=10 and r['block']['count']>=10 for r in rows]);xy[~valid]=np.nan
+ fig,ax=plt.subplots(3,1,figsize=(10,8),sharex=True)
+ ax[0].plot(t,[j[ep,r['frame']]['action'][5] for r in rows],label='Recorded command');ax[0].plot(t,[j[ep,r['frame']]['state'][5] for r in rows],label='Recorded feedback');ax[0].set_ylabel('Native units (0-100)')
+ ax[1].plot(t,xy[:,0],label='Median block x - median finger x');ax[1].plot(t,xy[:,1],label='Median block y - median finger y');ax[1].set_ylabel('Image pixels')
+ for name in ['finger','block']:ax[2].plot(t,[r[name]['count'] for r in rows],label=f'{name}: accepted patches')
+ ax[2].set_ylabel('Patch count');ax[2].set_xlabel('Seconds from command transition')
+ for a in ax:a.legend(fontsize=8);a.grid(alpha=.2);a.axvline(0,color='k',ls='--',alpha=.4);a.axvspan(.5,.8,color='green',alpha=.08)
+ fig.suptitle(f'Episode {ep}: local template checks (NCC >= 0.90), no mm conversion');fig.tight_layout();fig.savefig(P/f'ep{ep}_patch_plot.png',dpi=140);plt.close(fig)
+ frames=np.load(P/f'ep{ep}_frames.npz')['frames'];start=event-25
+ # Unwarped comparison, shared original pixel coordinates, no rendered frames.
+ for f in [event-10,event+20]:cv2.imwrite(str(P/f'ep{ep}_compare_f{f}.png'),cv2.cvtColor(frames[f-start],cv2.COLOR_RGB2BGR))
+ state0=float(np.median([j[ep,f]['state'][5] for f in range(event-15,event-4)]));state1=float(np.median([j[ep,f]['state'][5] for f in range(event+15,event+25)]))
+ sections.append(f'''<section><h2>시연 {ep}: 명령 전환 프레임 {event}</h2><p>실제 상태값 {state0:.2f} → {state1:.2f} (변화 +{state1-state0:.2f}, 0~100 단위). 고정 집게 대비 블록 표면의 영상 이동 추정 약 {s['relative_shift_norm_px']:.1f}px. 앞 11프레임 중앙값과 뒤 10프레임 중앙값 비교이며, 3D 이동량이나 mm 수치가 아님.</p><video id="v{ep}" controls loop preload="metadata" src="ep{ep}_real_transition.mp4"></video><button onclick="document.getElementById('v{ep}').playbackRate=.25">0.25배속</button><button onclick="document.getElementById('v{ep}').playbackRate=1">정상 속도</button><h3>전환 전후 원본 겹치기 — 위치 보정 없음</h3><p>전환 전 f{event-10} / 전환 후 f{event+20}. 슬라이더 오른쪽으로 갈수록 전환 후 영상이 진해짐.</p><input type="range" min="0" max="100" value="50" oninput="document.getElementById('after{ep}').style.opacity=this.value/100"><div class="overlay"><img src="ep{ep}_compare_f{event-10}.png"><img id="after{ep}" class="after" style="opacity:.5" src="ep{ep}_compare_f{event+20}.png"></div><img class="plot" src="ep{ep}_patch_plot.png"><details><summary>추적점과 원시 수치</summary><img class="plot" src="ep{ep}_tracking_features.png"><p><a href="ep{ep}_patch_tracking.json">프레임별 추적 품질</a> · <a href="ep{ep}_contact_sheet.jpg">연속 장면</a></p></details></section>''')
+html='''<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실제 파지 상태 전환 검사</title><style>body{font:17px/1.6 system-ui;background:#f4f5f8;color:#202530;max-width:1080px;margin:30px auto;padding:0 20px}section{background:white;padding:24px;margin:24px 0;border-radius:12px}video{width:100%;max-width:850px;display:block}button{margin:8px;padding:8px}.overlay{position:relative;max-width:850px}.overlay img{display:block;width:100%}.overlay .after{position:absolute;top:0;left:0}.plot{width:100%;max-width:1000px}input{width:80%}.notice{background:#fff2ce;padding:20px}</style><h1>실제 영상: 강하게 닫기 → 잡은 상태 유지</h1><p>Task2 빨강, 시연 353·372. 기존 데이터의 실제 손목 영상과 관절 기록을 대조했다. 새 정책 실행이나 시뮬레이터 보정 결과가 아니다.</p><div class="notice"><b>판정:</b>두 시연 모두 관절 상태가 약 1.5만큼 변해도 블록을 계속 잡고 있다. 영상의 작은 상대 변화는 보이지만, 블록 미끄러짐·집게 변형·모터 유격 중 원인을 분리할 증거는 부족하다. 깊이 방향 이동과 가려진 가동 집게는 이 한 시점 영상으로 판정할 수 없다. 시뮬레이션 기본값은 변경하지 않았다.</div><p>카메라가 붙은 고정 집게와 블록에서 각각 영상 무늬를 추적했다. 조명 때문에 일부 광학흐름 추적이 실패하여, 기준 영상과의 국소 패치 상관(NCC≥0.90, 탐색 ±12px)으로 추가 확인했다. 353에서는 손가락 최소16·블록28개, 372에서는 24·12개 패치가 비교 구간에 남았다. 약1~2px 값은 영상상의 근사치이며, 특히 372의 블록 패치 간 편차도 약1.1px여서 미세 이동을 단정하지 않는다.</p><p>초기 광학흐름/유사변환 방식은 조명 변화 후 일부 프레임에 남는 점이 3~4개로 줄었고, 방식에 따라 353의 이동이 2px와 27px로 불일치했다. 이 결과로 물리 이동량이나 회전각을 주장하지 않는다. 아래 원본 영상·겹치기와 품질 기록을 우선 확인한다.</p>'''+''.join(sections)+'''<p><a href="manifest.json">영상 추출·프레임 대조</a> · <a href="patch_summary.json">패치 추적 요약</a> · <a href="recorded_joints.json">관절 원시 기록</a></p><p>다음 보정 우선순위: 블록을 안 잡은 구간에서 명령·상태·가동 집게 외곽을 대조해 무부하 영점/변환을 먼저 검증한 뒤, 블록을 잡았을 때만 생기는 차이를 별도로 보정. 마찰·힘을 임의로 올려 맞추는 근거로 사용하지 않음.</p></html>'''
+(P/'index.html').write_text(html);shutil.copy2(__file__,P/'scripts'/Path(__file__).name)
+link=P.parent/'wrist_refine_color_guarded_20261112'/'real_grip_transition'
+if not link.exists():link.symlink_to('../real_grip_transition_20261113',target_is_directory=True)
+print(P/'index.html')

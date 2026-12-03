@@ -1,0 +1,37 @@
+{
+  "states": 50,
+  "archive_matches": 48,
+  "placed": {
+    "control": 24,
+    "single": 22,
+    "joint": 32
+  },
+  "joint_minus_control_first_release": {
+    "pairs": 44,
+    "layout_count": 22,
+    "single_mean": -4.678767638609087,
+    "joint_mean": -6.683091592079719,
+    "single_ge10": 5,
+    "joint_ge10": 4,
+    "joint_only_ge10": 1,
+    "single_only_ge10": 2,
+    "single_mean_absolute": 11.88124899950241,
+    "joint_mean_absolute": 12.289647719150746,
+    "mean_difference": -2.004323953470631,
+    "median_difference": 0.2865856681461805,
+    "greater": 23,
+    "less": 21,
+    "equal": 0,
+    "delta_ge10": 0,
+    "delta_le_minus10": 2,
+    "cluster_bootstrap_ci95": [
+      -5.001104593544034,
+      0.07042598311262474
+    ]
+  },
+  "archive_only_placed": {
+    "control": 22,
+    "single": 20,
+    "joint": 30
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "episode": 372,
+  "seed": 1032,
+  "seconds": 180,
+  "start_frame": 0,
+  "lift_times": {
+    "red": 7.533333333333333,
+    "yellow": 21.1,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "stable_center_in_target_1s_first": {
+    "red": 12.3,
+    "yellow": 25.066666666666666,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "final_positions": {
+    "red": [
+      0.2653504480804639,
+      0.029832684340950915,
+      0.009938798431985394
+    ],
+    "yellow": [
+      0.30614820403244347,
+      0.0074707732875049235,
+      0.00993879843198538
+    ],
+    "wood": [
+      0.17642999614152732,
+      0.06629971449621697,
+      0.009938798431985384
+    ],
+    "green": [
+      0.18472476955682127,
+      -0.020514585237424617,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.15131928317041557,
+      -0.2400302316396697,
+      0.009938798431985382
+    ]
+  },
+  "final_robot_contact": {
+    "red": false,
+    "yellow": false,
+    "wood": false,
+    "green": false,
+    "blue": false
+  },
+  "final_ground_contact": {
+    "red": true,
+    "yellow": true,
+    "wood": true,
+    "green": true,
+    "blue": true
+  },
+  "model_calls": 220,
+  "wall_seconds": 174.2004108428955,
+  "video": "var/sim/task1_initial_20261112/ep372_s1032/browser.mp4"
+}

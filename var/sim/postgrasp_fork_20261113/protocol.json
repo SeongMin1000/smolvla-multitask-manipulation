@@ -1,0 +1,13 @@
+{
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "prompt": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+  "frozen_scene": "var/sim/joint_wrist_bundle_fixedmasks_20261113",
+  "task": "Task2 RED centerplacement,not Task1 slots orfive-blocksuccess",
+  "fork": "Natural action replay from initial scene until bilateralredgrasp+redcenter>35mm for10consecutive30Hzsteps. Clone complete MuJoCo INTEGRATION state;no attach/resetafterfork.",
+  "conditions": "expert actions vs865async latestonly50 remainingthreshold.2 assumed120ms. Both first4ticks hold previous action (maintainclosingforce),thenexpertcontinuesrecordedactions;modeldropsstalechunkindex0 perexistingqueue. Same20s budget.",
+  "seeds": [
+    1030
+  ],
+  "metrics": "Goalcenter(.2696353,-.0052686);stable release=redtablecontact,no fingercontact,zcenter<15mm anddisplacement<.5mm/frame for15frames;firstsustained20mmTCP trajectory difference5frames,not automaticallyfailure. Release andreturn examinedseparately.",
+  "limits": "Two historical scenes,1seed,simstatefromreplaynotexactrealstate. Pixel,physics,calibration uncertainty remains. No fitting orretuningduringcomparison."
+}

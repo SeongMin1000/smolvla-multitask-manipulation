@@ -1,0 +1,26 @@
+{
+  "id": "z3vv2w8b",
+  "name": "smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k",
+  "state": "finished",
+  "url": "https://wandb.ai/eslabtailscale-eslab/lerobot-so101-grad/runs/z3vv2w8b",
+  "created_at": "2026-09-21T15:35:00Z",
+  "summary": {
+    "_runtime": 94632.146714307,
+    "_step": 150000,
+    "_timestamp": 1790099473.7008944,
+    "train/dataloading_s": 0.004133150227135047,
+    "train/episodes": 2113.5450136219806,
+    "train/epochs": 2.4434046400254115,
+    "train/gpu_mem_gb": 18.23481512069702,
+    "train/grad_norm": 1.3021470606327057,
+    "train/loss": 0.04839064180850983,
+    "train/losses_after_forward": 0.051620349287986755,
+    "train/losses_after_in_ep_bound": 0.04675745591521263,
+    "train/losses_after_rm_padding": 0.04675745591521263,
+    "train/lr": 1.0000130609295838e-06,
+    "train/samples": 2400000,
+    "train/samples_per_s": 25.614859291421748,
+    "train/steps": 150000,
+    "train/update_s": 0.6205042845511344
+  }
+}

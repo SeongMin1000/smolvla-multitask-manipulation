@@ -1,0 +1,158 @@
+_wandb:
+    value:
+        cli_version: 0.27.2
+        e:
+            dljj9ir0dchmwqlwihnwpadoaodvglnd:
+                args:
+                    - --job-name
+                    - smolvla_822base_branch247_samecolor_pcgrad_expertonly_lr2e6_15k
+                    - --policy-path
+                    - eslab1234/smolvla_multitask_5blocks_v3_822ep_from865_expertonly_b32_lr5e6_50k
+                    - --task1-dataset
+                    - eslab1234/smolvla_task1_hil_575_285k_v4_120ep_trimmed_merged
+                    - --task2-dataset
+                    - eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged
+                    - --output-dir
+                    - /home/eslab/lerobot/outputs/train/smolvla_822base_branch247_samecolor_pcgrad_expertonly_lr2e6_15k
+                    - --steps
+                    - "15000"
+                    - --save-freq
+                    - "2500"
+                    - --log-freq
+                    - "20"
+                    - --lr
+                    - "2e-6"
+                    - --final-lr
+                    - "1e-6"
+                    - --warmup-steps
+                    - "300"
+                    - --microbatch-per-task
+                    - "16"
+                    - --micro-batch-size
+                    - "8"
+                    - --use-pcgrad
+                    - "true"
+                    - --paired-fm-randomness
+                    - "true"
+                    - --device
+                    - cuda
+                    - --seed
+                    - "42"
+                    - --push-to-hub
+                    - "true"
+                    - --hub-repo-id
+                    - eslab1234/smolvla_822base_branch247_samecolor_pcgrad_expertonly_lr2e6_15k
+                    - --use-wandb
+                    - "true"
+                    - --wandb-project
+                    - lerobot-so101-grad
+                codePath: project/scripts/train/train_smolvla_same_color_pcgrad.py
+                codePathLocal: project/scripts/train/train_smolvla_same_color_pcgrad.py
+                cpu_count: 10
+                cpu_count_logical: 16
+                cudaVersion: "12.2"
+                disk:
+                    /:
+                        total: "982820896768"
+                        used: "841757159424"
+                executable: /home/eslab/miniconda3/envs/lerobot/bin/python
+                git:
+                    commit: 94516e0d41a07cc4b9e52518c034c62c83c08670
+                    remote: git@github.com:SeongMin1000/lerobot-so101-grad-project.git
+                gpu: NVIDIA GeForce RTX 3090
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 10496
+                      memoryTotal: "25769803776"
+                      name: NVIDIA GeForce RTX 3090
+                      uuid: GPU-f210e717-382e-a876-f8a0-64798dd30aae
+                host: eslab
+                memory:
+                    total: "33498685440"
+                os: Linux-6.8.0-138-generic-x86_64-with-glibc2.35
+                program: /home/eslab/lerobot/project/scripts/train/train_smolvla_same_color_pcgrad.py
+                python: CPython 3.12.13
+                root: /home/eslab/lerobot/outputs/train/smolvla_822base_branch247_samecolor_pcgrad_expertonly_lr2e6_15k
+                startedAt: "2026-09-26T17:24:09.229557Z"
+                writerId: dljj9ir0dchmwqlwihnwpadoaodvglnd
+        m: []
+        python_version: 3.12.13
+        t:
+            "1":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 51
+                - 71
+                - 83
+            "2":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 51
+                - 71
+                - 83
+            "3":
+                - 13
+                - 16
+                - 61
+            "4": 3.12.13
+            "5": 0.27.2
+            "6": 5.5.4
+            "10":
+                - 21
+            "12": 0.27.2
+            "13": linux-x86_64
+device:
+    value: cuda
+dryrun_only:
+    value: false
+final_lr:
+    value: 1e-06
+grad_clip_norm:
+    value: 10
+hub_repo_id:
+    value: eslab1234/smolvla_822base_branch247_samecolor_pcgrad_expertonly_lr2e6_15k
+job_name:
+    value: smolvla_822base_branch247_samecolor_pcgrad_expertonly_lr2e6_15k
+log_freq:
+    value: 20
+lr:
+    value: 2e-06
+micro_batch_size:
+    value: 8
+microbatch_per_task:
+    value: 16
+output_dir:
+    value: /home/eslab/lerobot/outputs/train/smolvla_822base_branch247_samecolor_pcgrad_expertonly_lr2e6_15k
+paired_fm_randomness:
+    value: true
+policy_path:
+    value: eslab1234/smolvla_multitask_5blocks_v3_822ep_from865_expertonly_b32_lr5e6_50k
+push_to_hub:
+    value: true
+sampler_dryrun_steps:
+    value: 25
+save_freq:
+    value: 2500
+seed:
+    value: 42
+steps:
+    value: 15000
+task1_dataset:
+    value: eslab1234/smolvla_task1_hil_575_285k_v4_120ep_trimmed_merged
+task2_dataset:
+    value: eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged
+use_pcgrad:
+    value: true
+use_wandb:
+    value: true
+wandb_entity:
+    value: null
+wandb_project:
+    value: lerobot-so101-grad
+warmup_steps:
+    value: 300

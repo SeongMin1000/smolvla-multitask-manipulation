@@ -1,0 +1,27 @@
+{
+  "physical_episode_color_counted_once": true,
+  "thresholds_mm": [
+    10,
+    20
+  ],
+  "threshold_comparison": ">=",
+  "main_source": "Original865_Task2 old-hover-target additional120ep, fixed25ep (5/color)",
+  "main_horizon_protocol": "Common anchors with50 pre-release valid commands; each episode peak over all its forecast windows. Not one executed trajectory.",
+  "other_sources": [
+    "original575 Clean",
+    "later correctedTask2"
+  ],
+  "scope": "Gripper command FK error relative to same-time demonstration, not measured block motion or physical failures.",
+  "noise_handling": "Episode event occurs if any evaluated noise draw/window crosses threshold. Repeated samples are not independent trials.",
+  "all_horizons_reported": [
+    5,
+    15,
+    30,
+    40,
+    50
+  ],
+  "all_sources_kept_separate": true,
+  "conditions": 6600,
+  "replay_conditions": 8280,
+  "independent_color_conditions_checked": 470
+}

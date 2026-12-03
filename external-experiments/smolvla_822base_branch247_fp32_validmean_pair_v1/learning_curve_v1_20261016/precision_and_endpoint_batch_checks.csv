@@ -1,0 +1,25 @@
+step,arm,task,source,metric,original_cached_mean,matched_mean,difference,changed
+0,BASE,T1,branch,planar_rmse_mm,6.953984126830233,6.953816991860576,-0.00016713496965703456,BF16-to-FP32 initial expert computation
+0,BASE,T1,branch,arm_rmse_deg,1.296138710693309,1.2957231909585627,-0.0004155197347464057,BF16-to-FP32 initial expert computation
+0,BASE,T1,clean,planar_rmse_mm,6.612212210251653,6.608006531655531,-0.004205678596122198,BF16-to-FP32 initial expert computation
+0,BASE,T1,clean,arm_rmse_deg,1.2293270698021264,1.228735203191086,-0.0005918666110402704,BF16-to-FP32 initial expert computation
+0,BASE,T2,branch,planar_rmse_mm,6.681562403104171,6.675661594053112,-0.005900809051058609,BF16-to-FP32 initial expert computation
+0,BASE,T2,branch,arm_rmse_deg,1.5255314918593927,1.5248730437863958,-0.0006584480729969755,BF16-to-FP32 initial expert computation
+0,BASE,T2,clean,planar_rmse_mm,3.932443470051305,3.9304881556042646,-0.001955314447040557,BF16-to-FP32 initial expert computation
+0,BASE,T2,clean,arm_rmse_deg,0.8415046432614327,0.8414530682563782,-5.157500505448276e-05,BF16-to-FP32 initial expert computation
+15000,ON,T1,branch,planar_rmse_mm,4.977644568797011,4.977276110811074,-0.00036845798593709844,Identical batching to the intermediate checkpoints
+15000,ON,T1,branch,arm_rmse_deg,0.9376837935154899,0.9377496389652554,6.584544976551143e-05,Identical batching to the intermediate checkpoints
+15000,ON,T1,clean,planar_rmse_mm,9.666549782702617,9.666549782702617,0.0,Identical batching to the intermediate checkpoints
+15000,ON,T1,clean,arm_rmse_deg,1.9045776279093463,1.9045776279093463,0.0,Identical batching to the intermediate checkpoints
+15000,ON,T2,branch,planar_rmse_mm,4.268724317216515,4.267501794384498,-0.00122252283201707,Identical batching to the intermediate checkpoints
+15000,ON,T2,branch,arm_rmse_deg,1.07701737534458,1.0768509868329221,-0.00016638851165784452,Identical batching to the intermediate checkpoints
+15000,ON,T2,clean,planar_rmse_mm,8.540379115141125,8.540379115141125,0.0,Identical batching to the intermediate checkpoints
+15000,ON,T2,clean,arm_rmse_deg,3.0000750005245207,3.0000750005245207,0.0,Identical batching to the intermediate checkpoints
+15000,OFF,T1,branch,planar_rmse_mm,4.97906626137272,4.978686747941838,-0.0003795134308823833,Identical batching to the intermediate checkpoints
+15000,OFF,T1,branch,arm_rmse_deg,0.9378963551055965,0.9379624143373547,6.605923175817541e-05,Identical batching to the intermediate checkpoints
+15000,OFF,T1,clean,planar_rmse_mm,9.670325085456021,9.67032508545602,-1.7763568394002505e-15,Identical batching to the intermediate checkpoints
+15000,OFF,T1,clean,arm_rmse_deg,1.9009352551031764,1.9009352551031764,0.0,Identical batching to the intermediate checkpoints
+15000,OFF,T2,branch,planar_rmse_mm,4.2649594016064984,4.263727786395612,-0.0012316152108864387,Identical batching to the intermediate checkpoints
+15000,OFF,T2,branch,arm_rmse_deg,1.0759998970275575,1.0758325343375854,-0.0001673626899720837,Identical batching to the intermediate checkpoints
+15000,OFF,T2,clean,planar_rmse_mm,8.549501813256814,8.549501813256814,0.0,Identical batching to the intermediate checkpoints
+15000,OFF,T2,clean,arm_rmse_deg,3.007073631286621,3.007073631286621,0.0,Identical batching to the intermediate checkpoints

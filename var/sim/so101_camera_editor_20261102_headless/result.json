@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "actual_640x480_mujoco_renders": 5,
+  "loop_key_edit_save_reload": true,
+  "native_gui_handle": "mocked due sandbox X11 restriction"
+}

@@ -1,0 +1,44 @@
+{
+  "status": "pilot",
+  "generator": "scripted OSC feedback, not learned policy or MimicGen",
+  "tasks": {
+    "slot": "put the red block in the red outlined slot",
+    "stack": "stack the red block on the green block"
+  },
+  "seeds": [
+    0
+  ],
+  "control_hz": 20,
+  "image_size": 256,
+  "image_transform": "vertical flip only",
+  "action": "relative OSC_POSE 6 + gripper; +1 close",
+  "state": "eef xyz + axisangle + gripper joint positions (8)",
+  "red_block_m": [
+    0.04,
+    0.04,
+    0.02
+  ],
+  "support_block_m": [
+    0.05,
+    0.05,
+    0.02
+  ],
+  "target_area_m": [
+    0.1,
+    0.2
+  ],
+  "slot_xy": [
+    0.08,
+    -0.065
+  ],
+  "stack_xy": [
+    0.08,
+    0.045
+  ],
+  "success": "full footprint/support/no gripper contact/2s stability/retreated >10cm",
+  "versions": {
+    "robosuite": "1.4.0",
+    "mujoco": "3.8.1",
+    "h5py": "3.16.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "command": "collect",
+  "output": "/home/eslab/lerobot/var/custom_goal_pair/three_slot_25layouts_75ep_20261123/jobs/00005",
+  "layouts": 1,
+  "offset": 5,
+  "image_size": 512
+}

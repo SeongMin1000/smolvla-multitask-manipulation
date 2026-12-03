@@ -1,0 +1,32 @@
+[
+  {
+    "episode": 353,
+    "condition": "before",
+    "fixed_finger_iou_640": 0.9062445369043041
+  },
+  {
+    "episode": 353,
+    "condition": "pooled",
+    "fixed_finger_iou_640": 0.8463368137537821
+  },
+  {
+    "episode": 353,
+    "condition": "separate",
+    "fixed_finger_iou_640": 0.9003717725706879
+  },
+  {
+    "episode": 372,
+    "condition": "before",
+    "fixed_finger_iou_640": 0.9073227146086317
+  },
+  {
+    "episode": 372,
+    "condition": "pooled",
+    "fixed_finger_iou_640": 0.8518206101504288
+  },
+  {
+    "episode": 372,
+    "condition": "separate",
+    "fixed_finger_iou_640": 0.8970171200504149
+  }
+]

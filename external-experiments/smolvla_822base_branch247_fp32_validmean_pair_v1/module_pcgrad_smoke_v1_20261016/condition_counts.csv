@@ -1,0 +1,13 @@
+model,candidate,reference,conditions,Task2_planar_better,Task1_planar_better,both_planar_better,Task2_positive_slot_better
+822,GLOBAL,BEFORE,1,0,0,0,1
+822,GLOBAL,OFF,1,0,0,0,0
+822,MODULE,BEFORE,1,0,0,0,1
+822,MODULE,GLOBAL,1,1,0,0,0
+822,MODULE,OFF,1,1,0,0,0
+822,OFF,BEFORE,1,0,0,0,1
+865,GLOBAL,BEFORE,1,1,0,0,1
+865,GLOBAL,OFF,1,0,0,0,0
+865,MODULE,BEFORE,1,1,0,0,1
+865,MODULE,GLOBAL,1,1,0,0,1
+865,MODULE,OFF,1,1,0,0,1
+865,OFF,BEFORE,1,1,0,0,1

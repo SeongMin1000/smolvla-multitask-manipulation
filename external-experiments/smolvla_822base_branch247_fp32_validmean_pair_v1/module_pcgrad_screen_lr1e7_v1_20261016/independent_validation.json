@@ -1,0 +1,12 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "independently_recomputed_forecasts": 2880,
+  "independent_metric_max_abs_error": 5.329070518200751e-15,
+  "learning_rate_runs_same_plan_initial_predictions_and_gradients": true,
+  "action_arrays_finite": true,
+  "no_duplicate_scoring_keys": true,
+  "interpretation": "Independent arithmetic checks the offline command metrics, not URDF-to-hardware identity or physical success."
+}

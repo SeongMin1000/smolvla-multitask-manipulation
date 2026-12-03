@@ -1,0 +1,7 @@
+{
+  "cases": 36,
+  "input_hashes_unchanged": true,
+  "episode_boundaries_enforced": true,
+  "post_release_commands_included": true,
+  "common50_effective_horizon_exact": true
+}

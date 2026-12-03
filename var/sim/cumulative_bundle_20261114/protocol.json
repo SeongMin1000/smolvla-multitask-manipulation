@@ -1,0 +1,29 @@
+{
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "task": 2,
+  "seeds": [
+    1030,
+    1031
+  ],
+  "episodes": [
+    353,
+    372
+  ],
+  "conditions": {
+    "current": "Frozen 20261113 joint/contact/per-episodecamera/wrist-response bundle",
+    "cumulative": "Same bundle and response + historical smooth UV surface texture from return_surface_texture_20261111 + red material from return_threeway_20261111. No new fitting. No rejected joint/camera/friction changes. This exact cross-generation combination was not in previous recorded comparisons."
+  },
+  "starts": {
+    "initial": "Reset to recorded initial native pose + image-derived initial layout, then model only for35s (includes grasp).",
+    "postrelease": "Full natural-replay integration states from postrelease_controlled_20261113 afterframes317/345, then model only20s."
+  },
+  "runtime": {
+    "chunk": 50,
+    "latest_only": true,
+    "remaining_threshold": 0.2,
+    "assumed_latency_ms": 120,
+    "fps": 30
+  },
+  "metrics": "Red grasp=bilateralcontact Zcenter>35mm5ticks; placement aftergrasp=redcenterinside20x10cmgoal, tablecontact/no finger, Z<15mm, motion<.5mm/tick, opencommand>=35 for15ticks. Clearance=TCP rise8cm afterrelease and >10cm fromred for10ticks (not exactobserve). Yellowapproach XY<4cm,Zdifference<6cm for10ticks. Yellowlift=bilateralcontact Z>35mm10ticks. Redregrasp=bilateral Z>35mm5ticks afterrelease.",
+  "limits": "Two historical/calibration scenes and two noise seeds; diagnostic only, not independent test set or full five-block/real-robot success. Joint/camera parameters held; appearance changes both Top and Wrist rendered pixels. Response/texture interactions are part of this candidate, not assumed beneficial. No image substitution, FSM, welding orforced return. No defaults changed."
+}

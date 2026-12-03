@@ -1,0 +1,4696 @@
+{
+  "source": "/home/eslab/lerobot/var/custom_goal_pair/collection_75mm_276_completed",
+  "repo_id": "local/five_block_75mm_276",
+  "episodes": [
+    {
+      "episode_index": 0,
+      "source_file": "slot_ep0001_attempt01.hdf5",
+      "sha256": "e56dc51a2f99040077e0a979dc66350185c9948f7855a066a3f4bdcd8ea032d1",
+      "frames": 2310,
+      "original_frames": 2410,
+      "task": "slot",
+      "scenario_episode": 1,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 1,
+      "source_file": "slot_ep0002_attempt01.hdf5",
+      "sha256": "2134835efea00d7149aea948c827ba50a3e87e3b23026f5620eb81dbebc4169f",
+      "frames": 1995,
+      "original_frames": 2095,
+      "task": "slot",
+      "scenario_episode": 2,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 2,
+      "source_file": "slot_ep0003_attempt02.hdf5",
+      "sha256": "f22bc3363fb7ad29dda8a302b4486769f925e8ea703a02f395eac046b1cbb9df",
+      "frames": 2231,
+      "original_frames": 2331,
+      "task": "slot",
+      "scenario_episode": 3,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 3,
+      "source_file": "slot_ep0004_attempt01.hdf5",
+      "sha256": "e6930114c780cb6a811f4906590c8275c07a3a1c0ebf827806211d2c1d7495eb",
+      "frames": 2115,
+      "original_frames": 2215,
+      "task": "slot",
+      "scenario_episode": 4,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 4,
+      "source_file": "slot_ep0005_attempt01.hdf5",
+      "sha256": "2b503e9ef193881ca433212035b012308e6a54932b8b462fd6ab110efcd50b20",
+      "frames": 2184,
+      "original_frames": 2284,
+      "task": "slot",
+      "scenario_episode": 5,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 5,
+      "source_file": "slot_ep0006_attempt01.hdf5",
+      "sha256": "49cd15591ce769224e0d89c3e2c574ab1b02eb96f214fb6bf8177c9c57d914ab",
+      "frames": 2193,
+      "original_frames": 2293,
+      "task": "slot",
+      "scenario_episode": 6,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 6,
+      "source_file": "slot_ep0007_attempt01.hdf5",
+      "sha256": "24fe3c28f2a439096c40cb9c7cfd1f796ea2149effec38217e3b9062bf61d2af",
+      "frames": 2148,
+      "original_frames": 2248,
+      "task": "slot",
+      "scenario_episode": 7,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 7,
+      "source_file": "slot_ep0008_attempt01.hdf5",
+      "sha256": "8e9ad30578e66add7281a5741921975416946d8f857317ebbbf04c667ef85c92",
+      "frames": 2332,
+      "original_frames": 2432,
+      "task": "slot",
+      "scenario_episode": 8,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 8,
+      "source_file": "slot_ep0009_attempt01.hdf5",
+      "sha256": "73c6e18d2444cb42dab944b155642e1c58ce1042888ab89c6ea4e6b17ee90942",
+      "frames": 2161,
+      "original_frames": 2261,
+      "task": "slot",
+      "scenario_episode": 9,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 9,
+      "source_file": "slot_ep0010_attempt01.hdf5",
+      "sha256": "5f061a3e81869cae53c73df7a2d9b2d2fbee58a5307eefa910f5a0c0a925d847",
+      "frames": 2277,
+      "original_frames": 2377,
+      "task": "slot",
+      "scenario_episode": 10,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 10,
+      "source_file": "slot_ep0011_attempt01.hdf5",
+      "sha256": "c94569b0739bf5b6251a60153bc4d9f70a167ca82887fbdf72ceacf7441bbefe",
+      "frames": 2169,
+      "original_frames": 2269,
+      "task": "slot",
+      "scenario_episode": 11,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 11,
+      "source_file": "slot_ep0012_attempt01.hdf5",
+      "sha256": "b576830122ce0f2a8fc063e604843e1310b3e6fc53bdb23d800793b9bec7ca0e",
+      "frames": 2131,
+      "original_frames": 2231,
+      "task": "slot",
+      "scenario_episode": 12,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 12,
+      "source_file": "slot_ep0013_attempt01.hdf5",
+      "sha256": "a11da423f4b5d52ddd9bd52b4e05e91425d140009ec6a7e399562f603ac0b877",
+      "frames": 2273,
+      "original_frames": 2373,
+      "task": "slot",
+      "scenario_episode": 13,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 13,
+      "source_file": "slot_ep0014_attempt01.hdf5",
+      "sha256": "f0395c3020990ed84cefd99e8c7e6dbad05df5d1a746b6d52fcd882a7f95207b",
+      "frames": 2099,
+      "original_frames": 2199,
+      "task": "slot",
+      "scenario_episode": 14,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 14,
+      "source_file": "slot_ep0015_attempt01.hdf5",
+      "sha256": "8e5bb425e0820f0121dab9265baa1f3eebac753fc14c4cb258ff887d9021bb8f",
+      "frames": 2127,
+      "original_frames": 2227,
+      "task": "slot",
+      "scenario_episode": 15,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 15,
+      "source_file": "slot_ep0016_attempt01.hdf5",
+      "sha256": "97a9ff3c948ecaacc317be4b25e3532fe1361d53d8d42538792cdec9fb1bfdec",
+      "frames": 2240,
+      "original_frames": 2340,
+      "task": "slot",
+      "scenario_episode": 16,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 16,
+      "source_file": "slot_ep0017_attempt01.hdf5",
+      "sha256": "b7ece152f784a2bfa46dc3fa2356045b70ff6b070bca04cf11fdb6d19e65bb99",
+      "frames": 2205,
+      "original_frames": 2305,
+      "task": "slot",
+      "scenario_episode": 17,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 17,
+      "source_file": "slot_ep0018_attempt01.hdf5",
+      "sha256": "51cffd08914e046003e236f8b892b428a6e68192a995844c351ebab9dd8ddf39",
+      "frames": 2315,
+      "original_frames": 2415,
+      "task": "slot",
+      "scenario_episode": 18,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 18,
+      "source_file": "slot_ep0019_attempt01.hdf5",
+      "sha256": "5bedcd6b5f7f50bcc14578529e9df494cad9ecbf082bfd440060e81a4f73e8ce",
+      "frames": 2229,
+      "original_frames": 2329,
+      "task": "slot",
+      "scenario_episode": 19,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 19,
+      "source_file": "slot_ep0020_attempt01.hdf5",
+      "sha256": "db1ec189c13bd99eb9f1ffa9e1c6b6f9f7a8e7be7a4e6e68f0183356a61510f6",
+      "frames": 2226,
+      "original_frames": 2326,
+      "task": "slot",
+      "scenario_episode": 20,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 20,
+      "source_file": "slot_ep0021_attempt01.hdf5",
+      "sha256": "c57312eed30622af6b3caea4ca8253a9f552ce676d5515fda827f1fafe923a3f",
+      "frames": 2248,
+      "original_frames": 2348,
+      "task": "slot",
+      "scenario_episode": 21,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 21,
+      "source_file": "slot_ep0022_attempt01.hdf5",
+      "sha256": "d3863a616cfc4c834d0c092e986f27dfadcbc5dc628023258dde31f05a5bf444",
+      "frames": 2124,
+      "original_frames": 2224,
+      "task": "slot",
+      "scenario_episode": 22,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 22,
+      "source_file": "slot_ep0023_attempt01.hdf5",
+      "sha256": "6f01d65bdaf93ca902b392b7d4d90fade34c6110d9a1ace20ae6efc7249e0566",
+      "frames": 2161,
+      "original_frames": 2261,
+      "task": "slot",
+      "scenario_episode": 23,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 23,
+      "source_file": "slot_ep0024_attempt01.hdf5",
+      "sha256": "d2af01bdf4cb57c6134349af08958ba23d714f8e53f48596b2c5ac0ffbae32ad",
+      "frames": 2195,
+      "original_frames": 2295,
+      "task": "slot",
+      "scenario_episode": 24,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 24,
+      "source_file": "slot_ep0025_attempt01.hdf5",
+      "sha256": "5234c71365b348b7511fd1b3fac53e45081b51e7179609e65268c36d6eaf69bf",
+      "frames": 2208,
+      "original_frames": 2308,
+      "task": "slot",
+      "scenario_episode": 25,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 25,
+      "source_file": "slot_ep0026_attempt01.hdf5",
+      "sha256": "7bb0dc7375b3223af803f2c92e09ec790e6d06afdf846fb3dffc22f601751300",
+      "frames": 2164,
+      "original_frames": 2264,
+      "task": "slot",
+      "scenario_episode": 26,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 26,
+      "source_file": "slot_ep0027_attempt01.hdf5",
+      "sha256": "140bcadb8dd41db9c00c3347703084e3390c1d25c2354146a0269299080267d5",
+      "frames": 2264,
+      "original_frames": 2364,
+      "task": "slot",
+      "scenario_episode": 27,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 27,
+      "source_file": "slot_ep0028_attempt01.hdf5",
+      "sha256": "53bfe587a64d14421c55a60dcef619912a04c7a16deb806c57f2bdfda32ac8c9",
+      "frames": 2191,
+      "original_frames": 2291,
+      "task": "slot",
+      "scenario_episode": 28,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 28,
+      "source_file": "slot_ep0029_attempt01.hdf5",
+      "sha256": "94419ee369cb9daf64c0b5567566d268b77feaf697dcc5c2bd886bbd353f6985",
+      "frames": 2263,
+      "original_frames": 2363,
+      "task": "slot",
+      "scenario_episode": 29,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 29,
+      "source_file": "slot_ep0030_attempt01.hdf5",
+      "sha256": "c1a387e98ddf1cb461855db37a75d6e374ebc98a512030ec0c9684bde03772f5",
+      "frames": 2037,
+      "original_frames": 2137,
+      "task": "slot",
+      "scenario_episode": 30,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 30,
+      "source_file": "slot_ep0031_attempt01.hdf5",
+      "sha256": "6b75a63ca426bfa672b3727b4c0b4512365dba0b0674ad27e62accf909d4646d",
+      "frames": 2235,
+      "original_frames": 2335,
+      "task": "slot",
+      "scenario_episode": 31,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 31,
+      "source_file": "slot_ep0032_attempt01.hdf5",
+      "sha256": "2524cbac43e3222f909e367cc48446df8ddc97d372711cedd6e1a5e2f158e9c4",
+      "frames": 2101,
+      "original_frames": 2201,
+      "task": "slot",
+      "scenario_episode": 32,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 32,
+      "source_file": "slot_ep0033_attempt01.hdf5",
+      "sha256": "291747deace1c080100c81a7e2caa944804b4600acbf3bc9ca53ec19847bcc82",
+      "frames": 2158,
+      "original_frames": 2258,
+      "task": "slot",
+      "scenario_episode": 33,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 33,
+      "source_file": "slot_ep0034_attempt01.hdf5",
+      "sha256": "b272e2d92278c9d2bafd78036ad5c2c7268de99c0cd19fb1927a296f9e8c1be8",
+      "frames": 2122,
+      "original_frames": 2222,
+      "task": "slot",
+      "scenario_episode": 34,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 34,
+      "source_file": "slot_ep0035_attempt01.hdf5",
+      "sha256": "422196ed1d0223b57689671d7f9723a6d31cf9c12a5ed7793cdbc05bbd41b37f",
+      "frames": 2093,
+      "original_frames": 2193,
+      "task": "slot",
+      "scenario_episode": 35,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 35,
+      "source_file": "slot_ep0036_attempt01.hdf5",
+      "sha256": "a1feba497cb9313c6a9568b2888472c80fc66d604371bbdfe15ace4669e9f72b",
+      "frames": 2217,
+      "original_frames": 2317,
+      "task": "slot",
+      "scenario_episode": 36,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001,
+        "slot_placement_yaw_degrees": 90.0
+      }
+    },
+    {
+      "episode_index": 36,
+      "source_file": "slot_ep0037_attempt01.hdf5",
+      "sha256": "404813676ffad2ed1a8c25c2a3008014e50ae5d4494b1fae10a1b2ae2289ee87",
+      "frames": 2246,
+      "original_frames": 2346,
+      "task": "slot",
+      "scenario_episode": 37,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 37,
+      "source_file": "slot_ep0038_attempt01.hdf5",
+      "sha256": "5fae52c2e0253bf4431ccdb97db953b435920a27ee1156fbbd6c7507faae6178",
+      "frames": 2223,
+      "original_frames": 2323,
+      "task": "slot",
+      "scenario_episode": 38,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 38,
+      "source_file": "slot_ep0039_attempt01.hdf5",
+      "sha256": "aa995181eca3c1fe5b2e2c8bc0ec596f6042136505ec05d845719f6be8b8f3c1",
+      "frames": 2333,
+      "original_frames": 2433,
+      "task": "slot",
+      "scenario_episode": 39,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 39,
+      "source_file": "slot_ep0040_attempt01.hdf5",
+      "sha256": "786881849b1bc788dfaa842137ed7db893efd9857cd266ecc3236e29a04fc582",
+      "frames": 2092,
+      "original_frames": 2192,
+      "task": "slot",
+      "scenario_episode": 40,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 40,
+      "source_file": "slot_ep0041_attempt01.hdf5",
+      "sha256": "2d21b47a48391ce2bdc5a2291b5819f9023110e249766ead936a34a45125cfb9",
+      "frames": 2247,
+      "original_frames": 2347,
+      "task": "slot",
+      "scenario_episode": 41,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 41,
+      "source_file": "slot_ep0042_attempt01.hdf5",
+      "sha256": "54dbf4e2fac49b327e8cb4c9fcca7f2e9aa1887f05a22058fa06cc796e40da0f",
+      "frames": 2109,
+      "original_frames": 2209,
+      "task": "slot",
+      "scenario_episode": 42,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 42,
+      "source_file": "slot_ep0043_attempt01.hdf5",
+      "sha256": "2fbc0fa4da4d3bf5e6a8f938ba32e0e9a641f2154570d817125f5f7d7da777b3",
+      "frames": 2258,
+      "original_frames": 2358,
+      "task": "slot",
+      "scenario_episode": 43,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001,
+        "slot_placement_yaw_degrees": 90.0
+      }
+    },
+    {
+      "episode_index": 43,
+      "source_file": "slot_ep0044_attempt01.hdf5",
+      "sha256": "74a27fcbca01ecfc27d97ae799ff655a15a1d78227d488253a5a86e58ca03370",
+      "frames": 2431,
+      "original_frames": 2531,
+      "task": "slot",
+      "scenario_episode": 44,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001,
+        "slot_placement_yaw_degrees": 90.0
+      }
+    },
+    {
+      "episode_index": 44,
+      "source_file": "slot_ep0045_attempt01.hdf5",
+      "sha256": "897b94b80c97f740fc17b4cbe87e9499f9c7f1fb5e8cb9837535099228bf57eb",
+      "frames": 2308,
+      "original_frames": 2408,
+      "task": "slot",
+      "scenario_episode": 45,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 45,
+      "source_file": "slot_ep0046_attempt01.hdf5",
+      "sha256": "888d2473fe4e9976ab29ae73bde968ad1ca719585e7dd6a5962e76605989a244",
+      "frames": 2121,
+      "original_frames": 2221,
+      "task": "slot",
+      "scenario_episode": 46,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 46,
+      "source_file": "slot_ep0047_attempt01.hdf5",
+      "sha256": "8c7132cdace36453530906bc7fa17dff9d822ff831019ff785494e5ca43a73d9",
+      "frames": 2209,
+      "original_frames": 2309,
+      "task": "slot",
+      "scenario_episode": 47,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 47,
+      "source_file": "slot_ep0048_attempt01.hdf5",
+      "sha256": "93ff6eb1163b42d165b5497a22242b8b287d58df81dc5ca96daebabb48bb1c68",
+      "frames": 2306,
+      "original_frames": 2406,
+      "task": "slot",
+      "scenario_episode": 48,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 48,
+      "source_file": "slot_ep0049_attempt01.hdf5",
+      "sha256": "2a63191394ba87d3fd3d8223b8b44b45a59f2d01bf688f83ec5c923fa14f62cd",
+      "frames": 2106,
+      "original_frames": 2206,
+      "task": "slot",
+      "scenario_episode": 49,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 49,
+      "source_file": "slot_ep0050_attempt01.hdf5",
+      "sha256": "e846645436c6944fba8aea7232d7380d2fb3bbeabf1251719b77098952465704",
+      "frames": 2194,
+      "original_frames": 2294,
+      "task": "slot",
+      "scenario_episode": 50,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 50,
+      "source_file": "slot_ep0051_attempt01.hdf5",
+      "sha256": "98f6829a3899fe5fb33436401ac8ca3f444228fab5b98df6e690047c341b0956",
+      "frames": 2081,
+      "original_frames": 2181,
+      "task": "slot",
+      "scenario_episode": 51,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 51,
+      "source_file": "slot_ep0052_attempt01.hdf5",
+      "sha256": "1f55a8de9f308ab705c09cde607857f5647a0d0f33f73d9dc0b4b6e02fe0cdef",
+      "frames": 2317,
+      "original_frames": 2417,
+      "task": "slot",
+      "scenario_episode": 52,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 52,
+      "source_file": "slot_ep0053_attempt01.hdf5",
+      "sha256": "2694d5d158dedc7aa5632d4d20735061c8c823a16230e28a54f3ed91a7f9d0a0",
+      "frames": 2158,
+      "original_frames": 2258,
+      "task": "slot",
+      "scenario_episode": 53,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 53,
+      "source_file": "slot_ep0054_attempt01.hdf5",
+      "sha256": "25a9e7c394b636376f9b9e11f7d84d3087af302f92cdd1aed0e628d15e5298ec",
+      "frames": 2104,
+      "original_frames": 2204,
+      "task": "slot",
+      "scenario_episode": 54,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 54,
+      "source_file": "slot_ep0055_attempt01.hdf5",
+      "sha256": "69d2c8799645e7bdd0e1efbe4bacf7c2271ed047a108f240cce0a93e55c35c19",
+      "frames": 2137,
+      "original_frames": 2237,
+      "task": "slot",
+      "scenario_episode": 55,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 55,
+      "source_file": "slot_ep0056_attempt01.hdf5",
+      "sha256": "0313a4ea6cda381e06c87b8a3b5c13d5780057fa39ffefa2820d6e26ee7768b6",
+      "frames": 2208,
+      "original_frames": 2308,
+      "task": "slot",
+      "scenario_episode": 56,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 56,
+      "source_file": "slot_ep0057_attempt01.hdf5",
+      "sha256": "6ad644c546a3ce047063e819c14f58c094ddcd1a71c262ae984189de9ec8f4af",
+      "frames": 2103,
+      "original_frames": 2203,
+      "task": "slot",
+      "scenario_episode": 57,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 57,
+      "source_file": "slot_ep0058_attempt01.hdf5",
+      "sha256": "95fc16226be3ba1485e9b66257ce69a843a4cd07c30ad7e273bc7b78a5cbcbab",
+      "frames": 2049,
+      "original_frames": 2149,
+      "task": "slot",
+      "scenario_episode": 58,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 58,
+      "source_file": "slot_ep0059_attempt01.hdf5",
+      "sha256": "89c2674ac6016bed46fe3506a3a9c12f72a92a92c3c4dc6321bc8b1964c5aac3",
+      "frames": 2168,
+      "original_frames": 2268,
+      "task": "slot",
+      "scenario_episode": 59,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 59,
+      "source_file": "slot_ep0060_attempt01.hdf5",
+      "sha256": "604a84b1841598a2e8e3cdd74b70344574b774b7bd18aec9a84757667a08779f",
+      "frames": 2192,
+      "original_frames": 2292,
+      "task": "slot",
+      "scenario_episode": 60,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 60,
+      "source_file": "slot_ep0061_attempt01.hdf5",
+      "sha256": "b61e70f287df949936e69a6ff19bf19f7d5fdc6fa098282627ab2249617e3b05",
+      "frames": 2097,
+      "original_frames": 2197,
+      "task": "slot",
+      "scenario_episode": 61,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 61,
+      "source_file": "slot_ep0062_attempt01.hdf5",
+      "sha256": "7f32ee104405a4361b4416499e0daa43a75a5caed14ca55d5c04a30fd9b1c39d",
+      "frames": 2131,
+      "original_frames": 2231,
+      "task": "slot",
+      "scenario_episode": 62,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 62,
+      "source_file": "slot_ep0063_attempt01.hdf5",
+      "sha256": "22b97480927e82eb56591cc1d97a86cb54ebcc10d00affba85797c3f55525c14",
+      "frames": 2326,
+      "original_frames": 2426,
+      "task": "slot",
+      "scenario_episode": 63,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 63,
+      "source_file": "slot_ep0064_attempt01.hdf5",
+      "sha256": "fff50f1bf6d425b330ecf491c3b87d7a95d3712d822741996ae20c80d59c9940",
+      "frames": 2121,
+      "original_frames": 2221,
+      "task": "slot",
+      "scenario_episode": 64,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 64,
+      "source_file": "slot_ep0065_attempt01.hdf5",
+      "sha256": "e7a115f3e4f8f4c4c4e300c7178a42a67d90efeaa047d8529412cb8325b0fe19",
+      "frames": 2120,
+      "original_frames": 2220,
+      "task": "slot",
+      "scenario_episode": 65,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 65,
+      "source_file": "slot_ep0066_attempt01.hdf5",
+      "sha256": "643e0f3d82649d61b9cded74a6e2a5786e5486e5ea3c937578bc09c805e34041",
+      "frames": 2250,
+      "original_frames": 2350,
+      "task": "slot",
+      "scenario_episode": 66,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 66,
+      "source_file": "slot_ep0067_attempt01.hdf5",
+      "sha256": "0236475b63f4bd0146afc9ff90b36d014d7cf69a922d76e3a79f694f33fab51a",
+      "frames": 2329,
+      "original_frames": 2429,
+      "task": "slot",
+      "scenario_episode": 67,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001,
+        "slot_placement_yaw_degrees": 90.0
+      }
+    },
+    {
+      "episode_index": 67,
+      "source_file": "slot_ep0068_attempt01.hdf5",
+      "sha256": "530d9bdd639862519f01b70743ebc83e5f97e2f45993d69dd795fad6ff2930ea",
+      "frames": 2191,
+      "original_frames": 2291,
+      "task": "slot",
+      "scenario_episode": 68,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 68,
+      "source_file": "slot_ep0069_attempt01.hdf5",
+      "sha256": "c507d553fa2fa6443ecd48b0bf36e78b83861b5a4827cd59c592520d99463f18",
+      "frames": 2052,
+      "original_frames": 2152,
+      "task": "slot",
+      "scenario_episode": 69,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 69,
+      "source_file": "slot_ep0070_attempt01.hdf5",
+      "sha256": "14a761a394a473f6f14735739798f0ed3609603ea064fd8a6eb037362fa5dbb9",
+      "frames": 2304,
+      "original_frames": 2404,
+      "task": "slot",
+      "scenario_episode": 70,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 70,
+      "source_file": "slot_ep0071_attempt01.hdf5",
+      "sha256": "c8f57fddd54fae27c3680fe3f404db5a3358616952493399006bc32bb077f134",
+      "frames": 2216,
+      "original_frames": 2316,
+      "task": "slot",
+      "scenario_episode": 71,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 71,
+      "source_file": "slot_ep0072_attempt01.hdf5",
+      "sha256": "a559c81fb034c3bf9d012bce840b07ec4e9f84776eca618b64f4af322f00a8c9",
+      "frames": 2292,
+      "original_frames": 2392,
+      "task": "slot",
+      "scenario_episode": 72,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 72,
+      "source_file": "slot_ep0073_attempt01.hdf5",
+      "sha256": "a356b8048c482f2cf64e464a7ed2b9a3e45e91e3b1c89e41da1fce2dfb2ce9fc",
+      "frames": 2240,
+      "original_frames": 2340,
+      "task": "slot",
+      "scenario_episode": 73,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 73,
+      "source_file": "slot_ep0074_attempt01.hdf5",
+      "sha256": "77ac2c6050c600eb5d5dfb9704138f00673de1c5d48d2e69eeb50b65fa135221",
+      "frames": 2296,
+      "original_frames": 2396,
+      "task": "slot",
+      "scenario_episode": 74,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 74,
+      "source_file": "slot_ep0075_attempt01.hdf5",
+      "sha256": "006cff190e612ccf5d9610cc8e17c75b1f64539dbf193c6e3bea15500ed624ae",
+      "frames": 2250,
+      "original_frames": 2350,
+      "task": "slot",
+      "scenario_episode": 75,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 75,
+      "source_file": "slot_ep0076_attempt01.hdf5",
+      "sha256": "9f7cb89a5044c0d5c814b1d199bfc8808aac8a96446a49d8930e03c7089a7184",
+      "frames": 2236,
+      "original_frames": 2336,
+      "task": "slot",
+      "scenario_episode": 76,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 76,
+      "source_file": "slot_ep0077_attempt01.hdf5",
+      "sha256": "c87bdde65fbbf582091e7cd6516efcd53073334e563630eb7bf39492a72254ec",
+      "frames": 2117,
+      "original_frames": 2217,
+      "task": "slot",
+      "scenario_episode": 77,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 77,
+      "source_file": "slot_ep0078_attempt01.hdf5",
+      "sha256": "5fedfcc4cb67e5e45c6e260f06d84336924fd91c6c59ded18d2bedeebf7b91bc",
+      "frames": 2273,
+      "original_frames": 2373,
+      "task": "slot",
+      "scenario_episode": 78,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 78,
+      "source_file": "slot_ep0079_attempt01.hdf5",
+      "sha256": "68666c45cc39e46abdb7f9c04191a7e3d2db07d8e02ea8e9ab5eb6ee0ef5c7c5",
+      "frames": 2162,
+      "original_frames": 2262,
+      "task": "slot",
+      "scenario_episode": 79,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 79,
+      "source_file": "slot_ep0080_attempt01.hdf5",
+      "sha256": "13b1637a55554779438c506dbb93aac704d413387ebfe7b7c60878c5d622bacd",
+      "frames": 2320,
+      "original_frames": 2420,
+      "task": "slot",
+      "scenario_episode": 80,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 80,
+      "source_file": "slot_ep0081_attempt01.hdf5",
+      "sha256": "1406a2b51a6cf79fff08ea0d60241c80d18b99beb1b6a4675172330bf91de26f",
+      "frames": 2273,
+      "original_frames": 2373,
+      "task": "slot",
+      "scenario_episode": 81,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001,
+        "slot_placement_yaw_degrees": 90.0
+      }
+    },
+    {
+      "episode_index": 81,
+      "source_file": "slot_ep0082_attempt01.hdf5",
+      "sha256": "9b1cf7c3b36dcb3789a93794e85b476315b1bf23e3fecb34c5383bbc7d4f1843",
+      "frames": 2208,
+      "original_frames": 2308,
+      "task": "slot",
+      "scenario_episode": 82,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 82,
+      "source_file": "slot_ep0083_attempt01.hdf5",
+      "sha256": "18897bb559ff862e0035083aedc29bc3cf7da28d4da7927831fa389c94146afb",
+      "frames": 2285,
+      "original_frames": 2385,
+      "task": "slot",
+      "scenario_episode": 83,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 83,
+      "source_file": "slot_ep0084_attempt01.hdf5",
+      "sha256": "d91d99917c0d70788982390623573c4ee289832557a06604febd82cf8e1ed796",
+      "frames": 2183,
+      "original_frames": 2283,
+      "task": "slot",
+      "scenario_episode": 84,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 84,
+      "source_file": "slot_ep0085_attempt01.hdf5",
+      "sha256": "e9b849c6e307b5c14bfa6b8160f0c57041eb8f55ce43d40c4d2676c4620664df",
+      "frames": 2112,
+      "original_frames": 2212,
+      "task": "slot",
+      "scenario_episode": 85,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 85,
+      "source_file": "slot_ep0086_attempt01.hdf5",
+      "sha256": "a67cc74f28aa33d6956786009dc07599bac4bee6ff7b2d32dc020bef2979b1af",
+      "frames": 2249,
+      "original_frames": 2349,
+      "task": "slot",
+      "scenario_episode": 86,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 86,
+      "source_file": "slot_ep0087_attempt01.hdf5",
+      "sha256": "44919ca1b4feeaa5ee43d6bdb07bc03f4f5280cdcbcdbb1aa7cb718fa2921e82",
+      "frames": 2173,
+      "original_frames": 2273,
+      "task": "slot",
+      "scenario_episode": 87,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 87,
+      "source_file": "slot_ep0088_attempt01.hdf5",
+      "sha256": "a6829a5e3159415bf112b4148628a2fb2cda55d059f86113fab15b4468d7cf31",
+      "frames": 2143,
+      "original_frames": 2243,
+      "task": "slot",
+      "scenario_episode": 88,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 88,
+      "source_file": "slot_ep0089_attempt01.hdf5",
+      "sha256": "4381b974ae2e1867dae7dc3de2e6da6009c5bf8eb8510b95332ff1cb2ce1bc09",
+      "frames": 2171,
+      "original_frames": 2271,
+      "task": "slot",
+      "scenario_episode": 89,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 89,
+      "source_file": "slot_ep0090_attempt01.hdf5",
+      "sha256": "aaaf068f2dec57a55ae5c533e6c34698e56b510f815539b8277b491593afd816",
+      "frames": 2246,
+      "original_frames": 2346,
+      "task": "slot",
+      "scenario_episode": 90,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 90,
+      "source_file": "slot_ep0091_attempt01.hdf5",
+      "sha256": "ec2bf6204e27873716368dc01de2d6af5f17cd13a1766d2c073422423224549e",
+      "frames": 2242,
+      "original_frames": 2342,
+      "task": "slot",
+      "scenario_episode": 91,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001,
+        "slot_placement_yaw_degrees": 90.0
+      }
+    },
+    {
+      "episode_index": 91,
+      "source_file": "slot_ep0092_attempt01.hdf5",
+      "sha256": "d11b9408eec88a6aab1195246fb37501a4351b8edc1885e0fe170731f1abeb9e",
+      "frames": 2238,
+      "original_frames": 2338,
+      "task": "slot",
+      "scenario_episode": 92,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 92,
+      "source_file": "slot_ep0093_attempt01.hdf5",
+      "sha256": "e7cc379f9aed72a56442f9339ca3823c801ff1b28de66e1fc61c5b0fe206cb1c",
+      "frames": 2192,
+      "original_frames": 2292,
+      "task": "slot",
+      "scenario_episode": 93,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 93,
+      "source_file": "slot_ep0094_attempt01.hdf5",
+      "sha256": "a690cec4eaf51e4ef17f1b5906261ed94adad2addff2d45ee524cd41001e154c",
+      "frames": 2310,
+      "original_frames": 2410,
+      "task": "slot",
+      "scenario_episode": 94,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 94,
+      "source_file": "slot_ep0095_attempt01.hdf5",
+      "sha256": "9fdab0bcf53d618a056d77e4fb6888d6e4448fa6d908a5e21302baf75f70ac73",
+      "frames": 2167,
+      "original_frames": 2267,
+      "task": "slot",
+      "scenario_episode": 95,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 95,
+      "source_file": "slot_ep0096_attempt01.hdf5",
+      "sha256": "09547d802ba8d47973e90f9eb353a7c793a8613aa007cf9e785c5a8764047379",
+      "frames": 2340,
+      "original_frames": 2440,
+      "task": "slot",
+      "scenario_episode": 96,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 96,
+      "source_file": "slot_ep0097_attempt01.hdf5",
+      "sha256": "f6f9a15be08c51fdfef20220ce611521fd323be409a8891277dc7f73ee583cd7",
+      "frames": 2217,
+      "original_frames": 2317,
+      "task": "slot",
+      "scenario_episode": 97,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 97,
+      "source_file": "slot_ep0098_attempt01.hdf5",
+      "sha256": "1f0f079b4f7ab93f629e93eaa0dee8009ad0ecae74428694cbed44e04c4527c0",
+      "frames": 2201,
+      "original_frames": 2301,
+      "task": "slot",
+      "scenario_episode": 98,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 98,
+      "source_file": "slot_ep0099_attempt01.hdf5",
+      "sha256": "9e1944df46e90795d5dce3907ef6d0f41197d77fcabfb48597e02dbb36398210",
+      "frames": 2167,
+      "original_frames": 2267,
+      "task": "slot",
+      "scenario_episode": 99,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 99,
+      "source_file": "slot_ep0100_attempt01.hdf5",
+      "sha256": "fa886d3c54df39ad9e643d0eaafefd91ff9c05040e9f70fe76f633a031b75e5a",
+      "frames": 2162,
+      "original_frames": 2262,
+      "task": "slot",
+      "scenario_episode": 100,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 100,
+      "source_file": "slot_ep0101_attempt01.hdf5",
+      "sha256": "26abe21af6fd068f29b45120f8bf9d9978ff8d309f245bba4ee5958124f41d9c",
+      "frames": 2194,
+      "original_frames": 2294,
+      "task": "slot",
+      "scenario_episode": 101,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 101,
+      "source_file": "slot_ep0102_attempt01.hdf5",
+      "sha256": "cf0e7a0dc99544c43f34f390c863df7f03068eb3e94813f32b94db9b281b89f3",
+      "frames": 2150,
+      "original_frames": 2250,
+      "task": "slot",
+      "scenario_episode": 102,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 102,
+      "source_file": "slot_ep0103_attempt01.hdf5",
+      "sha256": "04bda615a6e562b8a672783017f3dedf4a71473171d8593b8c128477934e5d1c",
+      "frames": 2211,
+      "original_frames": 2311,
+      "task": "slot",
+      "scenario_episode": 103,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 103,
+      "source_file": "slot_ep0104_attempt01.hdf5",
+      "sha256": "b5ef2dd0a79df63fdbb191741ac8f0ccee01b047d6d4dd75ffa6dbab6e9bf814",
+      "frames": 2167,
+      "original_frames": 2267,
+      "task": "slot",
+      "scenario_episode": 104,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 104,
+      "source_file": "slot_ep0105_attempt01.hdf5",
+      "sha256": "771d771c1ebbd065be75b6a764f0b32f8593e5c0741afe5dc0d6841eda15da11",
+      "frames": 2113,
+      "original_frames": 2213,
+      "task": "slot",
+      "scenario_episode": 105,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 105,
+      "source_file": "slot_ep0106_attempt01.hdf5",
+      "sha256": "ee75a61928b62e70e3092b008bfea5a87b809689b50131e20cd21e979072b984",
+      "frames": 2106,
+      "original_frames": 2206,
+      "task": "slot",
+      "scenario_episode": 106,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 106,
+      "source_file": "slot_ep0107_attempt01.hdf5",
+      "sha256": "e38ca3be0abdc3bbc92fba2fdbde11bd640a09f33e3bc899343e161ea81738a2",
+      "frames": 2256,
+      "original_frames": 2356,
+      "task": "slot",
+      "scenario_episode": 107,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 107,
+      "source_file": "slot_ep0108_attempt01.hdf5",
+      "sha256": "adaf2b517eab8209187ded2b02d3201a0b30ab0e38636bab2ae88792999865c8",
+      "frames": 2214,
+      "original_frames": 2314,
+      "task": "slot",
+      "scenario_episode": 108,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001,
+        "slot_placement_yaw_degrees": 90.0
+      }
+    },
+    {
+      "episode_index": 108,
+      "source_file": "slot_ep0109_attempt01.hdf5",
+      "sha256": "e0a07f76654cbaf0ee14656d927627eda9dd22785959490e9d0abb5dcaa5bd48",
+      "frames": 2124,
+      "original_frames": 2224,
+      "task": "slot",
+      "scenario_episode": 109,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 109,
+      "source_file": "slot_ep0110_attempt01.hdf5",
+      "sha256": "34c52ff5bb37002cfd7e86b325a5e3ecba86390f60ed454f5b91cda4331413e8",
+      "frames": 2252,
+      "original_frames": 2352,
+      "task": "slot",
+      "scenario_episode": 110,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 110,
+      "source_file": "slot_ep0111_attempt01.hdf5",
+      "sha256": "dc7823b7ad8e2abff765cf7e3f3af710009664cac126d2d5ecc60947bd2bccbf",
+      "frames": 2113,
+      "original_frames": 2213,
+      "task": "slot",
+      "scenario_episode": 111,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 111,
+      "source_file": "slot_ep0112_attempt01.hdf5",
+      "sha256": "bd1381a2ccc839c7a7e8cc78317e46e438b602119cd499bd848d425e705047af",
+      "frames": 2100,
+      "original_frames": 2200,
+      "task": "slot",
+      "scenario_episode": 112,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 112,
+      "source_file": "slot_ep0113_attempt01.hdf5",
+      "sha256": "aafa65711d0adb5bcab538bd79a735a206b530d82062b3c2e89297cc58a10cd3",
+      "frames": 2089,
+      "original_frames": 2189,
+      "task": "slot",
+      "scenario_episode": 113,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 113,
+      "source_file": "slot_ep0114_attempt01.hdf5",
+      "sha256": "d7cc428966406413985a6d614abd090b3dee785dbeb61aa71cd384c2779b7c57",
+      "frames": 2205,
+      "original_frames": 2305,
+      "task": "slot",
+      "scenario_episode": 114,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 114,
+      "source_file": "slot_ep0115_attempt01.hdf5",
+      "sha256": "2a99825c9a6a685c29004f00ef8edb8cd400ea207b71c19347adeed3fff5468d",
+      "frames": 2289,
+      "original_frames": 2389,
+      "task": "slot",
+      "scenario_episode": 115,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 115,
+      "source_file": "slot_ep0116_attempt01.hdf5",
+      "sha256": "be60a6f66e5881c32aeede9de2ecfc4ce176daaf0c6da22680f40a33d03b9e59",
+      "frames": 2279,
+      "original_frames": 2379,
+      "task": "slot",
+      "scenario_episode": 116,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 116,
+      "source_file": "slot_ep0117_attempt01.hdf5",
+      "sha256": "f4de56ba9b3504a55be2859b545ad38c32a8bde863acccc585a7e29651a24583",
+      "frames": 2116,
+      "original_frames": 2216,
+      "task": "slot",
+      "scenario_episode": 117,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 117,
+      "source_file": "slot_ep0118_attempt01.hdf5",
+      "sha256": "5252ced6394cf24d4d8843a35db6d61473c3d2243df3fbd2074a4156cedb3857",
+      "frames": 2236,
+      "original_frames": 2336,
+      "task": "slot",
+      "scenario_episode": 118,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 118,
+      "source_file": "slot_ep0119_attempt01.hdf5",
+      "sha256": "be457c6abdfa29863d12af55c3e02d31e20958679a8eb183a0fd92acb55a0dff",
+      "frames": 2275,
+      "original_frames": 2375,
+      "task": "slot",
+      "scenario_episode": 119,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 119,
+      "source_file": "slot_ep0120_attempt01.hdf5",
+      "sha256": "e8873e17c7d927ec9b3db084563155eab242f8578d54a51bf6123bf277a39f2f",
+      "frames": 2120,
+      "original_frames": 2220,
+      "task": "slot",
+      "scenario_episode": 120,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 120,
+      "source_file": "slot_ep0121_attempt01.hdf5",
+      "sha256": "9c0002dd1d76729803a0dfa7a896521c58221db78c3244df75b264ae072fffe9",
+      "frames": 2188,
+      "original_frames": 2288,
+      "task": "slot",
+      "scenario_episode": 121,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 121,
+      "source_file": "slot_ep0122_attempt01.hdf5",
+      "sha256": "ee385c05b290c92aba2cb0e8b7482f6ea6c31a3a68a7401e41a076c299712be0",
+      "frames": 2348,
+      "original_frames": 2448,
+      "task": "slot",
+      "scenario_episode": 122,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 122,
+      "source_file": "slot_ep0123_attempt01.hdf5",
+      "sha256": "edd2aa70519260b763242232a9f424b53bfbcff01c7d8d84e14f12f01d368320",
+      "frames": 2127,
+      "original_frames": 2227,
+      "task": "slot",
+      "scenario_episode": 123,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 123,
+      "source_file": "slot_ep0124_attempt01.hdf5",
+      "sha256": "a8e70264ef241173a3f04a9919d219962320c34678502e85f1faa387a0b5dee0",
+      "frames": 2161,
+      "original_frames": 2261,
+      "task": "slot",
+      "scenario_episode": 124,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 124,
+      "source_file": "slot_ep0125_attempt01.hdf5",
+      "sha256": "47dffe2f558b4352ace13bc0ca8bd77e2f12cb56692810c8e4303bf0107bd18e",
+      "frames": 2144,
+      "original_frames": 2244,
+      "task": "slot",
+      "scenario_episode": 125,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 125,
+      "source_file": "slot_ep0126_attempt01.hdf5",
+      "sha256": "01e5ff9f11c0a5cf8fb05e3d4a41960b9c02a20981bfc32a3bcbac5b4d253c1b",
+      "frames": 2221,
+      "original_frames": 2321,
+      "task": "slot",
+      "scenario_episode": 126,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 126,
+      "source_file": "slot_ep0127_attempt01.hdf5",
+      "sha256": "ef1ef9e80980e679196ada39b24ffa6080bb539dac93aa69811dc6e7531ab1c8",
+      "frames": 2257,
+      "original_frames": 2357,
+      "task": "slot",
+      "scenario_episode": 127,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 127,
+      "source_file": "slot_ep0128_attempt01.hdf5",
+      "sha256": "4e8b6f34dab1b24701c919db2c2614c4bcac4dbf938de77c99b862c8438444ed",
+      "frames": 2189,
+      "original_frames": 2289,
+      "task": "slot",
+      "scenario_episode": 128,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 128,
+      "source_file": "slot_ep0129_attempt01.hdf5",
+      "sha256": "f40d9379e47f308aec76d9a3fa4eb520757724d9934af385e21d30d1a7c2f83e",
+      "frames": 2161,
+      "original_frames": 2261,
+      "task": "slot",
+      "scenario_episode": 129,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 129,
+      "source_file": "slot_ep0130_attempt01.hdf5",
+      "sha256": "e51e204f54227cf3f69d3bf1b1cb20e36ad28efb70daf8a743e7c501884bc414",
+      "frames": 2227,
+      "original_frames": 2327,
+      "task": "slot",
+      "scenario_episode": 130,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001,
+        "slot_placement_yaw_degrees": 90.0
+      }
+    },
+    {
+      "episode_index": 130,
+      "source_file": "slot_ep0131_attempt01.hdf5",
+      "sha256": "c0405649b17da494a4b6557073eda5d4e05b8f80cef4c4002b296e7145bda9dc",
+      "frames": 2053,
+      "original_frames": 2153,
+      "task": "slot",
+      "scenario_episode": 131,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 131,
+      "source_file": "slot_ep0132_attempt01.hdf5",
+      "sha256": "af15faaf5ade9a467543d2af9f43a50e0bb4c299dbe0e1382266e55f8952968a",
+      "frames": 2208,
+      "original_frames": 2308,
+      "task": "slot",
+      "scenario_episode": 132,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 132,
+      "source_file": "slot_ep0133_attempt01.hdf5",
+      "sha256": "b75d59984c8020afc996b4637132c344b9dec8e1badad34414bc69386e741fdb",
+      "frames": 2249,
+      "original_frames": 2349,
+      "task": "slot",
+      "scenario_episode": 133,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 133,
+      "source_file": "slot_ep0134_attempt01.hdf5",
+      "sha256": "ab014b31c6ebda425c951853c718d18787806641384c41d593ac05ecb8171c86",
+      "frames": 2283,
+      "original_frames": 2383,
+      "task": "slot",
+      "scenario_episode": 134,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 134,
+      "source_file": "slot_ep0135_attempt01.hdf5",
+      "sha256": "2a6a4a2b76a055f372db398fe9e0ae1eeee78d5b8a9b4542de0b33e1627c1ae6",
+      "frames": 2274,
+      "original_frames": 2374,
+      "task": "slot",
+      "scenario_episode": 135,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 135,
+      "source_file": "slot_ep0136_attempt01.hdf5",
+      "sha256": "7dfc4bf72219d9664461b2597022d48ef6f5a4dc98622a3df9d0d802a048c904",
+      "frames": 2277,
+      "original_frames": 2377,
+      "task": "slot",
+      "scenario_episode": 136,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 136,
+      "source_file": "slot_ep0137_attempt01.hdf5",
+      "sha256": "6ad35e0dfd7234042ae8bdf06885d56cd2a404af9c94c05b44e3621cfcc4db37",
+      "frames": 2295,
+      "original_frames": 2395,
+      "task": "slot",
+      "scenario_episode": 137,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 137,
+      "source_file": "slot_ep0138_attempt01.hdf5",
+      "sha256": "3164918f8174a6d97ed01a9b028a220bba9d53e264a1cd49ee9a827975ee50da",
+      "frames": 2144,
+      "original_frames": 2244,
+      "task": "slot",
+      "scenario_episode": 138,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 138,
+      "source_file": "stack_ep0001_attempt01.hdf5",
+      "sha256": "7580b4ccd6e3a89e42f4b09e3549a11c815c2ee4043f59703964a431a4fc8da2",
+      "frames": 2184,
+      "original_frames": 2284,
+      "task": "stack",
+      "scenario_episode": 1,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 139,
+      "source_file": "stack_ep0002_attempt01.hdf5",
+      "sha256": "8b16f7cd917923015dfbef47de816cf501eeaf9ac71773b902b77d8746889f88",
+      "frames": 2207,
+      "original_frames": 2307,
+      "task": "stack",
+      "scenario_episode": 2,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 140,
+      "source_file": "stack_ep0003_attempt01.hdf5",
+      "sha256": "17a58a0bf34016fa88231a55fc12969b92dd8afa6d8243af392dc7e39bdb3761",
+      "frames": 2105,
+      "original_frames": 2205,
+      "task": "stack",
+      "scenario_episode": 3,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 141,
+      "source_file": "stack_ep0004_attempt01.hdf5",
+      "sha256": "ff8475f7707dc573a897cdd71e4aa4eeb6f01fc8d3ab36d109767725dfb96c7d",
+      "frames": 2094,
+      "original_frames": 2194,
+      "task": "stack",
+      "scenario_episode": 4,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 142,
+      "source_file": "stack_ep0005_attempt01.hdf5",
+      "sha256": "a4a6bb9674e609cd11c0562a47a4f066416b870bf8efa8f698efa5bc6a129170",
+      "frames": 2189,
+      "original_frames": 2289,
+      "task": "stack",
+      "scenario_episode": 5,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 143,
+      "source_file": "stack_ep0006_attempt01.hdf5",
+      "sha256": "d5f61649c1cb315c2dc5be9ba25abddfcddf4a8334f8fd4ed17c6cd5fab3ac82",
+      "frames": 2111,
+      "original_frames": 2211,
+      "task": "stack",
+      "scenario_episode": 6,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 144,
+      "source_file": "stack_ep0007_attempt01.hdf5",
+      "sha256": "b9dbca075b942187ad03f9c9a353002735e638a506acdd3169d56c6f4eb28821",
+      "frames": 2027,
+      "original_frames": 2127,
+      "task": "stack",
+      "scenario_episode": 7,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 145,
+      "source_file": "stack_ep0008_attempt01.hdf5",
+      "sha256": "94cfc26e3fbedbb0bbe576c3f943ee2d12dedfdfc491ed62554fcf3baeea6c5a",
+      "frames": 2013,
+      "original_frames": 2113,
+      "task": "stack",
+      "scenario_episode": 8,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 146,
+      "source_file": "stack_ep0009_attempt01.hdf5",
+      "sha256": "6450021319bf978b0ad93e863677e76b51757a28016a401f3a1e2a6f72eafb75",
+      "frames": 2024,
+      "original_frames": 2124,
+      "task": "stack",
+      "scenario_episode": 9,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 147,
+      "source_file": "stack_ep0010_attempt01.hdf5",
+      "sha256": "91fa838310025247e71b7b5edd5c1a7fb71969d8a1820fc42348865b699ebad4",
+      "frames": 2060,
+      "original_frames": 2160,
+      "task": "stack",
+      "scenario_episode": 10,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 148,
+      "source_file": "stack_ep0011_attempt01.hdf5",
+      "sha256": "e495fd2e08033f9833374fee0c0e712ca82c58bee724c8abcd3aa0f7b51a4ea0",
+      "frames": 2131,
+      "original_frames": 2231,
+      "task": "stack",
+      "scenario_episode": 11,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 149,
+      "source_file": "stack_ep0012_attempt01.hdf5",
+      "sha256": "2c331d352b404a5b4c1d58a527ea3ce6820eeaed6f9f4d5af97432df2f34fc42",
+      "frames": 2201,
+      "original_frames": 2301,
+      "task": "stack",
+      "scenario_episode": 12,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 150,
+      "source_file": "stack_ep0013_attempt01.hdf5",
+      "sha256": "9605c1c35c8d893ed7e1ce6343c3945b1ad31cb6369f76e2f774f4b818e80e26",
+      "frames": 2164,
+      "original_frames": 2264,
+      "task": "stack",
+      "scenario_episode": 13,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 151,
+      "source_file": "stack_ep0014_attempt03.hdf5",
+      "sha256": "f345b7208a2eebc969b8e2cf394d95d235a22ef924bb5b950e1538ad5a8f5f61",
+      "frames": 2173,
+      "original_frames": 2273,
+      "task": "stack",
+      "scenario_episode": 14,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 152,
+      "source_file": "stack_ep0015_attempt01.hdf5",
+      "sha256": "62ac83de5594a190365e04a988c4c87b9ddca170e7fe149bf3cb42bda12e3600",
+      "frames": 2129,
+      "original_frames": 2229,
+      "task": "stack",
+      "scenario_episode": 15,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 153,
+      "source_file": "stack_ep0016_attempt01.hdf5",
+      "sha256": "4c7f9d12da4b1b26335188e0b96b6eece2b18ab026b9cb9bcbf1cd5a31abfba1",
+      "frames": 2125,
+      "original_frames": 2225,
+      "task": "stack",
+      "scenario_episode": 16,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 154,
+      "source_file": "stack_ep0017_attempt01.hdf5",
+      "sha256": "f99269f47940c779d93ed1612776e3a7f3bedcbb764a238568c9e610c41333ed",
+      "frames": 2097,
+      "original_frames": 2197,
+      "task": "stack",
+      "scenario_episode": 17,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 155,
+      "source_file": "stack_ep0018_attempt01.hdf5",
+      "sha256": "64920491d59cfb9bf02baa1489b8ec20223be63922718cba973a578221bece76",
+      "frames": 1897,
+      "original_frames": 1997,
+      "task": "stack",
+      "scenario_episode": 18,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 156,
+      "source_file": "stack_ep0019_attempt01.hdf5",
+      "sha256": "c245319511d5c3512c4e0b6444f622384e51b242b30713c411484ff99b16506c",
+      "frames": 2099,
+      "original_frames": 2199,
+      "task": "stack",
+      "scenario_episode": 19,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 157,
+      "source_file": "stack_ep0020_attempt01.hdf5",
+      "sha256": "58ca02a94188b24d49f55a689e85d2c35bb85604b647cd8f8a9de8f2141afc49",
+      "frames": 2205,
+      "original_frames": 2305,
+      "task": "stack",
+      "scenario_episode": 20,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 158,
+      "source_file": "stack_ep0021_attempt01.hdf5",
+      "sha256": "aef33791f3036864e60e9fc21cf5f9066f5b70b3ced6cfd36b941c830b5ded43",
+      "frames": 2023,
+      "original_frames": 2123,
+      "task": "stack",
+      "scenario_episode": 21,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 159,
+      "source_file": "stack_ep0022_attempt02.hdf5",
+      "sha256": "547e3bca104438151aeee7eaaa862ebc3d48de240ca595a7af7b6751283be92f",
+      "frames": 2154,
+      "original_frames": 2254,
+      "task": "stack",
+      "scenario_episode": 22,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 160,
+      "source_file": "stack_ep0023_attempt02.hdf5",
+      "sha256": "a6fffc2ad25e32d6ce12813e9dbf3475e67fac104a02c9ab806ebf75961647bf",
+      "frames": 2148,
+      "original_frames": 2248,
+      "task": "stack",
+      "scenario_episode": 23,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 161,
+      "source_file": "stack_ep0024_attempt01.hdf5",
+      "sha256": "e52971863c39be97c63a4c9e2fea6ae6624ca24edc26d49ac3d90bec670108ce",
+      "frames": 2149,
+      "original_frames": 2249,
+      "task": "stack",
+      "scenario_episode": 24,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 162,
+      "source_file": "stack_ep0025_attempt01.hdf5",
+      "sha256": "1669906402472be60135e0e50f659386a50d3639269e99f01b519e3c0c89fbf9",
+      "frames": 2109,
+      "original_frames": 2209,
+      "task": "stack",
+      "scenario_episode": 25,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 163,
+      "source_file": "stack_ep0026_attempt01.hdf5",
+      "sha256": "83600b2dca4064091fd9a92762d02b64fe11c4b4bd61e038f019cfaa0af35193",
+      "frames": 2075,
+      "original_frames": 2175,
+      "task": "stack",
+      "scenario_episode": 26,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 164,
+      "source_file": "stack_ep0027_attempt01.hdf5",
+      "sha256": "b386ac454e3fbfff78c55dea10d61e8102fd0c7b2bd96a59a59b443f95cabbb5",
+      "frames": 2057,
+      "original_frames": 2157,
+      "task": "stack",
+      "scenario_episode": 27,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 165,
+      "source_file": "stack_ep0028_attempt01.hdf5",
+      "sha256": "a146bd4001b773cf84778360b71edceb4d0da56f0e08629803880924724d1d6e",
+      "frames": 2113,
+      "original_frames": 2213,
+      "task": "stack",
+      "scenario_episode": 28,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 166,
+      "source_file": "stack_ep0029_attempt01.hdf5",
+      "sha256": "eda2f6f34179106c9441d76651b58e5419fd6438a4da22a25e28017abb028b3b",
+      "frames": 2105,
+      "original_frames": 2205,
+      "task": "stack",
+      "scenario_episode": 29,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 167,
+      "source_file": "stack_ep0030_attempt01.hdf5",
+      "sha256": "e8e4d7f9020911f670f955407a699978b7819e902e33ef05465b11af20100592",
+      "frames": 2065,
+      "original_frames": 2165,
+      "task": "stack",
+      "scenario_episode": 30,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 168,
+      "source_file": "stack_ep0031_attempt01.hdf5",
+      "sha256": "e9e70292f02c726cfaf50a53325cdae909fd9a64a4a4e79d528051829c3c443e",
+      "frames": 2040,
+      "original_frames": 2140,
+      "task": "stack",
+      "scenario_episode": 31,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 169,
+      "source_file": "stack_ep0032_attempt01.hdf5",
+      "sha256": "08a01191c0dcf75ebbd6226c63f49b014784eb5192027a1940f4fb9a82e24c6a",
+      "frames": 2240,
+      "original_frames": 2340,
+      "task": "stack",
+      "scenario_episode": 32,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 170,
+      "source_file": "stack_ep0033_attempt01.hdf5",
+      "sha256": "298c8723248d058ac40424b2e8b697f9c87bfc44e8ec2dbd156314e8cdfd8390",
+      "frames": 2162,
+      "original_frames": 2262,
+      "task": "stack",
+      "scenario_episode": 33,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 171,
+      "source_file": "stack_ep0034_attempt01.hdf5",
+      "sha256": "d95685cffbbeb47948898dc6f2cfb47fe3f8b4896ccd38cb8731ef08bce142bc",
+      "frames": 2192,
+      "original_frames": 2292,
+      "task": "stack",
+      "scenario_episode": 34,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 172,
+      "source_file": "stack_ep0035_attempt01.hdf5",
+      "sha256": "cadc31eafbd4982703e71c10dbb3a9b594078772efc1242d4c66564905ad64b0",
+      "frames": 2036,
+      "original_frames": 2136,
+      "task": "stack",
+      "scenario_episode": 35,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 173,
+      "source_file": "stack_ep0036_attempt01.hdf5",
+      "sha256": "6f1b3e352e399d85c71e0a41cf3c4cc74c554a8648427c98a85c261dea39fbd6",
+      "frames": 2294,
+      "original_frames": 2394,
+      "task": "stack",
+      "scenario_episode": 36,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 174,
+      "source_file": "stack_ep0037_attempt01.hdf5",
+      "sha256": "5806f6b0fbf6082a25abcbfb10df4174e2ae792f956b7ef21b2313fb61fcac7a",
+      "frames": 2090,
+      "original_frames": 2190,
+      "task": "stack",
+      "scenario_episode": 37,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 175,
+      "source_file": "stack_ep0038_attempt01.hdf5",
+      "sha256": "b643471360ba95a5cbce9748454aa3254082409014aea0d549ec7bf13a1dc897",
+      "frames": 2107,
+      "original_frames": 2207,
+      "task": "stack",
+      "scenario_episode": 38,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 176,
+      "source_file": "stack_ep0039_attempt01.hdf5",
+      "sha256": "06a1d7d615bfd9730eaabd1de8842d6416f755159eadcff3a1d15c5773c1e65e",
+      "frames": 2058,
+      "original_frames": 2158,
+      "task": "stack",
+      "scenario_episode": 39,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 177,
+      "source_file": "stack_ep0040_attempt01.hdf5",
+      "sha256": "a01cf96cdb217cc8bebe84a1e4a3b03ba1ad0db5147992d1c0c11c57aae3302b",
+      "frames": 2168,
+      "original_frames": 2268,
+      "task": "stack",
+      "scenario_episode": 40,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 178,
+      "source_file": "stack_ep0041_attempt01.hdf5",
+      "sha256": "9f0f0e41198e34bdc32dbbade4579ab4d04397e4e80ddb219ede0a0ee84e9090",
+      "frames": 2030,
+      "original_frames": 2130,
+      "task": "stack",
+      "scenario_episode": 41,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 179,
+      "source_file": "stack_ep0042_attempt01.hdf5",
+      "sha256": "8b9e1c211f332fdf334a441b9cb378e22c2413cd00e47302665de31bafe0c2bd",
+      "frames": 1985,
+      "original_frames": 2085,
+      "task": "stack",
+      "scenario_episode": 42,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 180,
+      "source_file": "stack_ep0043_attempt01.hdf5",
+      "sha256": "bed7db6b92f7660539df0b40daa040610ea8277f9172b0ef32b1ae31f483d2b7",
+      "frames": 2067,
+      "original_frames": 2167,
+      "task": "stack",
+      "scenario_episode": 43,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 181,
+      "source_file": "stack_ep0044_attempt08.hdf5",
+      "sha256": "b0ffcb0130c3b90ba1d5ceec0dc5a5f6cf6a68bc8540e16015e6897990c84988",
+      "frames": 2144,
+      "original_frames": 2244,
+      "task": "stack",
+      "scenario_episode": 44,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 182,
+      "source_file": "stack_ep0045_attempt01.hdf5",
+      "sha256": "ff00d20cda37cc19be664445b73654e20534735b2f68c7f0d3d70b49067d1c7b",
+      "frames": 1981,
+      "original_frames": 2081,
+      "task": "stack",
+      "scenario_episode": 45,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 183,
+      "source_file": "stack_ep0046_attempt01.hdf5",
+      "sha256": "0df673edcd755ebb667b80213fa8f07257e965a98671364c34dea56a6b5ef612",
+      "frames": 2100,
+      "original_frames": 2200,
+      "task": "stack",
+      "scenario_episode": 46,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 184,
+      "source_file": "stack_ep0047_attempt01.hdf5",
+      "sha256": "91eb3debc9cc5b4033e0b986a4447c7cc1172d0278bfb183b8ddf433c8d6f99f",
+      "frames": 2133,
+      "original_frames": 2233,
+      "task": "stack",
+      "scenario_episode": 47,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 185,
+      "source_file": "stack_ep0048_attempt01.hdf5",
+      "sha256": "70e468d2feb8b454793dd07db8105a7a56c5761f2b081ccb3c2967f0a050e384",
+      "frames": 2024,
+      "original_frames": 2124,
+      "task": "stack",
+      "scenario_episode": 48,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 186,
+      "source_file": "stack_ep0049_attempt01.hdf5",
+      "sha256": "fbd88e692aa30b6b30bd0b1ac31faedaa22c6f262291417686facfdd5ce76268",
+      "frames": 2200,
+      "original_frames": 2300,
+      "task": "stack",
+      "scenario_episode": 49,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 187,
+      "source_file": "stack_ep0050_attempt01.hdf5",
+      "sha256": "65338f57e3276540a371755243f7cf0b88024b4e9f603ca1407abd99b0c6d560",
+      "frames": 2064,
+      "original_frames": 2164,
+      "task": "stack",
+      "scenario_episode": 50,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 188,
+      "source_file": "stack_ep0051_attempt01.hdf5",
+      "sha256": "007adeb175aecbdd0bf74a82214a56f43037b0ec2ee2f504631edd9e8de5483f",
+      "frames": 2241,
+      "original_frames": 2341,
+      "task": "stack",
+      "scenario_episode": 51,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 189,
+      "source_file": "stack_ep0052_attempt01.hdf5",
+      "sha256": "25fdba214ee2b69b7cc0bbfebd9eefcf5ff389ed158ef002af2d80ccc01ed6bf",
+      "frames": 2179,
+      "original_frames": 2279,
+      "task": "stack",
+      "scenario_episode": 52,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 190,
+      "source_file": "stack_ep0053_attempt01.hdf5",
+      "sha256": "d62644d16e8eaea9ccbd09805832f9d9fd0607b906ae7699c9055a7ea24df22f",
+      "frames": 1988,
+      "original_frames": 2088,
+      "task": "stack",
+      "scenario_episode": 53,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 191,
+      "source_file": "stack_ep0054_attempt01.hdf5",
+      "sha256": "8f29b669dc4359045b501c95c05afa7cb695e6f459b6f96eebfd6bb4bcb126b2",
+      "frames": 2132,
+      "original_frames": 2232,
+      "task": "stack",
+      "scenario_episode": 54,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 192,
+      "source_file": "stack_ep0055_attempt01.hdf5",
+      "sha256": "c666a2eadfbfa3931842437db51ebe41e4fb0615fa4442b3c45c7575f14861c6",
+      "frames": 2196,
+      "original_frames": 2296,
+      "task": "stack",
+      "scenario_episode": 55,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 193,
+      "source_file": "stack_ep0056_attempt01.hdf5",
+      "sha256": "128da824911a8fe51a28156982804ec473f23b744137db76502276d6402f734a",
+      "frames": 2068,
+      "original_frames": 2168,
+      "task": "stack",
+      "scenario_episode": 56,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 194,
+      "source_file": "stack_ep0057_attempt01.hdf5",
+      "sha256": "a2f9e35c12826bf45b70dbf54903b1fcaef3d36723859868269fc105ff6343a6",
+      "frames": 2222,
+      "original_frames": 2322,
+      "task": "stack",
+      "scenario_episode": 57,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 195,
+      "source_file": "stack_ep0058_attempt01.hdf5",
+      "sha256": "b7816524a97edd6c748ce9e2b279f793a5a847eeed43369209cd6305d1008a5b",
+      "frames": 2220,
+      "original_frames": 2320,
+      "task": "stack",
+      "scenario_episode": 58,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 196,
+      "source_file": "stack_ep0059_attempt01.hdf5",
+      "sha256": "954794a69b109fb4dcb2d4af7cb493e1ebc76a52f84771b401ec5160060c4cd1",
+      "frames": 2132,
+      "original_frames": 2232,
+      "task": "stack",
+      "scenario_episode": 59,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 197,
+      "source_file": "stack_ep0060_attempt01.hdf5",
+      "sha256": "71d4e8f6f2832783bd92ce8720806468b319996735873f7e36da64e754cb697d",
+      "frames": 2119,
+      "original_frames": 2219,
+      "task": "stack",
+      "scenario_episode": 60,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 198,
+      "source_file": "stack_ep0061_attempt01.hdf5",
+      "sha256": "416398952136a987a64285f150745a20c60ec0796ad268b5ce954c4ff0d7af78",
+      "frames": 2038,
+      "original_frames": 2138,
+      "task": "stack",
+      "scenario_episode": 61,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 199,
+      "source_file": "stack_ep0062_attempt01.hdf5",
+      "sha256": "e1fd62990f2b77468c383eb053b7d5dae65d7d0925b4af88d7ea6bf3154caf3e",
+      "frames": 2188,
+      "original_frames": 2288,
+      "task": "stack",
+      "scenario_episode": 62,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 200,
+      "source_file": "stack_ep0063_attempt01.hdf5",
+      "sha256": "4162320a08c94e3bd81284d1e6ec8c50d71e870430a4da102c63772c411a489e",
+      "frames": 1996,
+      "original_frames": 2096,
+      "task": "stack",
+      "scenario_episode": 63,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 201,
+      "source_file": "stack_ep0064_attempt01.hdf5",
+      "sha256": "8e000e6b09e511f499261026ecd4acf4717ede38f08257b35c07aa5a10ce4e5d",
+      "frames": 2166,
+      "original_frames": 2266,
+      "task": "stack",
+      "scenario_episode": 64,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 202,
+      "source_file": "stack_ep0065_attempt01.hdf5",
+      "sha256": "319a7533f112f26807cfee7750b31794f705cde7d19c9b6db1ffab461dfb135e",
+      "frames": 2086,
+      "original_frames": 2186,
+      "task": "stack",
+      "scenario_episode": 65,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 203,
+      "source_file": "stack_ep0066_attempt01.hdf5",
+      "sha256": "40062771b9157d947865a3b722cd4e493c29475e77a495d7ed0ff035a255b51b",
+      "frames": 2122,
+      "original_frames": 2222,
+      "task": "stack",
+      "scenario_episode": 66,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 204,
+      "source_file": "stack_ep0067_attempt01.hdf5",
+      "sha256": "df45e72b611a45a15d32ad981f8976426f3fbd93300749c2f3832d6c437463cd",
+      "frames": 2017,
+      "original_frames": 2117,
+      "task": "stack",
+      "scenario_episode": 67,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 205,
+      "source_file": "stack_ep0068_attempt01.hdf5",
+      "sha256": "ad6d9afe7400e91273a7b15ef54b274a3d80631ca91d9f063a74e9d3b71fdf62",
+      "frames": 2125,
+      "original_frames": 2225,
+      "task": "stack",
+      "scenario_episode": 68,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 206,
+      "source_file": "stack_ep0069_attempt01.hdf5",
+      "sha256": "cd746d1d95f6027f423e923b47de65c660a89cde7f2597a904cf5a9096fd90d5",
+      "frames": 2058,
+      "original_frames": 2158,
+      "task": "stack",
+      "scenario_episode": 69,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 207,
+      "source_file": "stack_ep0070_attempt01.hdf5",
+      "sha256": "04cdfd3fdf203ba3cb5da1333b8f8d98a40f20fad3fe1df563cf608ae387ac40",
+      "frames": 1929,
+      "original_frames": 2029,
+      "task": "stack",
+      "scenario_episode": 70,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 208,
+      "source_file": "stack_ep0071_attempt01.hdf5",
+      "sha256": "9e01322bdf9c78a2bdcf2529a05af0a25962c17af6b0ef92591b800dbfab3fec",
+      "frames": 2082,
+      "original_frames": 2182,
+      "task": "stack",
+      "scenario_episode": 71,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 209,
+      "source_file": "stack_ep0072_attempt01.hdf5",
+      "sha256": "dbe9a3ef2c65ada9c9e117bcd7645fd02867ae5b01b606ad369bb09df1d93c37",
+      "frames": 2044,
+      "original_frames": 2144,
+      "task": "stack",
+      "scenario_episode": 72,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 210,
+      "source_file": "stack_ep0073_attempt01.hdf5",
+      "sha256": "d0f21e907f98a9419a402aee99f085ecf24fb4f77756906a4747936f5b80a6d5",
+      "frames": 2196,
+      "original_frames": 2296,
+      "task": "stack",
+      "scenario_episode": 73,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 211,
+      "source_file": "stack_ep0074_attempt01.hdf5",
+      "sha256": "ebba6cf40c587eb4a44e11946a4cfa21bbad429c67c2c1731ddec4fa33a74f52",
+      "frames": 2069,
+      "original_frames": 2169,
+      "task": "stack",
+      "scenario_episode": 74,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 212,
+      "source_file": "stack_ep0075_attempt01.hdf5",
+      "sha256": "24234ecf75c8757a11ea0149c869b5e6c8e11c3c1d7ece097d1c09ffce0b7b3f",
+      "frames": 2163,
+      "original_frames": 2263,
+      "task": "stack",
+      "scenario_episode": 75,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 213,
+      "source_file": "stack_ep0076_attempt01.hdf5",
+      "sha256": "4050a7c7d37acc4b3b16746788cc3c2ce0a1b6ff88ab1f8b46234a845bc374f2",
+      "frames": 2111,
+      "original_frames": 2211,
+      "task": "stack",
+      "scenario_episode": 76,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 214,
+      "source_file": "stack_ep0077_attempt01.hdf5",
+      "sha256": "8e9286da772d10dc6e5957a435af5b323a5436bbf3284dd3b363279dd827063c",
+      "frames": 2043,
+      "original_frames": 2143,
+      "task": "stack",
+      "scenario_episode": 77,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 215,
+      "source_file": "stack_ep0078_attempt01.hdf5",
+      "sha256": "44cf0e640c94e8dfb4366d606ab8bdbb718bf9c60bdcecc41846c1f0dab69225",
+      "frames": 2084,
+      "original_frames": 2184,
+      "task": "stack",
+      "scenario_episode": 78,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 216,
+      "source_file": "stack_ep0079_attempt01.hdf5",
+      "sha256": "20342bb2e4d129bbb53a7d02d7c1953e1d32d27a6b2f6737094cf9fd8e980c99",
+      "frames": 2294,
+      "original_frames": 2394,
+      "task": "stack",
+      "scenario_episode": 79,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 217,
+      "source_file": "stack_ep0080_attempt01.hdf5",
+      "sha256": "b287c2e056c094ed1238006b9339e84715f484ea6ba643fb744db39fe75aaf0b",
+      "frames": 2080,
+      "original_frames": 2180,
+      "task": "stack",
+      "scenario_episode": 80,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 218,
+      "source_file": "stack_ep0081_attempt01.hdf5",
+      "sha256": "71b6a6eff2f657a20b4042e36599890d4d73f0f2eeb0daf4868ea0475a01852e",
+      "frames": 2193,
+      "original_frames": 2293,
+      "task": "stack",
+      "scenario_episode": 81,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 219,
+      "source_file": "stack_ep0082_attempt01.hdf5",
+      "sha256": "9ddb783c6db2e36db3c7a9d87c81083c6b34f5120ece911d3f3814cd7deaeb55",
+      "frames": 2117,
+      "original_frames": 2217,
+      "task": "stack",
+      "scenario_episode": 82,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 220,
+      "source_file": "stack_ep0083_attempt01.hdf5",
+      "sha256": "4093a424c8d553c213abdc8b28c460d9f081bc0a3f6540090a4f4a15eb3973a0",
+      "frames": 2051,
+      "original_frames": 2151,
+      "task": "stack",
+      "scenario_episode": 83,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 221,
+      "source_file": "stack_ep0084_attempt01.hdf5",
+      "sha256": "81d5d2d174ac3b01b35cbe55003fd3133fb5219d36d98c22990f3f2008efb3c0",
+      "frames": 2154,
+      "original_frames": 2254,
+      "task": "stack",
+      "scenario_episode": 84,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 222,
+      "source_file": "stack_ep0085_attempt01.hdf5",
+      "sha256": "d3bd360c8d792f1f298cd0c88c99499b88b4a02e7f3fa2c66703d26881c62ae9",
+      "frames": 2182,
+      "original_frames": 2282,
+      "task": "stack",
+      "scenario_episode": 85,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 223,
+      "source_file": "stack_ep0086_attempt01.hdf5",
+      "sha256": "f09b5f9a8160870660a0383f17a6b5aedd43a01bdce8802c213c72f96a658988",
+      "frames": 2084,
+      "original_frames": 2184,
+      "task": "stack",
+      "scenario_episode": 86,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 224,
+      "source_file": "stack_ep0087_attempt01.hdf5",
+      "sha256": "129360bcb26d688ad73ffca13a209345c9ba3a725e900e73022bf107d00962c2",
+      "frames": 2114,
+      "original_frames": 2214,
+      "task": "stack",
+      "scenario_episode": 87,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 225,
+      "source_file": "stack_ep0088_attempt01.hdf5",
+      "sha256": "c1d509667726e160b6c2dc6a4d5fe57f992487e6ed4097efdb3280858a24b788",
+      "frames": 2149,
+      "original_frames": 2249,
+      "task": "stack",
+      "scenario_episode": 88,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 226,
+      "source_file": "stack_ep0089_attempt01.hdf5",
+      "sha256": "e6c970ca9f79ec2a8514279841e100babc2e8cf5b0a64e8febdc2dec5ba20edb",
+      "frames": 2031,
+      "original_frames": 2131,
+      "task": "stack",
+      "scenario_episode": 89,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 227,
+      "source_file": "stack_ep0090_attempt01.hdf5",
+      "sha256": "a587387f17bbf4044c2775ff4534a5a2dba43888285c6dada84e41f1f2b1cc47",
+      "frames": 2037,
+      "original_frames": 2137,
+      "task": "stack",
+      "scenario_episode": 90,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 228,
+      "source_file": "stack_ep0091_attempt01.hdf5",
+      "sha256": "42a5705f6c925b22cf0a43204375504ae51aff1e325e5862e82a6c655e79f27e",
+      "frames": 2054,
+      "original_frames": 2154,
+      "task": "stack",
+      "scenario_episode": 91,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 229,
+      "source_file": "stack_ep0092_attempt01.hdf5",
+      "sha256": "c69aa8af92a5be7142d7d1593df1b3d63bfad5481b70f28a7cffdbd4362cd576",
+      "frames": 2137,
+      "original_frames": 2237,
+      "task": "stack",
+      "scenario_episode": 92,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 230,
+      "source_file": "stack_ep0093_attempt01.hdf5",
+      "sha256": "68864aa886dc38a6021ce23da808d9f48104c21acdf5393c3d27ccd6f96892cd",
+      "frames": 2061,
+      "original_frames": 2161,
+      "task": "stack",
+      "scenario_episode": 93,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 231,
+      "source_file": "stack_ep0094_attempt01.hdf5",
+      "sha256": "feae216eaa202ffb475d7adfc97b6a9a2ec2b3e7eaf3adb04ddde9610fda9c71",
+      "frames": 2039,
+      "original_frames": 2139,
+      "task": "stack",
+      "scenario_episode": 94,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 232,
+      "source_file": "stack_ep0095_attempt01.hdf5",
+      "sha256": "f4db7982749716188308833728f520f8926827b51a1c890e73ae9549f82ea41a",
+      "frames": 2122,
+      "original_frames": 2222,
+      "task": "stack",
+      "scenario_episode": 95,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 233,
+      "source_file": "stack_ep0096_attempt01.hdf5",
+      "sha256": "25d2f571268fb1eb427b78f40fcb6dd66e5158f699558d68c7115b0496612c27",
+      "frames": 2042,
+      "original_frames": 2142,
+      "task": "stack",
+      "scenario_episode": 96,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 234,
+      "source_file": "stack_ep0097_attempt01.hdf5",
+      "sha256": "c53e9527f143986344d78f268a60219050b9cfe2c4cc5418fed1521bc4f1d7de",
+      "frames": 2202,
+      "original_frames": 2302,
+      "task": "stack",
+      "scenario_episode": 97,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 235,
+      "source_file": "stack_ep0098_attempt01.hdf5",
+      "sha256": "17b40024ba34784479f0e0d0e54b3667bf5f6c1827b6eab926ab843bd06ef2f6",
+      "frames": 2118,
+      "original_frames": 2218,
+      "task": "stack",
+      "scenario_episode": 98,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 236,
+      "source_file": "stack_ep0099_attempt01.hdf5",
+      "sha256": "848f2789d25723569c41da09c993ce026ebe2ccfc90af510a218e3b1657e30da",
+      "frames": 2247,
+      "original_frames": 2347,
+      "task": "stack",
+      "scenario_episode": 99,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 237,
+      "source_file": "stack_ep0100_attempt01.hdf5",
+      "sha256": "0ef159e8dbe39e11adc9ddc7acb7cd3ed20576d5197298e64ad5af5f1867c5f9",
+      "frames": 2145,
+      "original_frames": 2245,
+      "task": "stack",
+      "scenario_episode": 100,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 238,
+      "source_file": "stack_ep0101_attempt01.hdf5",
+      "sha256": "ff41da727d262985ffaea82e4150c9fd840e2247bdaab6c0781a628762b7d94e",
+      "frames": 2121,
+      "original_frames": 2221,
+      "task": "stack",
+      "scenario_episode": 101,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 239,
+      "source_file": "stack_ep0102_attempt01.hdf5",
+      "sha256": "0545b25fa7719f79134c46b062123ae38a660cdd794b5bdd23d543388a42b0a1",
+      "frames": 2190,
+      "original_frames": 2290,
+      "task": "stack",
+      "scenario_episode": 102,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z09",
+          "Z10"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 240,
+      "source_file": "stack_ep0103_attempt01.hdf5",
+      "sha256": "1fbfc01515216358d5fd3859e358c29cb14e2cd8b6c8b1fdbb448b32223232cf",
+      "frames": 2141,
+      "original_frames": 2241,
+      "task": "stack",
+      "scenario_episode": 103,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 241,
+      "source_file": "stack_ep0104_attempt01.hdf5",
+      "sha256": "7d731c195f6e6b21ae457d1fa29cf74423640ae6a4e50ec5c085182b3ce8cefa",
+      "frames": 2087,
+      "original_frames": 2187,
+      "task": "stack",
+      "scenario_episode": 104,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 242,
+      "source_file": "stack_ep0105_attempt01.hdf5",
+      "sha256": "c04c0fadb9e450393f059e7f849e884b3edf3f25491311400efda17ef2ab855b",
+      "frames": 2041,
+      "original_frames": 2141,
+      "task": "stack",
+      "scenario_episode": 105,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 243,
+      "source_file": "stack_ep0106_attempt01.hdf5",
+      "sha256": "3b851ea882272415ca9ddd05f0d28c12bf6966ed9281c22eccd24d5d967ce655",
+      "frames": 2248,
+      "original_frames": 2348,
+      "task": "stack",
+      "scenario_episode": 106,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 244,
+      "source_file": "stack_ep0107_attempt01.hdf5",
+      "sha256": "cc61641af92e11c66f314001b452de02ee65a715a17ba329baa9e2e7218e59d3",
+      "frames": 2091,
+      "original_frames": 2191,
+      "task": "stack",
+      "scenario_episode": 107,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 245,
+      "source_file": "stack_ep0108_attempt01.hdf5",
+      "sha256": "0e79e28466a7f2aeea2d807f73af8e12fd6cfcf5daa36c134666de259e280e63",
+      "frames": 2074,
+      "original_frames": 2174,
+      "task": "stack",
+      "scenario_episode": 108,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 246,
+      "source_file": "stack_ep0109_attempt01.hdf5",
+      "sha256": "bb4f51720b3ab951d43d2e9378da5b7ba1ce2ad81004ce4f31daa8b35b7e13db",
+      "frames": 2149,
+      "original_frames": 2249,
+      "task": "stack",
+      "scenario_episode": 109,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 247,
+      "source_file": "stack_ep0110_attempt01.hdf5",
+      "sha256": "7f5da3e2184f1d4312973381f45d5ff76577df6857edb4484f1d508a0b11d011",
+      "frames": 2207,
+      "original_frames": 2307,
+      "task": "stack",
+      "scenario_episode": 110,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 248,
+      "source_file": "stack_ep0111_attempt01.hdf5",
+      "sha256": "8d58ea018e61fd6cc2c6cd85e0b5f04210753fbb5217057b2cd04138233fe09c",
+      "frames": 2095,
+      "original_frames": 2195,
+      "task": "stack",
+      "scenario_episode": 111,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 249,
+      "source_file": "stack_ep0112_attempt01.hdf5",
+      "sha256": "e63c467f61dc07ba4295e0e76660a2bae93390371d3e906cb5f96f594ecf5709",
+      "frames": 2196,
+      "original_frames": 2296,
+      "task": "stack",
+      "scenario_episode": 112,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 250,
+      "source_file": "stack_ep0113_attempt01.hdf5",
+      "sha256": "0c61fd7c7c1114ad2114f59d846455b6ae296d6d2639a9ede0a16cba95ddadfb",
+      "frames": 2047,
+      "original_frames": 2147,
+      "task": "stack",
+      "scenario_episode": 113,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 251,
+      "source_file": "stack_ep0114_attempt01.hdf5",
+      "sha256": "35e2402bb0b3ab95b89251bc4abfaf2ceac965fc1cfe4d3d2142902c2659fd8c",
+      "frames": 2127,
+      "original_frames": 2227,
+      "task": "stack",
+      "scenario_episode": 114,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 252,
+      "source_file": "stack_ep0115_attempt01.hdf5",
+      "sha256": "b1c7d1ba92ed61ed5a9f4aa5d9b2c35f3cdb3fb051b03689495f7a3d34757206",
+      "frames": 2016,
+      "original_frames": 2116,
+      "task": "stack",
+      "scenario_episode": 115,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 253,
+      "source_file": "stack_ep0116_attempt01.hdf5",
+      "sha256": "353bcb02cc71929b8e1bda91689ddf79fbe8b9257cec9447ee099680152d8673",
+      "frames": 2164,
+      "original_frames": 2264,
+      "task": "stack",
+      "scenario_episode": 116,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 254,
+      "source_file": "stack_ep0117_attempt01.hdf5",
+      "sha256": "f552e09fee06d9631e19570c669749fad8f354776449cf68772dc3fa9485c0c9",
+      "frames": 2038,
+      "original_frames": 2138,
+      "task": "stack",
+      "scenario_episode": 117,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 255,
+      "source_file": "stack_ep0118_attempt01.hdf5",
+      "sha256": "8585ceab2c61f76f25917de10205bafe8e34fd2a958655c152bc2acc42d266e1",
+      "frames": 2137,
+      "original_frames": 2237,
+      "task": "stack",
+      "scenario_episode": 118,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 256,
+      "source_file": "stack_ep0119_attempt01.hdf5",
+      "sha256": "780206cc3e9df7fdcca163111f47e76f5a5037dee4ff4a4a2cf9bcfa03628549",
+      "frames": 2135,
+      "original_frames": 2235,
+      "task": "stack",
+      "scenario_episode": 119,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 257,
+      "source_file": "stack_ep0120_attempt01.hdf5",
+      "sha256": "9523dac536a883789d4aa0e0a0fa0ff27dca373d1ec230365392a78e3234235d",
+      "frames": 2195,
+      "original_frames": 2295,
+      "task": "stack",
+      "scenario_episode": 120,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 258,
+      "source_file": "stack_ep0121_attempt01.hdf5",
+      "sha256": "da5b6771f5a2e6d2be0531a61dbc09a51884afb3d3cd49b75562e55647edadcf",
+      "frames": 2141,
+      "original_frames": 2241,
+      "task": "stack",
+      "scenario_episode": 121,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 259,
+      "source_file": "stack_ep0122_attempt01.hdf5",
+      "sha256": "d47a72564e85b344e139f3f6591fcca98b99a2fb0564639572216143af60f926",
+      "frames": 1992,
+      "original_frames": 2092,
+      "task": "stack",
+      "scenario_episode": 122,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 260,
+      "source_file": "stack_ep0123_attempt01.hdf5",
+      "sha256": "7938849824a264857fd9516b1d3b55d9c2366367a074578d7355285a1e44c0a0",
+      "frames": 2206,
+      "original_frames": 2306,
+      "task": "stack",
+      "scenario_episode": 123,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 261,
+      "source_file": "stack_ep0124_attempt01.hdf5",
+      "sha256": "a65e418e43cfb8bb95bc548fc280e894ee3ea41150ed78e06c7694d8c5e35269",
+      "frames": 2292,
+      "original_frames": 2392,
+      "task": "stack",
+      "scenario_episode": 124,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 262,
+      "source_file": "stack_ep0125_attempt01.hdf5",
+      "sha256": "b9dface7a8bc3e1ffe491d5e2dbd880304e8f9a640b6a9429ce680e3110c6da3",
+      "frames": 2113,
+      "original_frames": 2213,
+      "task": "stack",
+      "scenario_episode": 125,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 263,
+      "source_file": "stack_ep0126_attempt01.hdf5",
+      "sha256": "c8de627fba0d5a307fb962f67f13d63e6ca59f85a3a983ee35009ec1bba81ca3",
+      "frames": 2116,
+      "original_frames": 2216,
+      "task": "stack",
+      "scenario_episode": 126,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 264,
+      "source_file": "stack_ep0127_attempt01.hdf5",
+      "sha256": "e64995c7565ca94aef82a78d2306bfc82d92657738d0ecf3c868379f3f3548da",
+      "frames": 2098,
+      "original_frames": 2198,
+      "task": "stack",
+      "scenario_episode": 127,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 265,
+      "source_file": "stack_ep0128_attempt01.hdf5",
+      "sha256": "d27aef0ed84c7c8947aba7ad7abe2fcafb3a9cabfb89f386d01cad6169007af3",
+      "frames": 2040,
+      "original_frames": 2140,
+      "task": "stack",
+      "scenario_episode": 128,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 266,
+      "source_file": "stack_ep0129_attempt01.hdf5",
+      "sha256": "08da8c03e0db07ffa3a7700d1fd8c8c49a08cd9dcf8c81fdf3c6c03e76c6b0a3",
+      "frames": 2110,
+      "original_frames": 2210,
+      "task": "stack",
+      "scenario_episode": 129,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 267,
+      "source_file": "stack_ep0130_attempt01.hdf5",
+      "sha256": "8379fb9016aa7e384ac78263f7f23cfc03993b53b9421931c17d1349e51bcb74",
+      "frames": 2130,
+      "original_frames": 2230,
+      "task": "stack",
+      "scenario_episode": 130,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 268,
+      "source_file": "stack_ep0131_attempt01.hdf5",
+      "sha256": "913002a0c5aa255a9ad4699d0906b19d95a2390bdcfeacfb31fe198dee3cea07",
+      "frames": 2214,
+      "original_frames": 2314,
+      "task": "stack",
+      "scenario_episode": 131,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 269,
+      "source_file": "stack_ep0132_attempt01.hdf5",
+      "sha256": "8bc5162baef312f0e98a0799f52871efd19c320ab3f6fc787c9846fc5ae3bde8",
+      "frames": 2078,
+      "original_frames": 2178,
+      "task": "stack",
+      "scenario_episode": 132,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 270,
+      "source_file": "stack_ep0133_attempt01.hdf5",
+      "sha256": "b2c5c80340e43198af9e13360eab3d1a136df56a4029252a995c73b25c2e6ba6",
+      "frames": 2040,
+      "original_frames": 2140,
+      "task": "stack",
+      "scenario_episode": 133,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 271,
+      "source_file": "stack_ep0134_attempt01.hdf5",
+      "sha256": "0b2a17f714851751a710508b7500e1a9574995ca71bab824b9661f0fea21a935",
+      "frames": 2091,
+      "original_frames": 2191,
+      "task": "stack",
+      "scenario_episode": 134,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 272,
+      "source_file": "stack_ep0135_attempt01.hdf5",
+      "sha256": "1bc8c0435b3fd2efe9a83481026fe21269567bd61657d6bf2a92215918d12005",
+      "frames": 1919,
+      "original_frames": 2019,
+      "task": "stack",
+      "scenario_episode": 135,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 273,
+      "source_file": "stack_ep0136_attempt01.hdf5",
+      "sha256": "31bc1b054d6ae72197e5b1e9c43f4477492b970d9a9151e2126155ed8eb03029",
+      "frames": 2053,
+      "original_frames": 2153,
+      "task": "stack",
+      "scenario_episode": 136,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z01",
+          "Z02"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 274,
+      "source_file": "stack_ep0137_attempt01.hdf5",
+      "sha256": "15444af7ffef5b33bb19306b45df52402f56f056ff1aabbb999e6ffd921d3110",
+      "frames": 2054,
+      "original_frames": 2154,
+      "task": "stack",
+      "scenario_episode": 137,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": -90.0,
+        "grasp_yaw_zones": [
+          "Z09",
+          "Z10"
+        ],
+        "stack_release_clearance": 0.001
+      }
+    },
+    {
+      "episode_index": 275,
+      "source_file": "stack_ep0138_attempt01.hdf5",
+      "sha256": "c6c0e2d95c9a9e708e7c7bf3d614919681e889e05dda878e6d921c1f6f3882a3",
+      "frames": 1982,
+      "original_frames": 2082,
+      "task": "stack",
+      "scenario_episode": 138,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top.",
+      "collector_settings": {
+        "grasp_yaw_degrees": 0.0,
+        "grasp_yaw_zones": [],
+        "stack_release_clearance": 0.001
+      }
+    }
+  ],
+  "camera_mapping": {
+    "observation.images.camera1": "agentview_image",
+    "observation.images.camera2": "robot0_eye_in_hand_image"
+  },
+  "fps": 20,
+  "action_semantics": "relative OSC pose6 + gripper; +1 close",
+  "trim": "only final stability_check suffix",
+  "image_encoding": "H264 CRF0 YUV444; RGB conversion may round pixels",
+  "raw_preserved": true,
+  "protocol": {
+    "generator": "CSV scripted physics expert; no learned policy; no post-reset state forcing",
+    "scenario_mode": true,
+    "fps": 20,
+    "cameras": [
+      "agentview",
+      "robot0_eye_in_hand"
+    ],
+    "image_size": 512,
+    "image_transform": "vertical flip",
+    "physics_only": false,
+    "physics_gate": true,
+    "micro_mm": 2.0,
+    "micro_camera": "agentview",
+    "seed": 20261117,
+    "state": "eef xyz + axisangle + two gripper joints",
+    "action": "relative OSC pose6 + gripper; +1 close",
+    "acceptance": "five placements in CSV order;5s stable <=2mm;final retreat>=10cm",
+    "config_sha256": "f053ea992f15df24502d3a587846ddfa9a355d037772bd4cf7bf3a19601b0323",
+    "csv_sha256": [
+      "a56f417afa44c22a9bd4bccfde4ae83cb16e126610a2f80898eaa6dab125eb2b",
+      "5b5fe49bc76de8efeb5f9d1803653b3650125d1e3fe955827e0d1b4eec8d9227"
+    ],
+    "grid_sha256": "590b4b40ab385737b6e8e3d84f72b73937900a21161c209e7402ff8e2f1ba18f",
+    "versions": {
+      "robosuite": "1.4.0",
+      "mujoco": "3.8.1",
+      "h5py": "3.16.0"
+    },
+    "merged_sources": [
+      {
+        "path": "/home/eslab/lerobot/var/custom_goal_pair/collection_75mm_276",
+        "protocol": {
+          "generator": "CSV scripted physics expert; no learned policy; no post-reset state forcing",
+          "scenario_mode": true,
+          "fps": 20,
+          "cameras": [
+            "agentview",
+            "robot0_eye_in_hand"
+          ],
+          "image_size": 512,
+          "image_transform": "vertical flip",
+          "physics_only": false,
+          "physics_gate": true,
+          "micro_mm": 2.0,
+          "micro_camera": "agentview",
+          "seed": 20261117,
+          "state": "eef xyz + axisangle + two gripper joints",
+          "action": "relative OSC pose6 + gripper; +1 close",
+          "acceptance": "five placements in CSV order;5s stable <=2mm;final retreat>=10cm",
+          "config_sha256": "f053ea992f15df24502d3a587846ddfa9a355d037772bd4cf7bf3a19601b0323",
+          "csv_sha256": [
+            "a56f417afa44c22a9bd4bccfde4ae83cb16e126610a2f80898eaa6dab125eb2b",
+            "5b5fe49bc76de8efeb5f9d1803653b3650125d1e3fe955827e0d1b4eec8d9227"
+          ],
+          "grid_sha256": "590b4b40ab385737b6e8e3d84f72b73937900a21161c209e7402ff8e2f1ba18f",
+          "source_sha256": {
+            "collect_grid_scenarios.py": "61bff0d1d51f9027c6a86e007387e0e0c2522e8dc6df1c3e1a635211a6fcb6ff",
+            "scenario_layout.py": "78a108e8c12504911b06caf501bd421d9de92d1f9a70344cc5487bf4510a1c06",
+            "five_block_goal_pair.py": "ff46267191f1c406d021f7a1686d8c25687748e4b590b2c1175279c95838ef5c",
+            "collect_five_block_demos.py": "08bb3a221739c0390775ad8fe50186dbe8aee0f39fb7bd56a48eccb21de2c86c",
+            "collect_custom_goal_pair.py": "d36700ec89dd062ac19dc4ea40a001877deaabc4c87b778f052a7a4706971511",
+            "grid_zones.py": "5cc01412f9fbab712845c80b436566b85041acc569b60b859b0ca99fb9390662",
+            "grid_zone_overlay.py": "5be0424165832f2a873b5a3f136e5ab89bc15a11cb4609de25d568a4df9f4244"
+          },
+          "versions": {
+            "robosuite": "1.4.0",
+            "mujoco": "3.8.1",
+            "h5py": "3.16.0"
+          }
+        },
+        "accepted_sha256": "c446e8c6176c1ca69de3adbd777dbf6ef8f119198fdd115b871de45bb725414c"
+      },
+      {
+        "path": "/home/eslab/lerobot/var/custom_goal_pair/collection_75mm_supplement",
+        "protocol": {
+          "generator": "CSV scripted physics expert; no learned policy; no post-reset state forcing",
+          "scenario_mode": true,
+          "fps": 20,
+          "cameras": [
+            "agentview",
+            "robot0_eye_in_hand"
+          ],
+          "image_size": 512,
+          "image_transform": "vertical flip",
+          "physics_only": false,
+          "physics_gate": true,
+          "grasp_yaw_degrees": -90.0,
+          "grasp_yaw_zones": [
+            "Z01",
+            "Z02"
+          ],
+          "stack_release_clearance": 0.001,
+          "recovery_parent": {
+            "path": "/home/eslab/lerobot/var/custom_goal_pair/collection_75mm_276",
+            "accepted_count": 221,
+            "accepted_sha256": "c446e8c6176c1ca69de3adbd777dbf6ef8f119198fdd115b871de45bb725414c",
+            "summary_sha256": "42300405f86244d839a046990865cd4d7b7a9613849eb8b8920e8919ac6d329a"
+          },
+          "micro_mm": 2.0,
+          "micro_camera": "agentview",
+          "seed": 20261117,
+          "state": "eef xyz + axisangle + two gripper joints",
+          "action": "relative OSC pose6 + gripper; +1 close",
+          "acceptance": "five placements in CSV order;5s stable <=2mm;final retreat>=10cm",
+          "config_sha256": "f053ea992f15df24502d3a587846ddfa9a355d037772bd4cf7bf3a19601b0323",
+          "csv_sha256": [
+            "a56f417afa44c22a9bd4bccfde4ae83cb16e126610a2f80898eaa6dab125eb2b",
+            "5b5fe49bc76de8efeb5f9d1803653b3650125d1e3fe955827e0d1b4eec8d9227"
+          ],
+          "grid_sha256": "590b4b40ab385737b6e8e3d84f72b73937900a21161c209e7402ff8e2f1ba18f",
+          "source_sha256": {
+            "collect_grid_scenarios.py": "06d039f1e3baaef896635b29a8722e573293833d16d0af0c3660083fe8a4cfc2",
+            "scenario_layout.py": "78a108e8c12504911b06caf501bd421d9de92d1f9a70344cc5487bf4510a1c06",
+            "five_block_goal_pair.py": "ff46267191f1c406d021f7a1686d8c25687748e4b590b2c1175279c95838ef5c",
+            "collect_five_block_demos.py": "4437c941274cb5eb8915e62e2cd68b39d0e7bfa9d8050cb3d3a94f2f177ae7ff",
+            "collect_custom_goal_pair.py": "d36700ec89dd062ac19dc4ea40a001877deaabc4c87b778f052a7a4706971511",
+            "grid_zones.py": "5cc01412f9fbab712845c80b436566b85041acc569b60b859b0ca99fb9390662",
+            "grid_zone_overlay.py": "5be0424165832f2a873b5a3f136e5ab89bc15a11cb4609de25d568a4df9f4244"
+          },
+          "versions": {
+            "robosuite": "1.4.0",
+            "mujoco": "3.8.1",
+            "h5py": "3.16.0"
+          }
+        },
+        "accepted_sha256": "c6293299e4745d842cf6f961d3ceb90d21025ca6cafab9b31f43bdbd718acc68"
+      },
+      {
+        "path": "/home/eslab/lerobot/var/custom_goal_pair/collection_75mm_stack_supplement",
+        "protocol": {
+          "generator": "CSV scripted physics expert; no learned policy; no post-reset state forcing",
+          "scenario_mode": true,
+          "fps": 20,
+          "cameras": [
+            "agentview",
+            "robot0_eye_in_hand"
+          ],
+          "image_size": 512,
+          "image_transform": "vertical flip",
+          "physics_only": false,
+          "physics_gate": true,
+          "grasp_yaw_degrees": -90.0,
+          "grasp_yaw_zones": [
+            "Z09",
+            "Z10"
+          ],
+          "stack_release_clearance": 0.001,
+          "recovery_parent": {
+            "path": "/home/eslab/lerobot/var/custom_goal_pair/collection_75mm_276",
+            "accepted_count": 221,
+            "accepted_sha256": "c446e8c6176c1ca69de3adbd777dbf6ef8f119198fdd115b871de45bb725414c",
+            "summary_sha256": "42300405f86244d839a046990865cd4d7b7a9613849eb8b8920e8919ac6d329a"
+          },
+          "micro_mm": 2.0,
+          "micro_camera": "agentview",
+          "seed": 20261117,
+          "state": "eef xyz + axisangle + two gripper joints",
+          "action": "relative OSC pose6 + gripper; +1 close",
+          "acceptance": "five placements in CSV order;5s stable <=2mm;final retreat>=10cm",
+          "config_sha256": "f053ea992f15df24502d3a587846ddfa9a355d037772bd4cf7bf3a19601b0323",
+          "csv_sha256": [
+            "a56f417afa44c22a9bd4bccfde4ae83cb16e126610a2f80898eaa6dab125eb2b",
+            "5b5fe49bc76de8efeb5f9d1803653b3650125d1e3fe955827e0d1b4eec8d9227"
+          ],
+          "grid_sha256": "590b4b40ab385737b6e8e3d84f72b73937900a21161c209e7402ff8e2f1ba18f",
+          "source_sha256": {
+            "collect_grid_scenarios.py": "06d039f1e3baaef896635b29a8722e573293833d16d0af0c3660083fe8a4cfc2",
+            "scenario_layout.py": "78a108e8c12504911b06caf501bd421d9de92d1f9a70344cc5487bf4510a1c06",
+            "five_block_goal_pair.py": "ff46267191f1c406d021f7a1686d8c25687748e4b590b2c1175279c95838ef5c",
+            "collect_five_block_demos.py": "4437c941274cb5eb8915e62e2cd68b39d0e7bfa9d8050cb3d3a94f2f177ae7ff",
+            "collect_custom_goal_pair.py": "d36700ec89dd062ac19dc4ea40a001877deaabc4c87b778f052a7a4706971511",
+            "grid_zones.py": "5cc01412f9fbab712845c80b436566b85041acc569b60b859b0ca99fb9390662",
+            "grid_zone_overlay.py": "5be0424165832f2a873b5a3f136e5ab89bc15a11cb4609de25d568a4df9f4244"
+          },
+          "versions": {
+            "robosuite": "1.4.0",
+            "mujoco": "3.8.1",
+            "h5py": "3.16.0"
+          }
+        },
+        "accepted_sha256": "45091880aa7808943fb8e144ce1c072a1ee61e28d58db66049512de3a3ca48dc"
+      },
+      {
+        "path": "/home/eslab/lerobot/var/custom_goal_pair/collection_75mm_slot_final",
+        "protocol": {
+          "generator": "CSV scripted physics expert; no learned policy; no post-reset state forcing",
+          "scenario_mode": true,
+          "fps": 20,
+          "cameras": [
+            "agentview",
+            "robot0_eye_in_hand"
+          ],
+          "image_size": 512,
+          "image_transform": "vertical flip",
+          "physics_only": false,
+          "physics_gate": true,
+          "grasp_yaw_degrees": -90.0,
+          "grasp_yaw_zones": [
+            "Z01",
+            "Z02"
+          ],
+          "stack_release_clearance": 0.001,
+          "recovery_parent": {
+            "path": "/home/eslab/lerobot/var/custom_goal_pair/collection_75mm_supplement",
+            "accepted_count": 45,
+            "accepted_sha256": "c6293299e4745d842cf6f961d3ceb90d21025ca6cafab9b31f43bdbd718acc68",
+            "summary_sha256": "191f54b73b510a3598f33f0be43b09ff840a6fc7f43b005731232988dacfd909"
+          },
+          "slot_placement_yaw_degrees": 90.0,
+          "micro_mm": 2.0,
+          "micro_camera": "agentview",
+          "seed": 20261117,
+          "state": "eef xyz + axisangle + two gripper joints",
+          "action": "relative OSC pose6 + gripper; +1 close",
+          "acceptance": "five placements in CSV order;5s stable <=2mm;final retreat>=10cm",
+          "config_sha256": "f053ea992f15df24502d3a587846ddfa9a355d037772bd4cf7bf3a19601b0323",
+          "csv_sha256": [
+            "a56f417afa44c22a9bd4bccfde4ae83cb16e126610a2f80898eaa6dab125eb2b",
+            "5b5fe49bc76de8efeb5f9d1803653b3650125d1e3fe955827e0d1b4eec8d9227"
+          ],
+          "grid_sha256": "590b4b40ab385737b6e8e3d84f72b73937900a21161c209e7402ff8e2f1ba18f",
+          "source_sha256": {
+            "collect_grid_scenarios.py": "286803c175cb7ca45c09c7b9ee523c7f0089811ec9c941463b20350cc4e224c5",
+            "scenario_layout.py": "78a108e8c12504911b06caf501bd421d9de92d1f9a70344cc5487bf4510a1c06",
+            "five_block_goal_pair.py": "ff46267191f1c406d021f7a1686d8c25687748e4b590b2c1175279c95838ef5c",
+            "collect_five_block_demos.py": "a573bc66fcbee8fed261fde9994d9d12ac57c64873a57fa0f50b3abd911317cf",
+            "collect_custom_goal_pair.py": "d36700ec89dd062ac19dc4ea40a001877deaabc4c87b778f052a7a4706971511",
+            "grid_zones.py": "5cc01412f9fbab712845c80b436566b85041acc569b60b859b0ca99fb9390662",
+            "grid_zone_overlay.py": "5be0424165832f2a873b5a3f136e5ab89bc15a11cb4609de25d568a4df9f4244"
+          },
+          "versions": {
+            "robosuite": "1.4.0",
+            "mujoco": "3.8.1",
+            "h5py": "3.16.0"
+          }
+        },
+        "accepted_sha256": "629d031363f986352189d908a8bab7316a826ab1a0c26afdb4eb6fe6a5bbd027"
+      }
+    ]
+  },
+  "scene_config": {
+    "name": "panda_five_block_slot_stack_v1",
+    "table_size": [
+      0.8,
+      0.8,
+      0.05
+    ],
+    "table_z": 0.8,
+    "block_size": [
+      0.04,
+      0.04,
+      0.02
+    ],
+    "target_center": [
+      -0.1,
+      0.0
+    ],
+    "target_inner_size": [
+      0.1,
+      0.2
+    ],
+    "target_border_width": 0.02,
+    "slot_size": [
+      0.048,
+      0.048
+    ],
+    "show_slot_markers": false,
+    "show_stack_marker": false,
+    "colors": {
+      "red": [
+        0.8,
+        0.04,
+        0.04,
+        1.0
+      ],
+      "yellow": [
+        0.95,
+        0.72,
+        0.04,
+        1.0
+      ],
+      "wood": [
+        0.62,
+        0.43,
+        0.25,
+        1.0
+      ],
+      "green": [
+        0.04,
+        0.42,
+        0.12,
+        1.0
+      ],
+      "blue": [
+        0.05,
+        0.1,
+        0.65,
+        1.0
+      ]
+    },
+    "order": [
+      "red",
+      "yellow",
+      "wood",
+      "green",
+      "blue"
+    ],
+    "scenario_order_mode": "fixed",
+    "slot_offsets": [
+      [
+        0.025,
+        0.07
+      ],
+      [
+        0.025,
+        0.0
+      ],
+      [
+        0.025,
+        -0.07
+      ],
+      [
+        -0.025,
+        0.04
+      ],
+      [
+        -0.025,
+        -0.04
+      ]
+    ],
+    "spawn_bounds": [
+      [
+        -0.18,
+        -0.18
+      ],
+      [
+        0.09,
+        0.18
+      ]
+    ],
+    "spawn_min_center_distance": 0.075,
+    "spawn_goal_clearance": 0.045,
+    "yaw_range_degrees": [
+      -15,
+      15
+    ],
+    "prompts": {
+      "slot": "place the red, yellow, wooden, green, and blue blocks in their matching slots without overlap, in that order",
+      "stack": "stack the red, yellow, wooden, green, and blue blocks at the center of the target area, in that order"
+    },
+    "spawn_mode": "grid",
+    "show_zone_overlay": false,
+    "distractor_count": 0,
+    "grid_zones": {
+      "size_factor": 2.0,
+      "camera_names": [
+        "agentview"
+      ],
+      "fov_margin_fraction": 0.02,
+      "max_offset": 0.006,
+      "min_center_distance": 0.075,
+      "layout": "target_border",
+      "target_clearance": 0.005,
+      "reach_sampling": "spawn_envelope",
+      "controller_validation": false
+    }
+  }
+}

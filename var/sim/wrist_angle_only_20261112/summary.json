@@ -1,0 +1,8 @@
+{
+  "mean_initial_corner_px_before": 166.8433127081913,
+  "mean_initial_corner_px_after": 48.912669861872125,
+  "check_initial_corner_px_before": 171.221673908552,
+  "check_initial_corner_px_after": 50.23654451704845,
+  "adopted": false,
+  "conclusion": "Initial target corners improve but fixed finger alignment visually worsens in initial, pregrasp and release poses. Orientation-only fit does not calibrate camera. Joint offsets, camera translation and fovy are fixed; these constraints can themselves be wrong. No policy inference or rollout success test."
+}

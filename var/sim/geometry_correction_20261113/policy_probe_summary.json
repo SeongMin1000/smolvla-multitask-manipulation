@@ -1,0 +1,146 @@
+[
+  {
+    "episode": 353,
+    "stage": "initial",
+    "condition": "before",
+    "mae_first5_deg": 1.4444524331092834,
+    "commonFK_dz40_cm": -3.5368150585819365,
+    "commonFK_height_error_cm": 0.6393651553340445
+  },
+  {
+    "episode": 353,
+    "stage": "initial",
+    "condition": "after",
+    "mae_first5_deg": 1.47771586449941,
+    "commonFK_dz40_cm": -3.2501108334059237,
+    "commonFK_height_error_cm": 0.9260693805100568
+  },
+  {
+    "episode": 353,
+    "stage": "pickup",
+    "condition": "before",
+    "mae_first5_deg": 4.603537765502931,
+    "commonFK_dz40_cm": 9.829272473837497,
+    "commonFK_height_error_cm": 0.5803637488698227
+  },
+  {
+    "episode": 353,
+    "stage": "pickup",
+    "condition": "after",
+    "mae_first5_deg": 4.211438006083171,
+    "commonFK_dz40_cm": 9.424976360607458,
+    "commonFK_height_error_cm": 0.6823177847968728
+  },
+  {
+    "episode": 353,
+    "stage": "release",
+    "condition": "before",
+    "mae_first5_deg": 5.324245150138934,
+    "commonFK_dz40_cm": 6.240694935667079,
+    "commonFK_height_error_cm": 5.055973038575986
+  },
+  {
+    "episode": 353,
+    "stage": "release",
+    "condition": "after",
+    "mae_first5_deg": 6.0861234087347995,
+    "commonFK_dz40_cm": 3.5430997361841015,
+    "commonFK_height_error_cm": 7.753568238058967
+  },
+  {
+    "episode": 372,
+    "stage": "initial",
+    "condition": "before",
+    "mae_first5_deg": 5.261697700683027,
+    "commonFK_dz40_cm": -0.06547806237964433,
+    "commonFK_height_error_cm": 2.8751853794474904
+  },
+  {
+    "episode": 372,
+    "stage": "initial",
+    "condition": "after",
+    "mae_first5_deg": 3.602906121034175,
+    "commonFK_dz40_cm": -0.6159068796687853,
+    "commonFK_height_error_cm": 2.324756562158349
+  },
+  {
+    "episode": 372,
+    "stage": "pickup",
+    "condition": "before",
+    "mae_first5_deg": 6.219117696126301,
+    "commonFK_dz40_cm": 3.754531842204321,
+    "commonFK_height_error_cm": 7.1204250690041535
+  },
+  {
+    "episode": 372,
+    "stage": "pickup",
+    "condition": "after",
+    "mae_first5_deg": 5.215853444417317,
+    "commonFK_dz40_cm": 8.778028547759801,
+    "commonFK_height_error_cm": 2.0969283634486744
+  },
+  {
+    "episode": 372,
+    "stage": "release",
+    "condition": "before",
+    "mae_first5_deg": 9.186966380443424,
+    "commonFK_dz40_cm": 6.540711219314214,
+    "commonFK_height_error_cm": 6.623143878408928
+  },
+  {
+    "episode": 372,
+    "stage": "release",
+    "condition": "after",
+    "mae_first5_deg": 12.318588362707446,
+    "commonFK_dz40_cm": -0.9171710616831362,
+    "commonFK_height_error_cm": 12.288823512869188
+  },
+  {
+    "episode": "all",
+    "stage": "initial",
+    "condition": "before",
+    "mae_first5_deg": 3.3530750668961553,
+    "commonFK_dz40_cm": -1.8011465604807906,
+    "commonFK_height_error_cm": 1.7572752673907674
+  },
+  {
+    "episode": "all",
+    "stage": "initial",
+    "condition": "after",
+    "mae_first5_deg": 2.5403109927667926,
+    "commonFK_dz40_cm": -1.9330088565373542,
+    "commonFK_height_error_cm": 1.6254129713342031
+  },
+  {
+    "episode": "all",
+    "stage": "pickup",
+    "condition": "before",
+    "mae_first5_deg": 5.411327730814617,
+    "commonFK_dz40_cm": 6.791902158020908,
+    "commonFK_height_error_cm": 3.8503944089369884
+  },
+  {
+    "episode": "all",
+    "stage": "pickup",
+    "condition": "after",
+    "mae_first5_deg": 4.713645725250244,
+    "commonFK_dz40_cm": 9.10150245418363,
+    "commonFK_height_error_cm": 1.3896230741227737
+  },
+  {
+    "episode": "all",
+    "stage": "release",
+    "condition": "before",
+    "mae_first5_deg": 7.255605765291179,
+    "commonFK_dz40_cm": 6.390703077490648,
+    "commonFK_height_error_cm": 5.839558458492456
+  },
+  {
+    "episode": "all",
+    "stage": "release",
+    "condition": "after",
+    "mae_first5_deg": 9.202355885721124,
+    "commonFK_dz40_cm": 1.3129643372504827,
+    "commonFK_height_error_cm": 10.021195875464079
+  }
+]

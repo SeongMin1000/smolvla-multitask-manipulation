@@ -1,0 +1,595 @@
+{
+  "latest_launch_directories": [
+    "viewer_20261103_121122_2121049",
+    "viewer_20261103_121142_2121157"
+  ],
+  "same_pinned_865_and_processor": true,
+  "current_offsets": [
+    0,
+    0,
+    0,
+    0,
+    -90
+  ],
+  "prior_improved_offsets": [
+    1.2127882262364549,
+    9.096430301194564,
+    -2.239135737044574,
+    0.7523288279054131,
+    -86.02887478175475
+  ],
+  "current_locked_top_preserved": true,
+  "world_jaw_physics_preserved": true,
+  "source_data": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017",
+  "block_poses": "Same frozen initial poses inferred from original Top calibration for both cases; current camera not used to relocate blocks",
+  "counts": {
+    "current": 3,
+    "restored_offsets": 13
+  },
+  "denominator": 15,
+  "rows": [
+    {
+      "episode": 20,
+      "case": "current",
+      "length": 1568,
+      "stable_lifts": 1,
+      "colors": [
+        {
+          "color": "red",
+          "close": 126,
+          "opening": 219,
+          "stable_lift": true,
+          "max_z_cm": 17.086661932079924
+        },
+        {
+          "color": "yellow",
+          "close": 405,
+          "opening": 634,
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985382
+        },
+        {
+          "color": "wood",
+          "close": 708,
+          "opening": 833,
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985384
+        },
+        {
+          "color": "green",
+          "close": 1076,
+          "opening": 1176,
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985384
+        },
+        {
+          "color": "blue",
+          "close": 1373,
+          "opening": 1487,
+          "stable_lift": false,
+          "max_z_cm": 2.0366623379859616
+        }
+      ]
+    },
+    {
+      "episode": 20,
+      "case": "restored_offsets",
+      "length": 1568,
+      "stable_lifts": 5,
+      "colors": [
+        {
+          "color": "red",
+          "close": 126,
+          "opening": 219,
+          "stable_lift": true,
+          "max_z_cm": 14.590198467158878
+        },
+        {
+          "color": "yellow",
+          "close": 405,
+          "opening": 634,
+          "stable_lift": true,
+          "max_z_cm": 13.575871142835844
+        },
+        {
+          "color": "wood",
+          "close": 708,
+          "opening": 833,
+          "stable_lift": true,
+          "max_z_cm": 16.938025747190526
+        },
+        {
+          "color": "green",
+          "close": 1076,
+          "opening": 1176,
+          "stable_lift": true,
+          "max_z_cm": 10.009431149924664
+        },
+        {
+          "color": "blue",
+          "close": 1373,
+          "opening": 1487,
+          "stable_lift": true,
+          "max_z_cm": 10.818840384789933
+        }
+      ]
+    },
+    {
+      "episode": 380,
+      "case": "current",
+      "length": 2054,
+      "stable_lifts": 1,
+      "colors": [
+        {
+          "color": "red",
+          "close": 139,
+          "opening": 345,
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985378
+        },
+        {
+          "color": "yellow",
+          "close": 579,
+          "opening": 804,
+          "stable_lift": true,
+          "max_z_cm": 18.887221450154602
+        },
+        {
+          "color": "wood",
+          "close": 999,
+          "opening": 1181,
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985384
+        },
+        {
+          "color": "green",
+          "close": 1373,
+          "opening": 1567,
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985384
+        },
+        {
+          "color": "blue",
+          "close": 1776,
+          "opening": 1969,
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985385
+        }
+      ]
+    },
+    {
+      "episode": 380,
+      "case": "restored_offsets",
+      "length": 2054,
+      "stable_lifts": 3,
+      "colors": [
+        {
+          "color": "red",
+          "close": 139,
+          "opening": 345,
+          "stable_lift": true,
+          "max_z_cm": 13.46151711965446
+        },
+        {
+          "color": "yellow",
+          "close": 579,
+          "opening": 804,
+          "stable_lift": true,
+          "max_z_cm": 16.28022538945124
+        },
+        {
+          "color": "wood",
+          "close": 999,
+          "opening": 1181,
+          "stable_lift": false,
+          "max_z_cm": 1.1972996251312944
+        },
+        {
+          "color": "green",
+          "close": 1373,
+          "opening": 1567,
+          "stable_lift": true,
+          "max_z_cm": 16.086739377212016
+        },
+        {
+          "color": "blue",
+          "close": 1776,
+          "opening": 1969,
+          "stable_lift": false,
+          "max_z_cm": 1.0144796963180909
+        }
+      ]
+    },
+    {
+      "episode": 415,
+      "case": "current",
+      "length": 2060,
+      "stable_lifts": 1,
+      "colors": [
+        {
+          "color": "red",
+          "close": 118,
+          "opening": 307,
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985384
+        },
+        {
+          "color": "yellow",
+          "close": 537,
+          "opening": 731,
+          "stable_lift": true,
+          "max_z_cm": 7.721331771600279
+        },
+        {
+          "color": "wood",
+          "close": 958,
+          "opening": 1156,
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985384
+        },
+        {
+          "color": "green",
+          "close": 1413,
+          "opening": 1572,
+          "stable_lift": false,
+          "max_z_cm": 1.114843604020712
+        },
+        {
+          "color": "blue",
+          "close": 1788,
+          "opening": 1979,
+          "stable_lift": false,
+          "max_z_cm": 1.0077286252506212
+        }
+      ]
+    },
+    {
+      "episode": 415,
+      "case": "restored_offsets",
+      "length": 2060,
+      "stable_lifts": 5,
+      "colors": [
+        {
+          "color": "red",
+          "close": 118,
+          "opening": 307,
+          "stable_lift": true,
+          "max_z_cm": 15.917681364113486
+        },
+        {
+          "color": "yellow",
+          "close": 537,
+          "opening": 731,
+          "stable_lift": true,
+          "max_z_cm": 17.02068335414602
+        },
+        {
+          "color": "wood",
+          "close": 958,
+          "opening": 1156,
+          "stable_lift": true,
+          "max_z_cm": 6.630045583777509
+        },
+        {
+          "color": "green",
+          "close": 1413,
+          "opening": 1572,
+          "stable_lift": true,
+          "max_z_cm": 16.374478888790424
+        },
+        {
+          "color": "blue",
+          "close": 1788,
+          "opening": 1979,
+          "stable_lift": true,
+          "max_z_cm": 7.3733244713318875
+        }
+      ]
+    }
+  ],
+  "scope": "Continuous original demonstration command replay; no native model run, forced attachments or intermediate pose resets. Stable lift proxy is not placement success. Existing configs and GUI not changed.",
+  "native865_short_check": {
+    "current": {
+      "red_lift_runs": 1,
+      "n_runs": 2,
+      "seconds_per_run": 60
+    },
+    "restored_offsets": {
+      "red_lift_runs": 2,
+      "n_runs": 2,
+      "seconds_per_run": 60
+    }
+  },
+  "native865_summary": "Task2, same model/ownprocessors/locked cameras/near5-block row, seeds1030/1031. Current first-red lift1/2 vsrestored2/2. No further color lifts in60s. Not complete placement/stack validation.",
+  "same_native_pose_difference": {
+    "site": "gripperframe CAD reference point, not measured fingertip or real block",
+    "rows": [
+      {
+        "episode": 20,
+        "color": "red",
+        "native_state": [
+          95.03296661376953,
+          -52.0,
+          71.78022003173828,
+          50.46154022216797,
+          -49.67033004760742,
+          34.330482482910156
+        ],
+        "restored_minus_current_site_cm": [
+          -0.15164676253131593,
+          1.0984945173332317,
+          -1.1591518204918425
+        ],
+        "distance_cm": 1.6041570646750745
+      },
+      {
+        "episode": 20,
+        "color": "yellow",
+        "native_state": [
+          67.42857360839844,
+          30.813186645507812,
+          -18.94505500793457,
+          44.21977996826172,
+          -30.241758346557617,
+          38.53276443481445
+        ],
+        "restored_minus_current_site_cm": [
+          -1.0000396134613398,
+          0.6704950889945271,
+          -4.09665384757276
+        ],
+        "distance_cm": 4.269919863380387
+      },
+      {
+        "episode": 20,
+        "color": "wood",
+        "native_state": [
+          -98.989013671875,
+          21.05494499206543,
+          -6.637362480163574,
+          57.4945068359375,
+          -1.9340659379959106,
+          39.24501419067383
+        ],
+        "restored_minus_current_site_cm": [
+          0.7314835269835631,
+          -1.0051470555849096,
+          -3.2638251028545215
+        ],
+        "distance_cm": 3.4925553761712433
+      },
+      {
+        "episode": 20,
+        "color": "green",
+        "native_state": [
+          27.868131637573242,
+          10.94505500793457,
+          6.549450397491455,
+          52.131866455078125,
+          -3.9560439586639404,
+          40.242164611816406
+        ],
+        "restored_minus_current_site_cm": [
+          -1.1195127300828278,
+          -0.01692182528378189,
+          -3.057947069173844
+        ],
+        "distance_cm": 3.2564759140606805
+      },
+      {
+        "episode": 20,
+        "color": "blue",
+        "native_state": [
+          -107.25274658203125,
+          -11.560439109802246,
+          43.38461685180664,
+          56.79121017456055,
+          -72.96703338623047,
+          39.10256576538086
+        ],
+        "restored_minus_current_site_cm": [
+          0.6093138443203989,
+          -1.0512753482991495,
+          -1.5861161198923932
+        ],
+        "distance_cm": 1.9980509414438117
+      },
+      {
+        "episode": 380,
+        "color": "red",
+        "native_state": [
+          -26.285715103149414,
+          48.83516311645508,
+          -48.83516311645508,
+          46.769229888916016,
+          6.857142925262451,
+          32.407405853271484
+        ],
+        "restored_minus_current_site_cm": [
+          -0.5503732439344211,
+          -1.1462164294290615,
+          -4.677919019618221
+        ],
+        "distance_cm": 4.847643671397259
+      },
+      {
+        "episode": 380,
+        "color": "yellow",
+        "native_state": [
+          -105.5824203491211,
+          -15.428571701049805,
+          44.43955993652344,
+          63.20878982543945,
+          -38.32966995239258,
+          33.689456939697266
+        ],
+        "restored_minus_current_site_cm": [
+          0.544375748464935,
+          -1.0079137774930413,
+          -1.3314277740302138
+        ],
+        "distance_cm": 1.7563983192419936
+      },
+      {
+        "episode": 380,
+        "color": "wood",
+        "native_state": [
+          33.67033004760742,
+          54.72527313232422,
+          -54.5494499206543,
+          37.4505500793457,
+          -33.230770111083984,
+          35.185184478759766
+        ],
+        "restored_minus_current_site_cm": [
+          -1.186246089909393,
+          -0.17478137161543728,
+          -5.0320135763914005
+        ],
+        "distance_cm": 5.1728994719283365
+      },
+      {
+        "episode": 380,
+        "color": "green",
+        "native_state": [
+          -98.989013671875,
+          22.901098251342773,
+          -10.94505500793457,
+          58.373626708984375,
+          -36.21977996826172,
+          34.61538314819336
+        ],
+        "restored_minus_current_site_cm": [
+          0.7180997142663079,
+          -0.9394045152340658,
+          -3.437626192682894
+        ],
+        "distance_cm": 3.6353021722397427
+      },
+      {
+        "episode": 380,
+        "color": "blue",
+        "native_state": [
+          -16.0,
+          50.41758346557617,
+          -49.53845977783203,
+          40.61538314819336,
+          -12.219779968261719,
+          30.69800567626953
+        ],
+        "restored_minus_current_site_cm": [
+          -0.6608461942048782,
+          -1.0177319689507025,
+          -4.869309804830252
+        ],
+        "distance_cm": 5.018234154404851
+      },
+      {
+        "episode": 415,
+        "color": "red",
+        "native_state": [
+          84.13186645507812,
+          14.021978378295898,
+          6.285714149475098,
+          40.35165023803711,
+          -8.439560890197754,
+          34.25925827026367
+        ],
+        "restored_minus_current_site_cm": [
+          -0.6878729998576555,
+          0.9157570010671412,
+          -3.438507453263923
+        ],
+        "distance_cm": 3.6242397347703426
+      },
+      {
+        "episode": 415,
+        "color": "yellow",
+        "native_state": [
+          45.098899841308594,
+          -39.78022003173828,
+          63.07692337036133,
+          49.230770111083984,
+          -46.32966995239258,
+          33.262107849121094
+        ],
+        "restored_minus_current_site_cm": [
+          -0.9157280306351961,
+          0.5275316272714479,
+          -1.3830330853239814
+        ],
+        "distance_cm": 1.740582649276801
+      },
+      {
+        "episode": 415,
+        "color": "wood",
+        "native_state": [
+          -10.813186645507812,
+          37.4945068359375,
+          -33.18681335449219,
+          53.098899841308594,
+          -5.8021979331970215,
+          36.32478713989258
+        ],
+        "restored_minus_current_site_cm": [
+          -0.8643792095177683,
+          -0.876655306376839,
+          -4.184559206701943
+        ],
+        "distance_cm": 4.361904595293119
+      },
+      {
+        "episode": 415,
+        "color": "green",
+        "native_state": [
+          66.9011001586914,
+          -19.736263275146484,
+          46.373626708984375,
+          44.0439567565918,
+          -55.64834976196289,
+          34.401710510253906
+        ],
+        "restored_minus_current_site_cm": [
+          -0.7047582460181334,
+          0.7358942826574844,
+          -2.0446712975184536
+        ],
+        "distance_cm": 2.2844923496204417
+      },
+      {
+        "episode": 415,
+        "color": "blue",
+        "native_state": [
+          -103.29669952392578,
+          -6.373626232147217,
+          30.10988998413086,
+          55.736263275146484,
+          -45.098899841308594,
+          34.68661117553711
+        ],
+        "restored_minus_current_site_cm": [
+          0.5973548381051007,
+          -0.8905702295949475,
+          -2.175635852582859
+        ],
+        "distance_cm": 2.425559626043506
+      }
+    ],
+    "median_distance_cm": 3.4925553761712433,
+    "range_cm": [
+      1.6041570646750745,
+      5.1728994719283365
+    ]
+  },
+  "verification": {
+    "changed_config_keys": [
+      "joint_offsets_deg",
+      "joint_offset_status"
+    ],
+    "finite_native_runs": 4,
+    "commands_per_run": 1800,
+    "calls_per_run": 52,
+    "active_equals_recent_launch": true
+  },
+  "diagnosis": "Confirmed recent launches used uncorrected default joint offsets rather than prior calibrated recipe; isolated replay3/15->13/15 and short native red pickups1/2->2/2 support substantial contribution to grasp regression. Other visual/contact gaps remain."
+}

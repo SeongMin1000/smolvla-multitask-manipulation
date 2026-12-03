@@ -1,0 +1,49 @@
+{
+  "generator": "scripted OSC physics expert; no policy, no post-reset object forcing",
+  "episodes_per_task": 250,
+  "fps": 30,
+  "image_size": 512,
+  "cameras": [
+    "agentview",
+    "robot0_eye_in_hand"
+  ],
+  "image_transform": "vertical flip",
+  "rgb_storage": "HDF5 gzip3 lossless15-frame32x32tiles",
+  "policy_contract": {
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "execution_hz": 30
+  },
+  "seed": 20261120,
+  "physics_only": false,
+  "physics_gate": true,
+  "orientation_mode": "adaptive",
+  "motion_profile": "smooth_fixed_hover_v1",
+  "retries": "same CSV zone/order/angle/micro direction; offset magnitude 0.5..2mm; first attempt2mm",
+  "action": "relative OSC pose6 + gripper; +1 close",
+  "state": "eef xyz + axisangle + two gripper joints",
+  "acceptance": "five placements and returns;5s stable <=2mm;final retreat>=10cm;RGB physics trace identical",
+  "config_sha256": "7b060e8a09e3866bd304786991c3d76a60d9234a9befde48d35d46e9a1dac309",
+  "csv_sha256": [
+    "b097151acf5a8965344c9e181d11c6c2cb59f70660cd518ddd7152fa7bb2b988",
+    "b31822cb51fe1f8ef497fc67a3db89bfc06226c325ae57389dc1fff18b42f8e1"
+  ],
+  "grid_sha256": "590b4b40ab385737b6e8e3d84f72b73937900a21161c209e7402ff8e2f1ba18f",
+  "source_sha256": {
+    "collect_adaptive_scenarios.py": "a47d5b46bdfca60f9a97f5b42717d7aa1b803e12828ebbf39a417f0718bb9a3f",
+    "panda_smooth_pose_flow.py": "2822b8b581f5ebd5b7d5b5e9fdd6ba2abff6e2f52d47cf079bd4d10f972d5e2e",
+    "scenario_layout.py": "8de8a6366d1f2c7c95fb2467a96ebf3a79189a909558812133f76bb459fe8d0e",
+    "five_block_goal_pair.py": "f8fa85a084db6d9e2bf7605a36a0c10a0c95e75d78b35298a8c25077f695fbfc",
+    "collect_five_block_demos.py": "79360effd670cf0308bbc056d1aceb2670d7c3d28a073b7b8ca49476619a3f45",
+    "collect_custom_goal_pair.py": "d36700ec89dd062ac19dc4ea40a001877deaabc4c87b778f052a7a4706971511",
+    "grid_zones.py": "b9595ca9205c64b9059eb14c371e48d626e13a8c2be41624e4d8c2234d18c13e",
+    "grid_zone_overlay.py": "5be0424165832f2a873b5a3f136e5ab89bc15a11cb4609de25d568a4df9f4244",
+    "block_angles.py": "6556512e7b07bcf287cdcca28bec8e7ac943dd96a74093acbe95ac0b3d3d3425",
+    "collect_grid_scenarios.py": "1dccbb42e5fc4450b2a666c9bdc7ffef0832cdcc68c0d5657e90bf6432f9f967"
+  },
+  "versions": {
+    "robosuite": "1.4.0",
+    "mujoco": "3.8.1",
+    "h5py": "3.16.0"
+  }
+}

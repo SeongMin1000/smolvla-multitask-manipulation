@@ -1,0 +1,34 @@
+{
+  "repo": "eslab1234/smolvla_task2_hil_285k_v1_53ep_stack_only_trimmed",
+  "revision": "d23f5558937543fb4ae7f6c5e90caa1b16e35ef0",
+  "files": [
+    {
+      "path": "meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 264352
+    },
+    {
+      "path": "meta/info.json",
+      "bytes": 3682
+    },
+    {
+      "path": "meta/stats.json",
+      "bytes": 13046
+    },
+    {
+      "path": "meta/tasks.parquet",
+      "bytes": 2738
+    },
+    {
+      "path": "videos/observation.images.top/chunk-000/file-000.mp4",
+      "bytes": 46481886
+    },
+    {
+      "path": "videos/observation.images.top/chunk-000/file-001.mp4",
+      "bytes": 11066404
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "bytes": 39822380
+    }
+  ]
+}

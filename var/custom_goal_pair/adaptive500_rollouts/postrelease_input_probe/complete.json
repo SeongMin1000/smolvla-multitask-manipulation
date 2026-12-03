@@ -1,0 +1,13 @@
+{
+  "checkpoint": "/mnt/sda1/lerobot_experiments/panda_adaptive500_expertonly_150k_20261120/train/checkpoints/125000/pretrained_model",
+  "episodes": 3,
+  "predictions": 36,
+  "executions": 6,
+  "seeds": [
+    20261121,
+    20261122,
+    20261123
+  ],
+  "full_task_success_evaluated": false,
+  "limitation": "Expert and rollout states differ; comparison diagnoses sensitivity, not which feature causes it. Command projections are not physical displacement."
+}

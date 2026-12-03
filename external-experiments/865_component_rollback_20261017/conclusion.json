@@ -1,0 +1,161 @@
+{
+  "completed": true,
+  "screen_cases": 16,
+  "original_data_replication_cases": 10,
+  "all_models_fixed_865_processing_and_dtype": true,
+  "recovered_original_data": {
+    "repo_id": "eslab1234/multitask_5blocks_v3_865ep_trimmed_merged",
+    "revision": "ad26826a0ccb51531413f684a207a8c8a910b1b1",
+    "episodes": 120,
+    "frames": 21552,
+    "downloaded_bytes": 232739428,
+    "selected_per_color": 5
+  },
+  "observed": [
+    "Vision-only insertion into575-weight background greatly reducesTask1 error and increasesRed/GreenTask2 slotward and total planar errors on these original and later probes.",
+    "Vision rollback in865 reverses muchTask1 gain and reduces laterTask2Red/Green error, but worsens originalTask2 error.",
+    "Full865 jointly improves originalTask2 versus full575 weights; full865 has larger laterTask2Red/Green errors.",
+    "Output rollback lowersRed/Green slotward error across allthreeTask2 sources but raises total planar error andTask1 error; not a general improvement."
+  ],
+  "causal_scope": "These are interventions on checkpoint components. They identify conditional functional effects/coadaptation, not which training task produced those weights or the historical physical failure cause.",
+  "no_claims": [
+    "Task1-specific gradient cause established",
+    "A unique harmful layer identified",
+    "Vision freezing or PCGrad onvision proven effective",
+    "Any hybrid is a validated deployment model"
+  ],
+  "validation": {
+    "screen": {
+      "cases": 16,
+      "independent_episode_noise_scores": 3280,
+      "maximum_metric_difference": 2.842170943040401e-14,
+      "all_forecasts_finite": true,
+      "full_descent_frame_coverage_exact": true,
+      "source_validation": {
+        "source_checkpoints_unchanged": true,
+        "partition_exactly_covers500_tensors": true,
+        "every_candidate_expected_and_untouched_weights_checked_exactly": true,
+        "parameters_restored_after_every_candidate": true,
+        "baseline_max_difference_deg": 0.0,
+        "restored_max_difference_deg": 0.0,
+        "parent_value_rounding_elements": 0,
+        "all_forecasts_finite": true,
+        "all_dense_frames_covered_once": true,
+        "fixed865_config_processors_and_dtypes": true,
+        "cases": 16,
+        "no_optimization": true
+      },
+      "interpretation": "Component interventions locate functional sensitivity in fixed backgrounds; coadaptation and task-specific historical gradient causality are unresolved."
+    },
+    "original": {
+      "checked_episode_noise_scores": 750,
+      "maximum_metric_difference": 1.509903313490213e-14,
+      "all_forecasts_finite": true,
+      "full_descent_frames_covered_exactly_once": true,
+      "original_source_episode_ranges_verified": true,
+      "caveat": "Training-domain command geometry; color-specific errors and total planar errors must be interpreted jointly. Not a physical task success or Task1-specific historical cause test."
+    }
+  },
+  "summary": [
+    {
+      "model": "ALL575",
+      "Task1_planar_rmse_mm": 49.3880678138719,
+      "Original_Task2_RG_slot_mm": 3.333753842428158,
+      "Original_Task2_RG_planar_mm": 5.846917274913282,
+      "Later_Task2_RG_slot_mm": 4.336790049940983,
+      "Later_Task2_RG_planar_mm": 8.154521765549402,
+      "Clean_Task2_RG_slot_mm": 1.243364189295757,
+      "Clean_Task2_RG_planar_mm": 5.387580070364404
+    },
+    {
+      "model": "BASE865",
+      "Task1_planar_rmse_mm": 6.988908932318862,
+      "Original_Task2_RG_slot_mm": 1.5594026579421607,
+      "Original_Task2_RG_planar_mm": 4.763701160243955,
+      "Later_Task2_RG_slot_mm": 8.031142284607807,
+      "Later_Task2_RG_planar_mm": 12.188237791513853,
+      "Clean_Task2_RG_slot_mm": 1.6550091860874536,
+      "Clean_Task2_RG_planar_mm": 4.577839950029908
+    },
+    {
+      "model": "INSERT_VISION",
+      "Task1_planar_rmse_mm": 12.742555033539244,
+      "Original_Task2_RG_slot_mm": 4.142839573460478,
+      "Original_Task2_RG_planar_mm": 6.670468328295969,
+      "Later_Task2_RG_slot_mm": 6.089995997295388,
+      "Later_Task2_RG_planar_mm": 10.451340036738776,
+      "Clean_Task2_RG_slot_mm": 1.1991550110677291,
+      "Clean_Task2_RG_planar_mm": 5.516082471780754
+    },
+    {
+      "model": "INSERT_VLM",
+      "Task1_planar_rmse_mm": 46.40541674258064,
+      "Original_Task2_RG_slot_mm": 3.972270939562415,
+      "Original_Task2_RG_planar_mm": 6.218732740587811,
+      "Later_Task2_RG_slot_mm": 4.715359484558273,
+      "Later_Task2_RG_planar_mm": 8.09480173248531,
+      "Clean_Task2_RG_slot_mm": 1.8268597556566504,
+      "Clean_Task2_RG_planar_mm": 5.28927023898917
+    },
+    {
+      "model": "ROLLBACK_ACTION_INPUT_TIME",
+      "Task1_planar_rmse_mm": 7.28749486616694,
+      "Original_Task2_RG_slot_mm": 2.1235331013170384,
+      "Original_Task2_RG_planar_mm": 5.098889866972504,
+      "Later_Task2_RG_slot_mm": 7.837205657219506,
+      "Later_Task2_RG_planar_mm": 11.678983257692792,
+      "Clean_Task2_RG_slot_mm": 1.798628043432106,
+      "Clean_Task2_RG_planar_mm": 4.667663744153218
+    },
+    {
+      "model": "ROLLBACK_ACTION_OUT",
+      "Task1_planar_rmse_mm": 8.31883180127756,
+      "Original_Task2_RG_slot_mm": 1.151147166725251,
+      "Original_Task2_RG_planar_mm": 4.957499884634631,
+      "Later_Task2_RG_slot_mm": 7.432847106304148,
+      "Later_Task2_RG_planar_mm": 11.761818638945996,
+      "Clean_Task2_RG_slot_mm": 1.223378482293863,
+      "Clean_Task2_RG_planar_mm": 4.712105211162253
+    },
+    {
+      "model": "ROLLBACK_EXPERT",
+      "Task1_planar_rmse_mm": 8.15471361606733,
+      "Original_Task2_RG_slot_mm": 2.4953734895237263,
+      "Original_Task2_RG_planar_mm": 5.054928522509909,
+      "Later_Task2_RG_slot_mm": 7.94828203492472,
+      "Later_Task2_RG_planar_mm": 11.88361121997614,
+      "Clean_Task2_RG_slot_mm": 1.898583103501964,
+      "Clean_Task2_RG_planar_mm": 4.943912136761506
+    },
+    {
+      "model": "ROLLBACK_STATE",
+      "Task1_planar_rmse_mm": 6.927298370166492,
+      "Original_Task2_RG_slot_mm": 1.6603763164580587,
+      "Original_Task2_RG_planar_mm": 4.764433564654823,
+      "Later_Task2_RG_slot_mm": 8.18827572603406,
+      "Later_Task2_RG_planar_mm": 12.344662508923443,
+      "Clean_Task2_RG_slot_mm": 1.96777435880188,
+      "Clean_Task2_RG_planar_mm": 4.710418300669449
+    },
+    {
+      "model": "ROLLBACK_VISION",
+      "Task1_planar_rmse_mm": 46.76851600359994,
+      "Original_Task2_RG_slot_mm": 3.83534458063984,
+      "Original_Task2_RG_planar_mm": 6.149984813245345,
+      "Later_Task2_RG_slot_mm": 4.734847725222709,
+      "Later_Task2_RG_planar_mm": 8.110030846923067,
+      "Clean_Task2_RG_slot_mm": 1.6885955739606218,
+      "Clean_Task2_RG_planar_mm": 5.218327687779075
+    },
+    {
+      "model": "ROLLBACK_VLM",
+      "Task1_planar_rmse_mm": 9.093981965721392,
+      "Original_Task2_RG_slot_mm": 2.893098376897626,
+      "Original_Task2_RG_planar_mm": 6.161123875340733,
+      "Later_Task2_RG_slot_mm": 6.902392022205888,
+      "Later_Task2_RG_planar_mm": 11.640399717423897,
+      "Clean_Task2_RG_slot_mm": 0.999334745786558,
+      "Clean_Task2_RG_planar_mm": 4.988198555013265
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "constant",
+    "seed": 1030,
+    "end_dz_mm": 3.5868247548791548,
+    "end_jaw": 47.77838134765625
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "constant",
+    "seed": 1031,
+    "end_dz_mm": 1.1844975659589667,
+    "end_jaw": 47.52543258666992
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "constant",
+    "seed": 1032,
+    "end_dz_mm": 0.6446913374700756,
+    "end_jaw": 47.9984016418457
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "surface",
+    "seed": 1030,
+    "end_dz_mm": 6.303033664768518,
+    "end_jaw": 48.470176696777344
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "surface",
+    "seed": 1031,
+    "end_dz_mm": 3.894339396417902,
+    "end_jaw": 48.31605529785156
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "surface",
+    "seed": 1032,
+    "end_dz_mm": 3.645008556159103,
+    "end_jaw": 48.80699157714844
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "constant",
+    "seed": 1030,
+    "end_dz_mm": 95.15489229270725,
+    "end_jaw": 41.68476104736328
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "constant",
+    "seed": 1031,
+    "end_dz_mm": 90.23713999104655,
+    "end_jaw": 42.13483428955078
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "constant",
+    "seed": 1032,
+    "end_dz_mm": 74.6650785616004,
+    "end_jaw": 40.876075744628906
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "surface",
+    "seed": 1030,
+    "end_dz_mm": 113.90045288980066,
+    "end_jaw": 42.65282440185547
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "surface",
+    "seed": 1031,
+    "end_dz_mm": 106.59518869714529,
+    "end_jaw": 43.464515686035156
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "surface",
+    "seed": 1032,
+    "end_dz_mm": 94.93942352797377,
+    "end_jaw": 41.52069854736328
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "constant",
+    "seed": 1030,
+    "end_dz_mm": 99.5218153532999,
+    "end_jaw": 37.40990447998047
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "constant",
+    "seed": 1031,
+    "end_dz_mm": 92.29846649978992,
+    "end_jaw": 39.511409759521484
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "constant",
+    "seed": 1032,
+    "end_dz_mm": 78.59905736386145,
+    "end_jaw": 34.14344024658203
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "surface",
+    "seed": 1030,
+    "end_dz_mm": 94.28546720930251,
+    "end_jaw": 36.25204849243164
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "surface",
+    "seed": 1031,
+    "end_dz_mm": 90.08274342637517,
+    "end_jaw": 39.18797302246094
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "surface",
+    "seed": 1032,
+    "end_dz_mm": 72.09129349466508,
+    "end_jaw": 31.8400821685791
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "constant",
+    "seed": 1030,
+    "end_dz_mm": 70.49313633580836,
+    "end_jaw": 45.27175521850586
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "constant",
+    "seed": 1031,
+    "end_dz_mm": 71.38068524229999,
+    "end_jaw": 45.692626953125
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "constant",
+    "seed": 1032,
+    "end_dz_mm": 48.70831403944885,
+    "end_jaw": 44.70115280151367
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "surface",
+    "seed": 1030,
+    "end_dz_mm": 139.2915261964521,
+    "end_jaw": 40.48759841918945
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "surface",
+    "seed": 1031,
+    "end_dz_mm": 141.49345139255695,
+    "end_jaw": 41.0926513671875
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "surface",
+    "seed": 1032,
+    "end_dz_mm": 137.82491140697073,
+    "end_jaw": 39.73731231689453
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "constant",
+    "seed": 1030,
+    "end_dz_mm": 0.2079026443501733,
+    "end_jaw": 43.88816833496094
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "constant",
+    "seed": 1031,
+    "end_dz_mm": -1.4359835520276407,
+    "end_jaw": 43.32076644897461
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "constant",
+    "seed": 1032,
+    "end_dz_mm": -4.9247551465438,
+    "end_jaw": 44.00037384033203
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "surface",
+    "seed": 1030,
+    "end_dz_mm": 1.999197283885805,
+    "end_jaw": 44.48113250732422
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "surface",
+    "seed": 1031,
+    "end_dz_mm": 0.40244858554460555,
+    "end_jaw": 43.93170166015625
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "surface",
+    "seed": 1032,
+    "end_dz_mm": -2.664960733052297,
+    "end_jaw": 44.54841995239258
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "constant",
+    "seed": 1030,
+    "end_dz_mm": 19.969187853180706,
+    "end_jaw": 28.590045928955078
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "constant",
+    "seed": 1031,
+    "end_dz_mm": 25.935996713325284,
+    "end_jaw": 32.934879302978516
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "constant",
+    "seed": 1032,
+    "end_dz_mm": 12.612004545896761,
+    "end_jaw": 22.957387924194336
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "surface",
+    "seed": 1030,
+    "end_dz_mm": 27.057239949349132,
+    "end_jaw": 33.29620361328125
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "surface",
+    "seed": 1031,
+    "end_dz_mm": 33.623583636481065,
+    "end_jaw": 36.70829772949219
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "surface",
+    "seed": 1032,
+    "end_dz_mm": 17.87055398857046,
+    "end_jaw": 26.75354766845703
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "constant",
+    "seed": 1030,
+    "end_dz_mm": 41.649196064440716,
+    "end_jaw": 36.00666427612305
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "constant",
+    "seed": 1031,
+    "end_dz_mm": 44.36295335573923,
+    "end_jaw": 37.96610641479492
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "constant",
+    "seed": 1032,
+    "end_dz_mm": 29.575455858090084,
+    "end_jaw": 31.17496109008789
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "surface",
+    "seed": 1030,
+    "end_dz_mm": 57.64344193668984,
+    "end_jaw": 36.37193298339844
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "surface",
+    "seed": 1031,
+    "end_dz_mm": 60.472860600149936,
+    "end_jaw": 39.259849548339844
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "surface",
+    "seed": 1032,
+    "end_dz_mm": 40.62414303876685,
+    "end_jaw": 30.791723251342773
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "constant",
+    "seed": 1030,
+    "end_dz_mm": -16.517802687661938,
+    "end_jaw": 46.93385314941406
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "constant",
+    "seed": 1031,
+    "end_dz_mm": -9.98255081425771,
+    "end_jaw": 42.09889602661133
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "constant",
+    "seed": 1032,
+    "end_dz_mm": -20.543192001274967,
+    "end_jaw": 46.43512725830078
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "surface",
+    "seed": 1030,
+    "end_dz_mm": -15.888910252573128,
+    "end_jaw": 46.673309326171875
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "surface",
+    "seed": 1031,
+    "end_dz_mm": -8.01482083171328,
+    "end_jaw": 40.9129638671875
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "surface",
+    "seed": 1032,
+    "end_dz_mm": -19.631909348080942,
+    "end_jaw": 46.37223815917969
+  }
+]

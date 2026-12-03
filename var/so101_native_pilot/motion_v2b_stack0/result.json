@@ -1,0 +1,146 @@
+{
+  "task": "stack",
+  "layout_index": 0,
+  "success": true,
+  "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+  "stable_valid_frames": 150,
+  "stable_required_frames": 150,
+  "drift_m": 5.219855159100847e-10,
+  "destinations": {
+    "red": [
+      0.27,
+      0,
+      0.01
+    ],
+    "yellow": [
+      0.27,
+      0,
+      0.03
+    ]
+  },
+  "events": [
+    {
+      "stage": "block_hover",
+      "color": "red",
+      "tcp": [
+        0.19508326756596592,
+        -0.07492417436561068,
+        0.06518037072829114
+      ]
+    },
+    {
+      "stage": "pregrasp_clearance",
+      "color": "red",
+      "clearance_m": {
+        "fixed": 0.004752864821437552,
+        "moving": 0.04486135478462689
+      },
+      "descent_contact_frames": 0
+    },
+    {
+      "stage": "lift",
+      "color": "red",
+      "success": true
+    },
+    {
+      "stage": "stack_hover",
+      "color": "red",
+      "tcp": [
+        0.2700476071806375,
+        -0.0001707800825786852,
+        0.07623950899428635
+      ],
+      "target_tcp": [
+        0.27,
+        0,
+        0.075
+      ]
+    },
+    {
+      "stage": "red_return_observe",
+      "pose": "observe",
+      "max_joint_error_deg": 0.03724228087558073,
+      "tcp": [
+        0.15496931102012165,
+        -0.012538211779390317,
+        0.2071937519132551
+      ]
+    },
+    {
+      "stage": "block_hover",
+      "color": "yellow",
+      "tcp": [
+        0.19508322013959065,
+        0.07490864984808128,
+        0.06518035916360428
+      ]
+    },
+    {
+      "stage": "pregrasp_clearance",
+      "color": "yellow",
+      "clearance_m": {
+        "fixed": 0.004753153051202331,
+        "moving": 0.04486372889412442
+      },
+      "descent_contact_frames": 0
+    },
+    {
+      "stage": "lift",
+      "color": "yellow",
+      "success": true
+    },
+    {
+      "stage": "stack_hover",
+      "color": "yellow",
+      "tcp": [
+        0.26991605524934814,
+        0.00014072622030915203,
+        0.07622702730740319
+      ],
+      "target_tcp": [
+        0.27,
+        0,
+        0.075
+      ]
+    },
+    {
+      "stage": "task_complete",
+      "pose": "task_complete",
+      "max_joint_error_deg": 0.03724228094705416,
+      "tcp": [
+        0.15496931064395347,
+        -0.01253821232514355,
+        0.2071937535125401
+      ]
+    }
+  ],
+  "sim_seconds": 51.09999999996977,
+  "max_finger_penetration_m": 0.00027947651408944643,
+  "final_positions": {
+    "red": [
+      0.2702294635342874,
+      -0.0001188324165353416,
+      0.009879220377676563
+    ],
+    "yellow": [
+      0.2700634436406293,
+      0.0001422299588628308,
+      0.029824749726421233
+    ],
+    "wood": [
+      0.4,
+      -0.14999999999999997,
+      0.009938798431985384
+    ],
+    "green": [
+      0.4,
+      -0.08999999999999997,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.4,
+      -0.030000000000000217,
+      0.009938798431985382
+    ]
+  }
+}

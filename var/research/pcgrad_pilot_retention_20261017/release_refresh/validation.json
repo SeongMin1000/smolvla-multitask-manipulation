@@ -1,0 +1,37 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "models": 4,
+  "forecasts": 3476,
+  "GT_contains_open_all": true,
+  "prior_trajectory_anchors_replaced_with_GT_release_minus5": true,
+  "matching_noise_seeds": true,
+  "processor_artifacts_match_parent": true,
+  "checkpoint_identities": {
+    "BASE_000000": {
+      "path": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+      "sha256": "160ef66ffea88ba9ed65c56c271c04e6ec3133abf28d96e38b7f08fff2e02dd0"
+    },
+    "OFF_001000": {
+      "path": "outputs/train/smolvla_865base_branch247_split25_fp32_pcgrad_pilot_1000step_seed42_20261016/OFF/checkpoints/001000/pretrained_model",
+      "sha256": "4aa64f6b8e1246b5a19d9a154237e7c001060378ea1558f288574dc1566e9006"
+    },
+    "GLOBAL_001000": {
+      "path": "outputs/train/smolvla_865base_branch247_split25_fp32_pcgrad_pilot_1000step_seed42_20261016/GLOBAL/checkpoints/001000/pretrained_model",
+      "sha256": "5ca38ad05cc19513a31a42894c19f8bace3061ff254b7ed23889f6acdab0b523"
+    },
+    "MODULE_001000": {
+      "path": "outputs/train/smolvla_865base_branch247_split25_fp32_pcgrad_pilot_1000step_seed42_20261016/MODULE/checkpoints/001000/pretrained_model",
+      "sha256": "6d0a99e1cb4fe70a48cef177afc6c04573e4360ae4ec8c45b303b3e1a398def3"
+    }
+  },
+  "source_sha256": "5093304b700ad4a007057718fb7b721533395048d9c9ff34abf43b1d007f3479",
+  "limitations": [
+    "Recorded observations and command FK only; no physical or closed-loop outcomes.",
+    "Refreshed input depends on demonstration GT release timing; this is a diagnostic, not a deployable timing oracle.",
+    "Opening is evaluated in only6-8 commands; absence is censored.",
+    "Pilot holdout may overlap parent training; one seed, selected Clean cohort, exploratory intervals."
+  ]
+}

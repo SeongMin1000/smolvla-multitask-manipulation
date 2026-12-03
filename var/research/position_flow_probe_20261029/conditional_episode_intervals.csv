@@ -1,0 +1,11 @@
+partition,task,path,delta_mm,low_mm,high_mm,episodes,meaning
+training_pairs,Task1,teacher_random,-1.2592200573278987,-1.9156800586528113,-0.5476790068026008,17,Fixed single-seed model and selected scenes; not training-seed causal evidence
+training_pairs,Task1,generation_final,-1.1166776915881065,-1.6254360615037573,-0.5864092218445458,17,Fixed single-seed model and selected scenes; not training-seed causal evidence
+training_pairs,Task2,teacher_random,-0.20652169504521503,-0.7196845972611431,0.3411395314918966,18,Fixed single-seed model and selected scenes; not training-seed causal evidence
+training_pairs,Task2,generation_final,0.5608105134750281,-0.026102069319640115,1.135970585718063,18,Fixed single-seed model and selected scenes; not training-seed causal evidence
+heldout_added,Task1,teacher_random,0.9197658312851932,-0.27470022226981594,2.1056582225935783,25,Fixed single-seed model and selected scenes; not training-seed causal evidence
+heldout_added,Task1,generation_final,0.5908247933858106,-0.9524351147432295,2.044692404871432,25,Fixed single-seed model and selected scenes; not training-seed causal evidence
+heldout_added,Task2,teacher_random,-0.35242618766990497,-0.8928151890390382,0.18611284699452407,25,Fixed single-seed model and selected scenes; not training-seed causal evidence
+heldout_added,Task2,generation_final,0.32257468973229314,-0.48952480881979227,1.1145165462331554,25,Fixed single-seed model and selected scenes; not training-seed causal evidence
+heldout_clean,Task2,teacher_random,0.7937083893485234,0.053679297998924076,1.5134089035291227,20,Fixed single-seed model and selected scenes; not training-seed causal evidence
+heldout_clean,Task2,generation_final,0.9426684161012112,0.07512468550346466,1.8312203777996885,20,Fixed single-seed model and selected scenes; not training-seed causal evidence

@@ -1,0 +1,41 @@
+{
+  "fit_frames": [
+    339,
+    354
+  ],
+  "validation_frames": [
+    369,
+    384
+  ],
+  "parameters": [
+    "camera_local_dx_mm",
+    "dy_mm",
+    "dz_mm",
+    "rotvec_x_deg",
+    "rotvec_y_deg",
+    "rotvec_z_deg",
+    "fov_delta_deg",
+    "red_world_dx_mm",
+    "dy_mm",
+    "yaw_delta_deg"
+  ],
+  "x": [
+    6.173429471806739,
+    9.901077846320689,
+    6.623775417316299,
+    -1.5745936712543176,
+    -0.008211832055653637,
+    -8.448447189347137,
+    -3.1165957902013295,
+    1.9603365969524627,
+    -0.39112294933845615,
+    0.45696381069610414
+  ],
+  "initial_loss": 0.47351665519896874,
+  "fit_loss": 0.3403925082189225,
+  "validation_before": 0.3798289985750977,
+  "validation_after": 0.3180793578082071,
+  "optimizer_success": true,
+  "optimizer_message": "Optimization terminated successfully.",
+  "note": "372-specific diagnostic fit, RGB silhouette objective only; block size4x4x2cm and resting height fixed. Camera/block estimates not unique physical calibration. Config JSON alone does not reproduce frozen XML camera override."
+}

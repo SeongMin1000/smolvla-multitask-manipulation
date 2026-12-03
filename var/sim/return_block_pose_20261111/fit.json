@@ -1,0 +1,63 @@
+{
+  "method": "Fixed current Top camera, projected 4x4x2cm cuboid silhouette on plane, red segment ep450; validate420/480; XY/yaw only. Yaw identifiable modulo90. Conditional on camera calibration. Later pose assumed same during earlier release window.",
+  "results": [
+    {
+      "episode": 353,
+      "red_before": {
+        "position": [
+          0.2696352878,
+          -0.0052686426,
+          0.0101
+        ],
+        "yaw_rad": 0.0
+      },
+      "red_after": {
+        "position": [
+          0.26616512203975146,
+          -0.009386056704107883,
+          0.0101
+        ],
+        "yaw_rad": -0.05320917530751641
+      },
+      "delta_xy_mm": [
+        -3.470165760248556,
+        -4.117414104107883
+      ],
+      "yaw_deg_mod90": -3.0486611764924048,
+      "fit_iou": 0.9568854568854569,
+      "validation": {
+        "420": 0.9537869062901155,
+        "480": 0.9537869062901155
+      }
+    },
+    {
+      "episode": 372,
+      "red_before": {
+        "position": [
+          0.2696352878,
+          -0.0052686426,
+          0.0101
+        ],
+        "yaw_rad": 0.0
+      },
+      "red_after": {
+        "position": [
+          0.2649507647741916,
+          -0.0114981062530438,
+          0.0101
+        ],
+        "yaw_rad": -0.21734990643102436
+      },
+      "delta_xy_mm": [
+        -4.6845230258084065,
+        -6.2294636530438
+      ],
+      "yaw_deg_mod90": -12.453232316061046,
+      "fit_iou": 0.9644895370957515,
+      "validation": {
+        "420": 0.9568253968253968,
+        "480": 0.9638324873096447
+      }
+    }
+  ]
+}

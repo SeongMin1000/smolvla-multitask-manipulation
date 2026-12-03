@@ -1,0 +1,84 @@
+{
+  "datum_confirmed": "robot_side",
+  "board_width_cm": 85.0,
+  "board_depth_cm": 85.0,
+  "goal_inner_cm": [
+    20,
+    10
+  ],
+  "paint_cm": 2,
+  "goal_outer_cm": [
+    24,
+    14
+  ],
+  "white_edge_from_robot_side_cm": 24.999999999960597,
+  "paint_outer_edge_from_robot_side_cm": 22.999999999960597,
+  "board_bounds_m": [
+    0.004072478486394027,
+    0.854072478486394,
+    -0.42196549023016516,
+    0.4280345097698348
+  ],
+  "hold_2s_max_arm_drift_deg": 0.10892677307128906,
+  "blocks_after2s_m": {
+    "red": [
+      0.4512683069127856,
+      0.0860175582685131,
+      0.009938798431985384
+    ],
+    "yellow": [
+      0.2836829518126089,
+      0.24816660646062824,
+      0.009938798431985382
+    ],
+    "wood": [
+      0.11896154098004724,
+      0.16473815522251392,
+      0.009938798431985382
+    ],
+    "green": [
+      0.0470454065151827,
+      0.27954973906521474,
+      0.009938798431985382
+    ],
+    "blue": [
+      0.28473877862314556,
+      -0.30781789295086454,
+      0.009938798431985384
+    ]
+  },
+  "target_corner_reprojection": [
+    {
+      "episode": 0,
+      "corners": 8,
+      "mean_error_px": 1.4428186853434175
+    },
+    {
+      "episode": 20,
+      "corners": 4,
+      "mean_error_px": 1.204162709405932
+    },
+    {
+      "episode": 353,
+      "corners": 8,
+      "mean_error_px": 1.4871260271706985
+    },
+    {
+      "episode": 400,
+      "corners": 8,
+      "mean_error_px": 1.9327650446832094
+    }
+  ],
+  "inferred_not_measured": [
+    "paper extent",
+    "checker3.4cm motif and phase",
+    "camera extrinsics",
+    "board-to-robot registration",
+    "contact/motor/mass priors"
+  ],
+  "config_sha256": "601c19985648955d9b39da5bcea9cd5b19d33ca5ba5f4e6000c8552cc139967e",
+  "scene_sha256": "98c428391a1ff0bc64d4ae751e2eb16f7b4a3cfa78b7f3d766cb0848f09a4c7c",
+  "physical_policy_ranking_validated": false,
+  "tests": "31 passed",
+  "source_and_config_checks": "Python AST/JSON/shell and scopedruff/format passed"
+}

@@ -1,0 +1,70 @@
+{
+  "candidate": {
+    "position": [
+      -0.0010488587178178145,
+      0.03780313719562102,
+      -0.0017176539783784613
+    ],
+    "xyaxes": [
+      0.9625844384477052,
+      0.26916021433668336,
+      -0.03136842164576795,
+      -0.2349730371559647,
+      0.7714024456639366,
+      -0.5913763088198573
+    ],
+    "fovy": 40.0188108621353,
+    "focal_px": 659.057938807376,
+    "principal_point": [
+      320.0,
+      240.0
+    ],
+    "opencv_rvec": [
+      -2.4842405033953368,
+      -0.35380475012336404,
+      -0.07271353773571396
+    ],
+    "opencv_tvec": [
+      -0.009219365524506066,
+      0.030423665874507743,
+      0.02055557043023106
+    ],
+    "calibration_status": "Bounded observe-only target-corner fit with local mount+orientation/focal priors. Exploratory, not physical camera identification."
+  },
+  "fit_corner_mean_px_after": 23.40567917109811,
+  "check_corner_mean_px_after": 8.763678400836131,
+  "silhouette_diagnostics": [
+    {
+      "episode": 0,
+      "before_purple_IoU": 0.40594137217404974,
+      "after_purple_IoU": 0.34514382821195067
+    },
+    {
+      "episode": 353,
+      "before_purple_IoU": 0.6236559139784946,
+      "after_purple_IoU": 0.27628774950544643
+    },
+    {
+      "episode": 20,
+      "before_purple_IoU": 0.5211743055328695,
+      "after_purple_IoU": 0.31908066749496955
+    },
+    {
+      "episode": 400,
+      "before_purple_IoU": 0.6636923562855338,
+      "after_purple_IoU": 0.27004642397697304
+    }
+  ],
+  "parameters": [
+    -0.0010488587178178145,
+    0.03780313719562102,
+    -0.0017176539783784613,
+    0.07953595013490028,
+    0.1452820658102837,
+    0.26966037850353475,
+    6.49081144992065
+  ],
+  "unbounded_candidate_rejected": "Unbounded planar-corner fit reachedfocal1100 and moved camera19cm above wrist, worsening hand silhouette. No default adoption.",
+  "scope": "Bounded mount fit only observe images. Other poses/model behavior still require checks.",
+  "disposition": "Rejected for default: target-corner error improved but gripper silhouette correspondence worsened. No policy trial of this camera-only candidate."
+}

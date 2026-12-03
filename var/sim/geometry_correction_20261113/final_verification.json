@@ -1,0 +1,14 @@
+[
+  {
+    "episode": 353,
+    "cameras_unchanged": true,
+    "control_gains_unchanged": true,
+    "hard_contact_rgb_same_as_soft": true
+  },
+  {
+    "episode": 372,
+    "cameras_unchanged": true,
+    "control_gains_unchanged": true,
+    "hard_contact_rgb_same_as_soft": true
+  }
+]

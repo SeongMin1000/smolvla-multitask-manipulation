@@ -1,0 +1,42 @@
+{
+  "episodes": 150,
+  "layouts": 50,
+  "unique_board_centers": 1,
+  "board_xy_m": [
+    -0.1,
+    0.0
+  ],
+  "unique_spawn_xy": 50,
+  "success": 150,
+  "per_task": {
+    "left": 50,
+    "center": 50,
+    "right": 50
+  },
+  "frames": 53700,
+  "fps": 20,
+  "resolution": [
+    512,
+    512
+  ],
+  "frames_per_camera": {
+    "camera1": 53700,
+    "camera2": 53700
+  },
+  "decoded_camera_samples": 900,
+  "branch_frame": 210,
+  "shared_prefix_verified_layouts": 50,
+  "max_branch_xy_error_mm": 0.7326630971744803,
+  "all_state_action_hashes_match": true,
+  "encoding": "H.264 yuv444p CRF20 GOP24",
+  "decoded_prefix": {
+    "decoded_shared_frames_per_episode": 211,
+    "matched_layouts": 50,
+    "cameras": 2,
+    "verified_later_frames_per_episode": 147,
+    "decoded_format": "yuv444p",
+    "acquisition": "H.264 yuv444p CRF20 GOP24",
+    "storage": "Original left MP4, lossless H.264 repack for center and right",
+    "verification": "Through frame 210 matches the left camera stream exactly; frames 211 through 357 match the native slot stream exactly."
+  }
+}

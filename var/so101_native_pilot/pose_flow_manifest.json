@@ -1,0 +1,6 @@
+{
+  "source": "src/lerobot/grad_project/simulation/so101_pose_flow.py",
+  "sha256": "28c3939ff59e469b0c61cba0b8dae49295937c1f7e94d59b23faeeed5a35a867",
+  "runtime_sha256": "93a71ded448b3d77db89bc73a2f79ac6fd08eab4ba1b1d6c8ebcc9f204e4e0a5",
+  "note": "runtime.json read only; pose_flow_* retain configs, commands, observations, contact/goal traces and pose mapping"
+}

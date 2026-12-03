@@ -1,0 +1,1242 @@
+{
+  "case": "joint_wrist20",
+  "seed": 1032,
+  "stable_lifts": 1,
+  "goal_release_proxies": 1,
+  "stats": [
+    {
+      "color": "red",
+      "stable_lift": true,
+      "stable_release_inside_goal_proxy": true,
+      "max_z_cm": 13.569133844119069,
+      "two_pad_frames": 644,
+      "final_xyz": [
+        0.30132942313153477,
+        0.01090303030321333,
+        0.009938798431985385
+      ]
+    },
+    {
+      "color": "yellow",
+      "stable_lift": false,
+      "stable_release_inside_goal_proxy": false,
+      "max_z_cm": 0.9938798431985385,
+      "two_pad_frames": 0,
+      "final_xyz": [
+        0.1635628092951842,
+        -0.08,
+        0.009938798431985385
+      ]
+    },
+    {
+      "color": "wood",
+      "stable_lift": false,
+      "stable_release_inside_goal_proxy": false,
+      "max_z_cm": 0.9938798431985385,
+      "two_pad_frames": 0,
+      "final_xyz": [
+        0.1635628092951842,
+        0.0,
+        0.009938798431985385
+      ]
+    },
+    {
+      "color": "green",
+      "stable_lift": false,
+      "stable_release_inside_goal_proxy": false,
+      "max_z_cm": 0.9938798431985385,
+      "two_pad_frames": 0,
+      "final_xyz": [
+        0.16356280929518432,
+        0.07999999999999988,
+        0.009938798431985385
+      ]
+    },
+    {
+      "color": "blue",
+      "stable_lift": false,
+      "stable_release_inside_goal_proxy": false,
+      "max_z_cm": 0.9938798431985384,
+      "two_pad_frames": 0,
+      "final_xyz": [
+        0.1635628092951841,
+        0.16000000000000003,
+        0.009938798431985384
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "call": 0,
+      "state": [
+        -0.9670329689979553,
+        -87.42857360839844,
+        16.659339904785156,
+        95.47252655029297,
+        -7.0329670906066895,
+        45.0
+      ],
+      "image_hashes": {
+        "observation.images.top": "64e3309d6d9d8aeb6614b75162472bc2e354113686b28d0635eb0b2282bead10",
+        "observation.images.wrist": "d90fc4780cd4fa3e9970d171ae20df97386fc3bb5ff32b57715e0ab61b0da220"
+      }
+    },
+    {
+      "call": 1,
+      "state": [
+        33.02976608276367,
+        -63.67347717285156,
+        39.934837341308594,
+        63.615928649902344,
+        -15.4154634475708,
+        43.92679214477539
+      ],
+      "image_hashes": {
+        "observation.images.top": "86a92ab01a5d99b0b11562bb120e4d7fc0af429707a73778caca3b4c08b5d6d5",
+        "observation.images.wrist": "542550a50918bdc439e1eec073d40a309e834b9c6b3e6644e155e8e3fffeb7e3"
+      }
+    },
+    {
+      "call": 2,
+      "state": [
+        40.27764892578125,
+        -48.873165130615234,
+        46.51386642456055,
+        55.912498474121094,
+        -14.383317947387695,
+        44.379634857177734
+      ],
+      "image_hashes": {
+        "observation.images.top": "ef14389c20a70e441365865fab7d18ce33994f4d41ad4236c50e2460a8454afb",
+        "observation.images.wrist": "05586fb55011d1ebdfdab59aa763e4c928c3bb8fbc5e4095b234800f50832608"
+      }
+    },
+    {
+      "call": 3,
+      "state": [
+        44.50920104980469,
+        -31.29271697998047,
+        33.5512809753418,
+        51.7435417175293,
+        -37.6849365234375,
+        44.85136032104492
+      ],
+      "image_hashes": {
+        "observation.images.top": "9680c44a2d3c0ff0f92c10bf7d18da91b76770530559a3a437796e0a42a5dd25",
+        "observation.images.wrist": "8270a0bf32511f99b88ed87552eed5e8a7f3b14349c18ded6a112a0058e49abe"
+      }
+    },
+    {
+      "call": 4,
+      "state": [
+        50.85103225708008,
+        -10.426973342895508,
+        28.305709838867188,
+        45.74626541137695,
+        -43.777854919433594,
+        45.293312072753906
+      ],
+      "image_hashes": {
+        "observation.images.top": "edb0f389b3e300eae5b112c135f4370e46422b8e6624f70cfc058d569fec7d9b",
+        "observation.images.wrist": "314c2583b571cdcdb05635416a089dc69f71065d26fd9c3f90215b49cf105b34"
+      }
+    },
+    {
+      "call": 5,
+      "state": [
+        55.44169235229492,
+        -7.034605979919434,
+        29.755128860473633,
+        46.193538665771484,
+        -44.779151916503906,
+        33.19131088256836
+      ],
+      "image_hashes": {
+        "observation.images.top": "6c8f3c2c661e16477cd7031d47afdb9ee25e805af39d783e51234b1e9a1a76fa",
+        "observation.images.wrist": "310ca557e938abc710f1e4c92e8db727eebd81568b15362d03771f5b2093840b"
+      }
+    },
+    {
+      "call": 6,
+      "state": [
+        55.352169036865234,
+        -17.082101821899414,
+        25.815500259399414,
+        49.734622955322266,
+        -42.074771881103516,
+        22.390316009521484
+      ],
+      "image_hashes": {
+        "observation.images.top": "f42c9bf3b78b2627308d6b72a122d2267d184697615e1d52ad5df8664a528d16",
+        "observation.images.wrist": "aed097463d754e1862edde75f3c61bf4ce1b27d91d7997f099926d71d9135af8"
+      }
+    },
+    {
+      "call": 7,
+      "state": [
+        26.712635040283203,
+        -17.16497802734375,
+        3.9793946743011475,
+        65.50690460205078,
+        -32.36337661743164,
+        22.54946517944336
+      ],
+      "image_hashes": {
+        "observation.images.top": "4f28411779fca88ad7298759c5a89e52a9d9c7437005454d619b8b0fd3fb9f93",
+        "observation.images.wrist": "ff89f4f207f7a9de34ead650c3443fbd5e77cdde1924f3e4a9946689d2632027"
+      }
+    },
+    {
+      "call": 8,
+      "state": [
+        -2.552013874053955,
+        -8.758341789245605,
+        -8.871101379394531,
+        73.40377807617188,
+        -24.764286041259766,
+        22.371469497680664
+      ],
+      "image_hashes": {
+        "observation.images.top": "44207f9d7a986c0eb6335bc78387a9ae2555d701f8c2c5532c154ac2099ed5d9",
+        "observation.images.wrist": "36755b0a4993aec7f687056414ced3a6d67b6c792e5360e58cb4fe38ee9753c2"
+      }
+    },
+    {
+      "call": 9,
+      "state": [
+        -3.3517651557922363,
+        1.6382298469543457,
+        6.759889125823975,
+        55.36363983154297,
+        -23.805288314819336,
+        22.363338470458984
+      ],
+      "image_hashes": {
+        "observation.images.top": "e8f4968904e0206188311d3ef9cf6ac17538d286655eb2ee9abc42de352ee431",
+        "observation.images.wrist": "ed8ff2b95b66f8a0a97cf79fa2acf150ee6d7b890cf7f174259baf0644d48856"
+      }
+    },
+    {
+      "call": 10,
+      "state": [
+        -3.2008512020111084,
+        4.954583168029785,
+        5.897491455078125,
+        53.45445251464844,
+        -24.400371551513672,
+        22.34761619567871
+      ],
+      "image_hashes": {
+        "observation.images.top": "2d49264119610446602c5860f7b30edef245ed8b0f5ee273e7c78d2d6d682308",
+        "observation.images.wrist": "be4a0e2b10617f27d87b8fe310091f0c97bef390aa96e813f79b0f87ec674d8f"
+      }
+    },
+    {
+      "call": 11,
+      "state": [
+        -1.982221007347107,
+        5.520771026611328,
+        5.908246040344238,
+        52.71296691894531,
+        -24.900270462036133,
+        22.884695053100586
+      ],
+      "image_hashes": {
+        "observation.images.top": "35244309bd8766acd3b13cbf2efc0b2c29a583e208aaed16f2b4b2e634643c47",
+        "observation.images.wrist": "6f22c4445f859ef8584c137a87d76cb85f986098cea2d6a923a2776bb1d28793"
+      }
+    },
+    {
+      "call": 12,
+      "state": [
+        -0.6224413514137268,
+        7.299406051635742,
+        5.027018070220947,
+        52.27076721191406,
+        -24.36284828186035,
+        25.701112747192383
+      ],
+      "image_hashes": {
+        "observation.images.top": "cbc172ba5bf4282d431c71c94257087271f1531f18c10a298ccf44a7e4d13b7b",
+        "observation.images.wrist": "a0f8f7d64c2a007217ee74283d99dd0bd2b81a84d15269f1b621f49eae11ef8a"
+      }
+    },
+    {
+      "call": 13,
+      "state": [
+        -0.4801214039325714,
+        5.961364269256592,
+        5.521814823150635,
+        51.89912796020508,
+        -24.26525115966797,
+        22.22711753845215
+      ],
+      "image_hashes": {
+        "observation.images.top": "055ec9efeedf141bded3adc55752e4aa89a997cfe04fa385aa633324ed2c6843",
+        "observation.images.wrist": "4ea43ecf3ec124f3cdd9ac1e9786abfa16d3778c3e89cb5e22e44731239bc03c"
+      }
+    },
+    {
+      "call": 14,
+      "state": [
+        -0.3296087980270386,
+        2.983175754547119,
+        5.698137283325195,
+        51.584320068359375,
+        -24.582237243652344,
+        22.227197647094727
+      ],
+      "image_hashes": {
+        "observation.images.top": "0fd86e6f9b8a04ee86a2cb5998c27a8a1b62c65c6e506bd1b4160f1f4a29dc14",
+        "observation.images.wrist": "2575bebee6316ce143687b111257c809ed0bb02673c36a3876b4f5f9c91d6f27"
+      }
+    },
+    {
+      "call": 15,
+      "state": [
+        -1.532160758972168,
+        2.1924123764038086,
+        5.648400783538818,
+        51.705448150634766,
+        -24.734376907348633,
+        24.147531509399414
+      ],
+      "image_hashes": {
+        "observation.images.top": "cf79576792738286f7f51e126196e67e4bb58ec7e55c1d2f8629055a46671844",
+        "observation.images.wrist": "fbd3e4901ee3ea160bc6573c5ce21dfca8ed96eca3262e7397f411343c6718c1"
+      }
+    },
+    {
+      "call": 16,
+      "state": [
+        -0.5387506484985352,
+        4.942695617675781,
+        5.434670448303223,
+        50.72989273071289,
+        -25.479782104492188,
+        22.195619583129883
+      ],
+      "image_hashes": {
+        "observation.images.top": "caf7f4357666b014228a4c953e5316f25fa6ca5aff0a3d4c7e8deb3410f792e6",
+        "observation.images.wrist": "bb2534597d5a0686c29f1791c21f441f8e4a9699d7b8d89eb0d49af293958f8d"
+      }
+    },
+    {
+      "call": 17,
+      "state": [
+        -0.31624147295951843,
+        4.931801795959473,
+        4.220489501953125,
+        50.93295669555664,
+        -25.641904830932617,
+        22.307592391967773
+      ],
+      "image_hashes": {
+        "observation.images.top": "4206888b001e263c954483fabc65d5482200a0d90ff0cf8be3eab6c131a50936",
+        "observation.images.wrist": "566157bd9e6f3c45e1a00fb6f587710d182ff8b7d2ebf4d7fc764eedadd5a88e"
+      }
+    },
+    {
+      "call": 18,
+      "state": [
+        0.7003664374351501,
+        3.797128200531006,
+        3.265575647354126,
+        53.03470993041992,
+        -25.00882339477539,
+        26.293930053710938
+      ],
+      "image_hashes": {
+        "observation.images.top": "86345c5f2dd7269d97f31a9d5183df52b4a27443d2ab201c5b88604b5b3bae76",
+        "observation.images.wrist": "aac74b861ec5c51e12c96e17932b59f7492c568544a5653be86e47ba857a12fc"
+      }
+    },
+    {
+      "call": 19,
+      "state": [
+        0.05370520055294037,
+        6.939160346984863,
+        2.93717098236084,
+        52.79182052612305,
+        -26.813720703125,
+        22.31245231628418
+      ],
+      "image_hashes": {
+        "observation.images.top": "da74dfe913d58beb324c3e34ab991def99c6123eb19fb98f7a821b361f698a32",
+        "observation.images.wrist": "7a28680b9753d65652bbb44ae2f27ca53b4980e020a8a8abb034b316608d2617"
+      }
+    },
+    {
+      "call": 20,
+      "state": [
+        0.4547237455844879,
+        7.638035297393799,
+        2.0504519939422607,
+        50.427330017089844,
+        -25.74433135986328,
+        18.190462112426758
+      ],
+      "image_hashes": {
+        "observation.images.top": "cab25875f0ec3092ade0add3fe439ca8dabd379bbc6e6fba6a7ebc4eeeceaacb",
+        "observation.images.wrist": "2bd2dd779fc04e03d574d078b5bba599ca220733e70fc18ace7516a17d681a31"
+      }
+    },
+    {
+      "call": 21,
+      "state": [
+        -0.6354768872261047,
+        4.799992561340332,
+        4.711516857147217,
+        47.726863861083984,
+        -24.493200302124023,
+        16.62717056274414
+      ],
+      "image_hashes": {
+        "observation.images.top": "0097bfdc2aaeed51be51d9c8fcc40cc0d57865495b7ccba6b574c5a780285b96",
+        "observation.images.wrist": "2677e99ce7e33033f991e2882e2a66cebfd86f99cadcd0c7c15adc20940a8c37"
+      }
+    },
+    {
+      "call": 22,
+      "state": [
+        -0.09507457911968231,
+        0.784197986125946,
+        7.2253618240356445,
+        46.63447189331055,
+        -24.482624053955078,
+        12.876516342163086
+      ],
+      "image_hashes": {
+        "observation.images.top": "a680513d9ed1c7796f5b4f68d1dda72d711116d37bb4d1affe4bb7d7087a12cd",
+        "observation.images.wrist": "edd20ed3d5f9f2e039edcf7ed8ccdbc0e393cf585203fc6840d6f640d549a48b"
+      }
+    },
+    {
+      "call": 23,
+      "state": [
+        -0.4077257513999939,
+        -2.204416275024414,
+        9.298417091369629,
+        45.344085693359375,
+        -25.460529327392578,
+        10.846542358398438
+      ],
+      "image_hashes": {
+        "observation.images.top": "233788d104c2512855fe3a3befdc83280e59ceebb0ad67c20da4dbc905664602",
+        "observation.images.wrist": "6b5fefe77c437900a2d7040439c54a0d7cc1f1c8cca44a58096d602451df0742"
+      }
+    },
+    {
+      "call": 24,
+      "state": [
+        -0.6501563191413879,
+        -2.511437177658081,
+        9.773815155029297,
+        44.18928527832031,
+        -23.294677734375,
+        11.019442558288574
+      ],
+      "image_hashes": {
+        "observation.images.top": "e1f546bae9399991c272e390b86a0a2112a6d740c5d7c3b89979f8e77584ef66",
+        "observation.images.wrist": "7f84a2190c81da53aaa8b65f957b00a1ee7e9b5ac6e2fe26eac4808912ad89f6"
+      }
+    },
+    {
+      "call": 25,
+      "state": [
+        -0.8210999965667725,
+        -4.2799272537231445,
+        8.587656021118164,
+        43.90461730957031,
+        -24.10210418701172,
+        13.396105766296387
+      ],
+      "image_hashes": {
+        "observation.images.top": "008126193d181ac1b704bd917fd153dfcae4b4242516c67ed0b0285368fbdc24",
+        "observation.images.wrist": "056ae07ae5d5519684468cd3c3cee712f03ee508a817af9a8f6faca0c897a7c2"
+      }
+    },
+    {
+      "call": 26,
+      "state": [
+        -3.2623648643493652,
+        -4.359621524810791,
+        7.730372428894043,
+        45.54147720336914,
+        -24.8829402923584,
+        20.956392288208008
+      ],
+      "image_hashes": {
+        "observation.images.top": "1cbfb771e864c1ee5da360e47a43232f7cb751d48ac50009a10fe1dcd450b66e",
+        "observation.images.wrist": "92b867afa38101133bf19e46bfc0ea38f348ec79a9f3a9ea0f9e08b70c4343dd"
+      }
+    },
+    {
+      "call": 27,
+      "state": [
+        -3.247870445251465,
+        -0.6624100804328918,
+        8.941370964050293,
+        47.416015625,
+        -22.346267700195312,
+        25.060611724853516
+      ],
+      "image_hashes": {
+        "observation.images.top": "a989b78c11f511440df5582a40d65a9573db05b4df2f90c23868e2a93db01701",
+        "observation.images.wrist": "4d606ad95aa0e69c5c13a1f3baa9e299626bbdcfb758274656b20847e116b970"
+      }
+    },
+    {
+      "call": 28,
+      "state": [
+        -1.9316803216934204,
+        7.352168560028076,
+        5.688311576843262,
+        47.92223358154297,
+        -23.55475425720215,
+        29.261451721191406
+      ],
+      "image_hashes": {
+        "observation.images.top": "f18a928baf895ce45bf6386dc9c612ac932783619dfa0ed5afffb7b7cdac7f6b",
+        "observation.images.wrist": "c07ebedbbe8517f52c5a7e713196ff87d86ecfb0e942442222b474e315a650d0"
+      }
+    },
+    {
+      "call": 29,
+      "state": [
+        -1.3451858758926392,
+        11.295687675476074,
+        2.2315690517425537,
+        48.84044647216797,
+        -24.56791114807129,
+        26.476205825805664
+      ],
+      "image_hashes": {
+        "observation.images.top": "972ab0d8b2b1e9caec7c0836d89f8c1ff0638f96681c21e04aae83bc7d211d34",
+        "observation.images.wrist": "226d03909e6d0416c9a99bf6abbad0b4f81acc39a71c2f3b0afa552edad70f64"
+      }
+    },
+    {
+      "call": 30,
+      "state": [
+        -0.5801950097084045,
+        9.338726043701172,
+        2.337528944015503,
+        48.79789733886719,
+        -24.445476531982422,
+        21.338111877441406
+      ],
+      "image_hashes": {
+        "observation.images.top": "f21dcacd7346a4fe8404297c0f27e719753802f4daebde70379ddeb66896ffd9",
+        "observation.images.wrist": "3607513103b08c01c1eb89d2b152696f8ada5b2f6a0609553330853c2a5d7107"
+      }
+    },
+    {
+      "call": 31,
+      "state": [
+        -0.4262177050113678,
+        6.26259708404541,
+        4.3722429275512695,
+        49.16145706176758,
+        -24.13726234436035,
+        20.791013717651367
+      ],
+      "image_hashes": {
+        "observation.images.top": "1977896c8b83b23bc11d7f5796c110e49a1ff3c8ab5804867b2dfb9df618e494",
+        "observation.images.wrist": "fab37dffc05bf53bb1b151cc12c9d0a041ea0e5d8601d516fad5e5705e1c7c14"
+      }
+    },
+    {
+      "call": 32,
+      "state": [
+        -1.2991275787353516,
+        5.739403247833252,
+        3.199079990386963,
+        48.97311782836914,
+        -21.57474708557129,
+        15.738541603088379
+      ],
+      "image_hashes": {
+        "observation.images.top": "d9a4a02b2b77a7166b11ef52066d14b11ff8c6fcf50aa0cb671770c2150d8b6a",
+        "observation.images.wrist": "0e25734678ccdec542be26962309eecc682621c2e561204877cf8bb02c713cb1"
+      }
+    },
+    {
+      "call": 33,
+      "state": [
+        -1.179621696472168,
+        4.731631755828857,
+        4.502591133117676,
+        48.904170989990234,
+        -21.449907302856445,
+        11.762380599975586
+      ],
+      "image_hashes": {
+        "observation.images.top": "bcda811d038e781e447d4a0e19469f51cff96871d8134006a767cadb7138e101",
+        "observation.images.wrist": "00af11d6094fa7893166caf56c4afb6f2f379a7eabf26e72e3d50e3534bb2d2f"
+      }
+    },
+    {
+      "call": 34,
+      "state": [
+        -1.2555267810821533,
+        3.6646785736083984,
+        4.242152690887451,
+        47.107696533203125,
+        -21.170011520385742,
+        7.87342643737793
+      ],
+      "image_hashes": {
+        "observation.images.top": "c45f79c1b2cb44800498fd8f2a72f34177b172f556a6536bacc7942915a55c9c",
+        "observation.images.wrist": "970a4fe5a00d9e5a210b134209f12873f8c0b92f107cf2f5bec66e959c99ebcb"
+      }
+    },
+    {
+      "call": 35,
+      "state": [
+        -0.14790937304496765,
+        4.436031341552734,
+        4.892543792724609,
+        44.81581497192383,
+        -20.759246826171875,
+        10.336902618408203
+      ],
+      "image_hashes": {
+        "observation.images.top": "0a00a333ea823379eef78e939c480f00c72eb18bf5e35da1b5867ba516a4e217",
+        "observation.images.wrist": "8e1a9b082a8f147303695df98015c17ab3edbaecab336050569e82bb9f7623de"
+      }
+    },
+    {
+      "call": 36,
+      "state": [
+        -0.45543819665908813,
+        0.059373077005147934,
+        4.028141021728516,
+        45.281429290771484,
+        -21.687692642211914,
+        9.693229675292969
+      ],
+      "image_hashes": {
+        "observation.images.top": "86d55ef735159f94d3c82250ce6b3911618e99be667e3f01b47eaaafb244557d",
+        "observation.images.wrist": "1350b1c2edee8a81a0d6db63adddcdeda3f4f2e1f744f8496e2218fa1cd979a6"
+      }
+    },
+    {
+      "call": 37,
+      "state": [
+        1.6419506072998047,
+        1.1707789897918701,
+        1.9538567066192627,
+        45.93196487426758,
+        -20.924074172973633,
+        11.95681095123291
+      ],
+      "image_hashes": {
+        "observation.images.top": "466a26c2fa5786336ad02df940609e71087615633f93f45c793b13c018226af6",
+        "observation.images.wrist": "694b3fd0d09b6ef6093a210194577c8e156e7c40c003de5862c9cd0b153bb336"
+      }
+    },
+    {
+      "call": 38,
+      "state": [
+        1.3439242839813232,
+        -1.4277886152267456,
+        3.887486696243286,
+        47.11908721923828,
+        -20.995180130004883,
+        15.595876693725586
+      ],
+      "image_hashes": {
+        "observation.images.top": "3794cff11c291430c47fe9acc01c59d68fdc3ac203a63fa7818b1ce18a8d55d8",
+        "observation.images.wrist": "3d5b2da140ddedfc8031890625565ad0deaa0a7962a442cd0e38b2a2ec267954"
+      }
+    },
+    {
+      "call": 39,
+      "state": [
+        0.6320343017578125,
+        -3.8717544078826904,
+        5.158437728881836,
+        47.64921951293945,
+        -20.58633804321289,
+        19.756193161010742
+      ],
+      "image_hashes": {
+        "observation.images.top": "5831288e92f88d9c889b921e08439db11a18109e112dea56561eb05f3ba22979",
+        "observation.images.wrist": "8eece8df463816e12531055ce246d26191f59ff881873640624a35701271a59f"
+      }
+    },
+    {
+      "call": 40,
+      "state": [
+        -0.15521685779094696,
+        -2.216585159301758,
+        6.6827569007873535,
+        48.42760467529297,
+        -20.784740447998047,
+        24.35544776916504
+      ],
+      "image_hashes": {
+        "observation.images.top": "fed5454593b02ea6f83b4cd7b5aabb0b6c78ec62674cb6c509d1855949cc9e7c",
+        "observation.images.wrist": "32c1b046119649d128b54f5186efb9342d92971da828d08f8b7b63824aa8891c"
+      }
+    },
+    {
+      "call": 41,
+      "state": [
+        -0.8796530961990356,
+        -2.8779566287994385,
+        7.746531963348389,
+        51.34480285644531,
+        -19.539335250854492,
+        29.008085250854492
+      ],
+      "image_hashes": {
+        "observation.images.top": "a00f35df322ab99cd3eeccc123555793eb50008b42bed62b2cda89e0ef445726",
+        "observation.images.wrist": "b46d8a5c62c09a38c40ebed041994f0bab0422ac390bd6adcb0509213f586335"
+      }
+    },
+    {
+      "call": 42,
+      "state": [
+        -0.7119883298873901,
+        9.282890319824219,
+        0.8767860531806946,
+        50.19826889038086,
+        -24.002063751220703,
+        33.578556060791016
+      ],
+      "image_hashes": {
+        "observation.images.top": "e4e8f073bc665653daf4beef3e91aab333e7b38111901bd768cab97cf1064396",
+        "observation.images.wrist": "d76a7662bf88a5a9054e8a533223c900b09563eab9db791487b7e5a86392ae1b"
+      }
+    },
+    {
+      "call": 43,
+      "state": [
+        0.2256217747926712,
+        13.367901802062988,
+        0.2068553864955902,
+        50.38419723510742,
+        -25.645328521728516,
+        27.200145721435547
+      ],
+      "image_hashes": {
+        "observation.images.top": "992d111f5a1dbb7f177b96d94d9bc1f591e63d6af8bfc6de4a6fc7bf6e991bdd",
+        "observation.images.wrist": "4fa14ef20cfe48c6147d4ff7faec769613bd79320115df275cd8172a5480099a"
+      }
+    },
+    {
+      "call": 44,
+      "state": [
+        1.0825777053833008,
+        5.539440155029297,
+        1.4455574750900269,
+        51.98764419555664,
+        -25.224315643310547,
+        21.158571243286133
+      ],
+      "image_hashes": {
+        "observation.images.top": "05d0185afa28e107ee61eedd30e4dcb94c5ef3f859f43c1d36095bf821852951",
+        "observation.images.wrist": "494914c9ee32dfc1590dc92c778b1ef58f6e271b91ae8e5caa5528ca53254fbc"
+      }
+    },
+    {
+      "call": 45,
+      "state": [
+        -0.38785791397094727,
+        5.016230583190918,
+        2.728788137435913,
+        52.576690673828125,
+        -23.34311866760254,
+        21.18566131591797
+      ],
+      "image_hashes": {
+        "observation.images.top": "ffb7e4554212e8b1397d09238bc9fe74eb8d4ab6bed763d4414793b3de2460f8",
+        "observation.images.wrist": "22b2538ff1374423b14a8c207fc7d38df982cacd290cfddc073eae758ca432b7"
+      }
+    },
+    {
+      "call": 46,
+      "state": [
+        -0.2151365876197815,
+        5.1104888916015625,
+        3.7373082637786865,
+        52.42000198364258,
+        -24.035625457763672,
+        21.181501388549805
+      ],
+      "image_hashes": {
+        "observation.images.top": "9e5f9ebc42dd1dc91178e87c0e42cfebc0dee544a7f959eb02f0a0f26fedbd45",
+        "observation.images.wrist": "c3d1f19c1d0768bd59ce97a72b0923fed5b9cf7597ada98f2fb76e46e0f3d6d4"
+      }
+    },
+    {
+      "call": 47,
+      "state": [
+        -1.2235732078552246,
+        2.5034708976745605,
+        3.539930582046509,
+        53.77568054199219,
+        -24.197566986083984,
+        24.566802978515625
+      ],
+      "image_hashes": {
+        "observation.images.top": "c0561efa897dd98417fcd1145bf30c697af249fa6ff0729885108010dc94cc10",
+        "observation.images.wrist": "fda1b5163efae94456a2e6708e1b5d79f1d9b665e7a1b39f64e57a094284cc1a"
+      }
+    },
+    {
+      "call": 48,
+      "state": [
+        -0.9467633366584778,
+        8.547823905944824,
+        1.5555708408355713,
+        53.04718017578125,
+        -20.052749633789062,
+        28.407617568969727
+      ],
+      "image_hashes": {
+        "observation.images.top": "1f1cee0ec2945a12c8828d55298c577d0042b602fc9226519c5ed9524f9d89a9",
+        "observation.images.wrist": "79d3c4f48192a6a93c1d53d99f0e72b13691f26a26457c68d5908a94fac77b4d"
+      }
+    },
+    {
+      "call": 49,
+      "state": [
+        -0.7037449479103088,
+        11.356803894042969,
+        0.9809707999229431,
+        52.06156921386719,
+        -21.829185485839844,
+        29.63370132446289
+      ],
+      "image_hashes": {
+        "observation.images.top": "8ad2679d7976aa111a0d5603db3212361d158e35b8207aaf895b623a564d3156",
+        "observation.images.wrist": "6b5d06d1f49968f0f142c41fd3a7d378598bbce8b5383f7902f33727e555bd0c"
+      }
+    },
+    {
+      "call": 50,
+      "state": [
+        -0.8073754906654358,
+        11.508088111877441,
+        2.239020824432373,
+        52.906131744384766,
+        -21.801666259765625,
+        23.804529190063477
+      ],
+      "image_hashes": {
+        "observation.images.top": "d0d1920cfe2bb46be0c491c5bd9d4d0ec764d43d0eb5e83299b94e1c61c064a9",
+        "observation.images.wrist": "42f0fa36915c7b55b4c8970e9db5461032597b4e471fca8c85fcbfde59e4a14b"
+      }
+    },
+    {
+      "call": 51,
+      "state": [
+        -0.786655604839325,
+        8.094741821289062,
+        4.7458415031433105,
+        51.23176574707031,
+        -22.136354446411133,
+        25.856769561767578
+      ],
+      "image_hashes": {
+        "observation.images.top": "dfc9360430ef9cf6c15d75c5e2f448ea4e1bba0da583a3d76ca72010619f0977",
+        "observation.images.wrist": "bfbdbba1d47d7fe0bff71137edb84259049da79824094d9c42f9db30da500dd9"
+      }
+    },
+    {
+      "call": 52,
+      "state": [
+        -0.5551992058753967,
+        5.190567970275879,
+        5.622617244720459,
+        51.23404312133789,
+        -22.125591278076172,
+        12.187522888183594
+      ],
+      "image_hashes": {
+        "observation.images.top": "58b362bd8442f8341c3d94d4ef82110f2ecce978845e19d39244ff906fbe230e",
+        "observation.images.wrist": "ed0d31bb8a16d41498d12b97056aa4772d320e5cc29818cbb1439bc00e381898"
+      }
+    },
+    {
+      "call": 53,
+      "state": [
+        -2.396230697631836,
+        1.60288405418396,
+        5.588524341583252,
+        49.74955368041992,
+        -20.91242027282715,
+        9.44674301147461
+      ],
+      "image_hashes": {
+        "observation.images.top": "4da0123eda2feb2592b3aa2d949441b0eb9344c367ce5cfd57694e0a05831fee",
+        "observation.images.wrist": "7109847738f7e1094608a73ff7b5f701787bcf4fcc8d8efabc064a1a9ffddeba"
+      }
+    },
+    {
+      "call": 54,
+      "state": [
+        -1.402230143547058,
+        -0.5427963733673096,
+        6.298440456390381,
+        47.34266662597656,
+        -21.113231658935547,
+        14.378239631652832
+      ],
+      "image_hashes": {
+        "observation.images.top": "48c32d4e6e9930aa769fd63531e4b7f33ec16d4bdc42f3b19ac1842651597ebc",
+        "observation.images.wrist": "68b613ba8f439b27001212068e6229a6e152bfd56822f80d15fcee4ea00e1d28"
+      }
+    },
+    {
+      "call": 55,
+      "state": [
+        -0.48770686984062195,
+        0.09270729869604111,
+        7.0329670906066895,
+        44.376136779785156,
+        -21.691181182861328,
+        14.550125122070312
+      ],
+      "image_hashes": {
+        "observation.images.top": "11bf9bbb52ecffb2a8ae40d69f8fcd0cbd1f868505b00235ec34ea7d4fee8f34",
+        "observation.images.wrist": "dc9a67f2af39d79b8a944293dbb2b9f5630796a88707d2ebaaee5bf15c81ab36"
+      }
+    },
+    {
+      "call": 56,
+      "state": [
+        -0.9479342103004456,
+        4.384259223937988,
+        6.0591607093811035,
+        42.89422607421875,
+        -21.661418914794922,
+        15.725558280944824
+      ],
+      "image_hashes": {
+        "observation.images.top": "1f8328652def1e8b3bcd00e85d05cb5aac56f77bd49fc58b500827637c2f90c9",
+        "observation.images.wrist": "c6b662caa82353b7a5cec383491ee8c1043227ef359589a5c95bf1bd18b89e02"
+      }
+    },
+    {
+      "call": 57,
+      "state": [
+        -0.3772052526473999,
+        0.882828950881958,
+        8.432174682617188,
+        42.88406753540039,
+        -19.586824417114258,
+        14.014817237854004
+      ],
+      "image_hashes": {
+        "observation.images.top": "be9e8595a50c31a78ebb7f75eb3b0838da10222c70d27fe20e2aee3d78eec7f3",
+        "observation.images.wrist": "52bafa1f0039dce62f793dc6c25e21b2446e3e2a57596ae5be0681e7f15a97e8"
+      }
+    },
+    {
+      "call": 58,
+      "state": [
+        -1.9791646003723145,
+        3.8319456577301025,
+        7.060364723205566,
+        42.81345748901367,
+        -19.784984588623047,
+        14.809926986694336
+      ],
+      "image_hashes": {
+        "observation.images.top": "a3a89a14578524eefc9cf3832f387d9d5f0a385b45acb20f76a2832028281b58",
+        "observation.images.wrist": "ccaeb0198c6835e6a0d1be4bee813850e742e570c3a8277fc24f73dfc909c1ec"
+      }
+    },
+    {
+      "call": 59,
+      "state": [
+        -2.794746160507202,
+        2.0356500148773193,
+        8.812942504882812,
+        41.865745544433594,
+        -19.546167373657227,
+        12.308051109313965
+      ],
+      "image_hashes": {
+        "observation.images.top": "453ca18e2aa1aee13c3ddd290c79040842412d049f6c1b56f34a9ada5b28c415",
+        "observation.images.wrist": "06a120e832d544a805ba12898b3269c79876cf74214ad9efec36cd1edac6f38d"
+      }
+    },
+    {
+      "call": 60,
+      "state": [
+        -2.657078981399536,
+        1.034622311592102,
+        10.543935775756836,
+        40.421669006347656,
+        -19.44991683959961,
+        8.437929153442383
+      ],
+      "image_hashes": {
+        "observation.images.top": "459cc067e433b37adda2854a7b7aa5614e2bd3716cba68f49b47580402d2ef04",
+        "observation.images.wrist": "f80e22f2ef0c945169c12a69283d71d321c68c04d67b68d84522e4c27260ea74"
+      }
+    },
+    {
+      "call": 61,
+      "state": [
+        -2.3998501300811768,
+        1.1073673963546753,
+        11.494014739990234,
+        38.61116027832031,
+        -20.236087799072266,
+        10.528449058532715
+      ],
+      "image_hashes": {
+        "observation.images.top": "4f1eba31133164ab335a6c74c8eb5629e3a0e5440d1e01cf73bac4b4faf50d51",
+        "observation.images.wrist": "70898c2f9a95e2406c11f36713bb65e4107276f2911d2d876158baf8f7d7dce3"
+      }
+    },
+    {
+      "call": 62,
+      "state": [
+        -1.7017124891281128,
+        0.7123597264289856,
+        10.595888137817383,
+        39.731170654296875,
+        -20.97379493713379,
+        10.212361335754395
+      ],
+      "image_hashes": {
+        "observation.images.top": "a1de9573beb02c9eb9f1074980877f1c728b63c0fc707fec98a194574fb4f3c9",
+        "observation.images.wrist": "56b18fc591e76962a82b67cb430dbcc021f46c516d881311ae154397efd1b9cb"
+      }
+    },
+    {
+      "call": 63,
+      "state": [
+        -1.0006654262542725,
+        -2.1061272621154785,
+        10.075444221496582,
+        40.13228988647461,
+        -21.642995834350586,
+        9.88500690460205
+      ],
+      "image_hashes": {
+        "observation.images.top": "82f69b9ad308be6d47e6859a7de29f13e6bed9445012ddb5774ec8b1039303cc",
+        "observation.images.wrist": "34bd1a657d98e05fadc8303bd59421b1af2ad2b215bda63415f347eaea3395e5"
+      }
+    },
+    {
+      "call": 64,
+      "state": [
+        -1.918404459953308,
+        0.8676645755767822,
+        8.856024742126465,
+        39.13108444213867,
+        -21.285314559936523,
+        10.282613754272461
+      ],
+      "image_hashes": {
+        "observation.images.top": "260b9501e4796f36b35fd68bdd18eb547700cd908a02f89437891486eb3707ea",
+        "observation.images.wrist": "cd5f5b1a626d40bb5101645083e7194921f8f5f25e026a1100cf1aaf963778a8"
+      }
+    },
+    {
+      "call": 65,
+      "state": [
+        -0.7451772689819336,
+        3.0001418590545654,
+        7.858623027801514,
+        38.78987121582031,
+        -21.34600067138672,
+        15.574951171875
+      ],
+      "image_hashes": {
+        "observation.images.top": "eab2b0da31f5e69c6542f1b62e44ceb68de21a3850f5181a786b896e3bed7080",
+        "observation.images.wrist": "4dc6d2eb0942d81caf87859255a8349f564f25d409d84680406e3573505a1064"
+      }
+    },
+    {
+      "call": 66,
+      "state": [
+        -0.754311203956604,
+        3.3544225692749023,
+        7.472160339355469,
+        40.30349349975586,
+        -20.377431869506836,
+        21.16562271118164
+      ],
+      "image_hashes": {
+        "observation.images.top": "43abaa66e2bdcb914cb5b1cee70f5fb860aa3d871e02a153a8067d34788a5da3",
+        "observation.images.wrist": "65ed92b5ac67742416687f5747e9f97bde644509fadeeb6b5e0102f1123d3c0b"
+      }
+    },
+    {
+      "call": 67,
+      "state": [
+        -1.680769920349121,
+        2.1442294120788574,
+        6.881301403045654,
+        43.101253509521484,
+        -20.499340057373047,
+        25.83517837524414
+      ],
+      "image_hashes": {
+        "observation.images.top": "4414f1bfbdca9ae30b7aa4a20699cab36abd9d7913b0958dd9680436fbb2e17d",
+        "observation.images.wrist": "a89e1313e388b7ce04f9fb9d1c0ab9ad7498ebed7ce6873876e502ebc2432297"
+      }
+    },
+    {
+      "call": 68,
+      "state": [
+        -3.022308111190796,
+        -2.65958833694458,
+        8.654712677001953,
+        47.702579498291016,
+        -20.32098388671875,
+        29.468120574951172
+      ],
+      "image_hashes": {
+        "observation.images.top": "cbd819ddde30fb325011be72ef51ff22be0ac157f3a4b206be0274bd8ee7f479",
+        "observation.images.wrist": "7eff65b3f9bd9ac03c9e65affa57299f2c17ef020946f60720c8ab0cc08da7ce"
+      }
+    },
+    {
+      "call": 69,
+      "state": [
+        -2.3943121433258057,
+        -5.2497239112854,
+        12.186373710632324,
+        50.33341979980469,
+        -18.270923614501953,
+        32.653995513916016
+      ],
+      "image_hashes": {
+        "observation.images.top": "81b387735c0f833e916e3400e8d5b111c6b65bd4a8221f388e19038296df279a",
+        "observation.images.wrist": "4ebda94c5d9f094dfff7fa5676633ef06cf3230a6fcfa24e9c2cef3d141ebf81"
+      }
+    },
+    {
+      "call": 70,
+      "state": [
+        -3.082108974456787,
+        -8.612533569335938,
+        10.341833114624023,
+        53.28749465942383,
+        -22.349655151367188,
+        35.90107727050781
+      ],
+      "image_hashes": {
+        "observation.images.top": "f9e8f73324aed9b968f7146b562554389d48ce14b209b37bb09d09b4395dad9f",
+        "observation.images.wrist": "37333d68b0fa49b247c0db00856057d9e0a6a8678d41d732668dafec3ba1520f"
+      }
+    },
+    {
+      "call": 71,
+      "state": [
+        -3.0311174392700195,
+        -1.9635077714920044,
+        7.604928016662598,
+        53.29158401489258,
+        -22.47035789489746,
+        38.33409118652344
+      ],
+      "image_hashes": {
+        "observation.images.top": "b3fc300a7364157d3cefaf28346edd5827456a01bc213fb48aa243809228a392",
+        "observation.images.wrist": "579a49b884b4f12d8353f025074d7dade47bc9c9691d75ff968d92a601f58e77"
+      }
+    },
+    {
+      "call": 72,
+      "state": [
+        -2.716958522796631,
+        3.607344388961792,
+        2.6051623821258545,
+        56.10009765625,
+        -23.51311683654785,
+        40.00862503051758
+      ],
+      "image_hashes": {
+        "observation.images.top": "2fe44c4e5e730f67548c27659f8279d33c935cbbd6d0c72d3a95459c4664f410",
+        "observation.images.wrist": "a1be70acbfeb61b1261acd0dd42e06e284f234b9d7c3f747595f78a31f434cb4"
+      }
+    },
+    {
+      "call": 73,
+      "state": [
+        -3.156737804412842,
+        6.4444379806518555,
+        0.1495952606201172,
+        56.805233001708984,
+        -24.45553207397461,
+        40.755916595458984
+      ],
+      "image_hashes": {
+        "observation.images.top": "935b81b08d68d8f583f073b2d7e575e37aeb1cda8ddc787a6f2da2bc3b530d1d",
+        "observation.images.wrist": "fc0ee2238f39eb1a5fbb48c8f6e6558bb9a2b58fdc9c0c2115f740c199ec60f4"
+      }
+    },
+    {
+      "call": 74,
+      "state": [
+        -3.929318428039551,
+        11.006770133972168,
+        -3.439793825149536,
+        56.800472259521484,
+        -25.4780330657959,
+        41.377010345458984
+      ],
+      "image_hashes": {
+        "observation.images.top": "b778b07ad6f8821acae24b5e90a556954e19ef305106a4d3018086ad80a92267",
+        "observation.images.wrist": "6ddb508998fd5e2f706b2759c1b3546f639b68a3de56f8a9929460ffce784df3"
+      }
+    },
+    {
+      "call": 75,
+      "state": [
+        -4.269003868103027,
+        15.752182960510254,
+        -6.639927387237549,
+        56.32817840576172,
+        -26.11957550048828,
+        42.03611755371094
+      ],
+      "image_hashes": {
+        "observation.images.top": "85754f87cea710585f06e9d0882fe91744ab5bff959080fed6d9e99c7a99e5c6",
+        "observation.images.wrist": "9a7527ea01981cde2d5083e84eeef4281d6ccf264059384268d959c573d3991f"
+      }
+    },
+    {
+      "call": 76,
+      "state": [
+        -3.9267101287841797,
+        16.884382247924805,
+        -6.3722968101501465,
+        56.657142639160156,
+        -25.711898803710938,
+        38.8963737487793
+      ],
+      "image_hashes": {
+        "observation.images.top": "3ea38c84c79700e1366063c8c1402794af723129dcb114d5bc00d1ccb770869d",
+        "observation.images.wrist": "1fa66c4400c4ec3e32611166050df483ccd5e2bd75275c89e7dcfbfd4ddeef30"
+      }
+    },
+    {
+      "call": 77,
+      "state": [
+        -4.049166679382324,
+        16.21784210205078,
+        -6.589594841003418,
+        56.792694091796875,
+        -26.299745559692383,
+        30.2990665435791
+      ],
+      "image_hashes": {
+        "observation.images.top": "c0b74af8b0b3aba9275a308b4ee63634e8e659dbd2c4c756ac7f4ad273753ebb",
+        "observation.images.wrist": "b28da8c61327ec95218af431134919f061d89de8f67ee02e26669e7714a56bdd"
+      }
+    }
+  ],
+  "seconds_wall": 14.729785680770874,
+  "caveat": "Pickup/release proxies, not stable5block stack success or real efficacy."
+}

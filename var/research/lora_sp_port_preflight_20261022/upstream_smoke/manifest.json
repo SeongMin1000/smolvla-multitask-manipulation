@@ -1,0 +1,29 @@
+{
+  "parent": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "parent_sha256": "160ef66ffea88ba9ed65c56c271c04e6ec3133abf28d96e38b7f08fff2e02dd0",
+  "config": {
+    "rank": 128,
+    "alpha": 256,
+    "energy_target": 0.9,
+    "routing_rule": "upstream",
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj",
+      "out_proj"
+    ]
+  },
+  "steps": 4,
+  "recipe": "Execution smoke only: frozen base, train shared banks/routers,4 recorded samples/step, AdamW1e-4, FP32 weights/BF16 compute; no PCGrad/RWFM/augmentation/upload.",
+  "paper_result_reproduction": false,
+  "efficacy_evaluation": false,
+  "source_sha256": {
+    "/home/eslab/lerobot/src/lerobot/grad_project/training/lora_sp_preflight.py": "45a205aad7a7a9560d7ddcc27d47f0b549af4bfaf514c6764360e04683be4219",
+    "/home/eslab/lerobot/src/lerobot/grad_project/training/lora_sp.py": "615d48eaaf5b2cd3afefba7c09072b5c1181dcd4e697e33b05786b386ab0d352",
+    "/home/eslab/lerobot/project/scripts/tools/check_smolvla_lora_sp_port.py": "e23017993161c9369607e47302079ced9ff3c4045270354e3a02f225118ddf86"
+  }
+}

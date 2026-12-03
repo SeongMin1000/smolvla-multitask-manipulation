@@ -1,0 +1,151 @@
+{
+  "base_rear_x_m": -0.022364712218421755,
+  "previous_paper_gap_cm": 2.6437190704815783,
+  "workspace_shift_x_cm": -2.6437190704815783,
+  "new_base_to_paper_gap_m": 2.0816681711721685e-17,
+  "board_cm": [
+    85.0,
+    85.0
+  ],
+  "robot_side_to_white_inner_cm": 25.0,
+  "rear_edge_pixels": [
+    [
+      12.617303577405153,
+      68.28216739076137
+    ],
+    [
+      627.382696422595,
+      68.28216739076166
+    ]
+  ],
+  "side_margins_pixels": [
+    12.617303577405153,
+    12.617303577404982
+  ],
+  "goal_center_pixel": [
+    320.0,
+    259.98865051091934
+  ],
+  "wrist_camera_unchanged": true,
+  "initial_joints_unchanged": true,
+  "shadow_off": true,
+  "blocks": {
+    "red": {
+      "radius_cm": 22.88073263349161,
+      "visible_pixels": 1350,
+      "ik": [
+        {
+          "height_m": 0.1,
+          "position_error_mm": 1.1510244245492404e-07
+        },
+        {
+          "height_m": 0.06,
+          "position_error_mm": 1.1229381701843372e-07
+        },
+        {
+          "height_m": 0.0101,
+          "position_error_mm": 5.909873515225503e-06
+        }
+      ],
+      "settled_xyz": [
+        0.1635628092951842,
+        -0.15999999999999998,
+        0.009938798431985382
+      ]
+    },
+    "yellow": {
+      "radius_cm": 18.207908332516613,
+      "visible_pixels": 1289,
+      "ik": [
+        {
+          "height_m": 0.1,
+          "position_error_mm": 3.188241424250531e-07
+        },
+        {
+          "height_m": 0.06,
+          "position_error_mm": 5.5661441145012765e-08
+        },
+        {
+          "height_m": 0.0101,
+          "position_error_mm": 4.0510654028726505e-09
+        }
+      ],
+      "settled_xyz": [
+        0.1635628092951842,
+        -0.08,
+        0.009938798431985384
+      ]
+    },
+    "wood": {
+      "radius_cm": 16.356280929518423,
+      "visible_pixels": 1229,
+      "ik": [
+        {
+          "height_m": 0.1,
+          "position_error_mm": 3.538898305368808e-06
+        },
+        {
+          "height_m": 0.06,
+          "position_error_mm": 7.979080297265722e-07
+        },
+        {
+          "height_m": 0.0101,
+          "position_error_mm": 1.8054662724504834e-10
+        }
+      ],
+      "settled_xyz": [
+        0.1635628092951842,
+        0.0,
+        0.009938798431985384
+      ]
+    },
+    "green": {
+      "radius_cm": 18.207908332516613,
+      "visible_pixels": 1294,
+      "ik": [
+        {
+          "height_m": 0.1,
+          "position_error_mm": 4.156754997531158e-09
+        },
+        {
+          "height_m": 0.06,
+          "position_error_mm": 2.722572564041074e-06
+        },
+        {
+          "height_m": 0.0101,
+          "position_error_mm": 4.454277205989935e-09
+        }
+      ],
+      "settled_xyz": [
+        0.16356280929518432,
+        0.07999999999999988,
+        0.009938798431985384
+      ]
+    },
+    "blue": {
+      "radius_cm": 22.88073263349161,
+      "visible_pixels": 1361,
+      "ik": [
+        {
+          "height_m": 0.1,
+          "position_error_mm": 1.965255023365619e-06
+        },
+        {
+          "height_m": 0.06,
+          "position_error_mm": 2.6302930896397084e-06
+        },
+        {
+          "height_m": 0.0101,
+          "position_error_mm": 3.4754560218822242e-06
+        }
+      ],
+      "settled_xyz": [
+        0.1635628092951841,
+        0.16000000000000003,
+        0.009938798431985384
+      ]
+    }
+  },
+  "applied": true,
+  "reachability_scope": "Upright gripper endpoint IK at10/6/1.01cm in simulated joint bounds; not trajectory/physical calibration."
+}

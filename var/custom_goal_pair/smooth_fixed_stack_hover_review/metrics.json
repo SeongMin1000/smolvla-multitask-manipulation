@@ -1,0 +1,141 @@
+{
+  "episodes": 7,
+  "successful": 7,
+  "block_placements": 35,
+  "task1_bitwise_unchanged": {
+    "action": true,
+    "state": true,
+    "physics": true,
+    "phase": true,
+    "color": true
+  },
+  "records": [
+    {
+      "folder": "smooth_fixed_stack_hover_v1",
+      "name": "stack_000_random",
+      "success": true,
+      "hover_height_cm": [
+        14.909177511558813,
+        14.930723735958207,
+        14.954136628315906,
+        14.905409886656596,
+        14.9162918752911
+      ],
+      "max_hover_error_mm": 2.1937270810020233,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.004644553050757821,
+        "min_final_retreat_mm": 122.93132882396262
+      }
+    },
+    {
+      "folder": "smooth_fixed_stack_hover_v1",
+      "name": "stack_001_random",
+      "success": true,
+      "hover_height_cm": [
+        14.913834148079829,
+        14.98176387906749,
+        14.960956548844418,
+        14.900772569789588,
+        14.912664028622146
+      ],
+      "max_hover_error_mm": 2.4215765110335603,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.010314734479188119,
+        "min_final_retreat_mm": 123.00667728862848
+      }
+    },
+    {
+      "folder": "smooth_fixed_stack_hover_v1",
+      "name": "stack_002_random",
+      "success": true,
+      "hover_height_cm": [
+        14.923144350149576,
+        14.913494461919463,
+        14.9691042818495,
+        14.917952959913816,
+        14.920967886776303
+      ],
+      "max_hover_error_mm": 1.6836544560539604,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.00768722222816848,
+        "min_final_retreat_mm": 123.01765631617288
+      }
+    },
+    {
+      "folder": "smooth_fixed_stack_hover_angle0",
+      "name": "stack_000_random",
+      "success": true,
+      "hover_height_cm": [
+        14.964134356844239,
+        14.965563645310286,
+        14.913730913692525,
+        14.903740875277794,
+        14.918454350878662
+      ],
+      "max_hover_error_mm": 1.54428790303779,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.002629482842701314,
+        "min_final_retreat_mm": 123.01672834876787
+      }
+    },
+    {
+      "folder": "smooth_fixed_stack_hover_angle20",
+      "name": "stack_000_random",
+      "success": true,
+      "hover_height_cm": [
+        14.919870741023711,
+        14.959398686669822,
+        14.924547775042274,
+        14.90300281212037,
+        14.916268776951513
+      ],
+      "max_hover_error_mm": 2.1025650990245563,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.009502894310944652,
+        "min_final_retreat_mm": 122.91775959083662
+      }
+    },
+    {
+      "folder": "smooth_fixed_stack_hover_angle45",
+      "name": "stack_000_random",
+      "success": true,
+      "hover_height_cm": [
+        14.920293216378088,
+        14.952448172241017,
+        14.954175136127557,
+        14.90142563350334,
+        14.912858817170315
+      ],
+      "max_hover_error_mm": 1.5796366852203159,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.027950322914113052,
+        "min_final_retreat_mm": 122.81618630697274
+      }
+    },
+    {
+      "folder": "smooth_fixed_stack_hover_angle75",
+      "name": "stack_000_random",
+      "success": true,
+      "hover_height_cm": [
+        14.963962920736396,
+        14.931045871222093,
+        14.914867637541363,
+        14.899995434271618,
+        14.91795813486072
+      ],
+      "max_hover_error_mm": 2.286386772845163,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.0023665578505999733,
+        "min_final_retreat_mm": 123.01312799614867
+      }
+    }
+  ],
+  "limitations": "Scripted expert; tested layouts only, not all46zones.15cm is a sim design height, not calibrated real height. Collection remains paused."
+}

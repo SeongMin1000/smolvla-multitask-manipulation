@@ -1,0 +1,32 @@
+{
+  "BASE575": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+    "kind": "standard",
+    "step": 0
+  },
+  "BASE40K": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_position_loss40k_20261028/ON/checkpoints/040000/pretrained_model",
+    "kind": "standard",
+    "step": 40000
+  },
+  "A_040500": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_position_late_pilot_20261029/A/checkpoints/040500/pretrained_model",
+    "kind": "standard",
+    "step": 40500
+  },
+  "A_041000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_position_late_pilot_20261029/A/checkpoints/041000/pretrained_model",
+    "kind": "standard",
+    "step": 41000
+  },
+  "B_040500": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_position_late_pilot_20261029/B/checkpoints/040500/pretrained_model",
+    "kind": "standard",
+    "step": 40500
+  },
+  "B_041000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_position_late_pilot_20261029/B/checkpoints/041000/pretrained_model",
+    "kind": "standard",
+    "step": 41000
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "episode": 353,
+    "condition": "before",
+    "n": 12,
+    "mean_dz40_cm": 5.736879183100189,
+    "mean_abs_gt_dz40_error_cm": 5.559788791142878,
+    "mae_deg": 5.638646999994914
+  },
+  {
+    "episode": 353,
+    "condition": "camera_only",
+    "n": 12,
+    "mean_dz40_cm": 5.008267171133586,
+    "mean_abs_gt_dz40_error_cm": 6.28840080310948,
+    "mae_deg": 7.508775929609935
+  },
+  {
+    "episode": 353,
+    "condition": "color_only",
+    "n": 12,
+    "mean_dz40_cm": 6.240694935667079,
+    "mean_abs_gt_dz40_error_cm": 5.055973038575986,
+    "mae_deg": 5.3242451548576355
+  },
+  {
+    "episode": 353,
+    "condition": "both",
+    "n": 12,
+    "mean_dz40_cm": 5.024610742414858,
+    "mean_abs_gt_dz40_error_cm": 6.272057231828209,
+    "mae_deg": 7.667446871598561
+  },
+  {
+    "episode": 372,
+    "condition": "before",
+    "n": 12,
+    "mean_dz40_cm": 5.837020158487814,
+    "mean_abs_gt_dz40_error_cm": 6.7975408114419835,
+    "mae_deg": 9.264824867248535
+  },
+  {
+    "episode": 372,
+    "condition": "camera_only",
+    "n": 12,
+    "mean_dz40_cm": 2.5464266075437223,
+    "mean_abs_gt_dz40_error_cm": 8.825225843642329,
+    "mae_deg": 10.572821716467539
+  },
+  {
+    "episode": 372,
+    "condition": "color_only",
+    "n": 12,
+    "mean_dz40_cm": 6.540711219314214,
+    "mean_abs_gt_dz40_error_cm": 6.623143878408928,
+    "mae_deg": 9.186966379483541
+  },
+  {
+    "episode": 372,
+    "condition": "both",
+    "n": 12,
+    "mean_dz40_cm": 3.0897978803137645,
+    "mean_abs_gt_dz40_error_cm": 8.281854570872285,
+    "mae_deg": 10.173220833142599
+  },
+  {
+    "episode": "all",
+    "condition": "before",
+    "n": 24,
+    "mean_dz40_cm": 5.786949670794002,
+    "mean_abs_gt_dz40_error_cm": 6.178664801292431,
+    "mae_deg": 7.451735933621724
+  },
+  {
+    "episode": "all",
+    "condition": "camera_only",
+    "n": 24,
+    "mean_dz40_cm": 3.7773468893386544,
+    "mean_abs_gt_dz40_error_cm": 7.556813323375906,
+    "mae_deg": 9.040798823038736
+  },
+  {
+    "episode": "all",
+    "condition": "color_only",
+    "n": 24,
+    "mean_dz40_cm": 6.390703077490648,
+    "mean_abs_gt_dz40_error_cm": 5.839558458492456,
+    "mae_deg": 7.2556057671705885
+  },
+  {
+    "episode": "all",
+    "condition": "both",
+    "n": 24,
+    "mean_dz40_cm": 4.057204311364312,
+    "mean_abs_gt_dz40_error_cm": 7.276955901350249,
+    "mae_deg": 8.92033385237058
+  }
+]

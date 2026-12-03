@@ -1,0 +1,8 @@
+{
+  "pid": 1422165,
+  "phase": "main",
+  "output": "/mnt/sda1/lerobot_experiments/smolvla_865base_branch247_split25_fp32_pcgrad_pilot_1000step_seed42_20261016",
+  "state": "complete",
+  "updated": "2026-10-16T23:07:41+0900",
+  "current_arm": "MODULE"
+}

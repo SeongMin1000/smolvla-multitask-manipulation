@@ -1,0 +1,13 @@
+{
+  "posthoc_supplement": true,
+  "forecast_sha256": {
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE575_Task2_actions.npz": "468aef335add93013862107324a69e6e86c305d9f53598ef9efcb072d263fbb9",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE865_Task2_actions.npz": "b44887e42fde0be9f18a6fa21fb3f6dad66a882849e539870b9f9881d647d052",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE575_Task2_actions.npz": "b89befdffda370ccfe3a51a0a5ce56e1767366556757f4e5070c96b420f71a2c",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE865_Task2_actions.npz": "0d2750fdf072def9c7893a350041dc6b7ef36daf0f0fafb7f82bd6d572f1f27d"
+  },
+  "fixed_threshold": 35,
+  "metric": "Nearest nominal-FK task prototype at confirmed command opening; exact current recording excluded from prototype",
+  "scope": "release_chunk or last15 recorded descent anchors; no policy or optimizer execution",
+  "limits": "Prototype choice is not precise placement or physical success; missing events stay unknown; contexts are repeated scenes; calibration/closed-loop limits persist"
+}

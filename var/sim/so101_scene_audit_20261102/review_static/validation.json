@@ -1,0 +1,10 @@
+{
+  "state": "draft environment built and rendered",
+  "static_observation_pairs": 24,
+  "replays": [],
+  "config_sha256": "47695ef0b5edcc7d10e4bb91499008be5216367cda56a3d283cd7ebde53b6f38",
+  "root": "/home/eslab/lerobot",
+  "real_world_validation": false,
+  "closed_loop_policy_evaluation_ready": false,
+  "next_gate": "Expert replay must reproduce contact/placement and visual alignment must be checked before policy ranking"
+}

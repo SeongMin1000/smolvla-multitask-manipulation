@@ -1,0 +1,5 @@
+assets: /home/eslab/.cache/libero/assets
+bddl_files: /home/eslab/miniconda3/envs/flowvla/lib/python3.12/site-packages/libero/libero/bddl_files
+benchmark_root: /home/eslab/miniconda3/envs/flowvla/lib/python3.12/site-packages/libero/libero
+datasets: /home/eslab/lerobot/var/libero/public_dataset
+init_states: /home/eslab/miniconda3/envs/flowvla/lib/python3.12/site-packages/libero/libero/init_files

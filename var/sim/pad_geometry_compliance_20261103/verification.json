@@ -1,0 +1,33 @@
+{
+  "candidate_replays_match_tested_xml": [
+    {
+      "episode": 20,
+      "max_abs_qpos_delta_vs_tested_xml": 0
+    },
+    {
+      "episode": 48,
+      "max_abs_qpos_delta_vs_tested_xml": 0
+    },
+    {
+      "episode": 353,
+      "max_abs_qpos_delta_vs_tested_xml": 0
+    },
+    {
+      "episode": 372,
+      "max_abs_qpos_delta_vs_tested_xml": 0
+    },
+    {
+      "episode": 380,
+      "max_abs_qpos_delta_vs_tested_xml": 0
+    },
+    {
+      "episode": 415,
+      "max_abs_qpos_delta_vs_tested_xml": 0
+    }
+  ],
+  "baseline_rebuilt_matches_original": true,
+  "initial_top_rgb_identical": true,
+  "initial_wrist_rgb_identical": true,
+  "default_config_unchanged": true,
+  "no_fake_attachment": true
+}

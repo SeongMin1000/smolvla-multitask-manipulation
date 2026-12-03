@@ -1,0 +1,17 @@
+{
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "prompt": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+  "seeds": [
+    1030,
+    1031,
+    1032
+  ],
+  "conditions": [
+    "before",
+    "geometry",
+    "appearance",
+    "response_only"
+  ],
+  "states": "Same recorded native states and noise; Top changes for geometry because arm pose changes; appearance only changes wrist RGB. No images from real video fed to these conditions.",
+  "selection": "Assess release and initial/pickup first5 MAE and commonFK40 height. Fit chosen from images only, no policy retuning. Static predictions, not success."
+}

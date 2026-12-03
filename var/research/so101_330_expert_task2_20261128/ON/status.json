@@ -1,0 +1,6 @@
+{
+  "arm": "ON",
+  "step": 10000,
+  "state": "saved",
+  "checkpoint": "/mnt/sda1/lerobot_experiments/so101_330_expert_task2_20261128/ON/010000"
+}

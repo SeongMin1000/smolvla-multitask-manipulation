@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "contexts": 1515,
+  "new_training": false,
+  "physical_rollout": false,
+  "scales": [
+    0,
+    1,
+    1.25,
+    1.5,
+    2
+  ],
+  "primary_scale": 1.5,
+  "original_prediction_parity_max": 0.0,
+  "overall_improvement_supported": false,
+  "primary_findings": [
+    "AdditionalTask1 release-last15 planarRMSE49.2183->54.1451mm and positive centerward error45.5548->46.5219mm at1->1.5.",
+    "Original575 Task1 release-last15 planarRMSE8.6174->16.3910mm; centerward3.9049->5.5565mm.",
+    "Original575 Task2 common50 planarRMSE7.2488->9.9409mm; positive slotward2.4560->2.2566mm.",
+    "Original865 additionalTask2 common50 planarRMSE11.6383->17.0835mm; positive slotward4.5177->5.0235mm.",
+    "AdditionalTask1 Red/Green planarRMSE improve55.314->38.322 and29.058->23.579mm, but Blue/Wood/Yellow worsen; do not select these colors as global success.",
+    "All guidance scales>1 worsen Task1 macro planarRMSE in this pilot. Some directional event fractions decrease while overall position/gripper errors rise."
+  ],
+  "interpretation": "This fixed575 empty-instruction action-space TF-CAG pilot does not meet joint Task1-improvement/Task2-retention goals. It does not refute other CAG implementations, prove the historical failure cause, or establish real robot success.",
+  "validation": {
+    "primary_rows_independently_reduced": 25,
+    "metric_max_discrepancy": 1.4210854715202004e-14,
+    "original_common50_reproduced": true
+  }
+}

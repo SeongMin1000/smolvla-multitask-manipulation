@@ -1,0 +1,13 @@
+{
+  "baseline_forecast_max_abs_vs_prior": 0.0,
+  "all_weights_unchanged": true,
+  "same_contexts_prompts_and_initial_noise": true,
+  "contexts_per_model": 1515,
+  "models_completed": [
+    "BASE865",
+    "LORASP_001000",
+    "LORASP_005000",
+    "LORASP_010000"
+  ],
+  "physical_evaluation": false
+}

@@ -1,0 +1,10 @@
+{
+  "steps": 5400,
+  "config_sha256": "dc4571b448beca034f86467aedd0c79f33d9823a1087af184613f57cda4c96eb",
+  "seconds_wall": 29.84150791168213,
+  "calls": 155,
+  "GUI_trace_available": false,
+  "model_training": false,
+  "forced_release": false,
+  "physics_unchanged": true
+}

@@ -1,0 +1,42 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>정지 블록과 손목 카메라 이동 검사</title><style>body{background:#151c27;color:#edf1f7;font:17px/1.6 sans-serif;max-width:1300px;margin:24px auto;padding:0 16px}video,img{width:100%;height:auto}table{border-collapse:collapse}td,th{border:1px solid #567;padding:9px}a{color:#85caff}.box{background:#243145;padding:15px}button{font:inherit;margin:6px;padding:5px 12px}</style><h1>블록을 고정하고 손목 카메라의 이동을 검사</h1>
+<p>영상·관절값: 원본865 시연353·372. 블록 크기4×4×2cm. 물체 위치를 프레임마다 다시 맞추지 않았습니다. 기본 설정 변경·모델 추론 없음.</p>
+<div class="box">왼쪽은 실제 Top 영상, 오른쪽은 실제 손목 영상입니다. 초록 점=실제 블록 추적점, 하늘색 점=실제 목표선 추적점, 주황 십자=같은 관절 기록으로 계산한 위치입니다. 주황 선의 길이가 실제 이동과 계산된 이동의 차이입니다. 오른쪽은 시뮬 RGB 렌더가 아니라 실제 영상 위 기구학 예측 표시입니다.</div>
+<p>기준 프레임에서 실제 점을 블록 윗면 높이20.1mm 또는 목표선 높이0.3mm에 한 번 투영했습니다. 이후 세계좌표를 고정하고 관절값에 따른 카메라 이동만 적용했습니다. 따라서 기준 프레임 오차는 정의상0이며, 이 비교는 절대 위치 보정의 정확성을 검증하지 않습니다.</p>
+<table><tr><th>시연</th><th>Top 블록 변위 최대</th><th>손목 블록 이동 오차</th><th>목표선 이동 오차</th><th>353에서 고른 시간차를372에 적용</th></tr><tr><td>353</td><td>0.42px</td><td>16.9px</td><td>11.6px</td><td>시간차 선택에 사용</td></tr><tr><td>372</td><td>0.47px</td><td>35.1px</td><td>27.3px</td><td>블록 31.1px / 목표선 20.8px</td></tr></table><p>지표는 추적 가능한 프레임의 화면 이동 RMS입니다. 블록과 목표선의 평가 길이는 다릅니다. Top 값은 끝까지 남은 같은 추적점들의 중간 변위에서 목표선의 움직임을 뺀 값입니다. 실제 3D 정지나 mm 정확도를 증명하는 수치는 아닙니다.</p><p><b>해석:</b>블록이 크게 움직이지 않는 구간에서도 손목 화면 이동이 현재 기구학 예측과 맞지 않습니다. 목표선에서도 차이가 있어 블록 높이만의 문제로 설명하기 어렵습니다. 시간차를 이동시켜도 차이가 남으며, 카메라 장착·화각·관절 변환·영상 동기·추적 오차를 아직 하나로 분리하지 못했습니다.</p><p>시간차 탐색은±6프레임,0.5프레임 간격입니다. 영상t와 관절t+시간차를 비교했습니다. 각 구간에 맞춘 최적값은 측정된 하드웨어 지연이 아닙니다.372 목표선의 최적값은 탐색 끝인−6프레임에 걸렸으므로 지연값으로 채택할 수 없습니다.</p><h2>에피소드353</h2><button onclick="document.getElementById('v353').playbackRate=.25">0.25배속</button><button onclick="document.getElementById('v353').playbackRate=1">1배속</button><video id="v353" controls loop preload="metadata" src="ep353_motion_overlay.mp4"></video><img src="ep353_motion_plot.png"><p>점이3개 미만으로 남은 프레임은 오차 계산에서 제외했습니다. 후반의 소수 추적점은 블록 아래쪽에 모여 있어 전체면의 변형을 대표하지 못합니다.</p><h2>에피소드372</h2><button onclick="document.getElementById('v372').playbackRate=.25">0.25배속</button><button onclick="document.getElementById('v372').playbackRate=1">1배속</button><video id="v372" controls loop preload="metadata" src="ep372_motion_overlay.mp4"></video><img src="ep372_motion_plot.png"><p>점이3개 미만으로 남은 프레임은 오차 계산에서 제외했습니다. 후반의 소수 추적점은 블록 아래쪽에 모여 있어 전체면의 변형을 대표하지 못합니다.</p><h2>추적 품질</h2><p>양방향 한 프레임 추적 오차0.6px 미만과 색상 검사를 통과한 점만 사용했습니다. 이후 구간 끝에서 역방향으로 기준 프레임까지 다시 추적하여 왕복 오차2px를 넘는 점의 전체 궤적을 제외했습니다. 제외 전 결과도 보존했습니다. 이는 추적의 내부 일관성 검사이며 독립적인 실제 좌표 검증은 아닙니다.</p><pre>[
+  {
+    "episode": 353,
+    "kind": "block",
+    "endpoint_frame": 410,
+    "persistent_endpoint_points": 3,
+    "reverse_status_valid": 3,
+    "cycle_return_rms_px": 0.6332959532737732,
+    "cycle_return_max_px": 0.7669099569320679
+  },
+  {
+    "episode": 353,
+    "kind": "goal",
+    "endpoint_frame": 372,
+    "persistent_endpoint_points": 5,
+    "reverse_status_valid": 5,
+    "cycle_return_rms_px": 0.6666432619094849,
+    "cycle_return_max_px": 0.9001490473747253
+  },
+  {
+    "episode": 372,
+    "kind": "block",
+    "endpoint_frame": 430,
+    "persistent_endpoint_points": 3,
+    "reverse_status_valid": 3,
+    "cycle_return_rms_px": 0.8923472762107849,
+    "cycle_return_max_px": 1.213911533355713
+  },
+  {
+    "episode": 372,
+    "kind": "goal",
+    "endpoint_frame": 415,
+    "persistent_endpoint_points": 3,
+    "reverse_status_valid": 3,
+    "cycle_return_rms_px": 0.7573047280311584,
+    "cycle_return_max_px": 0.9705309271812439
+  }
+]</pre><p><a href="motion_summary.json">수치·평가 프레임</a> · <a href="lag_sweep.json">시간차 탐색</a> · <a href="tracking_cycle_quality.json">추적 왕복 검사</a> · <a href="cycle_filter.json">제외한 추적점</a> · <a href="protocol.json">조건·한계</a></p></html>

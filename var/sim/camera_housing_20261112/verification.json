@@ -1,0 +1,4 @@
+{
+  "wrist_identical_all_8_states": true,
+  "same_commands_qpos_maxdiff": 0.0
+}

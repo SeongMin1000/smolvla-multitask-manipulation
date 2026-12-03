@@ -1,0 +1,338 @@
+[
+  {
+    "video": "ep365_real_top.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep365_real_wrist.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep365_replay_current.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep365_replay_cumulative.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep365_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep365_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep389_real_top.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep389_real_wrist.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep389_replay_current.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep389_replay_cumulative.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep389_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep389_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep411_real_top.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep411_real_wrist.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep411_replay_current.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep411_replay_cumulative.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep411_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep411_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep435_real_top.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep435_real_wrist.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep435_replay_current.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep435_replay_cumulative.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep435_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep435_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep459_real_top.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep459_real_wrist.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep459_replay_current.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep459_replay_cumulative.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep459_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep459_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep483_real_top.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep483_real_wrist.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep483_replay_current.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep483_replay_cumulative.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep483_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep483_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep507_real_top.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep507_real_wrist.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep507_replay_current.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep507_replay_cumulative.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep507_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep507_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep531_real_top.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep531_real_wrist.mp4",
+    "width": 640,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep531_replay_current.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep531_replay_cumulative.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep531_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  },
+  {
+    "video": "ep531_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "35.000000",
+    "nb_frames": "350"
+  }
+]

@@ -1,0 +1,174 @@
+{
+  "episode": 156,
+  "task": 1,
+  "recorded_frames": 1351,
+  "recorded_seconds": 45.03333333333333,
+  "total_steps": 1501,
+  "layout_sha256": "eb03e0503b3a7328e4984ce2916ccd9c8d8195a3603af949e4681bd72ebc091a",
+  "action_sha256": "a77a06001f6a627f4eb4ba30651e79366c9846dfd5f5c2b2732fc0d245b9822b",
+  "lift_s": {
+    "red": null,
+    "yellow": 13.033333333333333,
+    "wood": 22.166666666666668,
+    "green": 31.0,
+    "blue": 40.53333333333333
+  },
+  "stable_table_place_s": {
+    "red": null,
+    "yellow": null,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "lifted_colors": 4,
+  "best_stable_separate_count": 0,
+  "best_stable_ordered_tower": 0,
+  "final_positions": {
+    "red": [
+      0.3959552907465966,
+      -0.08165788781557946,
+      0.009938798431985382
+    ],
+    "yellow": [
+      0.30864389863048663,
+      -0.00919156473096655,
+      0.009938798431985378
+    ],
+    "wood": [
+      0.32737981404386457,
+      -0.06983738077964233,
+      0.009938798431985382
+    ],
+    "green": [
+      0.22909875596068185,
+      0.00865554465120428,
+      0.009938798431985389
+    ],
+    "blue": [
+      0.24017525891370028,
+      -0.03689686156925969,
+      0.00993879843198539
+    ]
+  },
+  "best_flat_separate_count": 0,
+  "best_flat_ordered_tower": 0,
+  "best_image_reference_slot_count": 0,
+  "full_geometry_success": false,
+  "full_success_verified_s": null,
+  "image_reference_slots_success": false,
+  "final_stable": {
+    "placed": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "slots": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "tower": 0
+  },
+  "final_reference_error_mm": {
+    "red": 171.69553005000338,
+    "yellow": 16.544072268121017,
+    "wood": 33.09671615487648,
+    "green": 13.194332607529558,
+    "blue": 6.295373106288495
+  },
+  "final_tilt_deg": {
+    "red": 8.537736462515939e-07,
+    "yellow": 2.091309789151873e-06,
+    "wood": 8.537736462515939e-07,
+    "green": 0.0,
+    "blue": 0.0
+  },
+  "wall_seconds": 11.96590096410364,
+  "during_recording": {
+    "lift_s": {
+      "red": null,
+      "yellow": 13.033333333333333,
+      "wood": 22.166666666666668,
+      "green": 31.0,
+      "blue": 40.53333333333333
+    },
+    "stable_table_place_s": {
+      "red": null,
+      "yellow": null,
+      "wood": null,
+      "green": null,
+      "blue": null
+    },
+    "lifted_colors": 4,
+    "best_stable_separate_count": 0,
+    "best_stable_ordered_tower": 0,
+    "final_positions": {
+      "red": [
+        0.3959552907465966,
+        -0.08165788781557946,
+        0.009938798431985382
+      ],
+      "yellow": [
+        0.30864389863048663,
+        -0.00919156473096655,
+        0.009938798431985378
+      ],
+      "wood": [
+        0.32737981404386457,
+        -0.06983738077964233,
+        0.009938798431985382
+      ],
+      "green": [
+        0.22909875596068185,
+        0.00865554465120428,
+        0.009938798431985389
+      ],
+      "blue": [
+        0.24017525891370028,
+        -0.03689686156925969,
+        0.00993879843198539
+      ]
+    },
+    "best_flat_separate_count": 0,
+    "best_flat_ordered_tower": 0,
+    "best_image_reference_slot_count": 0,
+    "full_geometry_success": false,
+    "full_success_verified_s": null,
+    "image_reference_slots_success": false,
+    "final_stable": {
+      "placed": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slots": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "tower": 0
+    },
+    "final_reference_error_mm": {
+      "red": 171.69553005000338,
+      "yellow": 16.544072268121017,
+      "wood": 33.09671615487648,
+      "green": 13.194332607529558,
+      "blue": 6.295373106288495
+    },
+    "final_tilt_deg": {
+      "red": 8.537736462515939e-07,
+      "yellow": 2.091309789151873e-06,
+      "wood": 8.537736462515939e-07,
+      "green": 0.0,
+      "blue": 0.0
+    }
+  }
+}

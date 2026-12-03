@@ -1,0 +1,100 @@
+{
+  "task1": {
+    "runs": 10,
+    "lifted_counts": [
+      5,
+      3,
+      3,
+      2,
+      5,
+      2,
+      5,
+      4,
+      3,
+      5
+    ],
+    "all_five_colors_lifted_runs": 4,
+    "per_color_lift_runs": {
+      "red": 10,
+      "yellow": 10,
+      "wood": 8,
+      "green": 5,
+      "blue": 4
+    },
+    "best_stable_separate_counts": [
+      3,
+      0,
+      2,
+      1,
+      2,
+      2,
+      2,
+      3,
+      1,
+      2
+    ],
+    "best_stable_ordered_towers": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "five_separate_runs": 0,
+    "five_ordered_tower_runs": 0
+  },
+  "task2": {
+    "runs": 10,
+    "lifted_counts": [
+      4,
+      3,
+      1,
+      3,
+      4,
+      3,
+      3,
+      3,
+      2,
+      4
+    ],
+    "all_five_colors_lifted_runs": 0,
+    "per_color_lift_runs": {
+      "red": 10,
+      "yellow": 9,
+      "wood": 7,
+      "green": 4,
+      "blue": 0
+    },
+    "best_stable_separate_counts": [
+      2,
+      1,
+      0,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      2
+    ],
+    "best_stable_ordered_towers": [
+      1,
+      1,
+      0,
+      2,
+      2,
+      3,
+      2,
+      2,
+      1,
+      2
+    ],
+    "five_separate_runs": 0,
+    "five_ordered_tower_runs": 0
+  }
+}

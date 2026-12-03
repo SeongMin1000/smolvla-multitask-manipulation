@@ -1,0 +1,386 @@
+[
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "camera_position",
+    "seed": 1030,
+    "end_dz_mm": 4.739184830901376,
+    "end_jaw": 48.020957946777344
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "camera_position",
+    "seed": 1031,
+    "end_dz_mm": 1.6758334052059676,
+    "end_jaw": 47.63324737548828
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "camera_position",
+    "seed": 1032,
+    "end_dz_mm": 1.0723392213997442,
+    "end_jaw": 48.384727478027344
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "wrist_joints",
+    "seed": 1030,
+    "end_dz_mm": 2.673639778497848,
+    "end_jaw": 47.212371826171875
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "wrist_joints",
+    "seed": 1031,
+    "end_dz_mm": -0.03717274120847852,
+    "end_jaw": 46.73480987548828
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "wrist_joints",
+    "seed": 1032,
+    "end_dz_mm": -0.2103061146161156,
+    "end_jaw": 47.54918670654297
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "camera_position",
+    "seed": 1030,
+    "end_dz_mm": 75.76609936416668,
+    "end_jaw": 43.29295349121094
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "camera_position",
+    "seed": 1031,
+    "end_dz_mm": 77.186026700427,
+    "end_jaw": 42.961395263671875
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "camera_position",
+    "seed": 1032,
+    "end_dz_mm": 53.47246094888737,
+    "end_jaw": 43.38494873046875
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "wrist_joints",
+    "seed": 1030,
+    "end_dz_mm": 29.933099953767478,
+    "end_jaw": 38.5200309753418
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "wrist_joints",
+    "seed": 1031,
+    "end_dz_mm": 36.69140236293015,
+    "end_jaw": 39.36766052246094
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "wrist_joints",
+    "seed": 1032,
+    "end_dz_mm": 20.957995129218933,
+    "end_jaw": 36.30866622924805
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "camera_position",
+    "seed": 1030,
+    "end_dz_mm": 92.43285197363197,
+    "end_jaw": 42.089054107666016
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "camera_position",
+    "seed": 1031,
+    "end_dz_mm": 90.44400915242227,
+    "end_jaw": 42.35045623779297
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "camera_position",
+    "seed": 1032,
+    "end_dz_mm": 70.75474115079827,
+    "end_jaw": 41.886810302734375
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "wrist_joints",
+    "seed": 1030,
+    "end_dz_mm": 40.142966360454864,
+    "end_jaw": 35.551551818847656
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "wrist_joints",
+    "seed": 1031,
+    "end_dz_mm": 43.941155723375566,
+    "end_jaw": 38.073917388916016
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "wrist_joints",
+    "seed": 1032,
+    "end_dz_mm": 27.95157884400895,
+    "end_jaw": 32.04896926879883
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "camera_position",
+    "seed": 1030,
+    "end_dz_mm": 139.75453944497605,
+    "end_jaw": 40.99521255493164
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "camera_position",
+    "seed": 1031,
+    "end_dz_mm": 142.79512230982124,
+    "end_jaw": 41.0926513671875
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "camera_position",
+    "seed": 1032,
+    "end_dz_mm": 141.44428033834959,
+    "end_jaw": 40.370704650878906
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "wrist_joints",
+    "seed": 1030,
+    "end_dz_mm": -21.458252824556364,
+    "end_jaw": 47.54479217529297
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "wrist_joints",
+    "seed": 1031,
+    "end_dz_mm": -15.466555599331244,
+    "end_jaw": 46.770751953125
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "wrist_joints",
+    "seed": 1032,
+    "end_dz_mm": -24.08564407007698,
+    "end_jaw": 46.96520233154297
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "camera_position",
+    "seed": 1030,
+    "end_dz_mm": 2.6923321505096314,
+    "end_jaw": 42.8998908996582
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "camera_position",
+    "seed": 1031,
+    "end_dz_mm": 1.4875259995458663,
+    "end_jaw": 42.35045623779297
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "camera_position",
+    "seed": 1032,
+    "end_dz_mm": -3.380185048581171,
+    "end_jaw": 42.60780334472656
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "wrist_joints",
+    "seed": 1030,
+    "end_dz_mm": -0.5994919482337144,
+    "end_jaw": 45.24480438232422
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "wrist_joints",
+    "seed": 1031,
+    "end_dz_mm": -2.4337938355563637,
+    "end_jaw": 44.50669860839844
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "wrist_joints",
+    "seed": 1032,
+    "end_dz_mm": -5.480430337098277,
+    "end_jaw": 45.13240051269531
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "camera_position",
+    "seed": 1030,
+    "end_dz_mm": 24.908804719844934,
+    "end_jaw": 30.467121124267578
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "camera_position",
+    "seed": 1031,
+    "end_dz_mm": 30.271247793222788,
+    "end_jaw": 34.300498962402344
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "camera_position",
+    "seed": 1032,
+    "end_dz_mm": 15.125159187128922,
+    "end_jaw": 24.888456344604492
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "wrist_joints",
+    "seed": 1030,
+    "end_dz_mm": 18.458255065818975,
+    "end_jaw": 26.210092544555664
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "wrist_joints",
+    "seed": 1031,
+    "end_dz_mm": 24.96050391160392,
+    "end_jaw": 30.92238998413086
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "wrist_joints",
+    "seed": 1032,
+    "end_dz_mm": 10.83718286968674,
+    "end_jaw": 20.141361236572266
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "camera_position",
+    "seed": 1030,
+    "end_dz_mm": 39.276821740609826,
+    "end_jaw": 35.961181640625
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "camera_position",
+    "seed": 1031,
+    "end_dz_mm": 43.47823868540029,
+    "end_jaw": 37.60673141479492
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "camera_position",
+    "seed": 1032,
+    "end_dz_mm": 25.519598008414594,
+    "end_jaw": 32.09108352661133
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "wrist_joints",
+    "seed": 1030,
+    "end_dz_mm": 15.046091232349124,
+    "end_jaw": 23.988435745239258
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "wrist_joints",
+    "seed": 1031,
+    "end_dz_mm": 20.776772921330387,
+    "end_jaw": 28.640369415283203
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "wrist_joints",
+    "seed": 1032,
+    "end_dz_mm": 7.202749938599206,
+    "end_jaw": 18.653331756591797
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "camera_position",
+    "seed": 1030,
+    "end_dz_mm": -18.61446117416185,
+    "end_jaw": 47.00572967529297
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "camera_position",
+    "seed": 1031,
+    "end_dz_mm": -11.674393713212744,
+    "end_jaw": 42.422332763671875
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "camera_position",
+    "seed": 1032,
+    "end_dz_mm": -21.743694870342356,
+    "end_jaw": 46.56989288330078
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "wrist_joints",
+    "seed": 1030,
+    "end_dz_mm": -26.732355385175385,
+    "end_jaw": 46.147727966308594
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "wrist_joints",
+    "seed": 1031,
+    "end_dz_mm": -21.64163845361299,
+    "end_jaw": 38.61297607421875
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "wrist_joints",
+    "seed": 1032,
+    "end_dz_mm": -29.87882685160291,
+    "end_jaw": 46.07575607299805
+  }
+]

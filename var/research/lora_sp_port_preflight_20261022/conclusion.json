@@ -1,0 +1,59 @@
+{
+  "complete": true,
+  "technical_port_possible": true,
+  "smoke_results": {
+    "paper": {
+      "complete": true,
+      "parent_unchanged": true,
+      "injected_modules": 272,
+      "trainable_elements": 105971712,
+      "zero_bank_prediction_max_abs": 0.0,
+      "zero_bank_native_loss_max_abs": 0.0,
+      "all_three_module_groups_have_gradients": true,
+      "frozen_base_unchanged_after_smoke": true,
+      "adapter_parameters_changed": true,
+      "after_smoke_prediction_max_change_command_units": 15.22844123840332,
+      "portable_checkpoint_sha256": "7ae79575a07a2b437fecf4d543857fd968e9f83445c0003054b7f2ed1a1f5677",
+      "reload_prediction_max_abs": 0.0,
+      "full_policy_weight_files": 1,
+      "peak_cuda_allocated_gib": 8.58527135848999,
+      "seconds": 33.92335987999104,
+      "routing_rule": "paper",
+      "requires_custom_loader": true,
+      "efficacy_evaluated": false,
+      "checkpoint_retained": false
+    },
+    "upstream": {
+      "complete": true,
+      "parent_unchanged": true,
+      "injected_modules": 272,
+      "trainable_elements": 105971712,
+      "zero_bank_prediction_max_abs": 0.0,
+      "zero_bank_native_loss_max_abs": 0.0,
+      "all_three_module_groups_have_gradients": true,
+      "frozen_base_unchanged_after_smoke": true,
+      "adapter_parameters_changed": true,
+      "after_smoke_prediction_max_change_command_units": 17.204994201660156,
+      "portable_checkpoint_sha256": "a08e281df035f6608d53ea580819bd6f5fbb56036291d5731803ae65ede1fade",
+      "reload_prediction_max_abs": 0.0,
+      "full_policy_weight_files": 1,
+      "peak_cuda_allocated_gib": 8.346593379974365,
+      "seconds": 34.23041204398032,
+      "routing_rule": "upstream",
+      "requires_custom_loader": true,
+      "efficacy_evaluated": false,
+      "checkpoint_retained": false
+    }
+  },
+  "paper_result_reproduced": false,
+  "bias_improvement_evaluated": false,
+  "main_training_started": false,
+  "upstream_commit": "dfbf57d1fae902a3796e4d6b76823ce49331b9be",
+  "existing_active_profile_missing": true,
+  "stock_server_loader_integrated": false,
+  "notes": [
+    "One shared policy/bank for both tasks; no task-specific weight switch.",
+    "One full model.safetensors plus saved original processors is supported by dedicated loader; input-conditioned weights cannot be statically merged.",
+    "Only new disposable4-update checkpoints were removed after successful strict reload; original checkpoints/source/data untouched."
+  ]
+}

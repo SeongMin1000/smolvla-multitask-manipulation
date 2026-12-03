@@ -1,0 +1,12 @@
+{
+  "task2_proxy_improves_but_native_worsens_on_selected_added_scenes": true,
+  "early_denoising_estimates_improve_late_estimates_lose_advantage": true,
+  "teacher_low_noise_loss_also_worsens": true,
+  "sole_cause_identified": false,
+  "fp32_euler_changes_primary_conclusion": false,
+  "training_or_hardware_performed": false,
+  "report": "diagnostic_report.txt",
+  "teacher_random_slotward_error_improves": false,
+  "teacher_random_slotward_OFF_mm": 1.756029,
+  "teacher_random_slotward_ON_mm": 1.859634
+}

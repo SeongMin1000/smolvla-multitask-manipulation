@@ -1,0 +1,20 @@
+{
+  "source_ast": true,
+  "jpeg_count": 41,
+  "all_images_decode": true,
+  "supported_min_height_m": 0.0001,
+  "block_dimensions_m": [
+    0.04,
+    0.04,
+    0.02
+  ],
+  "frozen_baseline_hashes_match": true,
+  "render_camera_and_geometry_arrays_unchanged": true,
+  "render_metric_rows": 15,
+  "browser": {
+    "loaded_images": 69,
+    "opacity_slider": true,
+    "page": "http://localhost:8882/close_block_pose/"
+  },
+  "rollout_performance_test": false
+}

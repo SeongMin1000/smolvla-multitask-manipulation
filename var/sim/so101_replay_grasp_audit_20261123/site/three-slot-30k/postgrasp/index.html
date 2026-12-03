@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>파지 후 배치 비교 · 바닐라 / CoRL</title>
+<style>
+:root{color-scheme:dark;--bg:#12191c;--panel:#1a2428;--ink:#f0f4ef;--dim:#bdc9c8;--line:#3a4b4e;--base:#83d7ff;--aux:#ffb777}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Noto Sans KR",system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:30px 22px 50px}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.04em}h2{font-size:20px}h3{font-size:16px}.muted,small,label{color:var(--dim)}a{color:var(--base)}header p{margin:5px 0 18px}.tools{display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px;margin:15px 0}label{display:grid;font-size:14px;gap:4px}select,button{padding:7px 9px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:5px;font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}.grid{display:grid;grid-template-columns:minmax(235px,.78fr) minmax(0,1.22fr);gap:16px;align-items:center}.summary,.film{border:1px solid var(--line);border-radius:8px;background:var(--panel)}.summary{padding:14px 16px}.summary h2{margin-bottom:6px}.key{font-size:14px;display:flex;flex-wrap:wrap;gap:14px}.base{color:var(--base)}.aux{color:var(--aux)}canvas{display:block;width:100%;height:auto}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}th,td{border-bottom:1px solid var(--line);padding:5px 7px}th{font-weight:500;color:var(--dim)}.films{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.film{overflow:hidden}.film header{display:flex;justify-content:space-between;padding:8px 12px}.film video{display:block;width:100%;aspect-ratio:2;background:#0d1417}.film p{font-size:13px;color:var(--dim);padding:7px 12px}.note{font-size:14px;margin:10px 0;color:var(--dim)}nav{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--base)}[hidden]{display:none!important}@media(max-width:790px){.grid,.films{grid-template-columns:1fr}main{padding:20px 12px}.tools{gap:6px}}
+header .overall{padding-left:12px;border-left:3px solid #70ab9e;margin:4px 0;color:#d7e9e2}</style>
+</head><body><main>
+<header><h1>파지 후 배치 비교</h1><p>30,000스텝 바닐라와 좌표 보조 손실을 적용한 CoRL 모델. 미학습 배치 25개에서 왼쪽·가운데·오른쪽 지시를 같은 초기 장면과 시드로 실행했습니다.</p><p class="overall" id="overall"></p></header>
+<section class="tools" aria-label="사례 선택">
+<label>원평가 결과<select id="group"></select></label><label>배치 · 지시<select id="cases"></select></label>
+<button id="prev">이전</button><button id="next">다음</button>
+</section>
+<section class="summary"><h2 id="heading"></h2><div class="grid"><div>
+<canvas id="plot" width="630" height="290" role="img" aria-label="세 칸과 두 모델의 원평가 최종 블록 중심"></canvas>
+<div class="key"><span class="base">● 바닐라</span><span class="aux">× CoRL</span><span class="muted">밝은 칸 = 지시 목표</span></div>
+<p class="note">점은 종료 시 블록 중심입니다. 수평이 슬롯의 좌우 방향입니다.</p>
+</div><div class="tablewrap"><table><thead><tr><th scope="col">측정 항목</th><th scope="col" class="base">바닐라</th><th scope="col" class="aux">CoRL</th></tr></thead><tbody id="metrics"></tbody></table></div></div>
+<p class="note">중심 오차는 원평가의 수평 거리입니다. 블록 가장자리는 블록의 자세를 반영해 작업판 위로 수직 투영한 윤곽 기준입니다. 가장자리와 접촉은 원평가에서 완주에 실패한 경우를 다시 실행해 종료 순간에 측정했습니다. ‘걸침’은 블록 일부가 검은 선의 안쪽 경계를 넘었다는 뜻입니다.</p></section>
+<section class="films" id="films" aria-label="같은 장면의 모델별 영상"></section>
+<button id="last">두 영상 마지막 5초 재생</button>
+<nav><a href="final-frames.jpg">대표 4쌍의 마지막 장면</a><a href="paired.csv" download>75쌍 측정값 CSV</a><a href="../corl-failures/">CoRL 실패 영상 전체</a></nav>
+</main><script src="data.js"></script><script>
+const pairs=window.pairs, $=id=>document.getElementById(id), names={left:'왼쪽',center:'가운데',right:'오른쪽'}, order=['left','center','right'];
+const filters=[
+ ['실패 사례 전체',p=>!p.vanilla.placed||!p.corl.placed],
+ ['둘 다 배치 실패',p=>!p.vanilla.placed&&!p.corl.placed],
+ ['CoRL만 배치 실패',p=>p.vanilla.placed&&!p.corl.placed],
+ ['바닐라만 배치 실패',p=>!p.vanilla.placed&&p.corl.placed],
+ ['놓은 뒤 복귀 실패 포함',p=>[p.vanilla,p.corl].some(a=>a.placed&&!a.complete)],
+ ['전체',()=>true]];
+const mm=n=>Math.abs(n).toFixed(1)+' mm', edge=n=>n>0?'걸침 '+mm(n):'안쪽 '+mm(n);
+const yn=b=>b?'있음':'없음';
+const status=a=>a.complete?'놓기·복귀 성공':a.placed?'놓기 성공 · 복귀 실패':'놓기 실패';
+const arms=['vanilla','corl'];let shown=[],current;
+const failSets=arms.map(arm=>pairs.map(p=>p[arm]).filter(r=>!r.placed));
+const crossings=failSets.map(rows=>rows.filter(r=>r.trace?.end.overhang_mm>0).length);
+$('overall').textContent='원평가에서 블록을 들고도 지정 칸 놓기에 실패한 횟수는 바닐라 '+failSets[0].length+'/75, CoRL '+failSets[1].length+'/75입니다. 이 사례를 재실행했을 때 블록 가장자리가 지정 칸에 걸치거나 밖으로 나간 횟수는 각각 '+crossings[0]+'회, '+crossings[1]+'회입니다.';
+for(const [i,[label,predicate]] of filters.entries())$('group').add(new Option(label+' ('+pairs.filter(predicate).length+')',i));
+function diagram(p){
+ const ctx=$('plot').getContext('2d'),W=630,H=290,mid=W/2,cy=H/2,idx=order.indexOf(p.task);
+ const maxX=Math.max(120,...arms.map(arm=>Math.abs((idx-1)*80+p[arm].dy_mm)));
+ const maxY=Math.max(38,...arms.map(arm=>Math.abs(p[arm].dx_mm)));
+ const k=Math.min(2.15,(mid-12)/maxX,(cy-12)/maxY);
+ ctx.clearRect(0,0,W,H);
+ order.forEach((slot,i)=>{const x=mid+(i-1)*80*k;
+   ctx.fillStyle=i===idx?'#385b52':'#253337';ctx.fillRect(x-37.5*k,cy-37.5*k,75*k,75*k);
+   ctx.strokeStyle='#b0bbad';ctx.lineWidth=2;ctx.strokeRect(x-37.5*k,cy-37.5*k,75*k,75*k);
+   ctx.fillStyle='#c3d0cb';ctx.fillRect(x-2,cy-2,4,4);
+ });
+ for(const arm of arms){const a=p[arm],x=mid+((idx-1)*80+a.dy_mm)*k,y=cy-a.dx_mm*k;
+   ctx.beginPath();if(arm==='vanilla'){ctx.fillStyle='#83d7ff';ctx.arc(x,y,7,0,2*Math.PI);ctx.fill();}
+   else{ctx.strokeStyle='#ffb777';ctx.lineWidth=3;ctx.moveTo(x-8,y-8);ctx.lineTo(x+8,y+8);ctx.moveTo(x-8,y+8);ctx.lineTo(x+8,y-8);ctx.stroke();}
+ }
+}
+function show(id){
+ current=shown.find(p=>p.id===id)??shown[0]; if(!current)return;
+ const p=current,sel=shown.indexOf(p);$('cases').value=p.id;$('prev').disabled=sel===0;$('next').disabled=sel===shown.length-1;
+ history.replaceState(null,'','#'+p.id);$('heading').textContent='배치 '+p.layout+' · '+names[p.task]+' 지시';diagram(p);
+ $('metrics').replaceChildren();
+ const measures=[
+ ['원평가 결과',status],['목표와 중심 거리',a=>mm(a.xy_mm)],['좌우 방향 오차',a=>(a.dy_mm<0?'왼쪽 ':'오른쪽 ')+mm(a.dy_mm)],
+ ['블록 중심이 지정 칸 안에 있는가',a=>a.center_outside_slot?'밖':'안'],
+ ['재실행 · 원평가와 최종 위치 차이',a=>a.trace?mm(a.trace.original_displacement_mm):'측정 대상 외'],
+ ['재실행 · 지정 칸 가장자리',a=>a.trace?edge(a.trace.end.overhang_mm):'측정 대상 외'],
+ ['재실행 · 세 칸 전체 외곽',a=>a.trace?edge(a.trace.end.outer_overhang_mm):'측정 대상 외'],
+ ['재실행 · 첫 바닥 접촉 시 지정 칸',a=>!a.trace?'측정 대상 외':a.trace.touchdown?edge(a.trace.touchdown.overhang_mm):'접촉 미관측'],
+ ['재실행 · 종료 시 집게 접촉',a=>a.trace?yn(a.trace.end.gripper_touch):'측정 대상 외'],
+ ['재실행 · 종료 시 바닥 접촉',a=>a.trace?yn(a.trace.end.table_support):'측정 대상 외']];
+ for(const [label,read] of measures){const tr=$('metrics').insertRow();const th=document.createElement('th');th.scope='row';th.textContent=label;tr.append(th);
+   for(const arm of arms)tr.insertCell().textContent=read(p[arm]);}
+ for(const v of $('films').querySelectorAll('video'))v.pause();
+ $('films').replaceChildren();
+ for(const arm of arms){const a=p[arm],box=document.createElement('article');box.className='film';const header=document.createElement('header'),title=document.createElement('h3');title.className=arm==='vanilla'?'base':'aux';title.textContent=arm==='vanilla'?'바닐라':'CoRL';header.append(title);box.append(header);
+  if(a.clip){const link=document.createElement('a');link.href=a.clip;link.textContent='MP4 열기';header.append(link);const vid=document.createElement('video');vid.controls=true;vid.playsInline=true;vid.preload='metadata';vid.src=a.clip;vid.setAttribute('aria-label',title.textContent+' 재실행 영상');box.append(vid);}
+  const note=document.createElement('p');note.textContent=!a.clip?'이 성공 사례는 영상을 별도로 녹화하지 않았습니다.':a.movie_label!==a.original_label?'재촬영 판정이 원평가와 달랐습니다. 위 표의 중심 거리는 원평가 값입니다.':'외부 카메라 · 손목 카메라';box.append(note);$('films').append(box);
+ }
+}
+function selectGroup(id){
+ shown=pairs.filter(filters[Number($('group').value)][1]);$('cases').replaceChildren();
+ for(const p of shown)$('cases').add(new Option('배치 '+p.layout+' · '+names[p.task],p.id));show(id);
+}
+$('group').onchange=()=>selectGroup(current?.id);$('cases').onchange=()=>show($('cases').value);
+$('prev').onclick=()=>show(shown[shown.indexOf(current)-1].id);$('next').onclick=()=>show(shown[shown.indexOf(current)+1].id);
+$('last').onclick=()=>{for(const vid of $('films').querySelectorAll('video')){const go=()=>{vid.currentTime=Math.max(0,vid.duration-5);vid.play().catch(()=>{});};if(Number.isFinite(vid.duration))go();else vid.addEventListener('loadedmetadata',go,{once:true});}};
+function fromHash(){const id=location.hash.slice(1)||'06-right',entry=pairs.find(p=>p.id===id);
+ if(entry&&!filters[Number($('group').value)][1](entry))$('group').value=String(filters.length-1);selectGroup(id);}
+window.addEventListener('hashchange',fromHash);fromHash();
+</script></body></html>

@@ -1,0 +1,24 @@
+{
+  "intervals": {
+    "353": [
+      350,
+      410,
+      356
+    ],
+    "372": [
+      378,
+      430,
+      384
+    ]
+  },
+  "control": "No per-frame block pose, camera or joint fit. Feature world positions inferred ONCE at anchor by ray-plane intersection; not measured world points or object resizing.",
+  "planes_m": {
+    "block_top": 0.0201,
+    "goal": 0.0003
+  },
+  "pixel_error": "Same physical tracked feature pixel vs recorded-joint FK projection, anchored zero at reference. Equal frame weighting. Not mm error or rollout metric.",
+  "tracking": "Pyramidal LK; forward/back error<0.6px, in-frame and color-neighborhood gate; fixed reference identities; no re-detection. At least3points per scored frame. Lost points excluded with counts reported.",
+  "timing": "Image frame t compared to interpolated state t+lag; -6..6frames in0.5steps. Best on same interval diagnostic;353-selected lag transferred to372.",
+  "limits": "Top stationarity is approximate 2D evidence; block roll/pitch and plane error not uniquely ruled out. Residual cannot uniquely distinguish camera mount/kinematic errors, image timing, rolling shutter, tracking drift or deformability.",
+  "secondary_tracking_quality": "After initial report, reverse full-chain cycle error>2px rejected entire tracks. Before-cycle results retained. Rejected353block2/goal1,372block4/goal1. See cycle_filter.json."
+}

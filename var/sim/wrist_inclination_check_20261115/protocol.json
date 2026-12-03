@@ -1,0 +1,8 @@
+{
+  "angle": "0deg = optical axis straight down, image plane parallel to horizontal floor. 90deg = optical axis horizontal.",
+  "mount_pitch": "Camera-local X rotation only; camera world position, all joints/FOV/block sizes/poses fixed.",
+  "wristflex": "Recorded wrist_flex +/-5deg with camera mount fixed; changes camera world position AND orientation, as in a real rigid mount.",
+  "data": "12 historical recorded poses; no fit or selection used for deployment.",
+  "limits": "Real optical axis is not measured. A single visible goal edge cannot identify plane inclination uniquely; block silhouette also depends on block tilt and camera intrinsics. These counterfactuals test consistency, not a unique physical calibration.",
+  "defaults_changed": false
+}

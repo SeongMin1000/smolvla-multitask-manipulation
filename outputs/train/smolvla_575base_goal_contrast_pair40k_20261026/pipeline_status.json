@@ -1,0 +1,13 @@
+{
+  "state": "complete",
+  "completed": [
+    "ON",
+    "OFF",
+    "evaluation_recovered"
+  ],
+  "steps_each": 40000,
+  "evaluation_directory": "/home/eslab/lerobot/var/research/goal_contrast_comparison_20261028/evaluation",
+  "report": "/home/eslab/lerobot/var/research/goal_contrast_comparison_20261028/result_report.txt",
+  "original_automatic_failure_preserved": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/pipeline_failure_20261027.json",
+  "updated": "2026-10-28T11:10:55+0900"
+}

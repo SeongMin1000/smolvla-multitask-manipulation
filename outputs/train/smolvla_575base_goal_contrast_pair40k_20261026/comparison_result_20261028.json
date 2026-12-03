@@ -1,0 +1,7 @@
+{
+  "results_directory": "/home/eslab/lerobot/var/research/goal_contrast_comparison_20261028",
+  "result_conclusion": "/home/eslab/lerobot/var/research/goal_contrast_comparison_20261028/result_conclusion.json",
+  "report": "/home/eslab/lerobot/var/research/goal_contrast_comparison_20261028/result_report.txt",
+  "models": 13,
+  "training_plan_unchanged": true
+}

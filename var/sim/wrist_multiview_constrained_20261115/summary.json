@@ -1,0 +1,116 @@
+{
+  "before": {
+    "fit": {
+      "top_robot_boundary_px": 1.362617388367653,
+      "top_red_boundary_px": 2.6497291922569275,
+      "wrist_robot_boundary_px": 7.1625276406606035,
+      "wrist_red_boundary_px": 25.87683391571045,
+      "red_center_error_px": 36.44581385257409,
+      "red_size_error_pct": 14.008114139698357,
+      "goal_error_px": 4.779426094257258,
+      "loss": 9.955446918295051,
+      "max_floor_mm": 0.7140027906354027,
+      "max_block_overlap_mm": 3.42943593454096
+    },
+    "check": {
+      "top_robot_boundary_px": 3.0465392669041953,
+      "top_red_boundary_px": 3.602121373017629,
+      "wrist_robot_boundary_px": 5.538419683774312,
+      "wrist_red_boundary_px": 25.931915601094563,
+      "red_center_error_px": 32.56638331235326,
+      "red_size_error_pct": 18.224122358908513,
+      "goal_error_px": 7.125365604754833,
+      "loss": 12.62688866111482,
+      "max_floor_mm": 0.0,
+      "max_block_overlap_mm": 1.0135104731519295
+    },
+    "all": {
+      "top_robot_boundary_px": 2.204578327635924,
+      "top_red_boundary_px": 3.2211645007133485,
+      "wrist_robot_boundary_px": 6.350473662217458,
+      "wrist_red_boundary_px": 25.909882926940917,
+      "red_center_error_px": 34.1181555284416,
+      "red_size_error_pct": 16.53771907122445,
+      "goal_error_px": 6.186989800555803,
+      "loss": 11.291167789704936,
+      "max_floor_mm": 0.7140027906354027,
+      "max_block_overlap_mm": 3.42943593454096
+    }
+  },
+  "top_only": {
+    "fit": {
+      "top_robot_boundary_px": 1.362617388367653,
+      "top_red_boundary_px": 2.134002774953842,
+      "wrist_robot_boundary_px": 7.158683697382609,
+      "wrist_red_boundary_px": 29.008761644363403,
+      "red_center_error_px": 36.625066678399364,
+      "red_size_error_pct": 13.751964416858359,
+      "goal_error_px": 4.779426094257258,
+      "loss": 9.314812122830018,
+      "max_floor_mm": 0.7140027906354027,
+      "max_block_overlap_mm": 2.702790626403023
+    },
+    "check": {
+      "top_robot_boundary_px": 3.0465392669041953,
+      "top_red_boundary_px": 3.2324589093526206,
+      "wrist_robot_boundary_px": 5.538419683774312,
+      "wrist_red_boundary_px": 22.151604334513348,
+      "red_center_error_px": 19.550706203864237,
+      "red_size_error_pct": 17.877676517168776,
+      "goal_error_px": 7.125365604754833,
+      "loss": 11.536750562067382,
+      "max_floor_mm": 0.0,
+      "max_block_overlap_mm": 1.0135104731519313
+    },
+    "all": {
+      "top_robot_boundary_px": 2.204578327635924,
+      "top_red_boundary_px": 2.793076455593109,
+      "wrist_robot_boundary_px": 6.348551690578461,
+      "wrist_red_boundary_px": 24.894467258453368,
+      "red_center_error_px": 26.380450393678284,
+      "red_size_error_pct": 16.22739167704461,
+      "goal_error_px": 6.186989800555803,
+      "loss": 10.425781342448701,
+      "max_floor_mm": 0.7140027906354027,
+      "max_block_overlap_mm": 2.702790626403023
+    }
+  },
+  "after": {
+    "fit": {
+      "top_robot_boundary_px": 1.4167312284310658,
+      "top_red_boundary_px": 2.1767446100711823,
+      "wrist_robot_boundary_px": 7.075137456258138,
+      "wrist_red_boundary_px": 28.221010208129883,
+      "red_center_error_px": 37.46799433285583,
+      "red_size_error_pct": 13.77419157586017,
+      "goal_error_px": 4.5753898952880165,
+      "loss": 8.237426207986948,
+      "max_floor_mm": 0.8117464364327392,
+      "max_block_overlap_mm": 1.137028760071608
+    },
+    "check": {
+      "top_robot_boundary_px": 3.256361961364746,
+      "top_red_boundary_px": 3.2272027730941772,
+      "wrist_robot_boundary_px": 5.450504660606384,
+      "wrist_red_boundary_px": 23.952590783437092,
+      "red_center_error_px": 26.635192668402045,
+      "red_size_error_pct": 18.02670568112025,
+      "goal_error_px": 10.190756354981142,
+      "loss": 12.685280454199999,
+      "max_floor_mm": 0.0,
+      "max_block_overlap_mm": 0.6234166818857735
+    },
+    "all": {
+      "top_robot_boundary_px": 2.336546594897906,
+      "top_red_boundary_px": 2.8070195078849793,
+      "wrist_robot_boundary_px": 6.2628210584322614,
+      "wrist_red_boundary_px": 25.65995855331421,
+      "red_center_error_px": 30.968313334183563,
+      "red_size_error_pct": 16.32570003901622,
+      "goal_error_px": 7.944609771103892,
+      "loss": 10.461353331093473,
+      "max_floor_mm": 0.8117464364327392,
+      "max_block_overlap_mm": 1.137028760071608
+    }
+  }
+}

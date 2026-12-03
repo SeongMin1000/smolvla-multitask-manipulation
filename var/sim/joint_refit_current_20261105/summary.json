@@ -1,0 +1,43 @@
+{
+  "current": {
+    "offsets_deg": [
+      1.2127882262364549,
+      9.096430301194564,
+      -2.239135737044574,
+      0.7523288279054131,
+      -86.02887478175475
+    ],
+    "check_xy_proxy_mm": 14.46586249607173,
+    "static_below_floor_gt1mm_out_of30": 22,
+    "dynamic_lift_proxy_out_of30": 16,
+    "max_sampled_contact_overlap_mm": 5.574905041011428
+  },
+  "refit_point_only": {
+    "offsets_deg": [
+      0.3330029212801871,
+      8.407409897100672,
+      -1.8194897645533152,
+      4.036275034109291,
+      -75.9895650438495
+    ],
+    "check_xy_proxy_mm": 13.137258558386653,
+    "static_below_floor_gt1mm_out_of30": 23,
+    "dynamic_lift_proxy_out_of30": 17,
+    "max_sampled_contact_overlap_mm": 5.511525762019386
+  },
+  "clearance1mm": {
+    "offsets_deg": [
+      0.2977710242852325,
+      7.813060311963849,
+      -8.266319324350496,
+      13.420203712414736,
+      -70.0
+    ],
+    "check_xy_proxy_mm": 12.881269867162409,
+    "static_below_floor_gt1mm_out_of30": 0,
+    "dynamic_lift_proxy_out_of30": 6,
+    "max_sampled_contact_overlap_mm": 4.214443832074881
+  },
+  "decision": "No candidate adopted. Point-only retains impossible floor poses; floor-aware has roll at -70deg bound and worse lift proxy. Need independent finger/contact image correspondences; fixed grasp-center and image-derived targets remain uncertain.",
+  "interpretation": "Separate episode checks are reused diagnostic data, not an unseen generalization test. Lift proxy is not physically valid grasp proof. Floor checks only close-2 snapshots, not whole trajectory. Current world cameras/base and user calibration files unchanged."
+}

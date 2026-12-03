@@ -1,0 +1,6 @@
+{
+  "arm": "ON",
+  "step": 10000,
+  "state": "saved",
+  "checkpoint": "/mnt/sda1/lerobot_experiments/so101_330_task2_loss_ablation_20261127/ON/010000"
+}

@@ -1,0 +1,12 @@
+{
+  "dimensions_m": [
+    0.04,
+    0.04,
+    0.02
+  ],
+  "block_pose_fit": "Wrist four manually annotated broad-face corners, fixed intrinsics and robot mapping. Both IPPE solutions retained. Top and floor height are checks.",
+  "joint_fit": "Shared5offsets on353356+372384; blockposes from previousTop-only reconstruction, cameras frozen;420checks transfer. Guarded condition also uses visible goal line and CADfloor penalty.",
+  "limits": "Only two near frames and one withdrawn frame. Manual corners ~2px. PnP assumes observed broad face is the 4x4cm face. No inferred pose constitutes physical measurement. Floating block fit is not deployable. Historical calibration already used these episodes.",
+  "default_changed": false,
+  "rollout_test": false
+}

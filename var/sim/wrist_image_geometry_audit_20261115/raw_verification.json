@@ -1,0 +1,598 @@
+{
+  "streams": {
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-023.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "av1",
+          "width": 640,
+          "height": 480,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "4:3",
+          "r_frame_rate": "30/1"
+        }
+      ]
+    },
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-016.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "av1",
+          "width": 640,
+          "height": 480,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "4:3",
+          "r_frame_rate": "30/1"
+        }
+      ]
+    },
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "av1",
+          "width": 640,
+          "height": 480,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "4:3",
+          "r_frame_rate": "30/1"
+        }
+      ]
+    },
+    "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "av1",
+          "width": 640,
+          "height": 480,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "4:3",
+          "r_frame_rate": "30/1"
+        }
+      ]
+    }
+  },
+  "frames": [
+    {
+      "episode": 353,
+      "frame": 0,
+      "state": [
+        -1.6703296899795532,
+        -87.42857360839844,
+        16.571428298950195,
+        95.20879364013672,
+        -7.472527503967285,
+        44.658119201660156
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-023.mp4",
+        "timestamp_s": 0.0,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-016.mp4",
+        "timestamp_s": 0.0,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 353,
+      "frame": 119,
+      "state": [
+        -93.27472686767578,
+        42.5054931640625,
+        -41.098899841308594,
+        60.30769348144531,
+        -58.81318664550781,
+        27.350427627563477
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-023.mp4",
+        "timestamp_s": 3.966666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-016.mp4",
+        "timestamp_s": 3.966666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 353,
+      "frame": 311,
+      "state": [
+        -1.4065934419631958,
+        0.7472527623176575,
+        17.27472496032715,
+        46.85714340209961,
+        -21.89011001586914,
+        23.290597915649414
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-023.mp4",
+        "timestamp_s": 10.366666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-016.mp4",
+        "timestamp_s": 10.366666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 353,
+      "frame": 326,
+      "state": [
+        -1.4065934419631958,
+        0.7472527623176575,
+        17.27472496032715,
+        46.85714340209961,
+        -21.89011001586914,
+        46.01139450073242
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-023.mp4",
+        "timestamp_s": 10.866666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-016.mp4",
+        "timestamp_s": 10.866666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 353,
+      "frame": 341,
+      "state": [
+        -1.4065934419631958,
+        1.186813235282898,
+        17.27472496032715,
+        46.85714340209961,
+        -21.89011001586914,
+        47.150997161865234
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-023.mp4",
+        "timestamp_s": 11.366666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-016.mp4",
+        "timestamp_s": 11.366666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 353,
+      "frame": 356,
+      "state": [
+        -1.4065934419631958,
+        -9.274724960327148,
+        17.27472496032715,
+        53.098899841308594,
+        -21.098901748657227,
+        47.07977294921875
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-023.mp4",
+        "timestamp_s": 11.866666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-016.mp4",
+        "timestamp_s": 11.866666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 372,
+      "frame": 0,
+      "state": [
+        -1.6703296899795532,
+        -86.9011001586914,
+        16.571428298950195,
+        95.20879364013672,
+        -7.736263751983643,
+        44.658119201660156
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+        "timestamp_s": 572.5333333333333,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4",
+        "timestamp_s": 125.83333333333334,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 372,
+      "frame": 148,
+      "state": [
+        92.92308044433594,
+        52.52747344970703,
+        -56.39560317993164,
+        55.20878982543945,
+        -46.68132019042969,
+        28.27635383605957
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+        "timestamp_s": 577.4666666666666,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4",
+        "timestamp_s": 130.76666666666668,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 372,
+      "frame": 339,
+      "state": [
+        -1.7582417726516724,
+        -6.725274562835693,
+        29.846153259277344,
+        34.021976470947266,
+        -24.263736724853516,
+        23.148147583007812
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+        "timestamp_s": 583.8333333333333,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4",
+        "timestamp_s": 137.13333333333335,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 372,
+      "frame": 354,
+      "state": [
+        -1.7582417726516724,
+        -6.725274562835693,
+        29.846153259277344,
+        34.021976470947266,
+        -24.263736724853516,
+        45.15669631958008
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+        "timestamp_s": 584.3333333333333,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4",
+        "timestamp_s": 137.63333333333335,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 372,
+      "frame": 369,
+      "state": [
+        -0.6153846383094788,
+        -6.461538314819336,
+        29.846153259277344,
+        34.021976470947266,
+        -24.351648330688477,
+        46.22507095336914
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+        "timestamp_s": 584.8333333333333,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4",
+        "timestamp_s": 138.13333333333335,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 372,
+      "frame": 384,
+      "state": [
+        -0.7032967209815979,
+        -15.780220031738281,
+        29.846153259277344,
+        42.46154022216797,
+        -22.593406677246094,
+        46.153846740722656
+      ],
+      "stored_state_max_abs_difference": 0.0,
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+        "timestamp_s": 585.3333333333333,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4",
+        "timestamp_s": 138.63333333333335,
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "pixel_exact_equal_to_used_reference": true,
+        "max_abs_difference_255": 0
+      }
+    },
+    {
+      "episode": 372,
+      "frame": 400,
+      "state": [
+        -0.6153846383094788,
+        -46.901100158691406,
+        26.505495071411133,
+        65.5824203491211,
+        -16.0,
+        46.153846740722656
+      ],
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+        "timestamp_s": 585.8666666666667,
+        "shape": [
+          480,
+          640,
+          3
+        ]
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4",
+        "timestamp_s": 139.16666666666669,
+        "shape": [
+          480,
+          640,
+          3
+        ]
+      }
+    },
+    {
+      "episode": 372,
+      "frame": 420,
+      "state": [
+        -0.5274725556373596,
+        -83.82417297363281,
+        18.769229888916016,
+        91.86813354492188,
+        -8.703296661376953,
+        45.655269622802734
+      ],
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+        "timestamp_s": 586.5333333333333,
+        "shape": [
+          480,
+          640,
+          3
+        ]
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4",
+        "timestamp_s": 139.83333333333334,
+        "shape": [
+          480,
+          640,
+          3
+        ]
+      }
+    },
+    {
+      "episode": 372,
+      "frame": 450,
+      "state": [
+        30.41758155822754,
+        -75.56044006347656,
+        24.659339904785156,
+        75.78022003173828,
+        -12.395604133605957,
+        45.29914474487305
+      ],
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+        "timestamp_s": 587.5333333333333,
+        "shape": [
+          480,
+          640,
+          3
+        ]
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4",
+        "timestamp_s": 140.83333333333334,
+        "shape": [
+          480,
+          640,
+          3
+        ]
+      }
+    },
+    {
+      "episode": 372,
+      "frame": 480,
+      "state": [
+        85.53845977783203,
+        -42.153846740722656,
+        38.72527313232422,
+        47.64834976196289,
+        -24.439559936523438,
+        45.29914474487305
+      ],
+      "top": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+        "timestamp_s": 588.5333333333333,
+        "shape": [
+          480,
+          640,
+          3
+        ]
+      },
+      "wrist": {
+        "source": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.wrist/chunk-000/file-017.mp4",
+        "timestamp_s": 141.83333333333334,
+        "shape": [
+          480,
+          640,
+          3
+        ]
+      }
+    }
+  ]
+}

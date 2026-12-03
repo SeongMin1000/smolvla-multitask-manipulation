@@ -1,0 +1,51 @@
+{
+  "candidate": {
+    "position": [
+      -0.010890695692535953,
+      0.047514337969578276,
+      -0.03051683844358668
+    ],
+    "xyaxes": [
+      0.9956698907247247,
+      0.019449667598984772,
+      0.09090203042013763,
+      0.03972590449992683,
+      0.7950524613794713,
+      -0.6052383300536301
+    ],
+    "fovy": 43.81785643624712,
+    "calibration_status": "Image-derived observe target-border orientation/FOV fit on clean0/20/353/400; camera origin held fixed; wrist CAD offset -90. Not measured extrinsics or held-out validation."
+  },
+  "rows": [
+    {
+      "episode": 0,
+      "before_px": 37.78289200076435,
+      "after_px": 23.967637874869094
+    },
+    {
+      "episode": 20,
+      "before_px": 39.210296200845804,
+      "after_px": 24.13177039023499
+    },
+    {
+      "episode": 353,
+      "before_px": 29.535422807634372,
+      "after_px": 30.358771673324874
+    },
+    {
+      "episode": 400,
+      "before_px": 24.87864820786633,
+      "after_px": 27.587580173705426
+    }
+  ],
+  "before_px": 32.851814804277716,
+  "after_px": 26.511440028033597,
+  "fit_episodes": [
+    0,
+    20,
+    353,
+    400
+  ],
+  "camera_origin_fixed": true,
+  "previous_position_fit_rejected": "Camera entered CAD hand and held-out scenes worsened; not adopted."
+}

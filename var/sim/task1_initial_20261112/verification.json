@@ -1,0 +1,14 @@
+[
+  {
+    "episode": 353,
+    "video_seconds": 180,
+    "trace_steps": 5400,
+    "same_initial_state_and_images_as_task2": true
+  },
+  {
+    "episode": 372,
+    "video_seconds": 180,
+    "trace_steps": 5400,
+    "same_initial_state_and_images_as_task2": true
+  }
+]

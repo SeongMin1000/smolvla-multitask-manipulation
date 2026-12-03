@@ -1,0 +1,25 @@
+{
+  "scope": "single-seed865-base paper-rule LoRA-SP10k recorded-scene command-FK pilot",
+  "large_consistent_bias_reduction_established": false,
+  "physical_success_evaluated": false,
+  "independent_method_contribution_identified": false,
+  "original_task2_slotward50_mm": [
+    1.9141201285768628,
+    1.824940116712104
+  ],
+  "slotward50_reduction_mm": 0.08918001186475877,
+  "slotward50_reduction_percent": 4.659060344925347,
+  "original_task2_slotward_ge10_episode_counts": [
+    17,
+    16
+  ],
+  "original_task2_planar_ge20_episode_counts": [
+    2,
+    2
+  ],
+  "task1_release_planar_mm": [
+    6.981428772325927,
+    7.051168020683313
+  ],
+  "training_extension_automatically_started": false
+}

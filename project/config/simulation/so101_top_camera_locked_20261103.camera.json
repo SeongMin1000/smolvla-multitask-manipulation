@@ -1,0 +1,42 @@
+{
+  "name": "so101_top_camera_locked_20261103",
+  "date": "2026-11-03",
+  "image_size": [
+    640,
+    480
+  ],
+  "source_config": "var/sim/target_toward_robot8mm_20261103_005035/config.json",
+  "top": {
+    "position": [
+      0.549456314832765,
+      -0.013370712777640785,
+      0.5761263722690031
+    ],
+    "xyaxes": [
+      0.002694368704368788,
+      0.9998854909391455,
+      0.01489111771052945,
+      -0.8823596690910778,
+      -0.0046301856573516265,
+      0.47055284054212443
+    ],
+    "fovy": 45.31722385823955,
+    "focal_px": 574.9046095745439,
+    "principal_point": [
+      320.0,
+      240.0
+    ],
+    "opencv_rvec": [
+      1.9407678461498479,
+      1.9427648778480193,
+      -0.4703281378742518
+    ],
+    "opencv_tvec": [
+      0.0033095781851763552,
+      -0.21365828227090122,
+      0.7670344189167203
+    ],
+    "calibration_status": "User-approved and LOCKED visual Top alignment2026-11-03;change only on explicit user request. Not independent physical camera metrology."
+  },
+  "instruction": "User-confirmed Top baseline;do not change pose/FOV without explicit user instruction. Camera parameters are image-derived."
+}

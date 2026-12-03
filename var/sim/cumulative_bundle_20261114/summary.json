@@ -1,0 +1,54 @@
+[
+  {
+    "start": "postrelease",
+    "condition": "current",
+    "n_runs": 4,
+    "counts": {
+      "red_placed_s": 4,
+      "clearance_s": 2,
+      "yellow_approach_s": 2,
+      "yellow_bilateral_lift_s": 2,
+      "red_regrasp_s": 0
+    },
+    "clearance_and_yellow_approach_without_red_regrasp": 2
+  },
+  {
+    "start": "postrelease",
+    "condition": "cumulative",
+    "n_runs": 4,
+    "counts": {
+      "red_placed_s": 4,
+      "clearance_s": 4,
+      "yellow_approach_s": 3,
+      "yellow_bilateral_lift_s": 3,
+      "red_regrasp_s": 0
+    },
+    "clearance_and_yellow_approach_without_red_regrasp": 3
+  },
+  {
+    "start": "initial",
+    "condition": "current",
+    "n_runs": 4,
+    "counts": {
+      "red_placed_s": 4,
+      "clearance_s": 2,
+      "yellow_approach_s": 2,
+      "yellow_bilateral_lift_s": 2,
+      "red_regrasp_s": 0
+    },
+    "clearance_and_yellow_approach_without_red_regrasp": 2
+  },
+  {
+    "start": "initial",
+    "condition": "cumulative",
+    "n_runs": 4,
+    "counts": {
+      "red_placed_s": 3,
+      "clearance_s": 1,
+      "yellow_approach_s": 1,
+      "yellow_bilateral_lift_s": 1,
+      "red_regrasp_s": 0
+    },
+    "clearance_and_yellow_approach_without_red_regrasp": 1
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "event_rows_checked": 17340,
+  "independent_sliding_window_event_match": true,
+  "seven_new_event_geometry_weighting_tests": "passed",
+  "four_preserved_flow_probe_tests": "passed",
+  "read_only": true
+}

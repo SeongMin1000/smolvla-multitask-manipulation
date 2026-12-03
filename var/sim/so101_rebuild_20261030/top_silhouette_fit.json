@@ -1,0 +1,80 @@
+{
+  "camera": "top",
+  "camera_parameters": {
+    "position": [
+      0.6048439334401282,
+      -0.03932772896761887,
+      0.5993566843200338
+    ],
+    "xyaxes": [
+      -0.04402233544272727,
+      0.9917038662673122,
+      0.12077034243816906,
+      -0.8471118329008528,
+      -0.1011370018047989,
+      0.521701877920037
+    ],
+    "fovy": 39.70369811117085,
+    "focal_px": 664.737602773109,
+    "principal_point": [
+      320.0,
+      240.0
+    ],
+    "opencv_rvec": [
+      1.7927315796345176,
+      1.9398302528328963,
+      -0.4312760069500462
+    ],
+    "opencv_tvec": [
+      -0.006756408610835709,
+      -0.19570745672616355,
+      0.8296169184922892
+    ]
+  },
+  "evaluations": 600,
+  "fit_episodes": [
+    625,
+    745,
+    805
+  ],
+  "diagnostics": [
+    {
+      "episode": 625,
+      "fit": true,
+      "purple_IoU_before": 0.3406065088757396,
+      "purple_IoU_after": 0.36907289455060155
+    },
+    {
+      "episode": 705,
+      "fit": false,
+      "purple_IoU_before": 0.2508858965272856,
+      "purple_IoU_after": 0.3621068032187271
+    },
+    {
+      "episode": 685,
+      "fit": false,
+      "purple_IoU_before": 0.22819913130638156,
+      "purple_IoU_after": 0.3465003465003465
+    },
+    {
+      "episode": 745,
+      "fit": true,
+      "purple_IoU_before": 0.2442489851150203,
+      "purple_IoU_after": 0.35259103641456585
+    },
+    {
+      "episode": 826,
+      "fit": false,
+      "purple_IoU_before": 0.3014705882352941,
+      "purple_IoU_after": 0.2750607006590357
+    },
+    {
+      "episode": 805,
+      "fit": true,
+      "purple_IoU_before": 0.27082619129242375,
+      "purple_IoU_after": 0.4112787356321839
+    }
+  ],
+  "status": "Geometric silhouette fit, not full photometric/physical/digital-twin validation",
+  "seconds": 247.6240106818732
+}

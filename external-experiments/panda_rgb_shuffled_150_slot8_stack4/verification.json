@@ -1,0 +1,64 @@
+{
+  "layouts": 75,
+  "episodes": 150,
+  "frames": 169200,
+  "slot": 75,
+  "stack": 75,
+  "landings": {
+    "slot": {
+      "mean_mm": 5.157034197131704,
+      "max_mm": 7.992899007529203,
+      "xy_std_mm_by_color": [
+        [
+          4.220041723956579,
+          3.3948628458540093
+        ],
+        [
+          4.2618648706292115,
+          3.033942885253601
+        ],
+        [
+          3.9735923038350207,
+          3.4189679954531744
+        ]
+      ],
+      "shrunk_offset_layouts": 25,
+      "minimum_edge_gap_along_y_mm": 30.57471198823054
+    },
+    "stack": {
+      "mean_mm": 2.5507338794791985,
+      "max_mm": 3.9653939498102635,
+      "xy_std_mm_by_color": [
+        [
+          2.194554209760878,
+          1.5455677613056469
+        ],
+        [
+          2.2350972528226554,
+          1.5498556900877218
+        ],
+        [
+          2.1197980769260583,
+          1.5786564104349594
+        ]
+      ],
+      "shrunk_offset_layouts": 10,
+      "supported_three_layer_stacks": 75
+    }
+  },
+  "first_try_lifts": 450,
+  "initial_orders": {
+    "green-red-yellow": 13,
+    "green-yellow-red": 12,
+    "red-green-yellow": 12,
+    "red-yellow-green": 13,
+    "yellow-green-red": 13,
+    "yellow-red-green": 12
+  },
+  "per_color_left_center_right": [
+    25,
+    25,
+    25
+  ],
+  "fps": 20
+}

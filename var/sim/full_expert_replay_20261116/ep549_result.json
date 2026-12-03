@@ -1,0 +1,174 @@
+{
+  "episode": 549,
+  "task": 2,
+  "recorded_frames": 1849,
+  "recorded_seconds": 61.63333333333333,
+  "total_steps": 1999,
+  "layout_sha256": "eb03e0503b3a7328e4984ce2916ccd9c8d8195a3603af949e4681bd72ebc091a",
+  "action_sha256": "ab9bef0fcd4ed0e5e989138d0cf6d4edaeb0e0d2ce0ad05eb47f3fcae07308dc",
+  "lift_s": {
+    "red": 4.3,
+    "yellow": 18.466666666666665,
+    "wood": 31.1,
+    "green": 43.86666666666667,
+    "blue": 54.36666666666667
+  },
+  "stable_table_place_s": {
+    "red": 10.166666666666666,
+    "yellow": null,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "lifted_colors": 5,
+  "best_stable_separate_count": 1,
+  "best_stable_ordered_tower": 1,
+  "final_positions": {
+    "red": [
+      0.2552771297354379,
+      0.0017617587465635295,
+      0.009776246961490747
+    ],
+    "yellow": [
+      0.321218492101091,
+      0.005623324589786461,
+      0.009938798431985366
+    ],
+    "wood": [
+      0.26223147528512875,
+      -0.0034338798565212584,
+      0.029567081346951445
+    ],
+    "green": [
+      0.27051299042161625,
+      -0.003439911418148447,
+      0.04942593407403404
+    ],
+    "blue": [
+      0.26579091423581297,
+      -0.0007196567458294156,
+      0.06943636511591948
+    ]
+  },
+  "best_flat_separate_count": 1,
+  "best_flat_ordered_tower": 1,
+  "best_image_reference_slot_count": 0,
+  "full_geometry_success": false,
+  "full_success_verified_s": null,
+  "image_reference_slots_success": false,
+  "final_stable": {
+    "placed": [
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "slots": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "tower": 1
+  },
+  "final_reference_error_mm": {
+    "red": null,
+    "yellow": null,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "final_tilt_deg": {
+    "red": 0.25471181538548077,
+    "yellow": 179.9999965849054,
+    "wood": 0.48777283209954503,
+    "green": 0.5142429721323436,
+    "blue": 0.5327962410714651
+  },
+  "wall_seconds": 14.381860797759145,
+  "during_recording": {
+    "lift_s": {
+      "red": 4.3,
+      "yellow": 18.466666666666665,
+      "wood": 31.1,
+      "green": 43.86666666666667,
+      "blue": 54.36666666666667
+    },
+    "stable_table_place_s": {
+      "red": 10.166666666666666,
+      "yellow": null,
+      "wood": null,
+      "green": null,
+      "blue": null
+    },
+    "lifted_colors": 5,
+    "best_stable_separate_count": 1,
+    "best_stable_ordered_tower": 1,
+    "final_positions": {
+      "red": [
+        0.25527641604411344,
+        0.0017618856076457446,
+        0.009776246618676562
+      ],
+      "yellow": [
+        0.321218492101091,
+        0.005623324589786461,
+        0.009938798431985366
+      ],
+      "wood": [
+        0.2622306005313426,
+        -0.003433619381454518,
+        0.02956708390355975
+      ],
+      "green": [
+        0.27051207803054433,
+        -0.0034393113064986112,
+        0.049425939397447695
+      ],
+      "blue": [
+        0.2657898462199031,
+        -0.000719320321098833,
+        0.06943636956083668
+      ]
+    },
+    "best_flat_separate_count": 1,
+    "best_flat_ordered_tower": 1,
+    "best_image_reference_slot_count": 0,
+    "full_geometry_success": false,
+    "full_success_verified_s": null,
+    "image_reference_slots_success": false,
+    "final_stable": {
+      "placed": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slots": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "tower": 1
+    },
+    "final_reference_error_mm": {
+      "red": null,
+      "yellow": null,
+      "wood": null,
+      "green": null,
+      "blue": null
+    },
+    "final_tilt_deg": {
+      "red": 0.2547049612335953,
+      "yellow": 179.9999965849054,
+      "wood": 0.4877567368882335,
+      "green": 0.514228443107246,
+      "blue": 0.5327813186163987
+    }
+  }
+}

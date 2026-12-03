@@ -1,0 +1,53 @@
+{
+  "dataset": "/mnt/sda1/lerobot_experiments/panda_rgb_shuffled_150_slot8_stack4/lerobot",
+  "scenarios_sha256": "a8d6ceb4ed750b27622c46f0b7afffa4a076b040b4f560e38aac33750b60a6e3",
+  "steps": 100000,
+  "base_model": "lerobot/smolvla_base",
+  "revision": "d9f33c94a60fb382c90dea2164c96845bd955e28",
+  "expert_only": true,
+  "pcgrad": false,
+  "lora": false,
+  "trainable_params": 99880992,
+  "batch": 24,
+  "slot": 12,
+  "stack": 12,
+  "seed": 42,
+  "warmup": 500,
+  "lr": 0.0001,
+  "min_lr": 1e-05,
+  "mixed_precision": "bf16",
+  "checkpoint_steps": [
+    1,
+    1000,
+    5000,
+    10000,
+    20000,
+    30000,
+    40000,
+    50000,
+    60000,
+    70000,
+    80000,
+    90000,
+    100000
+  ],
+  "evaluation_steps": [
+    10000,
+    30000,
+    60000,
+    100000
+  ],
+  "dev_seeds": [
+    120,
+    121,
+    122,
+    123,
+    124,
+    125
+  ],
+  "rollout_horizon": 1800,
+  "action_chunk": 50,
+  "replan": 10,
+  "paired_layout_and_frame": true,
+  "independent_flow_noise": true
+}

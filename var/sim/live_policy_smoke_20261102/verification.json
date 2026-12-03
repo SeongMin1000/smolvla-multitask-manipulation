@@ -1,0 +1,14 @@
+{
+  "GPU_native865": true,
+  "old_saved_runner_max_state_error": 0.0,
+  "compared_steps": 70,
+  "pause_stops_physics": true,
+  "reset_task1_noise_restarted": true,
+  "current_no_shadow_scene_steps": 70,
+  "live_native_calls": 2,
+  "model": {
+    "parent": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+    "processor": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9"
+  },
+  "video_written": false
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "episode": 353,
+    "frame": 0,
+    "stage": "initial",
+    "fixed_pad_signed_distance_mm": 317.88203308191504,
+    "fixed_pad_contacts_mm": [],
+    "moving_pad_signed_distance_mm": 386.6638150951272,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 311.1171097735998,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 353,
+    "frame": 119,
+    "stage": "pickup",
+    "fixed_pad_signed_distance_mm": -10.623679058173025,
+    "fixed_pad_contacts_mm": [
+      -10.623679058173028,
+      -9.754134150370922,
+      -6.697430344372716
+    ],
+    "moving_pad_signed_distance_mm": 6.291812104255956,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 15.873861727582362,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "stage": "release",
+    "fixed_pad_signed_distance_mm": -6.899734052204831,
+    "fixed_pad_contacts_mm": [
+      -6.899734052204826,
+      -6.178120772101674
+    ],
+    "moving_pad_signed_distance_mm": 4.089461119338636,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 36.78983313640814,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "stage": "release",
+    "fixed_pad_signed_distance_mm": -6.899734052204831,
+    "fixed_pad_contacts_mm": [
+      -6.899734052204826,
+      -6.178120772101674
+    ],
+    "moving_pad_signed_distance_mm": 32.501025621614765,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 36.78983313640814,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "stage": "release",
+    "fixed_pad_signed_distance_mm": -6.962688202743462,
+    "fixed_pad_contacts_mm": [
+      -6.962688202743455,
+      -6.225698231707477
+    ],
+    "moving_pad_signed_distance_mm": 32.63842844233746,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 35.56703071263264,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "stage": "release",
+    "fixed_pad_signed_distance_mm": 18.821970188471294,
+    "fixed_pad_contacts_mm": [],
+    "moving_pad_signed_distance_mm": 56.5659153588452,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 66.38518677313368,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 372,
+    "frame": 0,
+    "stage": "initial",
+    "fixed_pad_signed_distance_mm": 379.8951554110976,
+    "fixed_pad_contacts_mm": [],
+    "moving_pad_signed_distance_mm": 317.11240949355357,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 346.5081827990232,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 372,
+    "frame": 148,
+    "stage": "pickup",
+    "fixed_pad_signed_distance_mm": -26.147149204691,
+    "fixed_pad_contacts_mm": [
+      -26.147149204691
+    ],
+    "moving_pad_signed_distance_mm": 18.8174646851661,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 16.763764487228997,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "stage": "release",
+    "fixed_pad_signed_distance_mm": -2.306222805898692,
+    "fixed_pad_contacts_mm": [
+      -2.3062228058986944,
+      -0.5931943284345997,
+      -1.2909459357406596
+    ],
+    "moving_pad_signed_distance_mm": -0.522004827138414,
+    "moving_pad_contacts_mm": [
+      -0.15693838148417788,
+      -0.5220048271384026
+    ],
+    "palm_signed_distance_mm": 32.31275923284606,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "stage": "release",
+    "fixed_pad_signed_distance_mm": -2.306222805898692,
+    "fixed_pad_contacts_mm": [
+      -2.3062228058986944,
+      -0.5931943284345997,
+      -1.2909459357406596
+    ],
+    "moving_pad_signed_distance_mm": 27.495468720811914,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 32.31275923284606,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "stage": "release",
+    "fixed_pad_signed_distance_mm": -6.873998039805868,
+    "fixed_pad_contacts_mm": [
+      -6.8739980398058504,
+      -5.5517221697936705,
+      -5.918013524877431
+    ],
+    "moving_pad_signed_distance_mm": 31.13926446879776,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 31.81748392786575,
+    "palm_contacts_mm": []
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "stage": "release",
+    "fixed_pad_signed_distance_mm": 11.26121379679299,
+    "fixed_pad_contacts_mm": [],
+    "moving_pad_signed_distance_mm": 49.89046454339442,
+    "moving_pad_contacts_mm": [],
+    "palm_signed_distance_mm": 57.38576429606387,
+    "palm_contacts_mm": []
+  }
+]

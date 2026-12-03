@@ -1,0 +1,113 @@
+{
+  "checkpoint": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+  "weight_sha256": "b8db29ccdad218723b3e32fc10b17849e75b6312b4634f9e1b9dede5d21bc5cd",
+  "checkpoint_files": {
+    "train_config.json": "8fedef60297b20f2268567403c700e79081813f57850853065bd7c78f5588837",
+    "policy_preprocessor.json": "922072d52b24a67f894ef692eb71f9f4b8c3c57cabbf3b1c71725b310d5bc335",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "6c8c05125997af344a6ffb879dfcf26e78ece87d5274762b24a682512722e3fb",
+    "config.json": "7ac26e2268effce1c9fe8e7298f550a5674341bacb04a6026cbb8ab5fec4878c",
+    "policy_postprocessor.json": "2b78bb742065288df2ec63b0ee35f97a1f6950171cf2272f7e34b1fe3873b17b",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": "6c8c05125997af344a6ffb879dfcf26e78ece87d5274762b24a682512722e3fb"
+  },
+  "source_plan_sha256": "d757d5f28ab647756054ca6e98ba891d8f36a1bdc456f876c6713dbc12d1368b",
+  "annotation_sha256": "fdd5d18a2ab74acd670fcba0ee8863cdaa043d0dc68ddb8592e47368ca13027b",
+  "data_root": "/home/eslab/lerobot/eslab1234/smolvla_rwfm_general_masked575_topgrasp_755ep_v1",
+  "config": {
+    "output": "/home/eslab/lerobot/var/research/575_layer_conflict_smoke_20261117",
+    "repeats": 2,
+    "batch_size": 2,
+    "max_conditions": 1,
+    "seed": 20261117,
+    "windows": [
+      15
+    ]
+  },
+  "plan": [
+    {
+      "condition": 0,
+      "color": "Red",
+      "repeat": 0,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 102,
+          "frame": 82,
+          "index": 141170,
+          "close_frame": 112,
+          "release_frame": 208
+        },
+        {
+          "episode": 5,
+          "frame": 65,
+          "index": 7576,
+          "close_frame": 95,
+          "release_frame": 190
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 228,
+          "frame": 96,
+          "index": 311673,
+          "close_frame": 126,
+          "release_frame": 215
+        },
+        {
+          "episode": 191,
+          "frame": 70,
+          "index": 261935,
+          "close_frame": 100,
+          "release_frame": 187
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 535,
+          "frame": 76,
+          "index": 858317,
+          "close_frame": 106,
+          "release_frame": 295
+        },
+        {
+          "episode": 440,
+          "frame": 65,
+          "index": 670907,
+          "close_frame": 95,
+          "release_frame": 262
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 519,
+          "frame": 114,
+          "index": 828529,
+          "close_frame": 144,
+          "release_frame": 308
+        },
+        {
+          "episode": 527,
+          "frame": 86,
+          "index": 843464,
+          "close_frame": 116,
+          "release_frame": 279
+        }
+      ]
+    }
+  ],
+  "arithmetic": "FP32, TF32 disabled, eval mode, no augmentation; original trainability retained; no optimizer",
+  "loss": "Mean FM velocity MSE over six real joints and first N episode-valid actions. N=15 local diagnostic; N=50 full real-action chunk. RWFM learn masks NOT applied.",
+  "randomness": "Same Gaussian noise and Beta(1.5,1)*.999+.001 time per sample position across four batches; new paired draw each condition",
+  "stage_definitions": {
+    "approach": "30 commands before heuristic gripper close",
+    "post_grasp_transport": "20 commands after heuristic close",
+    "pre_release": "14 commands before heuristic opening"
+  },
+  "limitations": [
+    "Original 575 data, likely training-exposed; not held-out performance.",
+    "Command heuristics are not confirmed grasp/contact or actual branch boundaries.",
+    "Same color and stage do not mean identical observation/state.",
+    "50-action horizon can cross stage boundaries; 15-action loss isolates local command window.",
+    "Repeated colors/stages/conditions can reuse episodes; no independent-rollout significance claims.",
+    "Current local gradient geometry cannot reconstruct historical training cause or establish physical harm."
+  ]
+}

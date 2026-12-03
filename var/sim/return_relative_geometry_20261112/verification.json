@@ -1,0 +1,15 @@
+{
+  "unchanged": {
+    "body_pos": true,
+    "body_quat": true,
+    "body_mass": true,
+    "body_inertia": true,
+    "jnt_range": true,
+    "geom_size": true,
+    "geom_friction": true,
+    "pair_friction": true,
+    "actuator_gainprm": true,
+    "actuator_biasprm": true
+  },
+  "changed": "wrist camera pose/FOV; ep372 red initial x/y/yaw only, see fit.json. No joint conversion changes, block size or mass changes."
+}

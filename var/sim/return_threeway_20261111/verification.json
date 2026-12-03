@@ -1,0 +1,32 @@
+{
+  "gripper": {
+    "body_pos": true,
+    "body_quat": true,
+    "body_mass": true,
+    "body_inertia": true,
+    "jnt_range": true,
+    "geom_size": true,
+    "geom_friction": true,
+    "actuator_gainprm": true,
+    "actuator_biasprm": true,
+    "cam_pos": true,
+    "cam_quat": true,
+    "cam_fovy": true,
+    "pair_friction": true
+  },
+  "red": {
+    "body_pos": true,
+    "body_quat": true,
+    "body_mass": true,
+    "body_inertia": true,
+    "jnt_range": true,
+    "geom_size": true,
+    "geom_friction": true,
+    "actuator_gainprm": true,
+    "actuator_biasprm": true,
+    "cam_pos": true,
+    "cam_quat": true,
+    "cam_fovy": true,
+    "pair_friction": true
+  }
+}

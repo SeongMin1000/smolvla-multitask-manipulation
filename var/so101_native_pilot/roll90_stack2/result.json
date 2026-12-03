@@ -1,0 +1,158 @@
+{
+  "task": "stack",
+  "layout_index": 2,
+  "success": true,
+  "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+  "stable_valid_frames": 150,
+  "stable_required_frames": 150,
+  "drift_m": 1.2134276744766775e-09,
+  "destinations": {
+    "red": [
+      0.27,
+      0,
+      0.01
+    ],
+    "yellow": [
+      0.27,
+      0,
+      0.03
+    ]
+  },
+  "events": [
+    {
+      "stage": "block_hover",
+      "color": "red",
+      "tcp": [
+        0.1911193666458724,
+        -0.08002426695110605,
+        0.06517917157868786
+      ]
+    },
+    {
+      "stage": "pregrasp_clearance",
+      "color": "red",
+      "clearance_m": {
+        "fixed": 0.004986025726433179,
+        "moving": 0.03732546201104649
+      },
+      "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+      "descent_contact_frames": 0
+    },
+    {
+      "stage": "lift",
+      "color": "red",
+      "success": true
+    },
+    {
+      "stage": "stack_hover",
+      "color": "red",
+      "tcp": [
+        0.2693066496890851,
+        -0.00030469512840720046,
+        0.07495945889966488
+      ],
+      "block_center": [
+        0.2693340033811492,
+        -0.00018774644080028785,
+        0.07374951657885637
+      ],
+      "target_block_center": [
+        0.27,
+        0,
+        0.075
+      ]
+    },
+    {
+      "stage": "red_return_observe",
+      "pose": "observe",
+      "max_joint_error_deg": 0.03724227019891667,
+      "tcp": [
+        0.15496927688409562,
+        -0.012538210834504845,
+        0.2071936963059757
+      ]
+    },
+    {
+      "stage": "block_hover",
+      "color": "yellow",
+      "tcp": [
+        0.19112379536954352,
+        0.06980664920846022,
+        0.06517396669603612
+      ]
+    },
+    {
+      "stage": "pregrasp_clearance",
+      "color": "yellow",
+      "clearance_m": {
+        "fixed": 0.00488013054031811,
+        "moving": 0.037356773976958024
+      },
+      "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+      "descent_contact_frames": 0
+    },
+    {
+      "stage": "lift",
+      "color": "yellow",
+      "success": true
+    },
+    {
+      "stage": "stack_hover",
+      "color": "yellow",
+      "tcp": [
+        0.2693428529290405,
+        9.043529533275634e-05,
+        0.07504027348705757
+      ],
+      "block_center": [
+        0.2692938583713364,
+        0.00011194506243786075,
+        0.0737380973577684
+      ],
+      "target_block_center": [
+        0.27,
+        0,
+        0.075
+      ]
+    },
+    {
+      "stage": "task_complete",
+      "pose": "task_complete",
+      "max_joint_error_deg": 0.037242270236052824,
+      "tcp": [
+        0.15496927598895566,
+        -0.012538211395845442,
+        0.2071936969126755
+      ]
+    }
+  ],
+  "sim_seconds": 50.299999999970495,
+  "max_finger_penetration_m": 0.00027945393706185024,
+  "final_positions": {
+    "red": [
+      0.26992040455233346,
+      -0.0007319263749775904,
+      0.009879221893586504
+    ],
+    "yellow": [
+      0.2699878666697236,
+      -2.1336169913045792e-05,
+      0.029824676473407037
+    ],
+    "wood": [
+      0.4,
+      -0.14999999999999997,
+      0.009938798431985384
+    ],
+    "green": [
+      0.4,
+      -0.08999999999999997,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.4,
+      -0.030000000000000217,
+      0.009938798431985384
+    ]
+  }
+}

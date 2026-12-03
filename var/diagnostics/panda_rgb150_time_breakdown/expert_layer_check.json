@@ -1,0 +1,67 @@
+{
+  "example": "layers.8.mlp.up_proj",
+  "calls": {
+    "W": 112,
+    "A": 112,
+    "B": 112
+  },
+  "linear_shapes": {
+    "W": {
+      "input_shape": [
+        12,
+        50,
+        720
+      ],
+      "weight_shape": [
+        2048,
+        720
+      ],
+      "output_shape": [
+        12,
+        50,
+        2048
+      ]
+    },
+    "A": {
+      "input_shape": [
+        12,
+        50,
+        720
+      ],
+      "weight_shape": [
+        16,
+        720
+      ],
+      "output_shape": [
+        12,
+        50,
+        16
+      ]
+    },
+    "B": {
+      "input_shape": [
+        12,
+        50,
+        16
+      ],
+      "weight_shape": [
+        2048,
+        16
+      ],
+      "output_shape": [
+        12,
+        50,
+        2048
+      ]
+    }
+  },
+  "base_loss": 3.242741823196411,
+  "lora_initial_loss": 3.242741823196411,
+  "base_expert_weight_grad_dense": true,
+  "base_expert_weight_grad_lora": false,
+  "input_gradient_nonzero": true,
+  "frozen_tensors_with_grad": 0,
+  "lora_tensors_with_grad": 224,
+  "base_weight_equal_after_update": true,
+  "lora_B_changed": true
+}

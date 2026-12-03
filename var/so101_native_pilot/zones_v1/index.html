@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>SO-101 구역 배치</title>
+<style>body{font:16px system-ui;background:#142032;color:#eef5ff;max-width:1100px;margin:25px auto;padding:15px}img{width:100%}button{padding:10px;margin:5px}td,th{border:1px solid #667;padding:9px}table{border-collapse:collapse}a{color:#8cf}</style>
+<h1>SO-101 출발 구역: 10개</h1><p>목표 검은 선에서 5.0mm 이격 · 구역 7.50 × 6.25cm · 블록 4×4×2cm · 좌우 대칭.</p>
+<p>외부 카메라 및 수직 집기/65mm 호버의 IK·관절 한계·접촉 검사 기준입니다. <b>모든 구역의 실제 파지·운반 성공을 검증한 결과는 아닙니다.</b> 먼 쪽은 현재 자세에서 닿지 않아 제외했습니다. 카메라 시야 검사는 로봇의 일시적인 가림을 보장하지 않습니다.</p>
+<button onclick="document.getElementById('top').src='top_zones.png'">구역 켜기</button><button onclick="document.getElementById('top').src='top.png'">구역 끄기</button><button onclick="document.getElementById('top').src='top_rejected.png'">제외 구역도 보기</button>
+<img id="top" src="top_zones.png"><h2>위에서 본 구역 도면</h2><img src="plan.png">
+<p>예시 배치는 5개 블록 중심 간 최소 7.5cm. 미세 위치 ±4mm, 회전 ±15°. 대본/수집은 아직 시작하지 않았습니다. 오버레이는 디버그 표시이며 학습 영상에는 넣지 않습니다.</p>
+<table><tr><th>행 위치: 로봇에서 X(cm)</th><th>왼쪽</th><th>중앙</th><th>오른쪽</th><th>구역 ID</th></tr><tr><td>8.21</td><td>2</td><td>0</td><td>2</td><td>Z01 Z02 Z03 Z04</td></tr><tr><td>15.71</td><td>3</td><td>0</td><td>3</td><td>Z05 Z06 Z07 Z08 Z09 Z10</td></tr></table>
+<p><a href="report.json">구역·제외 사유·검사 결과 JSON</a> · <a href="example_config.json">예시 장면 설정</a> · <a href="../motion.html">승인한 이동 영상</a></p>

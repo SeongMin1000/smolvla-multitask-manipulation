@@ -1,0 +1,5 @@
+lr,tolerance_mm,conditions,T1_own_batch_loss_decreased,T1_own_loss_down_and_slot_bias_up,T1_own_and_probe_loss_down_and_slot_bias_up,T1_harm_with_negative_cosine,T1_harm_with_nonnegative_cosine,T1_own_loss_down_and_both_slot_and_planar_error_up,T1_harm_and_MIX_harm,PCGrad_improves_MIX_in_those_cases,PCGrad_restores_baseline_in_those_cases,PCGrad_better_than_MIX,PCGrad_worse_than_MIX
+1e-07,0.0001,10,10,8,3,5,3,4,7,0,0,0,4
+1e-07,0.1,10,10,0,0,0,0,0,0,0,0,0,0
+2e-06,0.0001,30,27,19,3,9,10,14,14,3,0,7,5
+2e-06,0.1,30,27,11,2,3,8,6,10,0,0,0,1

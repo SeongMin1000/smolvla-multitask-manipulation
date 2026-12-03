@@ -1,0 +1,20 @@
+{
+  "static_cm": {
+    "baseline": 1.0248137988307666,
+    "fitted": 1.3339078726250084
+  },
+  "rollout": {
+    "baseline": {
+      "clearance_time_s": null,
+      "max_tcp_rise_cm": 1.391688243065487,
+      "yellow_min_distance_cm": 29.45771097279602,
+      "yellow_max_lift_cm": 0.01633406481407907
+    },
+    "fitted": {
+      "clearance_time_s": null,
+      "max_tcp_rise_cm": 0.4258644266305379,
+      "yellow_min_distance_cm": 31.276356984708098,
+      "yellow_max_lift_cm": 0.01633406481407907
+    }
+  }
+}

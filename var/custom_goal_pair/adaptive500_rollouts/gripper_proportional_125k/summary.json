@@ -1,0 +1,47 @@
+[
+  {
+    "episode": 180,
+    "task": "slot",
+    "mode": "proportional",
+    "initial_hash": "2f175ba5323ea71175fa728ac6a17025a4ccbfd35ac406bebafc71b1ec239e41",
+    "first_chunk_small": 36,
+    "span_at_replan_mm": 45.85851834675604,
+    "next_raw_gripper_mean": 0.9521876621246338,
+    "next_z_command_mean": -0.059951523756608366,
+    "min_home_mm": 55.65801506864271,
+    "yellow_lift_with_red_mm": 0.0,
+    "yellow_contact": false,
+    "yellow_placed": false,
+    "red_final": true
+  },
+  {
+    "episode": 390,
+    "task": "slot",
+    "mode": "proportional",
+    "initial_hash": "cc7c08ef4c4d697ba6a810c07ef2922fbdc47f27bbfa923cf60a591566da309a",
+    "first_chunk_small": 45,
+    "span_at_replan_mm": 44.03624656449702,
+    "next_raw_gripper_mean": 0.6450477862358093,
+    "next_z_command_mean": -0.03822002173983492,
+    "min_home_mm": 147.91052946821605,
+    "yellow_lift_with_red_mm": 0.0,
+    "yellow_contact": false,
+    "yellow_placed": false,
+    "red_final": true
+  },
+  {
+    "episode": 50,
+    "task": "stack",
+    "mode": "proportional",
+    "initial_hash": "ba1fd1e73dfd99e8a9186b02bf435adbedc138e350261ad162c88cb0e49a39d6",
+    "first_chunk_small": 0,
+    "span_at_replan_mm": 0.9997781852864764,
+    "next_raw_gripper_mean": 1.0156615900993347,
+    "next_z_command_mean": 0.025561999183846638,
+    "min_home_mm": 74.36276556773782,
+    "yellow_lift_with_red_mm": 0.0,
+    "yellow_contact": false,
+    "yellow_placed": false,
+    "red_final": true
+  }
+]

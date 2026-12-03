@@ -1,0 +1,51 @@
+{
+  "recorded": "2026-10-29T18:30:32.116039+09:00",
+  "scope": "Read-only audit; no training or score-definition changes",
+  "units": {
+    "FK_output": "metres according to loaded URDF",
+    "metric_conversion": "multiply positional difference by1000 once",
+    "sample_pan_plus1deg_tcp_mm": 4.285602679022079,
+    "hardware_calibration_validated": false
+  },
+  "actual_metric_synthetic_checks": [
+    {
+      "N": 50,
+      "frames_shifted20mm_toward_slot": 1,
+      "mean_positive_mm": 0.4,
+      "planar_rmse_mm": 2.8284271247461903,
+      "peak_mm": 20.0
+    },
+    {
+      "N": 50,
+      "frames_shifted20mm_toward_slot": 5,
+      "mean_positive_mm": 2.0,
+      "planar_rmse_mm": 6.324555320336759,
+      "peak_mm": 20.0
+    },
+    {
+      "N": 50,
+      "frames_shifted20mm_toward_slot": 50,
+      "mean_positive_mm": 20.0,
+      "planar_rmse_mm": 20.0,
+      "peak_mm": 20.0
+    },
+    {
+      "N": 50,
+      "perpendicular20mm_all_frames": true,
+      "mean_positive_mm": 0.0,
+      "planar_rmse_mm": 20.0,
+      "peak_mm": 20.0
+    }
+  ],
+  "estimator": "Same-frame demonstrated-command gripper-frame planar difference and positive projection toward T1slot, aggregated across time/contexts/noise/episodes/colors",
+  "not_measured": [
+    "Physical block placement error/stack stability",
+    "Generated future observation feedback and accumulated execution error",
+    "Actual historical queue timing and controller/motor/contact response",
+    "Physical TCP/joint-zero calibration identity"
+  ],
+  "existing_horizon_audit": "var/research/chunk_horizon_async_replay_20261021/conclusion.json",
+  "existing_physical_rank_mismatch": "At50commands original865 Task2 FK still lower for865 than575; horizon length alone did not reproduce recalled physical Task2 ranking.",
+  "interpretation": "No consistent improvement in the tested recorded-scene metric. Physical-effect absence is not established. No evidence yet that a metric fix will reverse rankings.",
+  "next_priority": "Validate Task2 metric against known behavior before further training; inspect per-episode raw3D/planar trajectories, physical-frame assumptions and predicted-event timing."
+}

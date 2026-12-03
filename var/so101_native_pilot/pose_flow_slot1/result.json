@@ -1,0 +1,100 @@
+{
+  "task": "slot",
+  "layout_index": 1,
+  "success": true,
+  "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+  "stable_valid_frames": 150,
+  "stable_required_frames": 150,
+  "drift_m": 0.0,
+  "destinations": {
+    "red": [
+      0.27,
+      -0.05,
+      0.01
+    ],
+    "yellow": [
+      0.27,
+      0.05,
+      0.01
+    ]
+  },
+  "events": [
+    {
+      "stage": "block_hover",
+      "color": "red",
+      "tcp": [
+        0.21487871099290728,
+        -0.06482564432932492,
+        0.0650017293328524
+      ]
+    },
+    {
+      "stage": "lift",
+      "color": "red",
+      "success": true
+    },
+    {
+      "stage": "red_return_observe",
+      "pose": "observe",
+      "max_joint_error_deg": 0.03724228733046557,
+      "tcp": [
+        0.15495291246362852,
+        -0.0126891728767117,
+        0.20719374915333533
+      ]
+    },
+    {
+      "stage": "block_hover",
+      "color": "yellow",
+      "tcp": [
+        0.2148979088588661,
+        0.084798040205478,
+        0.06500465114280436
+      ]
+    },
+    {
+      "stage": "lift",
+      "color": "yellow",
+      "success": true
+    },
+    {
+      "stage": "task_complete",
+      "pose": "task_complete",
+      "max_joint_error_deg": 0.03724228087970273,
+      "tcp": [
+        0.15496931032571432,
+        -0.012538210939595295,
+        0.20719375280081623
+      ]
+    }
+  ],
+  "sim_seconds": 52.43333333330189,
+  "max_finger_penetration_m": 9.811628515813821e-05,
+  "final_positions": {
+    "red": [
+      0.26996549238009876,
+      -0.05009261757794184,
+      0.009938798431985377
+    ],
+    "yellow": [
+      0.26996726567982776,
+      0.05014027077994042,
+      0.00993879843198538
+    ],
+    "wood": [
+      0.4,
+      -0.14999999999999997,
+      0.009938798431985384
+    ],
+    "green": [
+      0.4,
+      -0.08999999999999997,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.4,
+      -0.030000000000000217,
+      0.009938798431985382
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "seed": 140,
+  "task": "stack",
+  "steps": 1800,
+  "lifted": [
+    "red",
+    "yellow"
+  ],
+  "placed_order": [
+    "red"
+  ],
+  "final_at_goal": [
+    true,
+    false,
+    false
+  ],
+  "success": false,
+  "max_common_xyz_error_mm": 0.24746507239141902,
+  "same_success": true
+}

@@ -1,0 +1,35 @@
+{
+  "steps": 15000,
+  "projection_count": 3378,
+  "projection_fraction": 0.2252,
+  "negative_cosine": {
+    "min": -0.6729,
+    "p25": -0.16517500000000002,
+    "median": -0.0897,
+    "p75": -0.0387,
+    "p95": -0.0078,
+    "max": -0.0001
+  },
+  "rotation_conflicts_deg": {
+    "min": 0.0,
+    "p25": 0.3052877011642702,
+    "median": 1.0452242838627517,
+    "p75": 2.7278217509745226,
+    "p95": 8.14629692226117,
+    "max": 27.19037722575449
+  },
+  "rotation_all_steps_mean_deg": 0.4776026238172262,
+  "all_steps_rotation_below_1deg_fraction": 0.8842666666666666,
+  "projected_steps_rotation_below_5deg_fraction": 0.8780343398460627,
+  "aggregate_norm_ratio_conflicts": {
+    "min": 1.0000961086572175,
+    "p25": 1.035684876436661,
+    "median": 1.0812996265001686,
+    "p75": 1.148715572696395,
+    "p95": 1.2857110052575345,
+    "max": 1.5783279919780384
+  },
+  "clipping_threshold": 10,
+  "clipping_count": 0,
+  "limitation": "Approximate reconstruction from rounded logged norms/cosines; pre-Adam geometry only."
+}

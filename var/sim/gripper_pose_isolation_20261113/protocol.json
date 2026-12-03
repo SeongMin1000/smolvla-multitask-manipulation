@@ -1,0 +1,8 @@
+{
+  "purpose": "Isolate gripper geometry with exact recorded observation.state, not action. No physical dynamics or policy inference.",
+  "source": "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113",
+  "poses": "2episodes x8 stages; historical reused scenes, not independent validation",
+  "blocks": "Hidden only in simulated render; real occluded finger edges are not measurable; never count hidden edges as mismatch.",
+  "sensitivity": "Each native axis+5 independently atinitial/lifted/release, camera-relative silhouette pixel changes. First5 native degrees;gripper native0..100, notdegrees.",
+  "limits": "CAD/mount/lens geometry not uniquely identifiable from image silhouettes; static state comparison removes servo tracking error but not calibration error. Top camera locked. No production edits."
+}

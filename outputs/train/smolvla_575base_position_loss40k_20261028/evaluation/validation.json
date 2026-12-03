@@ -1,0 +1,22 @@
+{
+  "baseline_forecast_max_abs_vs_prior": 0.0,
+  "all_weights_unchanged": true,
+  "same_contexts_prompts_and_initial_noise": true,
+  "contexts_per_model": 1515,
+  "models_completed": [
+    "BASE575",
+    "OFF_001000",
+    "OFF_005000",
+    "OFF_010000",
+    "OFF_020000",
+    "OFF_030000",
+    "OFF_040000",
+    "ON_001000",
+    "ON_005000",
+    "ON_010000",
+    "ON_020000",
+    "ON_030000",
+    "ON_040000"
+  ],
+  "physical_evaluation": false
+}

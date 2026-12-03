@@ -1,0 +1,3886 @@
+{
+  "fixed_pad": {
+    "vertex_count": 14354,
+    "triangles": 28796,
+    "half_size_mm": [
+      10.6,
+      8.5,
+      21.4
+    ],
+    "axis_rays": [
+      {
+        "axis": "x",
+        "box_half_mm": 10.6,
+        "rays_hit": 72,
+        "rays": [
+          {
+            "uv_mm": [
+              -6.800000000000001,
+              -4.279999999999999
+            ],
+            "surface_min_mm": 1.060506,
+            "surface_max_mm": 8.314234,
+            "negative_box_extension_mm": 11.660506,
+            "positive_box_extension_mm": 2.2857659999999997
+          },
+          {
+            "uv_mm": [
+              -6.800000000000001,
+              0.0
+            ],
+            "surface_min_mm": -1.126806,
+            "surface_max_mm": 6.855403000000001,
+            "negative_box_extension_mm": 9.473194000000001,
+            "positive_box_extension_mm": 3.7445969999999997
+          },
+          {
+            "uv_mm": [
+              -6.800000000000001,
+              4.279999999999999
+            ],
+            "surface_min_mm": -3.035947,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 7.5640529999999995,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -6.800000000000001,
+              8.560000000000002
+            ],
+            "surface_min_mm": -4.828044,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 5.771956,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -6.800000000000001,
+              12.84
+            ],
+            "surface_min_mm": -6.5643769999999995,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 4.035623,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              -6.800000000000001,
+              17.12
+            ],
+            "surface_min_mm": -8.263227,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 2.3367730000000004,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              -5.100000000000001,
+              -12.84
+            ],
+            "surface_min_mm": 3.450959,
+            "surface_max_mm": 10.551991000000001,
+            "negative_box_extension_mm": 14.050959,
+            "positive_box_extension_mm": 0.0480089999999999
+          },
+          {
+            "uv_mm": [
+              -5.100000000000001,
+              -8.56
+            ],
+            "surface_min_mm": 1.29442,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 11.894419999999998,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              -5.100000000000001,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -0.489048,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 10.110952,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              -5.100000000000001,
+              0.0
+            ],
+            "surface_min_mm": -2.150426,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 8.449574,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -5.100000000000001,
+              4.279999999999999
+            ],
+            "surface_min_mm": -3.7481060000000004,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 6.851894,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -5.100000000000001,
+              8.560000000000002
+            ],
+            "surface_min_mm": -5.313756000000001,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 5.286244,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -5.100000000000001,
+              12.84
+            ],
+            "surface_min_mm": -6.871546,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 3.728454,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -5.100000000000001,
+              17.12
+            ],
+            "surface_min_mm": -8.42934,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 2.17066,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              -3.4000000000000004,
+              -17.12
+            ],
+            "surface_min_mm": 4.531882,
+            "surface_max_mm": 10.6,
+            "negative_box_extension_mm": 15.131882,
+            "positive_box_extension_mm": 0.0
+          },
+          {
+            "uv_mm": [
+              -3.4000000000000004,
+              -12.84
+            ],
+            "surface_min_mm": 2.5085390000000003,
+            "surface_max_mm": 10.600000999999999,
+            "negative_box_extension_mm": 13.108539,
+            "positive_box_extension_mm": -9.999999994736442e-07
+          },
+          {
+            "uv_mm": [
+              -3.4000000000000004,
+              -8.56
+            ],
+            "surface_min_mm": 0.917415,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 11.517415,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              -3.4000000000000004,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -0.640377,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 9.959623,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              -3.4000000000000004,
+              0.0
+            ],
+            "surface_min_mm": -2.198169,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 8.401831,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -3.4000000000000004,
+              4.279999999999999
+            ],
+            "surface_min_mm": -3.755961,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 6.8440389999999995,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -3.4000000000000004,
+              8.560000000000002
+            ],
+            "surface_min_mm": -5.313755,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 5.286245,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -3.4000000000000004,
+              12.84
+            ],
+            "surface_min_mm": -6.8715470000000005,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 3.7284529999999996,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -3.4000000000000004,
+              17.12
+            ],
+            "surface_min_mm": -8.42934,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 2.17066,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              -1.6999999999999997,
+              -17.12
+            ],
+            "surface_min_mm": 4.033002,
+            "surface_max_mm": 10.600000999999999,
+            "negative_box_extension_mm": 14.633002,
+            "positive_box_extension_mm": -9.999999994736442e-07
+          },
+          {
+            "uv_mm": [
+              -1.6999999999999997,
+              -12.84
+            ],
+            "surface_min_mm": 2.475208,
+            "surface_max_mm": 10.600000999999999,
+            "negative_box_extension_mm": 13.075208,
+            "positive_box_extension_mm": -9.999999994736442e-07
+          },
+          {
+            "uv_mm": [
+              -1.6999999999999997,
+              -8.56
+            ],
+            "surface_min_mm": 0.917416,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 11.517416,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              -1.6999999999999997,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -0.640377,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 9.959623,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              -1.6999999999999997,
+              0.0
+            ],
+            "surface_min_mm": -2.198169,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 8.401831,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              -1.6999999999999997,
+              4.279999999999999
+            ],
+            "surface_min_mm": -3.755961,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 6.8440389999999995,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -1.6999999999999997,
+              8.560000000000002
+            ],
+            "surface_min_mm": -5.313753,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 5.286247,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -1.6999999999999997,
+              12.84
+            ],
+            "surface_min_mm": -6.8715470000000005,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 3.7284529999999996,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              -1.6999999999999997,
+              17.12
+            ],
+            "surface_min_mm": -8.42934,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 2.17066,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -17.12
+            ],
+            "surface_min_mm": 4.032999,
+            "surface_max_mm": 10.6,
+            "negative_box_extension_mm": 14.632999,
+            "positive_box_extension_mm": 0.0
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -12.84
+            ],
+            "surface_min_mm": 2.475209,
+            "surface_max_mm": 10.600000999999999,
+            "negative_box_extension_mm": 13.075209000000001,
+            "positive_box_extension_mm": -9.999999994736442e-07
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -8.56
+            ],
+            "surface_min_mm": 0.917416,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 11.517416,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -0.6403760000000001,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 9.959624,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              0.0,
+              0.0
+            ],
+            "surface_min_mm": -2.198169,
+            "surface_max_mm": 3.3050330000000003,
+            "negative_box_extension_mm": 8.401831,
+            "positive_box_extension_mm": 7.294967
+          },
+          {
+            "uv_mm": [
+              0.0,
+              4.279999999999999
+            ],
+            "surface_min_mm": -3.755961,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 6.8440389999999995,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              0.0,
+              8.560000000000002
+            ],
+            "surface_min_mm": -5.313755,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 5.286245,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              0.0,
+              12.84
+            ],
+            "surface_min_mm": -6.8715470000000005,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 3.7284529999999996,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              0.0,
+              17.12
+            ],
+            "surface_min_mm": -8.42934,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 2.17066,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              1.6999999999999997,
+              -17.12
+            ],
+            "surface_min_mm": 4.060029,
+            "surface_max_mm": 10.600002,
+            "negative_box_extension_mm": 14.660029,
+            "positive_box_extension_mm": -2.0000000006820118e-06
+          },
+          {
+            "uv_mm": [
+              1.6999999999999997,
+              -12.84
+            ],
+            "surface_min_mm": 2.475207,
+            "surface_max_mm": 10.600000999999999,
+            "negative_box_extension_mm": 13.075207,
+            "positive_box_extension_mm": -9.999999994736442e-07
+          },
+          {
+            "uv_mm": [
+              1.6999999999999997,
+              -8.56
+            ],
+            "surface_min_mm": 0.917416,
+            "surface_max_mm": 8.599999,
+            "negative_box_extension_mm": 11.517416,
+            "positive_box_extension_mm": 2.0000009999999997
+          },
+          {
+            "uv_mm": [
+              1.6999999999999997,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -0.640378,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 9.959622,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              1.6999999999999997,
+              0.0
+            ],
+            "surface_min_mm": -2.19817,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 8.401829999999999,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              1.6999999999999997,
+              4.279999999999999
+            ],
+            "surface_min_mm": -3.755962,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 6.844038,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              1.6999999999999997,
+              8.560000000000002
+            ],
+            "surface_min_mm": -5.313755,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 5.286245,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              1.6999999999999997,
+              12.84
+            ],
+            "surface_min_mm": -6.871548,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 3.7284520000000003,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              1.6999999999999997,
+              17.12
+            ],
+            "surface_min_mm": -8.429337,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 2.170663,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              3.4000000000000017,
+              -17.12
+            ],
+            "surface_min_mm": 4.908507,
+            "surface_max_mm": 10.546128,
+            "negative_box_extension_mm": 15.508507000000002,
+            "positive_box_extension_mm": 0.05387199999999995
+          },
+          {
+            "uv_mm": [
+              3.4000000000000017,
+              -12.84
+            ],
+            "surface_min_mm": 2.6110550000000003,
+            "surface_max_mm": 10.600000999999999,
+            "negative_box_extension_mm": 13.211055,
+            "positive_box_extension_mm": -9.999999994736442e-07
+          },
+          {
+            "uv_mm": [
+              3.4000000000000017,
+              -8.56
+            ],
+            "surface_min_mm": 0.923222,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 11.523222,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              3.4000000000000017,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -0.640378,
+            "surface_max_mm": 8.599999,
+            "negative_box_extension_mm": 9.959622,
+            "positive_box_extension_mm": 2.0000009999999997
+          },
+          {
+            "uv_mm": [
+              3.4000000000000017,
+              0.0
+            ],
+            "surface_min_mm": -2.19817,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 8.401829999999999,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              3.4000000000000017,
+              4.279999999999999
+            ],
+            "surface_min_mm": -3.755962,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 6.844038,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              3.4000000000000017,
+              8.560000000000002
+            ],
+            "surface_min_mm": -5.313755,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 5.286245,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              3.4000000000000017,
+              12.84
+            ],
+            "surface_min_mm": -6.871548,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 3.7284520000000003,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              3.4000000000000017,
+              17.12
+            ],
+            "surface_min_mm": -8.429338,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 2.170662,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              5.100000000000001,
+              -12.84
+            ],
+            "surface_min_mm": 4.128137,
+            "surface_max_mm": 10.280082,
+            "negative_box_extension_mm": 14.728136999999998,
+            "positive_box_extension_mm": 0.31991800000000065
+          },
+          {
+            "uv_mm": [
+              5.100000000000001,
+              -8.56
+            ],
+            "surface_min_mm": 1.604776,
+            "surface_max_mm": 8.6,
+            "negative_box_extension_mm": 12.204776,
+            "positive_box_extension_mm": 2.0
+          },
+          {
+            "uv_mm": [
+              5.100000000000001,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -0.297178,
+            "surface_max_mm": 8.599999,
+            "negative_box_extension_mm": 10.302821999999999,
+            "positive_box_extension_mm": 2.0000009999999997
+          },
+          {
+            "uv_mm": [
+              5.100000000000001,
+              0.0
+            ],
+            "surface_min_mm": -2.031565,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 8.568435,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              5.100000000000001,
+              4.279999999999999
+            ],
+            "surface_min_mm": -3.686213,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 6.913787,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              5.100000000000001,
+              8.560000000000002
+            ],
+            "surface_min_mm": -5.294886,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 5.305114,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              5.100000000000001,
+              12.84
+            ],
+            "surface_min_mm": -6.870809,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 3.7291909999999997,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              5.100000000000001,
+              17.12
+            ],
+            "surface_min_mm": -8.429338,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 2.170662,
+            "positive_box_extension_mm": 3.7
+          },
+          {
+            "uv_mm": [
+              6.800000000000001,
+              0.0
+            ],
+            "surface_min_mm": -0.40395200000000003,
+            "surface_max_mm": 6.585994,
+            "negative_box_extension_mm": 10.196048,
+            "positive_box_extension_mm": 4.014005999999999
+          },
+          {
+            "uv_mm": [
+              6.800000000000001,
+              4.279999999999999
+            ],
+            "surface_min_mm": -2.55616,
+            "surface_max_mm": 6.814182000000001,
+            "negative_box_extension_mm": 8.04384,
+            "positive_box_extension_mm": 3.785818
+          },
+          {
+            "uv_mm": [
+              6.800000000000001,
+              8.560000000000002
+            ],
+            "surface_min_mm": -4.466994000000001,
+            "surface_max_mm": 6.896198,
+            "negative_box_extension_mm": 6.133006,
+            "positive_box_extension_mm": 3.703802
+          },
+          {
+            "uv_mm": [
+              6.800000000000001,
+              12.84
+            ],
+            "surface_min_mm": -6.291787,
+            "surface_max_mm": 6.9000010000000005,
+            "negative_box_extension_mm": 4.308213,
+            "positive_box_extension_mm": 3.699999
+          },
+          {
+            "uv_mm": [
+              6.800000000000001,
+              17.12
+            ],
+            "surface_min_mm": -8.062419,
+            "surface_max_mm": 6.8999999999999995,
+            "negative_box_extension_mm": 2.5375810000000008,
+            "positive_box_extension_mm": 3.7
+          }
+        ]
+      },
+      {
+        "axis": "y",
+        "box_half_mm": 8.5,
+        "rays_hit": 44,
+        "rays": [
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              12.84
+            ],
+            "surface_min_mm": -7.141973999999999,
+            "surface_max_mm": 6.705481,
+            "negative_box_extension_mm": 1.3580260000000008,
+            "positive_box_extension_mm": 1.7945190000000004
+          },
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              17.12
+            ],
+            "surface_min_mm": -8.604635,
+            "surface_max_mm": 8.168105,
+            "negative_box_extension_mm": -0.10463499999999876,
+            "positive_box_extension_mm": 0.33189500000000044
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              8.560000000000002
+            ],
+            "surface_min_mm": -7.440984,
+            "surface_max_mm": 7.004576999999999,
+            "negative_box_extension_mm": 1.0590160000000004,
+            "positive_box_extension_mm": 1.4954230000000008
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              12.84
+            ],
+            "surface_min_mm": -8.421253,
+            "surface_max_mm": 7.984659999999999,
+            "negative_box_extension_mm": 0.07874700000000054,
+            "positive_box_extension_mm": 0.5153400000000012
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              17.12
+            ],
+            "surface_min_mm": -8.778779,
+            "surface_max_mm": 8.342502,
+            "negative_box_extension_mm": -0.27877899999999983,
+            "positive_box_extension_mm": 0.1574980000000007
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              0.0
+            ],
+            "surface_min_mm": -5.242117,
+            "surface_max_mm": 4.805737,
+            "negative_box_extension_mm": 3.2578830000000005,
+            "positive_box_extension_mm": 3.6942630000000007
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              4.279999999999999
+            ],
+            "surface_min_mm": -7.502971,
+            "surface_max_mm": 7.066625,
+            "negative_box_extension_mm": 0.9970290000000008,
+            "positive_box_extension_mm": 1.4333750000000007
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              8.560000000000002
+            ],
+            "surface_min_mm": -8.1553,
+            "surface_max_mm": 7.716754,
+            "negative_box_extension_mm": 0.3446999999999999,
+            "positive_box_extension_mm": 0.7832460000000004
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              12.84
+            ],
+            "surface_min_mm": -8.448948,
+            "surface_max_mm": 8.012687,
+            "negative_box_extension_mm": 0.05105200000000108,
+            "positive_box_extension_mm": 0.4873130000000014
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              17.12
+            ],
+            "surface_min_mm": -8.780911000000001,
+            "surface_max_mm": 8.350921000000001,
+            "negative_box_extension_mm": -0.280911,
+            "positive_box_extension_mm": 0.14907899999999988
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -5.977898,
+            "surface_max_mm": 5.5417369999999995,
+            "negative_box_extension_mm": 2.5221020000000007,
+            "positive_box_extension_mm": 2.958263000000001
+          },
+          {
+            "uv_mm": [
+              0.0,
+              0.0
+            ],
+            "surface_min_mm": -7.378086,
+            "surface_max_mm": 6.9420280000000005,
+            "negative_box_extension_mm": 1.1219140000000007,
+            "positive_box_extension_mm": 1.5579720000000004
+          },
+          {
+            "uv_mm": [
+              0.0,
+              4.279999999999999
+            ],
+            "surface_min_mm": -7.855040000000001,
+            "surface_max_mm": 7.41831,
+            "negative_box_extension_mm": 0.64496,
+            "positive_box_extension_mm": 1.0816900000000007
+          },
+          {
+            "uv_mm": [
+              0.0,
+              8.560000000000002
+            ],
+            "surface_min_mm": -8.154696,
+            "surface_max_mm": 7.719242,
+            "negative_box_extension_mm": 0.34530400000000117,
+            "positive_box_extension_mm": 0.7807580000000003
+          },
+          {
+            "uv_mm": [
+              0.0,
+              12.84
+            ],
+            "surface_min_mm": -8.448947,
+            "surface_max_mm": 8.012682,
+            "negative_box_extension_mm": 0.051053000000000556,
+            "positive_box_extension_mm": 0.4873180000000005
+          },
+          {
+            "uv_mm": [
+              0.0,
+              17.12
+            ],
+            "surface_min_mm": -8.772999,
+            "surface_max_mm": 8.35876,
+            "negative_box_extension_mm": -0.27299899999999944,
+            "positive_box_extension_mm": 0.1412400000000008
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              -8.56
+            ],
+            "surface_min_mm": -6.0049090000000005,
+            "surface_max_mm": 5.568754,
+            "negative_box_extension_mm": 2.4950910000000004,
+            "positive_box_extension_mm": 2.9312460000000002
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -7.0903659999999995,
+            "surface_max_mm": 6.654151,
+            "negative_box_extension_mm": 1.4096340000000007,
+            "positive_box_extension_mm": 1.845849000000001
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              0.0
+            ],
+            "surface_min_mm": -7.494388,
+            "surface_max_mm": 7.070084,
+            "negative_box_extension_mm": 1.0056120000000004,
+            "positive_box_extension_mm": 1.4299160000000006
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              4.279999999999999
+            ],
+            "surface_min_mm": -7.854023999999999,
+            "surface_max_mm": 7.419951,
+            "negative_box_extension_mm": 0.6459760000000012,
+            "positive_box_extension_mm": 1.0800490000000005
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              8.560000000000002
+            ],
+            "surface_min_mm": -8.154696,
+            "surface_max_mm": 7.719238,
+            "negative_box_extension_mm": 0.34530400000000117,
+            "positive_box_extension_mm": 0.7807620000000008
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              12.84
+            ],
+            "surface_min_mm": -8.450373,
+            "surface_max_mm": 8.012678000000001,
+            "negative_box_extension_mm": 0.049627000000000004,
+            "positive_box_extension_mm": 0.4873220000000001
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              17.12
+            ],
+            "surface_min_mm": -8.765995,
+            "surface_max_mm": 8.338166,
+            "negative_box_extension_mm": -0.26599499999999976,
+            "positive_box_extension_mm": 0.1618340000000013
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              -17.12
+            ],
+            "surface_min_mm": -2.85126,
+            "surface_max_mm": 2.40568,
+            "negative_box_extension_mm": 5.648740000000001,
+            "positive_box_extension_mm": 6.094320000000001
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              -12.84
+            ],
+            "surface_min_mm": -5.585744,
+            "surface_max_mm": 5.149479,
+            "negative_box_extension_mm": 2.9142560000000004,
+            "positive_box_extension_mm": 3.3505210000000005
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              -8.56
+            ],
+            "surface_min_mm": -6.584188999999999,
+            "surface_max_mm": 6.1183440000000004,
+            "negative_box_extension_mm": 1.9158110000000008,
+            "positive_box_extension_mm": 2.3816560000000004
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              0.0
+            ],
+            "surface_min_mm": -7.50239,
+            "surface_max_mm": 7.0780970000000005,
+            "negative_box_extension_mm": 0.9976100000000003,
+            "positive_box_extension_mm": 1.4219030000000004
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              4.279999999999999
+            ],
+            "surface_min_mm": -7.840032,
+            "surface_max_mm": 7.401256999999999,
+            "negative_box_extension_mm": 0.6599680000000003,
+            "positive_box_extension_mm": 1.098743000000001
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              8.560000000000002
+            ],
+            "surface_min_mm": -8.154442,
+            "surface_max_mm": 7.71423,
+            "negative_box_extension_mm": 0.34555800000000103,
+            "positive_box_extension_mm": 0.7857700000000007
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              12.84
+            ],
+            "surface_min_mm": -8.45424,
+            "surface_max_mm": 8.012673,
+            "negative_box_extension_mm": 0.04576000000000059,
+            "positive_box_extension_mm": 0.48732700000000095
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              17.12
+            ],
+            "surface_min_mm": -8.767867,
+            "surface_max_mm": 8.331444000000001,
+            "negative_box_extension_mm": -0.26786699999999974,
+            "positive_box_extension_mm": 0.16855600000000026
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              -17.12
+            ],
+            "surface_min_mm": -4.53433,
+            "surface_max_mm": 4.097298,
+            "negative_box_extension_mm": 3.965670000000001,
+            "positive_box_extension_mm": 4.402702000000001
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              -12.84
+            ],
+            "surface_min_mm": -5.825441,
+            "surface_max_mm": 5.374890000000001,
+            "negative_box_extension_mm": 2.674559000000001,
+            "positive_box_extension_mm": 3.1251100000000003
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              -8.56
+            ],
+            "surface_min_mm": -6.587857,
+            "surface_max_mm": 6.1196280000000005,
+            "negative_box_extension_mm": 1.9121430000000006,
+            "positive_box_extension_mm": 2.3803720000000004
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -7.122643,
+            "surface_max_mm": 6.683382,
+            "negative_box_extension_mm": 1.3773570000000008,
+            "positive_box_extension_mm": 1.8166180000000007
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              0.0
+            ],
+            "surface_min_mm": -7.3975550000000005,
+            "surface_max_mm": 6.961123,
+            "negative_box_extension_mm": 1.1024450000000006,
+            "positive_box_extension_mm": 1.538877000000001
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              4.279999999999999
+            ],
+            "surface_min_mm": -7.720903000000001,
+            "surface_max_mm": 7.284467,
+            "negative_box_extension_mm": 0.7790970000000003,
+            "positive_box_extension_mm": 1.2155330000000004
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              8.560000000000002
+            ],
+            "surface_min_mm": -8.04359,
+            "surface_max_mm": 7.607162,
+            "negative_box_extension_mm": 0.45641000000000087,
+            "positive_box_extension_mm": 0.8928380000000008
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              12.84
+            ],
+            "surface_min_mm": -8.35141,
+            "surface_max_mm": 7.914875,
+            "negative_box_extension_mm": 0.14859000000000053,
+            "positive_box_extension_mm": 0.5851250000000006
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              17.12
+            ],
+            "surface_min_mm": -8.659234999999999,
+            "surface_max_mm": 8.222332,
+            "negative_box_extension_mm": -0.1592349999999989,
+            "positive_box_extension_mm": 0.277668
+          },
+          {
+            "uv_mm": [
+              8.48,
+              -17.12
+            ],
+            "surface_min_mm": -4.567787999999999,
+            "surface_max_mm": 4.1325959999999995,
+            "negative_box_extension_mm": 3.9322120000000007,
+            "positive_box_extension_mm": 4.3674040000000005
+          },
+          {
+            "uv_mm": [
+              8.48,
+              -12.84
+            ],
+            "surface_min_mm": -5.825443,
+            "surface_max_mm": 5.370547,
+            "negative_box_extension_mm": 2.674557000000001,
+            "positive_box_extension_mm": 3.1294530000000007
+          },
+          {
+            "uv_mm": [
+              8.48,
+              -8.56
+            ],
+            "surface_min_mm": -6.02853,
+            "surface_max_mm": 5.592528000000001,
+            "negative_box_extension_mm": 2.471470000000001,
+            "positive_box_extension_mm": 2.9074720000000003
+          },
+          {
+            "uv_mm": [
+              8.48,
+              -4.279999999999999
+            ],
+            "surface_min_mm": -6.572913,
+            "surface_max_mm": 6.137087,
+            "negative_box_extension_mm": 1.9270870000000009,
+            "positive_box_extension_mm": 2.3629130000000003
+          }
+        ]
+      },
+      {
+        "axis": "z",
+        "box_half_mm": 21.4,
+        "rays_hit": 81,
+        "rays": [
+          {
+            "uv_mm": [
+              -8.48,
+              -6.800000000000001
+            ],
+            "surface_min_mm": 17.667537,
+            "surface_max_mm": 33.78013,
+            "negative_box_extension_mm": 39.067537,
+            "positive_box_extension_mm": -12.38013
+          },
+          {
+            "uv_mm": [
+              -8.48,
+              -5.100000000000001
+            ],
+            "surface_min_mm": 17.259186999999997,
+            "surface_max_mm": 33.78013,
+            "negative_box_extension_mm": 38.659186999999996,
+            "positive_box_extension_mm": -12.38013
+          },
+          {
+            "uv_mm": [
+              -8.48,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": 17.259188,
+            "surface_max_mm": 33.78013,
+            "negative_box_extension_mm": 38.659188,
+            "positive_box_extension_mm": -12.38013
+          },
+          {
+            "uv_mm": [
+              -8.48,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": 17.259188,
+            "surface_max_mm": 33.78013,
+            "negative_box_extension_mm": 38.659188,
+            "positive_box_extension_mm": -12.38013
+          },
+          {
+            "uv_mm": [
+              -8.48,
+              0.0
+            ],
+            "surface_min_mm": 17.25919,
+            "surface_max_mm": 45.560299,
+            "negative_box_extension_mm": 38.659189999999995,
+            "positive_box_extension_mm": -24.160299
+          },
+          {
+            "uv_mm": [
+              -8.48,
+              1.6999999999999997
+            ],
+            "surface_min_mm": 17.259195000000002,
+            "surface_max_mm": 33.78013,
+            "negative_box_extension_mm": 38.659195,
+            "positive_box_extension_mm": -12.38013
+          },
+          {
+            "uv_mm": [
+              -8.48,
+              3.4000000000000017
+            ],
+            "surface_min_mm": 17.259193999999997,
+            "surface_max_mm": 33.78013,
+            "negative_box_extension_mm": 38.65919399999999,
+            "positive_box_extension_mm": -12.38013
+          },
+          {
+            "uv_mm": [
+              -8.48,
+              5.100000000000001
+            ],
+            "surface_min_mm": 17.259192,
+            "surface_max_mm": 33.78013,
+            "negative_box_extension_mm": 38.659192,
+            "positive_box_extension_mm": -12.38013
+          },
+          {
+            "uv_mm": [
+              -8.48,
+              6.800000000000001
+            ],
+            "surface_min_mm": 18.128902999999998,
+            "surface_max_mm": 33.78013,
+            "negative_box_extension_mm": 39.528903,
+            "positive_box_extension_mm": -12.38013
+          },
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              -6.800000000000001
+            ],
+            "surface_min_mm": 12.328939,
+            "surface_max_mm": 12.328939,
+            "negative_box_extension_mm": 33.728939,
+            "positive_box_extension_mm": 9.071060999999998
+          },
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              -5.100000000000001
+            ],
+            "surface_min_mm": 11.434538,
+            "surface_max_mm": 11.434538,
+            "negative_box_extension_mm": 32.834537999999995,
+            "positive_box_extension_mm": 9.965461999999999
+          },
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": 11.434538,
+            "surface_max_mm": 11.434538,
+            "negative_box_extension_mm": 32.834537999999995,
+            "positive_box_extension_mm": 9.965461999999999
+          },
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": 11.434537,
+            "surface_max_mm": 11.434537,
+            "negative_box_extension_mm": 32.834537,
+            "positive_box_extension_mm": 9.965463
+          },
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              0.0
+            ],
+            "surface_min_mm": 11.434536,
+            "surface_max_mm": 45.560299,
+            "negative_box_extension_mm": 32.834536,
+            "positive_box_extension_mm": -24.160299
+          },
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              1.6999999999999997
+            ],
+            "surface_min_mm": 11.434534999999999,
+            "surface_max_mm": 11.434534999999999,
+            "negative_box_extension_mm": 32.834534999999995,
+            "positive_box_extension_mm": 9.965465
+          },
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              3.4000000000000017
+            ],
+            "surface_min_mm": 11.434534,
+            "surface_max_mm": 11.434534,
+            "negative_box_extension_mm": 32.834534,
+            "positive_box_extension_mm": 9.965466
+          },
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              5.100000000000001
+            ],
+            "surface_min_mm": 11.448426,
+            "surface_max_mm": 11.448426,
+            "negative_box_extension_mm": 32.848426,
+            "positive_box_extension_mm": 9.951573999999999
+          },
+          {
+            "uv_mm": [
+              -6.360000000000001,
+              6.800000000000001
+            ],
+            "surface_min_mm": 13.004237999999999,
+            "surface_max_mm": 13.004237999999999,
+            "negative_box_extension_mm": 34.404238,
+            "positive_box_extension_mm": 8.395762
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              -6.800000000000001
+            ],
+            "surface_min_mm": 7.139962,
+            "surface_max_mm": 7.139962,
+            "negative_box_extension_mm": 28.539962,
+            "positive_box_extension_mm": 14.260038
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              -5.100000000000001
+            ],
+            "surface_min_mm": 5.620220000000001,
+            "surface_max_mm": 5.620220000000001,
+            "negative_box_extension_mm": 27.02022,
+            "positive_box_extension_mm": 15.77978
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": 5.609884,
+            "surface_max_mm": 5.609884,
+            "negative_box_extension_mm": 27.009884,
+            "positive_box_extension_mm": 15.790116
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": 5.609884,
+            "surface_max_mm": 5.609884,
+            "negative_box_extension_mm": 27.009884,
+            "positive_box_extension_mm": 15.790116
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              0.0
+            ],
+            "surface_min_mm": 5.6098859999999995,
+            "surface_max_mm": 45.560299,
+            "negative_box_extension_mm": 27.009885999999998,
+            "positive_box_extension_mm": -24.160299
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              1.6999999999999997
+            ],
+            "surface_min_mm": 5.609883000000001,
+            "surface_max_mm": 5.609883000000001,
+            "negative_box_extension_mm": 27.009883,
+            "positive_box_extension_mm": 15.790116999999999
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              3.4000000000000017
+            ],
+            "surface_min_mm": 5.609883000000001,
+            "surface_max_mm": 5.609883000000001,
+            "negative_box_extension_mm": 27.009883,
+            "positive_box_extension_mm": 15.790116999999999
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              5.100000000000001
+            ],
+            "surface_min_mm": 5.741488,
+            "surface_max_mm": 5.741488,
+            "negative_box_extension_mm": 27.141488,
+            "positive_box_extension_mm": 15.658512
+          },
+          {
+            "uv_mm": [
+              -4.24,
+              6.800000000000001
+            ],
+            "surface_min_mm": 8.037376,
+            "surface_max_mm": 8.037376,
+            "negative_box_extension_mm": 29.437376,
+            "positive_box_extension_mm": 13.362623999999999
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              -6.800000000000001
+            ],
+            "surface_min_mm": 2.15356,
+            "surface_max_mm": 15.163566,
+            "negative_box_extension_mm": 23.553559999999997,
+            "positive_box_extension_mm": 6.236433999999999
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -0.079345,
+            "surface_max_mm": 15.163565,
+            "negative_box_extension_mm": 21.320655,
+            "positive_box_extension_mm": 6.236434999999998
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -0.21476800000000001,
+            "surface_max_mm": 15.163565,
+            "negative_box_extension_mm": 21.185232,
+            "positive_box_extension_mm": 6.236434999999998
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -0.21476800000000001,
+            "surface_max_mm": 15.163565,
+            "negative_box_extension_mm": 21.185232,
+            "positive_box_extension_mm": 6.236434999999998
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              0.0
+            ],
+            "surface_min_mm": -0.214769,
+            "surface_max_mm": 45.560299,
+            "negative_box_extension_mm": 21.185230999999998,
+            "positive_box_extension_mm": -24.160299
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -0.21477000000000002,
+            "surface_max_mm": 15.163565,
+            "negative_box_extension_mm": 21.18523,
+            "positive_box_extension_mm": 6.236434999999998
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -0.21477000000000002,
+            "surface_max_mm": 15.163565,
+            "negative_box_extension_mm": 21.18523,
+            "positive_box_extension_mm": 6.236434999999998
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              5.100000000000001
+            ],
+            "surface_min_mm": 0.221886,
+            "surface_max_mm": 15.163564,
+            "negative_box_extension_mm": 21.621886,
+            "positive_box_extension_mm": 6.236435999999999
+          },
+          {
+            "uv_mm": [
+              -2.1199999999999997,
+              6.800000000000001
+            ],
+            "surface_min_mm": 3.3400830000000004,
+            "surface_max_mm": 15.163564,
+            "negative_box_extension_mm": 24.740083,
+            "positive_box_extension_mm": 6.236435999999999
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -2.2900479999999996,
+            "surface_max_mm": -2.2900479999999996,
+            "negative_box_extension_mm": 19.109952,
+            "positive_box_extension_mm": 23.690047999999997
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -5.508985,
+            "surface_max_mm": -5.508985,
+            "negative_box_extension_mm": 15.891014999999998,
+            "positive_box_extension_mm": 26.908985
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -6.0394239999999995,
+            "surface_max_mm": -6.0394239999999995,
+            "negative_box_extension_mm": 15.360575999999998,
+            "positive_box_extension_mm": 27.439423999999995
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -6.039422,
+            "surface_max_mm": -6.039422,
+            "negative_box_extension_mm": 15.360578,
+            "positive_box_extension_mm": 27.439421999999997
+          },
+          {
+            "uv_mm": [
+              0.0,
+              0.0
+            ],
+            "surface_min_mm": -6.039421,
+            "surface_max_mm": 45.560299,
+            "negative_box_extension_mm": 15.360579,
+            "positive_box_extension_mm": -24.160299
+          },
+          {
+            "uv_mm": [
+              0.0,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -6.03942,
+            "surface_max_mm": -6.03942,
+            "negative_box_extension_mm": 15.360579999999999,
+            "positive_box_extension_mm": 27.43942
+          },
+          {
+            "uv_mm": [
+              0.0,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -6.039423,
+            "surface_max_mm": -6.039423,
+            "negative_box_extension_mm": 15.360577,
+            "positive_box_extension_mm": 27.439422999999998
+          },
+          {
+            "uv_mm": [
+              0.0,
+              5.100000000000001
+            ],
+            "surface_min_mm": -4.994057,
+            "surface_max_mm": -4.994057,
+            "negative_box_extension_mm": 16.405943,
+            "positive_box_extension_mm": 26.394057
+          },
+          {
+            "uv_mm": [
+              0.0,
+              6.800000000000001
+            ],
+            "surface_min_mm": -0.679316,
+            "surface_max_mm": -0.679316,
+            "negative_box_extension_mm": 20.720684,
+            "positive_box_extension_mm": 22.079316
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -5.945393,
+            "surface_max_mm": 5.260324000000001,
+            "negative_box_extension_mm": 15.454607,
+            "positive_box_extension_mm": 16.139675999999998
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -10.340273,
+            "surface_max_mm": 5.260324000000001,
+            "negative_box_extension_mm": 11.059726999999999,
+            "positive_box_extension_mm": 16.139675999999998
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -11.833715,
+            "surface_max_mm": 5.260323,
+            "negative_box_extension_mm": 9.566284999999999,
+            "positive_box_extension_mm": 16.139677
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -11.864074,
+            "surface_max_mm": 5.260323,
+            "negative_box_extension_mm": 9.535925999999998,
+            "positive_box_extension_mm": 16.139677
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              0.0
+            ],
+            "surface_min_mm": -11.073552000000001,
+            "surface_max_mm": 45.560299,
+            "negative_box_extension_mm": 10.326448,
+            "positive_box_extension_mm": -24.160299
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -11.864075,
+            "surface_max_mm": 5.260323,
+            "negative_box_extension_mm": 9.535924999999999,
+            "positive_box_extension_mm": 16.139677
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -11.655574999999999,
+            "surface_max_mm": 5.260323,
+            "negative_box_extension_mm": 9.744425,
+            "positive_box_extension_mm": 16.139677
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              5.100000000000001
+            ],
+            "surface_min_mm": -9.613149,
+            "surface_max_mm": 5.260323,
+            "negative_box_extension_mm": 11.786850999999999,
+            "positive_box_extension_mm": 16.139677
+          },
+          {
+            "uv_mm": [
+              2.1199999999999997,
+              6.800000000000001
+            ],
+            "surface_min_mm": -3.160875,
+            "surface_max_mm": 5.260323,
+            "negative_box_extension_mm": 18.239124999999998,
+            "positive_box_extension_mm": 16.139677
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -6.894126,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 14.505873999999999,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -14.014491,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 7.385508999999998,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -16.615298,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 4.7847019999999985,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -17.665764,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 3.7342359999999983,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              0.0
+            ],
+            "surface_min_mm": -17.688729,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 3.7112709999999987,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -17.530134,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 3.8698659999999996,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -16.104670000000002,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 5.295329999999997,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              5.100000000000001
+            ],
+            "surface_min_mm": -12.98938,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 8.410619999999998,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              4.240000000000002,
+              6.800000000000001
+            ],
+            "surface_min_mm": -3.176874,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 18.223126,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -6.91975,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 14.48025,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -15.619952,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 5.780048,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -19.082948,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 2.317052,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -20.666639,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 0.7333609999999984,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              0.0
+            ],
+            "surface_min_mm": -21.090457,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 0.3095429999999989,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -20.381636,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 1.0183639999999974,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -18.44533,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 2.9546699999999997,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              5.100000000000001
+            ],
+            "surface_min_mm": -14.066228,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 7.333771999999999,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              6.360000000000001,
+              6.800000000000001
+            ],
+            "surface_min_mm": -3.176889,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 18.223111,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              8.48,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -2.127703,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 19.272297000000002,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              8.48,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -15.6116,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 5.788399999999999,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              8.48,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -19.390673,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 2.009326999999998,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              8.48,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -21.018817,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 0.3811830000000002,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              8.48,
+              0.0
+            ],
+            "surface_min_mm": -21.409733,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": -0.009733000000001352,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              8.48,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -20.738757,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 0.6612429999999989,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              8.48,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -18.677664,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 2.722335999999999,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              8.48,
+              5.100000000000001
+            ],
+            "surface_min_mm": -14.067248,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 7.332751999999999,
+            "positive_box_extension_mm": -24.549707
+          },
+          {
+            "uv_mm": [
+              8.48,
+              6.800000000000001
+            ],
+            "surface_min_mm": 45.949707,
+            "surface_max_mm": 45.949707,
+            "negative_box_extension_mm": 67.349707,
+            "positive_box_extension_mm": -24.549707
+          }
+        ]
+      }
+    ]
+  },
+  "moving_pad": {
+    "vertex_count": 14103,
+    "triangles": 28270,
+    "half_size_mm": [
+      11.15,
+      17.5,
+      8.5
+    ],
+    "axis_rays": [
+      {
+        "axis": "x",
+        "box_half_mm": 11.15,
+        "rays_hit": 71,
+        "rays": [
+          {
+            "uv_mm": [
+              -14.000000000000002,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -11.025547,
+            "surface_max_mm": -5.432015,
+            "negative_box_extension_mm": 0.12445300000000006,
+            "positive_box_extension_mm": 16.582015
+          },
+          {
+            "uv_mm": [
+              -14.000000000000002,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -11.15,
+            "surface_max_mm": -4.471025,
+            "negative_box_extension_mm": -0.0,
+            "positive_box_extension_mm": 15.621025
+          },
+          {
+            "uv_mm": [
+              -14.000000000000002,
+              0.0
+            ],
+            "surface_min_mm": -11.15,
+            "surface_max_mm": -4.439264,
+            "negative_box_extension_mm": -0.0,
+            "positive_box_extension_mm": 15.589264
+          },
+          {
+            "uv_mm": [
+              -14.000000000000002,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -11.149999000000001,
+            "surface_max_mm": -4.471013,
+            "negative_box_extension_mm": 9.999999994736442e-07,
+            "positive_box_extension_mm": 15.621013
+          },
+          {
+            "uv_mm": [
+              -14.000000000000002,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -11.025305,
+            "surface_max_mm": -5.431694,
+            "negative_box_extension_mm": 0.12469500000000105,
+            "positive_box_extension_mm": 16.581694000000002
+          },
+          {
+            "uv_mm": [
+              -10.500000000000002,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -10.51755,
+            "surface_max_mm": -4.980176999999999,
+            "negative_box_extension_mm": 0.6324499999999997,
+            "positive_box_extension_mm": 16.130177
+          },
+          {
+            "uv_mm": [
+              -10.500000000000002,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -11.149999000000001,
+            "surface_max_mm": -2.91838,
+            "negative_box_extension_mm": 9.999999994736442e-07,
+            "positive_box_extension_mm": 14.06838
+          },
+          {
+            "uv_mm": [
+              -10.500000000000002,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -11.149999000000001,
+            "surface_max_mm": -2.728524,
+            "negative_box_extension_mm": 9.999999994736442e-07,
+            "positive_box_extension_mm": 13.878524
+          },
+          {
+            "uv_mm": [
+              -10.500000000000002,
+              0.0
+            ],
+            "surface_min_mm": -11.149999000000001,
+            "surface_max_mm": -2.728525,
+            "negative_box_extension_mm": 9.999999994736442e-07,
+            "positive_box_extension_mm": 13.878525
+          },
+          {
+            "uv_mm": [
+              -10.500000000000002,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -11.149999000000001,
+            "surface_max_mm": -2.728525,
+            "negative_box_extension_mm": 9.999999994736442e-07,
+            "positive_box_extension_mm": 13.878525
+          },
+          {
+            "uv_mm": [
+              -10.500000000000002,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -11.149999000000001,
+            "surface_max_mm": -2.9181440000000003,
+            "negative_box_extension_mm": 9.999999994736442e-07,
+            "positive_box_extension_mm": 14.068144000000002
+          },
+          {
+            "uv_mm": [
+              -10.500000000000002,
+              5.100000000000001
+            ],
+            "surface_min_mm": -10.516404999999999,
+            "surface_max_mm": -4.98097,
+            "negative_box_extension_mm": 0.6335950000000007,
+            "positive_box_extension_mm": 16.13097
+          },
+          {
+            "uv_mm": [
+              -7.000000000000001,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -9.133822,
+            "surface_max_mm": -1.899399,
+            "negative_box_extension_mm": 2.0161780000000005,
+            "positive_box_extension_mm": 13.049399
+          },
+          {
+            "uv_mm": [
+              -7.000000000000001,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": -1.034562,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 12.184562
+          },
+          {
+            "uv_mm": [
+              -7.000000000000001,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": -1.017787,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 12.167786999999999
+          },
+          {
+            "uv_mm": [
+              -7.000000000000001,
+              0.0
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": -1.0177859999999999,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 12.167786
+          },
+          {
+            "uv_mm": [
+              -7.000000000000001,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": -1.0177859999999999,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 12.167786
+          },
+          {
+            "uv_mm": [
+              -7.000000000000001,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": -1.034508,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 12.184508000000001
+          },
+          {
+            "uv_mm": [
+              -7.000000000000001,
+              5.100000000000001
+            ],
+            "surface_min_mm": -9.134169,
+            "surface_max_mm": -1.8993630000000001,
+            "negative_box_extension_mm": 2.015831000000001,
+            "positive_box_extension_mm": 13.049363
+          },
+          {
+            "uv_mm": [
+              -3.4999999999999996,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 0.223237,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 10.926763000000001
+          },
+          {
+            "uv_mm": [
+              -3.4999999999999996,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 0.692952,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 10.457048
+          },
+          {
+            "uv_mm": [
+              -3.4999999999999996,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 0.692951,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 10.457049
+          },
+          {
+            "uv_mm": [
+              -3.4999999999999996,
+              0.0
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 0.692952,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 10.457048
+          },
+          {
+            "uv_mm": [
+              -3.4999999999999996,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 0.692951,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 10.457049
+          },
+          {
+            "uv_mm": [
+              -3.4999999999999996,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 0.692951,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 10.457049
+          },
+          {
+            "uv_mm": [
+              -3.4999999999999996,
+              5.100000000000001
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 0.223749,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 10.926250999999999
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -8.473947,
+            "surface_max_mm": -0.05969,
+            "negative_box_extension_mm": 2.6760529999999996,
+            "positive_box_extension_mm": 11.20969
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 2.160862,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 8.989138
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 2.403689,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 8.746311
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 2.4036880000000003,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 8.746312
+          },
+          {
+            "uv_mm": [
+              0.0,
+              0.0
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 2.338584,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 8.811416000000001
+          },
+          {
+            "uv_mm": [
+              0.0,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 2.403689,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 8.746311
+          },
+          {
+            "uv_mm": [
+              0.0,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 2.40369,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 8.74631
+          },
+          {
+            "uv_mm": [
+              0.0,
+              5.100000000000001
+            ],
+            "surface_min_mm": -9.15,
+            "surface_max_mm": 2.1609200000000004,
+            "negative_box_extension_mm": 2.0,
+            "positive_box_extension_mm": 8.98908
+          },
+          {
+            "uv_mm": [
+              0.0,
+              6.800000000000001
+            ],
+            "surface_min_mm": -8.473212,
+            "surface_max_mm": -0.059608,
+            "negative_box_extension_mm": 2.6767879999999993,
+            "positive_box_extension_mm": 11.209608
+          },
+          {
+            "uv_mm": [
+              3.4999999999999996,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -6.9464619999999995,
+            "surface_max_mm": 2.5154180000000004,
+            "negative_box_extension_mm": 4.203538000000001,
+            "positive_box_extension_mm": 8.634582
+          },
+          {
+            "uv_mm": [
+              3.4999999999999996,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 3.98702,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 7.16298
+          },
+          {
+            "uv_mm": [
+              3.4999999999999996,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 4.114426,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 7.035574
+          },
+          {
+            "uv_mm": [
+              3.4999999999999996,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 4.114426,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 7.035574
+          },
+          {
+            "uv_mm": [
+              3.4999999999999996,
+              0.0
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 4.114426,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 7.035574
+          },
+          {
+            "uv_mm": [
+              3.4999999999999996,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 4.114426,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 7.035574
+          },
+          {
+            "uv_mm": [
+              3.4999999999999996,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 4.114427,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 7.035572999999999
+          },
+          {
+            "uv_mm": [
+              3.4999999999999996,
+              5.100000000000001
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 3.987294,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 7.162706
+          },
+          {
+            "uv_mm": [
+              3.4999999999999996,
+              6.800000000000001
+            ],
+            "surface_min_mm": -6.946382,
+            "surface_max_mm": 2.515424,
+            "negative_box_extension_mm": 4.2036180000000005,
+            "positive_box_extension_mm": 8.634576
+          },
+          {
+            "uv_mm": [
+              7.000000000000003,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -7.086711,
+            "surface_max_mm": 4.003663,
+            "negative_box_extension_mm": 4.063289,
+            "positive_box_extension_mm": 7.146337
+          },
+          {
+            "uv_mm": [
+              7.000000000000003,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.045637,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 6.104363
+          },
+          {
+            "uv_mm": [
+              7.000000000000003,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.1132089999999994,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 6.036791000000001
+          },
+          {
+            "uv_mm": [
+              7.000000000000003,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.11321,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 6.03679
+          },
+          {
+            "uv_mm": [
+              7.000000000000003,
+              0.0
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.11321,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 6.03679
+          },
+          {
+            "uv_mm": [
+              7.000000000000003,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.1132089999999994,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 6.036791000000001
+          },
+          {
+            "uv_mm": [
+              7.000000000000003,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.1132089999999994,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 6.036791000000001
+          },
+          {
+            "uv_mm": [
+              7.000000000000003,
+              5.100000000000001
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.045911,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 6.104089
+          },
+          {
+            "uv_mm": [
+              7.000000000000003,
+              6.800000000000001
+            ],
+            "surface_min_mm": -7.086994,
+            "surface_max_mm": 4.003928,
+            "negative_box_extension_mm": 4.063006,
+            "positive_box_extension_mm": 7.146072
+          },
+          {
+            "uv_mm": [
+              10.500000000000002,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -7.144076,
+            "surface_max_mm": 4.641325,
+            "negative_box_extension_mm": 4.005924,
+            "positive_box_extension_mm": 6.508675
+          },
+          {
+            "uv_mm": [
+              10.500000000000002,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.458282,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.691718
+          },
+          {
+            "uv_mm": [
+              10.500000000000002,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.484074000000001,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.665926
+          },
+          {
+            "uv_mm": [
+              10.500000000000002,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.484074000000001,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.665926
+          },
+          {
+            "uv_mm": [
+              10.500000000000002,
+              0.0
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": -5.332603,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 16.482602999999997
+          },
+          {
+            "uv_mm": [
+              10.500000000000002,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.484074000000001,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.665926
+          },
+          {
+            "uv_mm": [
+              10.500000000000002,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.484074000000001,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.665926
+          },
+          {
+            "uv_mm": [
+              10.500000000000002,
+              5.100000000000001
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.459998,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.690002000000001
+          },
+          {
+            "uv_mm": [
+              10.500000000000002,
+              6.800000000000001
+            ],
+            "surface_min_mm": -7.144376,
+            "surface_max_mm": 4.640364,
+            "negative_box_extension_mm": 4.005624,
+            "positive_box_extension_mm": 6.509636
+          },
+          {
+            "uv_mm": [
+              14.000000000000002,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.221978,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.9280219999999995
+          },
+          {
+            "uv_mm": [
+              14.000000000000002,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.850499,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.299501
+          },
+          {
+            "uv_mm": [
+              14.000000000000002,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.854938,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.295062000000001
+          },
+          {
+            "uv_mm": [
+              14.000000000000002,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.854938,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.295062000000001
+          },
+          {
+            "uv_mm": [
+              14.000000000000002,
+              0.0
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.854939,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.2950610000000005
+          },
+          {
+            "uv_mm": [
+              14.000000000000002,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.854938,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.295062000000001
+          },
+          {
+            "uv_mm": [
+              14.000000000000002,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.854938,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.295062000000001
+          },
+          {
+            "uv_mm": [
+              14.000000000000002,
+              5.100000000000001
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.849214,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.300786
+          },
+          {
+            "uv_mm": [
+              14.000000000000002,
+              6.800000000000001
+            ],
+            "surface_min_mm": -7.15,
+            "surface_max_mm": 5.2210909999999995,
+            "negative_box_extension_mm": 4.0,
+            "positive_box_extension_mm": 5.928909000000001
+          }
+        ]
+      },
+      {
+        "axis": "y",
+        "box_half_mm": 17.5,
+        "rays_hit": 70,
+        "rays": [
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -10.757575000000001,
+            "surface_max_mm": 2.5,
+            "negative_box_extension_mm": 6.742425000000002,
+            "positive_box_extension_mm": 15.000000000000002
+          },
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -15.086191000000001,
+            "surface_max_mm": 2.5,
+            "negative_box_extension_mm": 2.413809000000001,
+            "positive_box_extension_mm": 15.000000000000002
+          },
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -16.957186,
+            "surface_max_mm": 2.5,
+            "negative_box_extension_mm": 0.5428140000000026,
+            "positive_box_extension_mm": 15.000000000000002
+          },
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              0.0
+            ],
+            "surface_min_mm": -17.500001,
+            "surface_max_mm": 2.500001,
+            "negative_box_extension_mm": -9.999999994736442e-07,
+            "positive_box_extension_mm": 14.999999000000003
+          },
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -16.955868,
+            "surface_max_mm": 2.500001,
+            "negative_box_extension_mm": 0.5441320000000027,
+            "positive_box_extension_mm": 14.999999000000003
+          },
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -15.078448,
+            "surface_max_mm": 2.500001,
+            "negative_box_extension_mm": 2.4215520000000024,
+            "positive_box_extension_mm": 14.999999000000003
+          },
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              5.100000000000001
+            ],
+            "surface_min_mm": -10.801437,
+            "surface_max_mm": 2.500001,
+            "negative_box_extension_mm": 6.698563000000001,
+            "positive_box_extension_mm": 14.999999000000003
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -0.63668,
+            "surface_max_mm": -0.63668,
+            "negative_box_extension_mm": 16.86332,
+            "positive_box_extension_mm": 18.136680000000002
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -10.794846,
+            "surface_max_mm": -10.794846,
+            "negative_box_extension_mm": 6.705154000000001,
+            "positive_box_extension_mm": 28.294846000000003
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -14.890501,
+            "surface_max_mm": -14.890501,
+            "negative_box_extension_mm": 2.6094990000000013,
+            "positive_box_extension_mm": 32.390501
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -16.613565,
+            "surface_max_mm": -16.613565,
+            "negative_box_extension_mm": 0.8864350000000014,
+            "positive_box_extension_mm": 34.113565
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              0.0
+            ],
+            "surface_min_mm": -17.185242,
+            "surface_max_mm": 42.320176000000004,
+            "negative_box_extension_mm": 0.31475800000000176,
+            "positive_box_extension_mm": -24.820176
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -16.613819,
+            "surface_max_mm": -16.613819,
+            "negative_box_extension_mm": 0.8861810000000032,
+            "positive_box_extension_mm": 34.11381900000001
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -14.889704,
+            "surface_max_mm": -14.889704,
+            "negative_box_extension_mm": 2.6102960000000017,
+            "positive_box_extension_mm": 32.389704
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              5.100000000000001
+            ],
+            "surface_min_mm": -10.801243,
+            "surface_max_mm": -10.801243,
+            "negative_box_extension_mm": 6.698757000000001,
+            "positive_box_extension_mm": 28.301243000000003
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              6.800000000000001
+            ],
+            "surface_min_mm": -0.637044,
+            "surface_max_mm": -0.637044,
+            "negative_box_extension_mm": 16.862956,
+            "positive_box_extension_mm": 18.137044000000003
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -0.635313,
+            "surface_max_mm": -0.635313,
+            "negative_box_extension_mm": 16.864687000000004,
+            "positive_box_extension_mm": 18.135313
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -10.120277,
+            "surface_max_mm": -10.120277,
+            "negative_box_extension_mm": 7.379723000000001,
+            "positive_box_extension_mm": 27.620277
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -12.871525,
+            "surface_max_mm": -12.871525,
+            "negative_box_extension_mm": 4.628475000000002,
+            "positive_box_extension_mm": 30.371525000000002
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -13.980403,
+            "surface_max_mm": -13.980403,
+            "negative_box_extension_mm": 3.519597000000001,
+            "positive_box_extension_mm": 31.480403000000003
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              0.0
+            ],
+            "surface_min_mm": -14.042423999999999,
+            "surface_max_mm": 42.083883,
+            "negative_box_extension_mm": 3.457576000000002,
+            "positive_box_extension_mm": -24.583883
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -13.980396,
+            "surface_max_mm": -13.980396,
+            "negative_box_extension_mm": 3.5196040000000006,
+            "positive_box_extension_mm": 31.480396000000002
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -12.871376,
+            "surface_max_mm": -12.871376,
+            "negative_box_extension_mm": 4.628624000000001,
+            "positive_box_extension_mm": 30.371376
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              5.100000000000001
+            ],
+            "surface_min_mm": -10.118309,
+            "surface_max_mm": -10.118309,
+            "negative_box_extension_mm": 7.381691000000001,
+            "positive_box_extension_mm": 27.618309
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              6.800000000000001
+            ],
+            "surface_min_mm": -0.639129,
+            "surface_max_mm": -0.639129,
+            "negative_box_extension_mm": 16.860871000000003,
+            "positive_box_extension_mm": 18.139129
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              -6.800000000000001
+            ],
+            "surface_min_mm": -0.633946,
+            "surface_max_mm": -0.633946,
+            "negative_box_extension_mm": 16.866054000000002,
+            "positive_box_extension_mm": 18.133946
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -7.484104,
+            "surface_max_mm": -7.484104,
+            "negative_box_extension_mm": 10.015896000000001,
+            "positive_box_extension_mm": 24.984104
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -9.280444000000001,
+            "surface_max_mm": -9.280444000000001,
+            "negative_box_extension_mm": 8.219556,
+            "positive_box_extension_mm": 26.780444
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -9.480067,
+            "surface_max_mm": -9.480067,
+            "negative_box_extension_mm": 8.019933000000002,
+            "positive_box_extension_mm": 26.980067000000002
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              0.0
+            ],
+            "surface_min_mm": -9.480068,
+            "surface_max_mm": 41.847589,
+            "negative_box_extension_mm": 8.019932000000003,
+            "positive_box_extension_mm": -24.347588999999996
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -9.480067,
+            "surface_max_mm": -9.480067,
+            "negative_box_extension_mm": 8.019933000000002,
+            "positive_box_extension_mm": 26.980067000000002
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -9.280734,
+            "surface_max_mm": -9.280734,
+            "negative_box_extension_mm": 8.219266000000001,
+            "positive_box_extension_mm": 26.780734
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              5.100000000000001
+            ],
+            "surface_min_mm": -7.484686,
+            "surface_max_mm": -7.484686,
+            "negative_box_extension_mm": 10.015314,
+            "positive_box_extension_mm": 24.984686000000004
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              6.800000000000001
+            ],
+            "surface_min_mm": -0.641214,
+            "surface_max_mm": -0.641214,
+            "negative_box_extension_mm": 16.858786000000002,
+            "positive_box_extension_mm": 18.141214
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -6.800000000000001
+            ],
+            "surface_min_mm": 0.055011,
+            "surface_max_mm": 15.835192000000001,
+            "negative_box_extension_mm": 17.555011000000004,
+            "positive_box_extension_mm": 1.6648080000000003
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -5.100000000000001
+            ],
+            "surface_min_mm": -3.891363,
+            "surface_max_mm": 15.835192000000001,
+            "negative_box_extension_mm": 13.608637000000002,
+            "positive_box_extension_mm": 1.6648080000000003
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -4.917697,
+            "surface_max_mm": 15.835192000000001,
+            "negative_box_extension_mm": 12.582303000000001,
+            "positive_box_extension_mm": 1.6648080000000003
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -4.91771,
+            "surface_max_mm": 15.835192000000001,
+            "negative_box_extension_mm": 12.582290000000002,
+            "positive_box_extension_mm": 1.6648080000000003
+          },
+          {
+            "uv_mm": [
+              0.0,
+              0.0
+            ],
+            "surface_min_mm": -4.917709,
+            "surface_max_mm": 41.611295,
+            "negative_box_extension_mm": 12.582291000000003,
+            "positive_box_extension_mm": -24.111295
+          },
+          {
+            "uv_mm": [
+              0.0,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -4.917711,
+            "surface_max_mm": 15.835190999999998,
+            "negative_box_extension_mm": 12.582289000000001,
+            "positive_box_extension_mm": 1.664809000000003
+          },
+          {
+            "uv_mm": [
+              0.0,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -4.917708,
+            "surface_max_mm": 15.835190999999998,
+            "negative_box_extension_mm": 12.582292000000002,
+            "positive_box_extension_mm": 1.664809000000003
+          },
+          {
+            "uv_mm": [
+              0.0,
+              5.100000000000001
+            ],
+            "surface_min_mm": -3.891508,
+            "surface_max_mm": 15.835190999999998,
+            "negative_box_extension_mm": 13.608492000000002,
+            "positive_box_extension_mm": 1.664809000000003
+          },
+          {
+            "uv_mm": [
+              0.0,
+              6.800000000000001
+            ],
+            "surface_min_mm": 0.055069,
+            "surface_max_mm": 15.835190999999998,
+            "negative_box_extension_mm": 17.555069000000003,
+            "positive_box_extension_mm": 1.664809000000003
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              -6.800000000000001
+            ],
+            "surface_min_mm": 3.069764,
+            "surface_max_mm": 35.843882,
+            "negative_box_extension_mm": 20.569764,
+            "positive_box_extension_mm": -18.343881999999997
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              -5.100000000000001
+            ],
+            "surface_min_mm": 0.13090000000000002,
+            "surface_max_mm": 35.843882,
+            "negative_box_extension_mm": 17.6309,
+            "positive_box_extension_mm": -18.343881999999997
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": -0.35535,
+            "surface_max_mm": 35.843882,
+            "negative_box_extension_mm": 17.144650000000002,
+            "positive_box_extension_mm": -18.343881999999997
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": -0.35534899999999997,
+            "surface_max_mm": 35.843882,
+            "negative_box_extension_mm": 17.144651,
+            "positive_box_extension_mm": -18.343881999999997
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              0.0
+            ],
+            "surface_min_mm": -0.355348,
+            "surface_max_mm": 41.375002,
+            "negative_box_extension_mm": 17.144652000000004,
+            "positive_box_extension_mm": -23.875002
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              1.6999999999999997
+            ],
+            "surface_min_mm": -0.355354,
+            "surface_max_mm": 35.843882,
+            "negative_box_extension_mm": 17.144646,
+            "positive_box_extension_mm": -18.343881999999997
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              3.4000000000000017
+            ],
+            "surface_min_mm": -0.355353,
+            "surface_max_mm": 35.843882,
+            "negative_box_extension_mm": 17.144647000000003,
+            "positive_box_extension_mm": -18.343881999999997
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              5.100000000000001
+            ],
+            "surface_min_mm": 0.130779,
+            "surface_max_mm": 35.843882,
+            "negative_box_extension_mm": 17.630779000000004,
+            "positive_box_extension_mm": -18.343881999999997
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              6.800000000000001
+            ],
+            "surface_min_mm": 3.0697229999999998,
+            "surface_max_mm": 35.843882,
+            "negative_box_extension_mm": 20.569723000000003,
+            "positive_box_extension_mm": -18.343881999999997
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              -6.800000000000001
+            ],
+            "surface_min_mm": 9.469905,
+            "surface_max_mm": 9.469905,
+            "negative_box_extension_mm": 26.969905,
+            "positive_box_extension_mm": 8.030095000000001
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              -5.100000000000001
+            ],
+            "surface_min_mm": 4.417719,
+            "surface_max_mm": 4.417719,
+            "negative_box_extension_mm": 21.917719,
+            "positive_box_extension_mm": 13.082281000000002
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": 4.2070099999999995,
+            "surface_max_mm": 4.2070099999999995,
+            "negative_box_extension_mm": 21.707010000000004,
+            "positive_box_extension_mm": 13.292990000000001
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": 4.207009,
+            "surface_max_mm": 4.207009,
+            "negative_box_extension_mm": 21.707009000000003,
+            "positive_box_extension_mm": 13.292991
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              0.0
+            ],
+            "surface_min_mm": 4.207009,
+            "surface_max_mm": 41.138708,
+            "negative_box_extension_mm": 21.707009000000003,
+            "positive_box_extension_mm": -23.638708
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              1.6999999999999997
+            ],
+            "surface_min_mm": 4.207009,
+            "surface_max_mm": 4.207009,
+            "negative_box_extension_mm": 21.707009000000003,
+            "positive_box_extension_mm": 13.292991
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              3.4000000000000017
+            ],
+            "surface_min_mm": 4.207009,
+            "surface_max_mm": 4.207009,
+            "negative_box_extension_mm": 21.707009000000003,
+            "positive_box_extension_mm": 13.292991
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              5.100000000000001
+            ],
+            "surface_min_mm": 4.41744,
+            "surface_max_mm": 4.41744,
+            "negative_box_extension_mm": 21.917440000000003,
+            "positive_box_extension_mm": 13.082560000000003
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              6.800000000000001
+            ],
+            "surface_min_mm": 9.466904999999999,
+            "surface_max_mm": 9.466904999999999,
+            "negative_box_extension_mm": 26.966905,
+            "positive_box_extension_mm": 8.033095000000003
+          },
+          {
+            "uv_mm": [
+              6.690000000000001,
+              -6.800000000000001
+            ],
+            "surface_min_mm": 23.911928,
+            "surface_max_mm": 23.911928,
+            "negative_box_extension_mm": 41.411928,
+            "positive_box_extension_mm": -6.411927999999997
+          },
+          {
+            "uv_mm": [
+              6.690000000000001,
+              -5.100000000000001
+            ],
+            "surface_min_mm": 21.880823,
+            "surface_max_mm": 21.880823,
+            "negative_box_extension_mm": 39.380823,
+            "positive_box_extension_mm": -4.380822999999999
+          },
+          {
+            "uv_mm": [
+              6.690000000000001,
+              -3.4000000000000004
+            ],
+            "surface_min_mm": 21.880822000000002,
+            "surface_max_mm": 21.880822000000002,
+            "negative_box_extension_mm": 39.380822,
+            "positive_box_extension_mm": -4.380821999999999
+          },
+          {
+            "uv_mm": [
+              6.690000000000001,
+              -1.6999999999999997
+            ],
+            "surface_min_mm": 21.880821,
+            "surface_max_mm": 21.880821,
+            "negative_box_extension_mm": 39.380821000000005,
+            "positive_box_extension_mm": -4.380821
+          },
+          {
+            "uv_mm": [
+              6.690000000000001,
+              0.0
+            ],
+            "surface_min_mm": 21.880821,
+            "surface_max_mm": 40.902414,
+            "negative_box_extension_mm": 39.380821000000005,
+            "positive_box_extension_mm": -23.402413999999997
+          },
+          {
+            "uv_mm": [
+              6.690000000000001,
+              1.6999999999999997
+            ],
+            "surface_min_mm": 21.880824999999998,
+            "surface_max_mm": 21.880824999999998,
+            "negative_box_extension_mm": 39.380825,
+            "positive_box_extension_mm": -4.380824999999998
+          },
+          {
+            "uv_mm": [
+              6.690000000000001,
+              3.4000000000000017
+            ],
+            "surface_min_mm": 21.880816,
+            "surface_max_mm": 21.880816,
+            "negative_box_extension_mm": 39.380815999999996,
+            "positive_box_extension_mm": -4.380815999999999
+          },
+          {
+            "uv_mm": [
+              6.690000000000001,
+              5.100000000000001
+            ],
+            "surface_min_mm": 21.880823,
+            "surface_max_mm": 21.880823,
+            "negative_box_extension_mm": 39.380823,
+            "positive_box_extension_mm": -4.380822999999999
+          },
+          {
+            "uv_mm": [
+              6.690000000000001,
+              6.800000000000001
+            ],
+            "surface_min_mm": 23.914695,
+            "surface_max_mm": 23.914695,
+            "negative_box_extension_mm": 41.414695,
+            "positive_box_extension_mm": -6.414694999999998
+          }
+        ]
+      },
+      {
+        "axis": "z",
+        "box_half_mm": 8.5,
+        "rays_hit": 44,
+        "rays": [
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              -14.000000000000002
+            ],
+            "surface_min_mm": -3.970866,
+            "surface_max_mm": 3.970826,
+            "negative_box_extension_mm": 4.529134000000001,
+            "positive_box_extension_mm": 4.529174
+          },
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              -10.500000000000002
+            ],
+            "surface_min_mm": -5.170477,
+            "surface_max_mm": 5.174703,
+            "negative_box_extension_mm": 3.329523000000001,
+            "positive_box_extension_mm": 3.3252970000000004
+          },
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              -7.000000000000001
+            ],
+            "surface_min_mm": -5.568429,
+            "surface_max_mm": 5.568015,
+            "negative_box_extension_mm": 2.931571000000001,
+            "positive_box_extension_mm": 2.9319850000000005
+          },
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              -3.4999999999999996
+            ],
+            "surface_min_mm": -6.085994,
+            "surface_max_mm": 6.0855939999999995,
+            "negative_box_extension_mm": 2.4140060000000005,
+            "positive_box_extension_mm": 2.414406000000001
+          },
+          {
+            "uv_mm": [
+              -8.920000000000002,
+              0.0
+            ],
+            "surface_min_mm": -6.490467,
+            "surface_max_mm": 6.490557999999999,
+            "negative_box_extension_mm": 2.0095330000000007,
+            "positive_box_extension_mm": 2.009442000000001
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              -14.000000000000002
+            ],
+            "surface_min_mm": -3.933562,
+            "surface_max_mm": 3.933438,
+            "negative_box_extension_mm": 4.566438000000001,
+            "positive_box_extension_mm": 4.566562
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              -10.500000000000002
+            ],
+            "surface_min_mm": -5.174345000000001,
+            "surface_max_mm": 5.174901,
+            "negative_box_extension_mm": 3.3256550000000002,
+            "positive_box_extension_mm": 3.3250990000000007
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              -7.000000000000001
+            ],
+            "surface_min_mm": -5.92641,
+            "surface_max_mm": 5.919054,
+            "negative_box_extension_mm": 2.5735900000000007,
+            "positive_box_extension_mm": 2.580946000000001
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              -3.4999999999999996
+            ],
+            "surface_min_mm": -6.4596860000000005,
+            "surface_max_mm": 6.420279,
+            "negative_box_extension_mm": 2.0403140000000004,
+            "positive_box_extension_mm": 2.0797210000000006
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              0.0
+            ],
+            "surface_min_mm": -6.873813,
+            "surface_max_mm": 6.858378,
+            "negative_box_extension_mm": 1.6261870000000003,
+            "positive_box_extension_mm": 1.6416220000000006
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              3.4999999999999996
+            ],
+            "surface_min_mm": -7.038889,
+            "surface_max_mm": 7.038717,
+            "negative_box_extension_mm": 1.4611110000000003,
+            "positive_box_extension_mm": 1.4612830000000008
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              7.000000000000003
+            ],
+            "surface_min_mm": -7.29388,
+            "surface_max_mm": 7.293729,
+            "negative_box_extension_mm": 1.2061200000000005,
+            "positive_box_extension_mm": 1.206271000000001
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              10.500000000000002
+            ],
+            "surface_min_mm": -7.5387249999999995,
+            "surface_max_mm": 7.5385740000000006,
+            "negative_box_extension_mm": 0.961275000000001,
+            "positive_box_extension_mm": 0.9614260000000004
+          },
+          {
+            "uv_mm": [
+              -6.690000000000001,
+              14.000000000000002
+            ],
+            "surface_min_mm": -7.78357,
+            "surface_max_mm": 7.783418999999999,
+            "negative_box_extension_mm": 0.7164300000000006,
+            "positive_box_extension_mm": 0.7165810000000008
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              -14.000000000000002
+            ],
+            "surface_min_mm": -1.618183,
+            "surface_max_mm": 1.618415,
+            "negative_box_extension_mm": 6.881817,
+            "positive_box_extension_mm": 6.881585000000001
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              -10.500000000000002
+            ],
+            "surface_min_mm": -4.938096000000001,
+            "surface_max_mm": 4.937815,
+            "negative_box_extension_mm": 3.561904,
+            "positive_box_extension_mm": 3.562185000000001
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              -7.000000000000001
+            ],
+            "surface_min_mm": -5.929064,
+            "surface_max_mm": 5.921234,
+            "negative_box_extension_mm": 2.570936,
+            "positive_box_extension_mm": 2.578766000000001
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              -3.4999999999999996
+            ],
+            "surface_min_mm": -6.467157,
+            "surface_max_mm": 6.453755999999999,
+            "negative_box_extension_mm": 2.032843,
+            "positive_box_extension_mm": 2.046244000000001
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              0.0
+            ],
+            "surface_min_mm": -6.873655,
+            "surface_max_mm": 6.858823,
+            "negative_box_extension_mm": 1.6263450000000004,
+            "positive_box_extension_mm": 1.6411770000000006
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              3.4999999999999996
+            ],
+            "surface_min_mm": -7.194934,
+            "surface_max_mm": 7.191407000000001,
+            "negative_box_extension_mm": 1.3050660000000005,
+            "positive_box_extension_mm": 1.3085930000000003
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              7.000000000000003
+            ],
+            "surface_min_mm": -7.4613309999999995,
+            "surface_max_mm": 7.45674,
+            "negative_box_extension_mm": 1.0386690000000007,
+            "positive_box_extension_mm": 1.0432600000000007
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              10.500000000000002
+            ],
+            "surface_min_mm": -7.71079,
+            "surface_max_mm": 7.712061,
+            "negative_box_extension_mm": 0.7892100000000003,
+            "positive_box_extension_mm": 0.7879390000000005
+          },
+          {
+            "uv_mm": [
+              -4.460000000000001,
+              14.000000000000002
+            ],
+            "surface_min_mm": -7.947226,
+            "surface_max_mm": 7.947988,
+            "negative_box_extension_mm": 0.5527740000000007,
+            "positive_box_extension_mm": 0.5520120000000011
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              -7.000000000000001
+            ],
+            "surface_min_mm": -5.361638999999999,
+            "surface_max_mm": 5.362154,
+            "negative_box_extension_mm": 3.138361000000001,
+            "positive_box_extension_mm": 3.1378460000000006
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              -3.4999999999999996
+            ],
+            "surface_min_mm": -6.433595,
+            "surface_max_mm": 6.439334,
+            "negative_box_extension_mm": 2.0664050000000005,
+            "positive_box_extension_mm": 2.0606660000000008
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              0.0
+            ],
+            "surface_min_mm": -6.873495999999999,
+            "surface_max_mm": 6.859015,
+            "negative_box_extension_mm": 1.6265040000000008,
+            "positive_box_extension_mm": 1.6409850000000001
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              3.4999999999999996
+            ],
+            "surface_min_mm": -7.190804,
+            "surface_max_mm": 7.1809389999999995,
+            "negative_box_extension_mm": 1.3091960000000002,
+            "positive_box_extension_mm": 1.3190610000000007
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              7.000000000000003
+            ],
+            "surface_min_mm": -7.466327,
+            "surface_max_mm": 7.466616,
+            "negative_box_extension_mm": 1.0336730000000005,
+            "positive_box_extension_mm": 1.033384000000001
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              10.500000000000002
+            ],
+            "surface_min_mm": -7.710884,
+            "surface_max_mm": 7.71216,
+            "negative_box_extension_mm": 0.7891160000000003,
+            "positive_box_extension_mm": 0.7878400000000005
+          },
+          {
+            "uv_mm": [
+              -2.2299999999999995,
+              14.000000000000002
+            ],
+            "surface_min_mm": -7.941608,
+            "surface_max_mm": 7.941521,
+            "negative_box_extension_mm": 0.5583920000000013,
+            "positive_box_extension_mm": 0.5584790000000006
+          },
+          {
+            "uv_mm": [
+              0.0,
+              -3.4999999999999996
+            ],
+            "surface_min_mm": -5.387958,
+            "surface_max_mm": 5.3881049999999995,
+            "negative_box_extension_mm": 3.1120420000000006,
+            "positive_box_extension_mm": 3.111895000000001
+          },
+          {
+            "uv_mm": [
+              0.0,
+              0.0
+            ],
+            "surface_min_mm": -6.787241,
+            "surface_max_mm": 6.787249,
+            "negative_box_extension_mm": 1.7127590000000004,
+            "positive_box_extension_mm": 1.7127510000000001
+          },
+          {
+            "uv_mm": [
+              0.0,
+              3.4999999999999996
+            ],
+            "surface_min_mm": -7.186438,
+            "surface_max_mm": 7.180326,
+            "negative_box_extension_mm": 1.3135620000000008,
+            "positive_box_extension_mm": 1.3196740000000007
+          },
+          {
+            "uv_mm": [
+              0.0,
+              7.000000000000003
+            ],
+            "surface_min_mm": -7.469372,
+            "surface_max_mm": 7.469411,
+            "negative_box_extension_mm": 1.0306280000000005,
+            "positive_box_extension_mm": 1.030589000000001
+          },
+          {
+            "uv_mm": [
+              0.0,
+              10.500000000000002
+            ],
+            "surface_min_mm": -7.710978,
+            "surface_max_mm": 7.712257999999999,
+            "negative_box_extension_mm": 0.7890220000000003,
+            "positive_box_extension_mm": 0.787742000000001
+          },
+          {
+            "uv_mm": [
+              0.0,
+              14.000000000000002
+            ],
+            "surface_min_mm": -7.941536000000001,
+            "surface_max_mm": 7.941426999999999,
+            "negative_box_extension_mm": 0.5584639999999998,
+            "positive_box_extension_mm": 0.5585730000000014
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              0.0
+            ],
+            "surface_min_mm": -4.934489,
+            "surface_max_mm": 4.934463,
+            "negative_box_extension_mm": 3.5655110000000003,
+            "positive_box_extension_mm": 3.5655370000000004
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              3.4999999999999996
+            ],
+            "surface_min_mm": -6.929843,
+            "surface_max_mm": 6.9301770000000005,
+            "negative_box_extension_mm": 1.570157000000001,
+            "positive_box_extension_mm": 1.5698230000000006
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              7.000000000000003
+            ],
+            "surface_min_mm": -7.462757000000001,
+            "surface_max_mm": 7.462756,
+            "negative_box_extension_mm": 1.0372430000000001,
+            "positive_box_extension_mm": 1.0372440000000005
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              10.500000000000002
+            ],
+            "surface_min_mm": -7.710981,
+            "surface_max_mm": 7.712357000000001,
+            "negative_box_extension_mm": 0.7890190000000001,
+            "positive_box_extension_mm": 0.7876430000000002
+          },
+          {
+            "uv_mm": [
+              2.2299999999999995,
+              14.000000000000002
+            ],
+            "surface_min_mm": -7.941836,
+            "surface_max_mm": 7.944332,
+            "negative_box_extension_mm": 0.5581639999999999,
+            "positive_box_extension_mm": 0.5556680000000005
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              7.000000000000003
+            ],
+            "surface_min_mm": -6.343378,
+            "surface_max_mm": 6.342815,
+            "negative_box_extension_mm": 2.1566220000000005,
+            "positive_box_extension_mm": 2.1571850000000006
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              10.500000000000002
+            ],
+            "surface_min_mm": -6.9714030000000005,
+            "surface_max_mm": 6.971258,
+            "negative_box_extension_mm": 1.5285970000000004,
+            "positive_box_extension_mm": 1.5287420000000005
+          },
+          {
+            "uv_mm": [
+              4.460000000000001,
+              14.000000000000002
+            ],
+            "surface_min_mm": -7.486655,
+            "surface_max_mm": 7.488661,
+            "negative_box_extension_mm": 1.0133450000000006,
+            "positive_box_extension_mm": 1.0113390000000009
+          }
+        ]
+      }
+    ]
+  }
+}

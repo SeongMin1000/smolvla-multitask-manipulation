@@ -1,0 +1,132 @@
+{
+  "best": {
+    "cells_per_side": 25,
+    "square_m": 0.034,
+    "board_center_y_m": -0.015881686968827732,
+    "phase": 0,
+    "pixel_agreement": 0.8867786705624543
+  },
+  "ranked_candidates": [
+    {
+      "cells_per_side": 25,
+      "square_m": 0.034,
+      "board_center_y_m": -0.015881686968827732,
+      "phase": 0,
+      "pixel_agreement": 0.8867786705624543
+    },
+    {
+      "cells_per_side": 24,
+      "square_m": 0.035416666666666666,
+      "board_center_y_m": 0.0034133130311722673,
+      "phase": 0,
+      "pixel_agreement": 0.7552958363769174
+    },
+    {
+      "cells_per_side": 26,
+      "square_m": 0.032692307692307694,
+      "board_center_y_m": 0.004230620723479961,
+      "phase": 1,
+      "pixel_agreement": 0.7468955441928415
+    },
+    {
+      "cells_per_side": 27,
+      "square_m": 0.03148148148148148,
+      "board_center_y_m": -0.009257983265124026,
+      "phase": 1,
+      "pixel_agreement": 0.6245434623813002
+    },
+    {
+      "cells_per_side": 23,
+      "square_m": 0.03695652173913044,
+      "board_center_y_m": -0.014787773925349471,
+      "phase": 1,
+      "pixel_agreement": 0.5803506208911614
+    },
+    {
+      "cells_per_side": 32,
+      "square_m": 0.0265625,
+      "board_center_y_m": 0.0007570630311722702,
+      "phase": 0,
+      "pixel_agreement": 0.5544192841490139
+    },
+    {
+      "cells_per_side": 33,
+      "square_m": 0.025757575757575757,
+      "board_center_y_m": -0.013779868787009548,
+      "phase": 0,
+      "pixel_agreement": 0.5507669831994156
+    },
+    {
+      "cells_per_side": 35,
+      "square_m": 0.024285714285714285,
+      "board_center_y_m": -0.014618829825970589,
+      "phase": 1,
+      "pixel_agreement": 0.5507669831994156
+    },
+    {
+      "cells_per_side": 34,
+      "square_m": 0.024999999999999998,
+      "board_center_y_m": -0.00546168696882773,
+      "phase": 1,
+      "pixel_agreement": 0.5441928414901388
+    },
+    {
+      "cells_per_side": 28,
+      "square_m": 0.030357142857142857,
+      "board_center_y_m": 0.0037168844597436964,
+      "phase": 0,
+      "pixel_agreement": 0.5420014609203798
+    },
+    {
+      "cells_per_side": 36,
+      "square_m": 0.02361111111111111,
+      "board_center_y_m": -0.0024894647466055103,
+      "phase": 0,
+      "pixel_agreement": 0.5405405405405406
+    },
+    {
+      "cells_per_side": 31,
+      "square_m": 0.027419354838709678,
+      "board_center_y_m": -0.016122977291408377,
+      "phase": 1,
+      "pixel_agreement": 0.5306793279766253
+    },
+    {
+      "cells_per_side": 20,
+      "square_m": 0.042499999999999996,
+      "board_center_y_m": 0.01403831303117227,
+      "phase": 0,
+      "pixel_agreement": 0.5178962746530315
+    },
+    {
+      "cells_per_side": 30,
+      "square_m": 0.028333333333333332,
+      "board_center_y_m": 0.002704979697838934,
+      "phase": 1,
+      "pixel_agreement": 0.5138787436084733
+    },
+    {
+      "cells_per_side": 21,
+      "square_m": 0.04047619047619048,
+      "board_center_y_m": 0.0035145035073627443,
+      "phase": 0,
+      "pixel_agreement": 0.5127830533235939
+    },
+    {
+      "cells_per_side": 22,
+      "square_m": 0.038636363636363635,
+      "board_center_y_m": 0.01403831303117227,
+      "phase": 1,
+      "pixel_agreement": 0.5105916727538349
+    },
+    {
+      "cells_per_side": 29,
+      "square_m": 0.029310344827586206,
+      "board_center_y_m": -0.0035478938653794537,
+      "phase": 0,
+      "pixel_agreement": 0.5065741417092768
+    }
+  ],
+  "pixels": 2738,
+  "scope": "Checker period/phase/lateral registration inferred from one clear Top frame, physical extent85cm fixed by user. Not independently measured cell count."
+}

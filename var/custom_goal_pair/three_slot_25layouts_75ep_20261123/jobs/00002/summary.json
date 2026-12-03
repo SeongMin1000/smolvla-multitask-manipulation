@@ -1,0 +1,35 @@
+{
+  "left": {
+    "n": 1,
+    "success_rate": 1.0,
+    "placement_rate": 1.0,
+    "mean_distance_mm": 2.554923097299059,
+    "mean_signed_lateral_mm": -1.8195734836894129,
+    "failures": {},
+    "destinations": {
+      "left": 1
+    }
+  },
+  "center": {
+    "n": 1,
+    "success_rate": 1.0,
+    "placement_rate": 1.0,
+    "mean_distance_mm": 0.8159745623960757,
+    "mean_signed_lateral_mm": -0.4870857999916267,
+    "failures": {},
+    "destinations": {
+      "center": 1
+    }
+  },
+  "right": {
+    "n": 1,
+    "success_rate": 1.0,
+    "placement_rate": 1.0,
+    "mean_distance_mm": 2.2337390954086156,
+    "mean_signed_lateral_mm": 2.198417457197937,
+    "failures": {},
+    "destinations": {
+      "right": 1
+    }
+  }
+}

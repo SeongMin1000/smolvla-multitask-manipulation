@@ -1,0 +1,572 @@
+[
+  {
+    "episode_index": 180,
+    "task": "slot",
+    "source": "slot_ep0092_attempt001.hdf5",
+    "returns": [
+      {
+        "color": "red",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.10188242793083191,
+          -1.331447947450215e-06,
+          1.0102423429489136
+        ]
+      },
+      {
+        "color": "yellow",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10182014107704163,
+          4.286827243049629e-05,
+          1.009990930557251
+        ]
+      },
+      {
+        "color": "wood",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.10188567638397217,
+          -9.108399353863206e-06,
+          1.010241985321045
+        ]
+      },
+      {
+        "color": "green",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10249603539705276,
+          0.00033138974686153233,
+          1.0100171566009521
+        ]
+      },
+      {
+        "color": "blue",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10248561948537827,
+          -0.00033141890889965,
+          1.0100252628326416
+        ]
+      }
+    ]
+  },
+  {
+    "episode_index": 258,
+    "task": "slot",
+    "source": "slot_ep0131_attempt001.hdf5",
+    "returns": [
+      {
+        "color": "red",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.10189182311296463,
+          9.274479452869855e-06,
+          1.0102382898330688
+        ]
+      },
+      {
+        "color": "yellow",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.10192445665597916,
+          0.0005575841059908271,
+          1.0102097988128662
+        ]
+      },
+      {
+        "color": "wood",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.1018901914358139,
+          -6.867243882879848e-06,
+          1.0102369785308838
+        ]
+      },
+      {
+        "color": "green",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.1024884358048439,
+          0.0003308559244032949,
+          1.010019063949585
+        ]
+      },
+      {
+        "color": "blue",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10248498618602753,
+          -0.00033619519672356546,
+          1.0100210905075073
+        ]
+      }
+    ]
+  },
+  {
+    "episode_index": 390,
+    "task": "slot",
+    "source": "slot_ep0197_attempt001.hdf5",
+    "returns": [
+      {
+        "color": "red",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.10188804566860199,
+          3.6918313526257407e-06,
+          1.0102391242980957
+        ]
+      },
+      {
+        "color": "yellow",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.10192471742630005,
+          0.0002450334432069212,
+          1.0102121829986572
+        ]
+      },
+      {
+        "color": "wood",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.1018817275762558,
+          -4.668469500757055e-06,
+          1.0102380514144897
+        ]
+      },
+      {
+        "color": "green",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10248696804046631,
+          0.00032987925806082785,
+          1.0100218057632446
+        ]
+      },
+      {
+        "color": "blue",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10249592363834381,
+          -0.0003391479840502143,
+          1.0100162029266357
+        ]
+      }
+    ]
+  },
+  {
+    "episode_index": 478,
+    "task": "slot",
+    "source": "slot_ep0241_attempt001.hdf5",
+    "returns": [
+      {
+        "color": "red",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.10188226401805878,
+          -3.2503576221643016e-06,
+          1.0102444887161255
+        ]
+      },
+      {
+        "color": "yellow",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10181679576635361,
+          3.312501576147042e-05,
+          1.0099965333938599
+        ]
+      },
+      {
+        "color": "wood",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.10188493132591248,
+          -1.9746489670069423e-06,
+          1.010241150856018
+        ]
+      },
+      {
+        "color": "green",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.1025066003203392,
+          0.0003346171579323709,
+          1.0100173950195312
+        ]
+      },
+      {
+        "color": "blue",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10248828679323196,
+          -0.00033678897307254374,
+          1.0100202560424805
+        ]
+      }
+    ]
+  },
+  {
+    "episode_index": 294,
+    "task": "slot",
+    "source": "slot_ep0149_attempt001.hdf5",
+    "returns": [
+      {
+        "color": "red",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.10188612341880798,
+          8.272963896160945e-06,
+          1.010239839553833
+        ]
+      },
+      {
+        "color": "yellow",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.10192343592643738,
+          0.00023302854970097542,
+          1.0102070569992065
+        ]
+      },
+      {
+        "color": "wood",
+        "return_frames": 57,
+        "return_seconds": 2.85,
+        "end_eef_xyz": [
+          -0.1018696278333664,
+          6.970052481847233e-07,
+          1.010254144668579
+        ]
+      },
+      {
+        "color": "green",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.1024930402636528,
+          0.0003339249233249575,
+          1.010015845298767
+        ]
+      },
+      {
+        "color": "blue",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10248303413391113,
+          -0.0003371266648173332,
+          1.010023832321167
+        ]
+      }
+    ]
+  },
+  {
+    "episode_index": 47,
+    "task": "stack",
+    "source": "stack_ep0003_attempt001.hdf5",
+    "returns": [
+      {
+        "color": "red",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10185780376195908,
+          -0.00036201183684170246,
+          1.0101784467697144
+        ]
+      },
+      {
+        "color": "yellow",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10201983898878098,
+          0.0005573045345954597,
+          1.0102944374084473
+        ]
+      },
+      {
+        "color": "wood",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10217096656560898,
+          0.0005979143898002803,
+          1.0104092359542847
+        ]
+      },
+      {
+        "color": "green",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10234420746564865,
+          -0.0005755157326348126,
+          1.01051664352417
+        ]
+      },
+      {
+        "color": "blue",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10248029977083206,
+          -0.00046151949209161103,
+          1.0106474161148071
+        ]
+      }
+    ]
+  },
+  {
+    "episode_index": 267,
+    "task": "stack",
+    "source": "stack_ep0135_attempt001.hdf5",
+    "returns": [
+      {
+        "color": "red",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10187918692827225,
+          0.0005754848243668675,
+          1.0101699829101562
+        ]
+      },
+      {
+        "color": "yellow",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10202211141586304,
+          0.0005577508127316833,
+          1.0102944374084473
+        ]
+      },
+      {
+        "color": "wood",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10216855257749557,
+          0.00028861608006991446,
+          1.010412573814392
+        ]
+      },
+      {
+        "color": "green",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.1023297980427742,
+          -0.00041702596354298294,
+          1.0105279684066772
+        ]
+      },
+      {
+        "color": "blue",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10247679799795151,
+          -0.0005572575610131025,
+          1.0106492042541504
+        ]
+      }
+    ]
+  },
+  {
+    "episode_index": 325,
+    "task": "stack",
+    "source": "stack_ep0164_attempt001.hdf5",
+    "returns": [
+      {
+        "color": "red",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10188180208206177,
+          0.0005783970118500292,
+          1.0101674795150757
+        ]
+      },
+      {
+        "color": "yellow",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10202060639858246,
+          -0.0005734076839871705,
+          1.010294795036316
+        ]
+      },
+      {
+        "color": "wood",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10217095166444778,
+          0.00031717264209873974,
+          1.0104106664657593
+        ]
+      },
+      {
+        "color": "green",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10232614725828171,
+          -0.0002218494628323242,
+          1.0105257034301758
+        ]
+      },
+      {
+        "color": "blue",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10247291624546051,
+          0.0005638133152388036,
+          1.010650634765625
+        ]
+      }
+    ]
+  },
+  {
+    "episode_index": 415,
+    "task": "stack",
+    "source": "stack_ep0209_attempt001.hdf5",
+    "returns": [
+      {
+        "color": "red",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10186678916215897,
+          -5.1497027016012e-05,
+          1.0101746320724487
+        ]
+      },
+      {
+        "color": "yellow",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10204686969518661,
+          0.0005671725375577807,
+          1.0102828741073608
+        ]
+      },
+      {
+        "color": "wood",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10217820107936859,
+          -0.0005313066649250686,
+          1.010404348373413
+        ]
+      },
+      {
+        "color": "green",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10232648253440857,
+          0.000551491801161319,
+          1.010526418685913
+        ]
+      },
+      {
+        "color": "blue",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10248719155788422,
+          0.0006166583625599742,
+          1.010633945465088
+        ]
+      }
+    ]
+  },
+  {
+    "episode_index": 481,
+    "task": "stack",
+    "source": "stack_ep0242_attempt001.hdf5",
+    "returns": [
+      {
+        "color": "red",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10185780376195908,
+          -0.00036201183684170246,
+          1.0101784467697144
+        ]
+      },
+      {
+        "color": "yellow",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10203247517347336,
+          0.0005592125817202032,
+          1.010283350944519
+        ]
+      },
+      {
+        "color": "wood",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10218032449483871,
+          0.000433191133197397,
+          1.0104055404663086
+        ]
+      },
+      {
+        "color": "green",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10232797265052795,
+          -0.0005933799548074603,
+          1.0105323791503906
+        ]
+      },
+      {
+        "color": "blue",
+        "return_frames": 56,
+        "return_seconds": 2.8,
+        "end_eef_xyz": [
+          -0.10248646140098572,
+          0.0003004819736815989,
+          1.010640025138855
+        ]
+      }
+    ]
+  }
+]

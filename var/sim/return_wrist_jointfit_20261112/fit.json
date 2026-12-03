@@ -1,0 +1,53 @@
+{
+  "parameters": [
+    "camera_dx_mm",
+    "dy_mm",
+    "dz_mm",
+    "rotvec_x_deg",
+    "rotvec_y_deg",
+    "rotvec_z_deg",
+    "fov_delta_deg",
+    "wrist_flex_offset_delta_deg",
+    "wrist_roll_offset_delta_deg"
+  ],
+  "x": [
+    -0.6411613610193397,
+    5.712098518431794,
+    -1.1840765659884913,
+    2.081466737304213,
+    -1.8294862195870394,
+    6.536389118274267,
+    -0.7039132064767106,
+    4.57919276287064,
+    -7.509830403460958
+  ],
+  "base": "var/sim/return_relative_geometry_20261112",
+  "old_offsets": [
+    1.2127882262364549,
+    9.096430301194564,
+    -2.239135737044574,
+    0.7523288279054131,
+    -63.02887478175475
+  ],
+  "new_offsets": [
+    1.2127882262364549,
+    9.096430301194564,
+    -2.239135737044574,
+    5.331521590776053,
+    -70.5387051852157
+  ],
+  "fit_frames": [
+    339,
+    354
+  ],
+  "validation_frames": [
+    369,
+    384
+  ],
+  "initial_loss": 0.3178283483189117,
+  "fit_loss": 0.2217035033222242,
+  "validation_before": 0.3625561299625428,
+  "validation_after": 0.27543898414612555,
+  "optimizer_message": "Maximum number of iterations has been exceeded.",
+  "note": "Image-only candidate, not physical calibration. Policy native action->sim and sim state->native use same offset mapping. Fixed prior block layout and dimensions, unchanged motor/friction."
+}

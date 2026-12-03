@@ -1,0 +1,25 @@
+{
+  "through_step": 15901,
+  "training_conflicts": 348,
+  "last_1000": 32,
+  "colors": {
+    "red": {
+      "observed_pairs": 9341,
+      "full_pairs": 1181,
+      "full_updates": 1149,
+      "max_full_pairs": 2
+    },
+    "yellow": {
+      "observed_pairs": 9506,
+      "full_pairs": 1179,
+      "full_updates": 1143,
+      "max_full_pairs": 3
+    },
+    "green": {
+      "observed_pairs": 9444,
+      "full_pairs": 1148,
+      "full_updates": 1112,
+      "max_full_pairs": 2
+    }
+  }
+}

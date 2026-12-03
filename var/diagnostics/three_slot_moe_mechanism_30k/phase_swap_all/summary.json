@@ -1,0 +1,289 @@
+{
+  "final": {
+    "layouts": 25,
+    "conditions": 75,
+    "rollouts": 300,
+    "mean_xy_mm": {
+      "VV": 16.030383246405606,
+      "VM": 15.857715092022048,
+      "MV": 13.567102261411211,
+      "MM": 13.439830196318827
+    },
+    "mean_abs_lateral_mm": {
+      "VV": 12.809417204207767,
+      "VM": 12.770460078309256,
+      "MV": 11.067611573830666,
+      "MM": 10.852765329724228
+    },
+    "placements": [
+      51,
+      55,
+      53,
+      52
+    ],
+    "completions": [
+      47,
+      50,
+      51,
+      50
+    ],
+    "wrong_slot": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "prefix_effect": {
+      "mean": 2.4405829403488095,
+      "layout_median": 0.8292879152904936,
+      "ci95": [
+        -0.11025001729384332,
+        5.80676422033677
+      ],
+      "layouts_moe_better": 17
+    },
+    "suffix_effect": {
+      "mean": 0.14997010973797312,
+      "layout_median": 0.01851457529279858,
+      "ci95": [
+        -0.4244069996014376,
+        0.7199802780765736
+      ],
+      "layouts_moe_better": 13
+    },
+    "native_effect": {
+      "mean": 2.5905530500867813,
+      "layout_median": 1.2424740094023745,
+      "ci95": [
+        -0.18767144562510352,
+        6.07020030935197
+      ],
+      "layouts_moe_better": 16
+    },
+    "prefix_effect_if_late_v": {
+      "mean": 2.4632809849943964,
+      "layout_median": 0.6024997031973077,
+      "ci95": [
+        -0.19172778602340668,
+        5.9101494196353475
+      ],
+      "layouts_moe_better": 16
+    },
+    "prefix_effect_if_late_m": {
+      "mean": 2.417884895703222,
+      "layout_median": 1.0110963999134996,
+      "ci95": [
+        -0.1330671953074584,
+        5.751279031478667
+      ],
+      "layouts_moe_better": 17
+    },
+    "suffix_effect_if_early_v": {
+      "mean": 0.1726681543835602,
+      "layout_median": -0.010436723850437701,
+      "ci95": [
+        -0.579193264417889,
+        0.9414979968190648
+      ],
+      "layouts_moe_better": 11
+    },
+    "suffix_effect_if_early_m": {
+      "mean": 0.127272065092386,
+      "layout_median": 0.31972695625432773,
+      "ci95": [
+        -0.5892524006587797,
+        0.8365982639321786
+      ],
+      "layouts_moe_better": 16
+    },
+    "interaction": {
+      "mean": 0.04539608929117407,
+      "layout_median": -0.09727145511982549,
+      "ci95": [
+        -0.8766307668282765,
+        0.963632205194774
+      ],
+      "layouts_moe_better": 11
+    },
+    "layout_larger_absolute_prefix_effect": 17,
+    "case_larger_absolute_prefix_effect": 55,
+    "prefix_by_task_mm": {
+      "left": 4.340098828784926,
+      "center": 1.3569699684929082,
+      "right": 1.6246800237685923
+    },
+    "suffix_by_task_mm": {
+      "left": -0.05537180454844815,
+      "center": 0.3629597719364186,
+      "right": 0.14232236182594893
+    },
+    "no_layout_10_prefix_gain_mm": 1.1296289810272322,
+    "no_layout_10_suffix_gain_mm": 0.169792818424351,
+    "cut": {
+      "vanilla": {
+        "held": 75,
+        "mean_distance_mm": 13.277878639653373,
+        "median_distance_mm": 11.023672149544362,
+        "within_10mm": 34,
+        "native_replay_mae_mm": 0.04737743465244002,
+        "native_replay_max_mm": 2.0135501962305185,
+        "native_replay_placement_flips": 1,
+        "native_replay_completion_flips": 1
+      },
+      "moe": {
+        "held": 75,
+        "mean_distance_mm": 11.542102709590097,
+        "median_distance_mm": 9.202317219407513,
+        "within_10mm": 40,
+        "native_replay_mae_mm": 0.020684673337979517,
+        "native_replay_max_mm": 1.0017657882507915,
+        "native_replay_placement_flips": 0,
+        "native_replay_completion_flips": 0
+      }
+    }
+  },
+  "dev": {
+    "layouts": 5,
+    "conditions": 15,
+    "rollouts": 60,
+    "mean_xy_mm": {
+      "VV": 28.92397868364946,
+      "VM": 28.526598865589637,
+      "MV": 29.2749772388435,
+      "MM": 28.22654286910883
+    },
+    "mean_abs_lateral_mm": {
+      "VV": 25.092626232310565,
+      "VM": 24.446950439692817,
+      "MV": 27.479802253010703,
+      "MM": 26.052503601643615
+    },
+    "placements": [
+      5,
+      6,
+      5,
+      5
+    ],
+    "completions": [
+      4,
+      4,
+      4,
+      3
+    ],
+    "wrong_slot": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "prefix_effect": {
+      "mean": -0.025471279356612885,
+      "layout_median": -1.188952655737408,
+      "ci95": [
+        -1.833998709087707,
+        2.428914180478008
+      ],
+      "layouts_moe_better": 2
+    },
+    "suffix_effect": {
+      "mean": 0.7229070938972437,
+      "layout_median": 1.2135129804918519,
+      "ci95": [
+        -0.17645808988472397,
+        1.6222722776792113
+      ],
+      "layouts_moe_better": 3
+    },
+    "native_effect": {
+      "mean": 0.6974358145406306,
+      "layout_median": 0.06198171326917823,
+      "ci95": [
+        -1.523776335743992,
+        3.7911681318286687
+      ],
+      "layouts_moe_better": 3
+    },
+    "prefix_effect_if_late_v": {
+      "mean": -0.3509985551940444,
+      "layout_median": -1.855964245625632,
+      "ci95": [
+        -2.3621561770217196,
+        2.2400766076763725
+      ],
+      "layouts_moe_better": 2
+    },
+    "prefix_effect_if_late_m": {
+      "mean": 0.30005599648081827,
+      "layout_median": -0.5219410658491839,
+      "ci95": [
+        -1.3058412411536948,
+        2.581484689738616
+      ],
+      "layouts_moe_better": 2
+    },
+    "suffix_effect_if_early_v": {
+      "mean": 0.3973798180598126,
+      "layout_median": 0.9462595254956945,
+      "ci95": [
+        -0.5881400064873921,
+        1.3163872336669407
+      ],
+      "layouts_moe_better": 3
+    },
+    "suffix_effect_if_early_m": {
+      "mean": 1.0484343697346752,
+      "layout_median": 1.3732104540157926,
+      "ci95": [
+        0.11404636551825573,
+        1.9496685179859263
+      ],
+      "layouts_moe_better": 4
+    },
+    "interaction": {
+      "mean": -0.6510545516748631,
+      "layout_median": -0.31939494704788185,
+      "ci95": [
+        -1.2880852272422996,
+        -0.042868520935987725
+      ],
+      "layouts_moe_better": 1
+    },
+    "layout_larger_absolute_prefix_effect": 4,
+    "case_larger_absolute_prefix_effect": 10,
+    "prefix_by_task_mm": {
+      "left": -0.037882593671195154,
+      "center": -0.41455129380157124,
+      "right": 0.37602004940292755
+    },
+    "suffix_by_task_mm": {
+      "left": 0.43249893486544344,
+      "center": 0.40422088564209757,
+      "right": 1.33200146118419
+    },
+    "no_layout_10_prefix_gain_mm": -0.025471279356612975,
+    "no_layout_10_suffix_gain_mm": 0.7229070938972436,
+    "cut": {
+      "vanilla": {
+        "held": 15,
+        "mean_distance_mm": 27.092997390714878,
+        "median_distance_mm": 28.105762589788586,
+        "within_10mm": 3,
+        "native_replay_mae_mm": 0.38502908002450636,
+        "native_replay_max_mm": 4.541581067304687,
+        "native_replay_placement_flips": 0,
+        "native_replay_completion_flips": 0
+      },
+      "moe": {
+        "held": 15,
+        "mean_distance_mm": 32.60761981871449,
+        "median_distance_mm": 29.145108903123965,
+        "within_10mm": 3,
+        "native_replay_mae_mm": 0.1174662732144128,
+        "native_replay_max_mm": 1.5592186128099996,
+        "native_replay_placement_flips": 0,
+        "native_replay_completion_flips": 0
+      }
+    }
+  },
+  "method": "CUT=210 control steps at 20 Hz, replan 10, horizon 500. Gains are balanced paired contrasts in final block XY error. Positive favors MoE. Bootstrap resamples entire layouts with replacement."
+}

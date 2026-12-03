@@ -1,0 +1,31 @@
+{
+  "models": [
+    "865",
+    "822",
+    "initial_PCGrad",
+    "725",
+    "755_ON",
+    "755_OFF"
+  ],
+  "segments": 227,
+  "contexts_per_model": 4122,
+  "total_contexts": 24732,
+  "all_selected_phase_frames_scored_once_per_model": true,
+  "all_predictions_finite": true,
+  "transport_excluded": true,
+  "task1_excluded": true,
+  "training_seed_count": 1,
+  "held_out": false,
+  "closed_loop": false,
+  "cartesian_position_evaluation": false,
+  "training_controls": {
+    "same_step_sequence": true,
+    "same_color_sequence": true,
+    "same_hil_cadence": true,
+    "same_learning_rates": true,
+    "on_conflict_count": 5046,
+    "off_projection": false,
+    "off_cosine_log_is_placeholder": true
+  },
+  "statistics_sha256": "fd994233317b231458f1de07128d3a29467ad1ce12904d2aa1d1e483ebea4eab"
+}

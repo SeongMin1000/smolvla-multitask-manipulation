@@ -1,0 +1,12 @@
+{
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "prompt": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+  "seeds": [
+    1030,
+    1031,
+    1032
+  ],
+  "states": "identical raw dataset native states in both conditions",
+  "evaluation": "72fresh predictions,12poses x3seeds x2conditions; native first5 MAE and one COMMON baseline FK mapping for both, avoiding calibration-dependent scoring changes. Not dynamic rollout or task success. Historical reused scenes.",
+  "camera_and_appearance": "frozen per-episode before/after; changes joint mapping and pre-pick redblock geometry only. Collision geometry RGB-identical, no effect on static inference."
+}

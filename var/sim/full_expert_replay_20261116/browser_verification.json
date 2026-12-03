@@ -1,0 +1,74 @@
+[
+  {
+    "episode": 353,
+    "videos": [
+      {
+        "time": 20,
+        "duration": 65.8,
+        "rate": 0.25,
+        "error": null
+      },
+      {
+        "time": 20,
+        "duration": 65.8,
+        "rate": 0.25,
+        "error": null
+      },
+      {
+        "time": 20,
+        "duration": 70.8,
+        "rate": 0.25,
+        "error": null
+      }
+    ],
+    "play_and_seek": true
+  },
+  {
+    "episode": 117,
+    "videos": [
+      {
+        "time": 20,
+        "duration": 46.7,
+        "rate": 0.25,
+        "error": null
+      },
+      {
+        "time": 20,
+        "duration": 46.7,
+        "rate": 0.25,
+        "error": null
+      },
+      {
+        "time": 20,
+        "duration": 51.7,
+        "rate": 0.25,
+        "error": null
+      }
+    ],
+    "play_and_seek": true
+  },
+  {
+    "episode": 574,
+    "videos": [
+      {
+        "time": 20,
+        "duration": 58.9,
+        "rate": 0.25,
+        "error": null
+      },
+      {
+        "time": 20,
+        "duration": 58.9,
+        "rate": 0.25,
+        "error": null
+      },
+      {
+        "time": 20,
+        "duration": 63.9,
+        "rate": 0.25,
+        "error": null
+      }
+    ],
+    "play_and_seek": true
+  }
+]

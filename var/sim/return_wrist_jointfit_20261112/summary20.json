@@ -1,0 +1,14 @@
+{
+  "372": {
+    "clearance_time_s": null,
+    "max_tcp_rise_cm": 7.321557022416866,
+    "yellow_max_lift_cm": 0.01633406481407907,
+    "yellow_min_distance_cm": 30.291306311437367
+  },
+  "353": {
+    "clearance_time_s": 1.5333333333333334,
+    "max_tcp_rise_cm": 15.84421977953948,
+    "yellow_max_lift_cm": 5.713890829072761,
+    "yellow_min_distance_cm": 0.1999971923673014
+  }
+}

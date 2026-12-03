@@ -1,0 +1,578 @@
+[
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "red",
+    "seed": 1030,
+    "end_dz_mm": 8.662511919231306,
+    "mask_fraction": 0.336171875
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "red",
+    "seed": 1031,
+    "end_dz_mm": 5.85712999869091,
+    "mask_fraction": 0.336171875
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "red",
+    "seed": 1032,
+    "end_dz_mm": 6.136817800028262,
+    "mask_fraction": 0.336171875
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "gripper",
+    "seed": 1030,
+    "end_dz_mm": 10.18066163971413,
+    "mask_fraction": 0.23841796875
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "gripper",
+    "seed": 1031,
+    "end_dz_mm": 9.365272344357495,
+    "mask_fraction": 0.23841796875
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "gripper",
+    "seed": 1032,
+    "end_dz_mm": 8.427732613773117,
+    "mask_fraction": 0.23841796875
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "background",
+    "seed": 1030,
+    "end_dz_mm": 8.545846333990575,
+    "mask_fraction": 0.42541015625
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "background",
+    "seed": 1031,
+    "end_dz_mm": 5.90017570185223,
+    "mask_fraction": 0.42541015625
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "background",
+    "seed": 1032,
+    "end_dz_mm": 5.272229095603029,
+    "mask_fraction": 0.42541015625
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "red",
+    "seed": 1030,
+    "end_dz_mm": 110.81586174003094,
+    "mask_fraction": 0.33229166666666665
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "red",
+    "seed": 1031,
+    "end_dz_mm": 101.80556150490283,
+    "mask_fraction": 0.33229166666666665
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "red",
+    "seed": 1032,
+    "end_dz_mm": 86.95925734767901,
+    "mask_fraction": 0.33229166666666665
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "gripper",
+    "seed": 1030,
+    "end_dz_mm": 167.48055922408767,
+    "mask_fraction": 0.22996419270833332
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "gripper",
+    "seed": 1031,
+    "end_dz_mm": 161.19537658979382,
+    "mask_fraction": 0.22996419270833332
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "gripper",
+    "seed": 1032,
+    "end_dz_mm": 160.247445507913,
+    "mask_fraction": 0.22996419270833332
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "background",
+    "seed": 1030,
+    "end_dz_mm": 95.90998352868068,
+    "mask_fraction": 0.437744140625
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "background",
+    "seed": 1031,
+    "end_dz_mm": 93.7851892447688,
+    "mask_fraction": 0.437744140625
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "background",
+    "seed": 1032,
+    "end_dz_mm": 73.43010623726035,
+    "mask_fraction": 0.437744140625
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "red",
+    "seed": 1030,
+    "end_dz_mm": 131.96476065903587,
+    "mask_fraction": 0.338837890625
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "red",
+    "seed": 1031,
+    "end_dz_mm": 119.53118267534057,
+    "mask_fraction": 0.338837890625
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "red",
+    "seed": 1032,
+    "end_dz_mm": 112.49363486399281,
+    "mask_fraction": 0.338837890625
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "gripper",
+    "seed": 1030,
+    "end_dz_mm": 176.11857401706422,
+    "mask_fraction": 0.22912109375
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "gripper",
+    "seed": 1031,
+    "end_dz_mm": 172.19926646704138,
+    "mask_fraction": 0.22912109375
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "gripper",
+    "seed": 1032,
+    "end_dz_mm": 170.704696264684,
+    "mask_fraction": 0.22912109375
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "background",
+    "seed": 1030,
+    "end_dz_mm": 87.55470322761118,
+    "mask_fraction": 0.432041015625
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "background",
+    "seed": 1031,
+    "end_dz_mm": 85.14261091146503,
+    "mask_fraction": 0.432041015625
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "background",
+    "seed": 1032,
+    "end_dz_mm": 64.43435101745435,
+    "mask_fraction": 0.432041015625
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "red",
+    "seed": 1030,
+    "end_dz_mm": 138.5374585521571,
+    "mask_fraction": 0.19625325520833334
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "red",
+    "seed": 1031,
+    "end_dz_mm": 141.50873735484933,
+    "mask_fraction": 0.19625325520833334
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "red",
+    "seed": 1032,
+    "end_dz_mm": 140.48776829982322,
+    "mask_fraction": 0.19625325520833334
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "gripper",
+    "seed": 1030,
+    "end_dz_mm": 141.36042237623516,
+    "mask_fraction": 0.23765299479166666
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "gripper",
+    "seed": 1031,
+    "end_dz_mm": 144.49329671846,
+    "mask_fraction": 0.23765299479166666
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "gripper",
+    "seed": 1032,
+    "end_dz_mm": 143.11950289027956,
+    "mask_fraction": 0.23765299479166666
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "background",
+    "seed": 1030,
+    "end_dz_mm": 137.6526550800446,
+    "mask_fraction": 0.56609375
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "background",
+    "seed": 1031,
+    "end_dz_mm": 139.54401819143496,
+    "mask_fraction": 0.56609375
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "background",
+    "seed": 1032,
+    "end_dz_mm": 136.532980039125,
+    "mask_fraction": 0.56609375
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "red",
+    "seed": 1030,
+    "end_dz_mm": 5.717845583700178,
+    "mask_fraction": 0.38257486979166666
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "red",
+    "seed": 1031,
+    "end_dz_mm": 4.829785404399788,
+    "mask_fraction": 0.38257486979166666
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "red",
+    "seed": 1032,
+    "end_dz_mm": 1.8672610854858704,
+    "mask_fraction": 0.38257486979166666
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "gripper",
+    "seed": 1030,
+    "end_dz_mm": 10.689709408487188,
+    "mask_fraction": 0.21668619791666666
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "gripper",
+    "seed": 1031,
+    "end_dz_mm": 9.978182790046954,
+    "mask_fraction": 0.21668619791666666
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "gripper",
+    "seed": 1032,
+    "end_dz_mm": 7.112610024501115,
+    "mask_fraction": 0.21668619791666666
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "background",
+    "seed": 1030,
+    "end_dz_mm": 4.270942266978696,
+    "mask_fraction": 0.4007389322916667
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "background",
+    "seed": 1031,
+    "end_dz_mm": 2.595456969665788,
+    "mask_fraction": 0.4007389322916667
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "background",
+    "seed": 1032,
+    "end_dz_mm": -1.9818951316652942,
+    "mask_fraction": 0.4007389322916667
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "red",
+    "seed": 1030,
+    "end_dz_mm": 15.454060386772932,
+    "mask_fraction": 0.36029947916666666
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "red",
+    "seed": 1031,
+    "end_dz_mm": 24.421208349648843,
+    "mask_fraction": 0.36029947916666666
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "red",
+    "seed": 1032,
+    "end_dz_mm": 19.352269666091352,
+    "mask_fraction": 0.36029947916666666
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "gripper",
+    "seed": 1030,
+    "end_dz_mm": 117.36892534694587,
+    "mask_fraction": 0.213017578125
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "gripper",
+    "seed": 1031,
+    "end_dz_mm": 102.7169326102191,
+    "mask_fraction": 0.213017578125
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "gripper",
+    "seed": 1032,
+    "end_dz_mm": 88.72988778513292,
+    "mask_fraction": 0.213017578125
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "background",
+    "seed": 1030,
+    "end_dz_mm": 2.1299159991027827,
+    "mask_fraction": 0.42668294270833335
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "background",
+    "seed": 1031,
+    "end_dz_mm": 7.984264112096094,
+    "mask_fraction": 0.42668294270833335
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "background",
+    "seed": 1032,
+    "end_dz_mm": -2.860874797535523,
+    "mask_fraction": 0.42668294270833335
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "red",
+    "seed": 1030,
+    "end_dz_mm": 18.555504317641226,
+    "mask_fraction": 0.3441796875
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "red",
+    "seed": 1031,
+    "end_dz_mm": 25.715539523680995,
+    "mask_fraction": 0.3441796875
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "red",
+    "seed": 1032,
+    "end_dz_mm": 20.484164824750803,
+    "mask_fraction": 0.3441796875
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "gripper",
+    "seed": 1030,
+    "end_dz_mm": 136.4696835434393,
+    "mask_fraction": 0.21332356770833333
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "gripper",
+    "seed": 1031,
+    "end_dz_mm": 121.32576312644382,
+    "mask_fraction": 0.21332356770833333
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "gripper",
+    "seed": 1032,
+    "end_dz_mm": 108.77639110614055,
+    "mask_fraction": 0.21332356770833333
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "background",
+    "seed": 1030,
+    "end_dz_mm": 7.041309605342029,
+    "mask_fraction": 0.4424967447916667
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "background",
+    "seed": 1031,
+    "end_dz_mm": 12.585480784906927,
+    "mask_fraction": 0.4424967447916667
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "background",
+    "seed": 1032,
+    "end_dz_mm": -1.1092676202861043,
+    "mask_fraction": 0.4424967447916667
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "red",
+    "seed": 1030,
+    "end_dz_mm": 34.57077531456232,
+    "mask_fraction": 0.23271484375
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "red",
+    "seed": 1031,
+    "end_dz_mm": 40.95611481410116,
+    "mask_fraction": 0.23271484375
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "red",
+    "seed": 1032,
+    "end_dz_mm": 14.229791463707702,
+    "mask_fraction": 0.23271484375
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "gripper",
+    "seed": 1030,
+    "end_dz_mm": -17.23067530546458,
+    "mask_fraction": 0.22285481770833335
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "gripper",
+    "seed": 1031,
+    "end_dz_mm": -12.32428069961239,
+    "mask_fraction": 0.22285481770833335
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "gripper",
+    "seed": 1032,
+    "end_dz_mm": -22.023489644554168,
+    "mask_fraction": 0.22285481770833335
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "background",
+    "seed": 1030,
+    "end_dz_mm": -20.805607948783596,
+    "mask_fraction": 0.5444303385416667
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "background",
+    "seed": 1031,
+    "end_dz_mm": -12.631714074449018,
+    "mask_fraction": 0.5444303385416667
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "background",
+    "seed": 1032,
+    "end_dz_mm": -24.363916686679836,
+    "mask_fraction": 0.5444303385416667
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "finite_physics_steps": 16200,
+  "calls": 2384,
+  "received_chunks": 2382,
+  "strictly_increasing_executed_action_ids": true,
+  "threshold_and_stale_prefix_verified": true,
+  "unchanged_scene_config": true,
+  "tests": "21 passed: async, sync lifecycle, camera editor",
+  "scope": "3fixed-scene flow-noise seeds, not physical success-rate measurement; refresh frequency and execution mode both differ from35-step baseline",
+  "source_sha256": {
+    "src/lerobot/grad_project/simulation/async_policy.py": "e869057631311ac65f652dfe5ed69c0b5033c675b8a44cd07efdf67d07db2d46",
+    "src/lerobot/grad_project/simulation/viewer.py": "72b62887e776c14348b122b7f688de2d233b3d56257996296b4e9a0456ba9a03"
+  }
+}

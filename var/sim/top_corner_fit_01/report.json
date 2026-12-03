@@ -1,0 +1,177 @@
+{
+  "image": "/home/eslab/lerobot/var/sim/so101_rebuild_20261030/clean_ep353_f0_top.png",
+  "input_config": "/home/eslab/lerobot/project/config/simulation/so101_dataset_v1.json",
+  "fixed_fovy": 45.31722385823955,
+  "camera": {
+    "position": [
+      0.4129430364564318,
+      -0.01567573947821816,
+      0.5076550246229442
+    ],
+    "xyaxes": [
+      0.004831264907045996,
+      0.9998233423409542,
+      0.018164332896116825,
+      -0.954924789363268,
+      -0.0007786675687201372,
+      0.2968468297562493
+    ],
+    "fovy": 45.31722385823955,
+    "focal_px": 574.9046095745439,
+    "principal_point": [
+      320.0,
+      240.0
+    ],
+    "opencv_rvec": [
+      2.0533902755207456,
+      2.049137585530872,
+      -0.2920991687468661
+    ],
+    "opencv_tvec": [
+      0.004456718174499548,
+      -0.2436215512480874,
+      0.6075442219473063
+    ]
+  },
+  "points": [
+    {
+      "label": "target_rear_left",
+      "xyz_m": [
+        0.22763528778157827,
+        -0.1052686426017843,
+        0
+      ],
+      "use_for_fit": true,
+      "pixel": [
+        217,
+        211
+      ],
+      "before_pixel": [
+        234.20673528455723,
+        222.1616845392603
+      ],
+      "after_pixel": [
+        213.46850178924424,
+        211.8651684359698
+      ],
+      "before_error_px": 20.509874229423964,
+      "after_error_px": 3.6359312473105883
+    },
+    {
+      "label": "target_rear_right",
+      "xyz_m": [
+        0.22763528778157827,
+        0.09473135739821571,
+        0
+      ],
+      "use_for_fit": true,
+      "pixel": [
+        422,
+        211
+      ],
+      "before_pixel": [
+        405.7932647154429,
+        222.1616845392604
+      ],
+      "after_pixel": [
+        426.40580992660966,
+        212.22548491756885
+      ],
+      "before_error_px": 19.678451929399145,
+      "after_error_px": 4.573070565014384
+    },
+    {
+      "label": "target_front_right",
+      "xyz_m": [
+        0.32763528778157824,
+        0.09473135739821571,
+        0
+      ],
+      "use_for_fit": true,
+      "pixel": [
+        434,
+        319
+      ],
+      "before_pixel": [
+        412.7030682095462,
+        301.0362488640154
+      ],
+      "after_pixel": [
+        433.1156566060383,
+        317.823974303883
+      ],
+      "before_error_px": 27.861364980252304,
+      "after_error_px": 1.4714277679760939
+    },
+    {
+      "label": "target_front_left",
+      "xyz_m": [
+        0.32763528778157824,
+        -0.1052686426017843,
+        0
+      ],
+      "use_for_fit": true,
+      "pixel": [
+        207,
+        319
+      ],
+      "before_pixel": [
+        227.29693179045398,
+        301.0362488640153
+      ],
+      "after_pixel": [
+        207.79455476088185,
+        318.22287577183056
+      ],
+      "before_error_px": 27.104645265746107,
+      "after_error_px": 1.111413214807151
+    },
+    {
+      "label": "paper_rear_left",
+      "xyz_m": [
+        -0.022364712218421734,
+        -0.4027686426017843,
+        0.0001
+      ],
+      "use_for_fit": false,
+      "pixel": [
+        19,
+        65
+      ],
+      "before_pixel": [
+        32.50677216945536,
+        68.2821673907614
+      ],
+      "after_pixel": [
+        -57.58100922273189,
+        -11.490157059474711
+      ],
+      "before_error_px": 13.899838747933423,
+      "after_error_px": 108.23767874707613
+    },
+    {
+      "label": "paper_rear_right",
+      "xyz_m": [
+        -0.022364712218421734,
+        0.39223135739821574,
+        0.0001
+      ],
+      "use_for_fit": false,
+      "pixel": [
+        609,
+        71
+      ],
+      "before_pixel": [
+        607.4932278305448,
+        68.28216739076166
+      ],
+      "after_pixel": [
+        686.812896481558,
+        -4.875646342785927
+      ],
+      "before_error_px": 3.107567611892619,
+      "after_error_px": 108.6828439395344
+    }
+  ],
+  "limitations": "Fixed intrinsics/distortion0; assumes correct landmark XYZ and paper/target registration. Fit points are not independent validation."
+}

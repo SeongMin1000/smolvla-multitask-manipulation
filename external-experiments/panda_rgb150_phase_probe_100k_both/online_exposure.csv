@@ -1,0 +1,17 @@
+model,first,last,criterion,present,updates,negative,percent
+expert,1,100000,input_during_descent,False,19307,1653,8.562
+expert,1,100000,input_during_descent,True,80693,7438,9.218
+expert,1,100000,full_chunk_inside_descent_and_settle,False,79695,7227,9.068
+expert,1,100000,full_chunk_inside_descent_and_settle,True,20305,1864,9.18
+expert,90001,100000,input_during_descent,False,1960,350,17.857
+expert,90001,100000,input_during_descent,True,8040,1514,18.831
+expert,90001,100000,full_chunk_inside_descent_and_settle,False,7950,1480,18.616
+expert,90001,100000,full_chunk_inside_descent_and_settle,True,2050,384,18.732
+full,1,100000,input_during_descent,False,19307,966,5.003
+full,1,100000,input_during_descent,True,80693,4621,5.727
+full,1,100000,full_chunk_inside_descent_and_settle,False,79695,4286,5.378
+full,1,100000,full_chunk_inside_descent_and_settle,True,20305,1301,6.407
+full,90001,100000,input_during_descent,False,1960,172,8.776
+full,90001,100000,input_during_descent,True,8040,859,10.684
+full,90001,100000,full_chunk_inside_descent_and_settle,False,7950,782,9.836
+full,90001,100000,full_chunk_inside_descent_and_settle,True,2050,249,12.146

@@ -1,0 +1,505 @@
+{
+  "before": {
+    "position": [
+      -0.010890695692535953,
+      0.047514337969578276,
+      -0.03051683844358668
+    ],
+    "xyaxes": [
+      0.9948700196163156,
+      0.005803563323560329,
+      0.10099486482678934,
+      0.06314031148087715,
+      0.7443912032947476,
+      -0.6647518616171719
+    ],
+    "fovy": 40.13872784359762,
+    "calibration_status": "24recorded views;3fit episodes/3geometry-check episodes;robot/object/background mask fit with CAD held pose;not independently measured"
+  },
+  "candidate": {
+    "position": [
+      -0.020371970947464832,
+      0.08878405536422647,
+      0.1903061462117437
+    ],
+    "xyaxes": [
+      0.9633791052897133,
+      0.26776086392518245,
+      -0.014311507301179326,
+      -0.24213548050327632,
+      0.8457695410590997,
+      -0.4754411556629562
+    ],
+    "fovy": 24.616031634879796,
+    "focal_px": 1099.9999999988966,
+    "principal_point": [
+      320.0,
+      240.0
+    ],
+    "opencv_rvec": [
+      -2.622879767860123,
+      -0.36255805283519627,
+      -0.0717362337894591
+    ],
+    "opencv_tvec": [
+      -0.001423396421781134,
+      -0.01045574735174422,
+      0.21071949663738024
+    ],
+    "calibration_status": "Image/CAD wrist extrinsic fit to manually identified measured target corners at observe poses. No policy outputs/rewards in fitting. Not a physical camera calibration; verify other wrist poses."
+  },
+  "fit_episodes": [
+    0,
+    353
+  ],
+  "check_episodes": [
+    20,
+    400
+  ],
+  "fit_corner_mean_px_before": 92.39914559052737,
+  "fit_corner_mean_px_after": 22.865207167579534,
+  "check_corner_mean_px_before": 93.3598842431656,
+  "check_corner_mean_px_after": 17.373591167364058,
+  "rows": [
+    {
+      "episode": 0,
+      "id": 0,
+      "local_xyz": [
+        0.11686379804214707,
+        -0.12434529166154942,
+        -0.2704971620785558
+      ],
+      "pixel": [
+        467,
+        229
+      ],
+      "fit": true,
+      "before_error_px": 105.61606305943064,
+      "after_error_px": 26.08425766203993
+    },
+    {
+      "episode": 0,
+      "id": 1,
+      "local_xyz": [
+        -0.08175896446702176,
+        -0.14766318957227964,
+        -0.26820067557713817
+      ],
+      "pixel": [
+        64,
+        171
+      ],
+      "fit": true,
+      "before_error_px": 69.37338516595466,
+      "after_error_px": 4.543160461604401
+    },
+    {
+      "episode": 0,
+      "id": 2,
+      "local_xyz": [
+        -0.08884169771016436,
+        -0.09571891367203432,
+        -0.3533571614781293
+      ],
+      "pixel": [
+        106,
+        6
+      ],
+      "fit": true,
+      "before_error_px": 28.98278275469126,
+      "after_error_px": 1.9276446403895788
+    },
+    {
+      "episode": 0,
+      "id": 3,
+      "local_xyz": [
+        0.10978106479900447,
+        -0.07240101576130412,
+        -0.3556536479795469
+      ],
+      "pixel": [
+        467,
+        65
+      ],
+      "fit": true,
+      "before_error_px": 95.84392476353554,
+      "after_error_px": 26.96395283981475
+    },
+    {
+      "episode": 0,
+      "id": 4,
+      "local_xyz": [
+        0.1381426209416925,
+        -0.1324023570505255,
+        -0.25369551354849934
+      ],
+      "pixel": [
+        504,
+        267
+      ],
+      "fit": true,
+      "before_error_px": 121.48719142972173,
+      "after_error_px": 31.20798078201564
+    },
+    {
+      "episode": 0,
+      "id": 5,
+      "local_xyz": [
+        -0.1002046940693101,
+        -0.16038383454340174,
+        -0.2509397297467982
+      ],
+      "pixel": [
+        10,
+        202
+      ],
+      "fit": true,
+      "before_error_px": 91.22962775136843,
+      "after_error_px": 5.120388579743593
+    },
+    {
+      "episode": 0,
+      "id": 7,
+      "local_xyz": [
+        0.12822679440129284,
+        -0.05968037079018202,
+        -0.3729145938098869
+      ],
+      "pixel": [
+        498,
+        42
+      ],
+      "fit": true,
+      "before_error_px": 110.73300898446388,
+      "after_error_px": 33.15791880539352
+    },
+    {
+      "episode": 353,
+      "id": 0,
+      "local_xyz": [
+        0.12087960822016633,
+        -0.1237055937151839,
+        -0.26865933005549947
+      ],
+      "pixel": [
+        514,
+        236
+      ],
+      "fit": true,
+      "before_error_px": 89.67260698270564,
+      "after_error_px": 12.973037621914562
+    },
+    {
+      "episode": 353,
+      "id": 1,
+      "local_xyz": [
+        -0.07800250906442188,
+        -0.14477836621199505,
+        -0.2700164165291778
+      ],
+      "pixel": [
+        110,
+        132
+      ],
+      "fit": true,
+      "before_error_px": 82.58199608213067,
+      "after_error_px": 44.99995589588765
+    },
+    {
+      "episode": 353,
+      "id": 3,
+      "local_xyz": [
+        0.11587448960115365,
+        -0.0710043453042333,
+        -0.3534975714536856
+      ],
+      "pixel": [
+        535,
+        55
+      ],
+      "fit": true,
+      "before_error_px": 89.09256499104838,
+      "after_error_px": 30.169972330191907
+    },
+    {
+      "episode": 353,
+      "id": 4,
+      "local_xyz": [
+        0.1417688436724277,
+        -0.1321385661476929,
+        -0.25155597312849437
+      ],
+      "pixel": [
+        549,
+        276
+      ],
+      "fit": true,
+      "before_error_px": 103.56334846377689,
+      "after_error_px": 5.900749281011201
+    },
+    {
+      "episode": 353,
+      "id": 5,
+      "local_xyz": [
+        -0.09688969706907814,
+        -0.15742589314386632,
+        -0.2531844768969083
+      ],
+      "pixel": [
+        54,
+        158
+      ],
+      "fit": true,
+      "before_error_px": 106.63578157395071,
+      "after_error_px": 46.269327201778076
+    },
+    {
+      "episode": 353,
+      "id": 7,
+      "local_xyz": [
+        0.13476167760580995,
+        -0.05835681837236206,
+        -0.370329511085955
+      ],
+      "pixel": [
+        571,
+        33
+      ],
+      "fit": true,
+      "before_error_px": 106.37661067407753,
+      "after_error_px": 27.929347076749114
+    },
+    {
+      "episode": 20,
+      "id": 0,
+      "local_xyz": [
+        0.12065496913589123,
+        -0.12430087153769774,
+        -0.2688131564721883
+      ],
+      "pixel": [
+        479,
+        232
+      ],
+      "fit": false,
+      "before_error_px": 104.7830119695741,
+      "after_error_px": 22.15151814402063
+    },
+    {
+      "episode": 20,
+      "id": 1,
+      "local_xyz": [
+        -0.07821137043852792,
+        -0.14553701633763697,
+        -0.2699109443879044
+      ],
+      "pixel": [
+        82,
+        166
+      ],
+      "fit": false,
+      "before_error_px": 61.550349020492824,
+      "after_error_px": 5.217179722681389
+    },
+    {
+      "episode": 20,
+      "id": 2,
+      "local_xyz": [
+        -0.08335479121518408,
+        -0.09298144419830544,
+        -0.3548312426670661
+      ],
+      "pixel": [
+        126,
+        6
+      ],
+      "fit": false,
+      "before_error_px": 27.304383575570235,
+      "after_error_px": 8.319112915336541
+    },
+    {
+      "episode": 20,
+      "id": 3,
+      "local_xyz": [
+        0.11551154835923508,
+        -0.07174529939836623,
+        -0.35373345475135
+      ],
+      "pixel": [
+        484,
+        70
+      ],
+      "fit": false,
+      "before_error_px": 99.94155835785789,
+      "after_error_px": 21.665393683224416
+    },
+    {
+      "episode": 20,
+      "id": 4,
+      "local_xyz": [
+        0.14157028724866438,
+        -0.13268837148557014,
+        -0.2517193180247843
+      ],
+      "pixel": [
+        517,
+        271
+      ],
+      "fit": false,
+      "before_error_px": 119.30985996509007,
+      "after_error_px": 25.739450246391627
+    },
+    {
+      "episode": 20,
+      "id": 5,
+      "local_xyz": [
+        -0.0970693202406386,
+        -0.15817174524549718,
+        -0.2530366635236437
+      ],
+      "pixel": [
+        27,
+        195
+      ],
+      "fit": false,
+      "before_error_px": 84.68257764943672,
+      "after_error_px": 4.008271720456394
+    },
+    {
+      "episode": 20,
+      "id": 7,
+      "local_xyz": [
+        0.13436949816134577,
+        -0.05911057049050599,
+        -0.3706077356156108
+      ],
+      "pixel": [
+        516,
+        45
+      ],
+      "fit": false,
+      "before_error_px": 112.84827053519147,
+      "after_error_px": 27.180513196889006
+    },
+    {
+      "episode": 400,
+      "id": 0,
+      "local_xyz": [
+        0.12064969688403653,
+        -0.12161991798626946,
+        -0.26881298584110797
+      ],
+      "pixel": [
+        479,
+        223
+      ],
+      "fit": false,
+      "before_error_px": 102.79837072734325,
+      "after_error_px": 24.403987885475583
+    },
+    {
+      "episode": 400,
+      "id": 1,
+      "local_xyz": [
+        -0.07823401126966766,
+        -0.1426782590137478,
+        -0.2701609117302818
+      ],
+      "pixel": [
+        80,
+        153
+      ],
+      "fit": false,
+      "before_error_px": 68.42516287335806,
+      "after_error_px": 6.375623515884946
+    },
+    {
+      "episode": 400,
+      "id": 3,
+      "local_xyz": [
+        0.11554507154613547,
+        -0.06801600063475191,
+        -0.35307782337570087
+      ],
+      "pixel": [
+        491,
+        65
+      ],
+      "fit": false,
+      "before_error_px": 101.15834729169752,
+      "after_error_px": 17.829803501144944
+    },
+    {
+      "episode": 400,
+      "id": 4,
+      "local_xyz": [
+        0.14155899276698716,
+        -0.13023486735382514,
+        -0.25182522574527194
+      ],
+      "pixel": [
+        513,
+        262
+      ],
+      "fit": false,
+      "before_error_px": 120.48904793002872,
+      "after_error_px": 32.44401211388194
+    },
+    {
+      "episode": 400,
+      "id": 5,
+      "local_xyz": [
+        -0.09710145701745786,
+        -0.15550487658679918,
+        -0.2534427368122805
+      ],
+      "pixel": [
+        25,
+        182
+      ],
+      "fit": false,
+      "before_error_px": 91.70703117021607,
+      "after_error_px": 7.003271159373112
+    },
+    {
+      "episode": 400,
+      "id": 7,
+      "local_xyz": [
+        0.13441251729392567,
+        -0.055189383061700535,
+        -0.36979599829370213
+      ],
+      "pixel": [
+        524,
+        44
+      ],
+      "fit": false,
+      "before_error_px": 118.68052409529572,
+      "after_error_px": 23.51854737097224
+    }
+  ],
+  "scope": "Image/CAD wrist extrinsic fit to manually identified measured target corners at observe poses. No policy outputs/rewards in fitting. Not a physical camera calibration; verify other wrist poses.",
+  "silhouette_diagnostics": [
+    {
+      "episode": 0,
+      "before_purple_IoU": 0.40594137217404974,
+      "after_purple_IoU": 0.24327716336881616
+    },
+    {
+      "episode": 353,
+      "before_purple_IoU": 0.6236559139784946,
+      "after_purple_IoU": 0.1847785759033653
+    },
+    {
+      "episode": 20,
+      "before_purple_IoU": 0.5211743055328695,
+      "after_purple_IoU": 0.17852761481373514
+    },
+    {
+      "episode": 400,
+      "before_purple_IoU": 0.6636923562855338,
+      "after_purple_IoU": 0.18112373855572822
+    }
+  ],
+  "disposition": "Rejected for default: target-corner error improved but gripper silhouette correspondence worsened. No policy trial of this camera-only candidate."
+}

@@ -1,0 +1,211 @@
+{
+  "scope": "Requested wrist-release calibration trials. No improvement in native closed-loop task progression; original config retained.",
+  "dataset": {
+    "fit_episodes": [
+      0,
+      20,
+      353
+    ],
+    "check_episodes": [
+      372,
+      415
+    ],
+    "frames_per_episode": 4,
+    "source": "Original865data",
+    "important_invalid_pair": "ep372red loses physical grip during transport before opening; synthetic absence of red cannot be interpreted as a pure camera error."
+  },
+  "color_fit": {
+    "fit_RGB_RMSE_before": 34.18166706929848,
+    "fit_RGB_RMSE_after": 13.266379484196607,
+    "check_RGB_RMSE_before": 31.57873757240252,
+    "check_RGB_RMSE_after": 13.129072664680397,
+    "native_release_output_effect": "Negligible; no deployment."
+  },
+  "geometry_fit": {
+    "before_fit": {
+      "score": 1.3826102974177308,
+      "red_error": 0.8487310041423551,
+      "hand_error": 0.6155075146112592
+    },
+    "after_fit": {
+      "score": 1.093649540388422,
+      "red_error": 0.7689792616955157,
+      "hand_error": 0.4398614965083976
+    },
+    "before_check": {
+      "score": 1.5519886606822422,
+      "red_error": 1.6808603760857679,
+      "hand_error": 0.34031808609369857
+    },
+    "after_check": {
+      "score": 1.6323118846388303,
+      "red_error": 1.6569491441904156,
+      "hand_error": 0.4113295858630074
+    },
+    "parameters": [
+      0.008184627345604526,
+      0.012815190394072952,
+      0.0009358617866500876,
+      -0.09481368918487203,
+      0.07106303250121922,
+      0.1599748765217126,
+      41.406050141059744
+    ],
+    "status": "Fit appearance improved but mixed check appearance worsened; no default adoption."
+  },
+  "paired_static_gripper_first15_means": {
+    "ep353_f315": {
+      "real_both": 45.67315483093262,
+      "baseline_sim": 28.69750690460205,
+      "color_only": 28.787086486816406,
+      "geometry": 29.49223232269287,
+      "combined": 29.29745578765869
+    },
+    "ep372_f343": {
+      "real_both": 44.29971885681152,
+      "baseline_sim": 30.560707092285156,
+      "color_only": 30.569830894470215,
+      "geometry": 31.14569854736328,
+      "combined": 30.878225326538086
+    },
+    "ep415_f307": {
+      "real_both": 50.744516372680664,
+      "baseline_sim": 28.713112831115723,
+      "color_only": 28.744887351989746,
+      "geometry": 28.574763298034668,
+      "combined": 28.44505786895752
+    }
+  },
+  "native865_closed_loop": {
+    "task": 2,
+    "seeds": [
+      1030,
+      1031,
+      1032
+    ],
+    "seconds_each": 180,
+    "baseline_seed1030_reused_from": "var/sim/release_diagnosis_80cm_20261102/trace.json",
+    "runs": [
+      {
+        "case": "baseline",
+        "seed": 1031,
+        "lifted": 1,
+        "released_inside_goal_proxies": 1,
+        "max_stable_color_contact_chain": 1
+      },
+      {
+        "case": "baseline",
+        "seed": 1032,
+        "lifted": 1,
+        "released_inside_goal_proxies": 1,
+        "max_stable_color_contact_chain": 1
+      },
+      {
+        "case": "geometry",
+        "seed": 1030,
+        "lifted": 1,
+        "released_inside_goal_proxies": 1,
+        "max_stable_color_contact_chain": 1
+      },
+      {
+        "case": "geometry",
+        "seed": 1031,
+        "lifted": 1,
+        "released_inside_goal_proxies": 1,
+        "max_stable_color_contact_chain": 1
+      },
+      {
+        "case": "geometry",
+        "seed": 1032,
+        "lifted": 1,
+        "released_inside_goal_proxies": 1,
+        "max_stable_color_contact_chain": 1
+      }
+    ],
+    "result": "Both baseline and new wrist geometry stay at red, no2block stable color-contact stack or5block completion. Broad goal release proxy does not mean correct placement/stacking."
+  },
+  "contact_trials": {
+    "count": 8,
+    "method": "Kp40/80 x impratio10/100 x noslip3/10, fit-only first-red replay; camera/first5offsets fixed.",
+    "best_fit_red_IoU": 0.4634511635024674,
+    "baseline_fit_red_IoU": 0.39189130330553673,
+    "status": "Exploratory image correspondence only; no held-out/native confirmation, not adopted."
+  },
+  "jaw_zero_trials": {
+    "count": 5,
+    "method": "CAD jawzero delta[-.10,-.05,0,.05,.10]rad with corresponding range shifted; all other inputs fixed.",
+    "result": "Small hand-mask/recorded-state error changes, no substantial red geometry alignment improvement; not adopted."
+  },
+  "transport_counterfactual": {
+    "episode": 372,
+    "close": 150,
+    "opening35": 343,
+    "method": "DIAGNOSTIC ONLY: modified gripper command0 during carry in second case, all original first5 commands and physics unchanged. Not a native policy evaluation or deployable fix. No attachments/state resets.",
+    "rows": [
+      {
+        "case": "original_commands",
+        "at230_red": [
+          0.01952731097000445,
+          -0.3282215073036096,
+          0.009938798431974852
+        ],
+        "at343_red": [
+          0.019527310970008423,
+          -0.32822150730361305,
+          0.009938798431985377
+        ],
+        "last_red": [
+          0.019527310970008423,
+          -0.32822150730361305,
+          0.009938798431985377
+        ]
+      },
+      {
+        "case": "counterfactual_hold_closed",
+        "at230_red": [
+          0.15291667953518376,
+          -0.29579627881215703,
+          0.09459998176226377
+        ],
+        "at343_red": [
+          0.28206371938012964,
+          0.00851326682698917,
+          0.01673231241471635
+        ],
+        "last_red": [
+          0.2773465748787867,
+          0.008468045646156263,
+          0.009938798431985377
+        ]
+      }
+    ]
+  },
+  "supported_diagnosis": "Image-source tests show visual mismatch affects opening, but camera/color-only calibration did not solve it. In one successful real demonstration, baseline sim pinches a different configuration (jaw around16vsreal21), then original carry target21loosens and drops the block; keepingjaw0in transport preservesdelivery. Thus at least this simulation evidence requires grasp/contact/mapping correction before pure camera fitting. Does not uniquely identify zero offset versus collision geometry or object registration, nor explain every native failure.",
+  "next_specific_target": "Match block pose and two-finger contact to actual recorded pickups, including correct blocked-jaw feedback and retention during recorded partial-opening carry commands; then validate release without modified commands.",
+  "artifacts": {
+    "image_comparison": "opening_comparison.jpg",
+    "transport_control": "transport_control/comparison.jpg",
+    "camera_fit": "geometry_fit.json",
+    "color_fit": "color_fit.json",
+    "static_predictions": [
+      "color_probe.json",
+      "geometry_probe.json"
+    ],
+    "native_runs": "closed_loop/results.json"
+  },
+  "verification": {
+    "baseline_source_json_semantically_identical": true,
+    "baseline_source_exact_bytes_unchanged_from_previous_diagnosis": true,
+    "baseline_source_sha256": "dc4571b448beca034f86467aedd0c79f33d9823a1087af184613f57cda4c96eb",
+    "active_project_config_unchanged": true,
+    "new_policy_or_environment_source_changes": false,
+    "new_model_training": false,
+    "new_source_scripts": false,
+    "finite_static_chunks": 200,
+    "finite_closed_loop_runs": 5,
+    "closed_loop_steps_each": 5400,
+    "physics_mapping_unchanged_in_camera_comparison": true,
+    "counterfactual_caveat": "Modified gripper command during replay only, explicitly diagnostic; not native policy/model success.",
+    "counterfactual_first5_commands_exact": true
+  }
+}

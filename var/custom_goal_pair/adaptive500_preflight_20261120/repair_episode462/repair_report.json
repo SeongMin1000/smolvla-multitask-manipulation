@@ -1,0 +1,14 @@
+{
+  "episode_index": 462,
+  "source": "/mnt/sda1/lerobot_experiments/panda_adaptive_fixedhover_500ep_20261119/slot_ep0233_attempt001.hdf5",
+  "video": "/home/eslab/lerobot/var/custom_goal_pair/lerobot_adaptive500_20fps/videos/observation.images.camera2/chunk-000/file-462.mp4",
+  "old_frames": 2406,
+  "new_frames": 2407,
+  "max_rgb_error": 2,
+  "timestamps_pass": true,
+  "all_repaired_video_pixels_checked": true,
+  "metadata_duration_and_camera_stats_rebuilt": true,
+  "raw_unchanged": true,
+  "reason": "Streaming encoder queue overflow dropped one frame",
+  "backup": "/home/eslab/lerobot/var/custom_goal_pair/adaptive500_preflight_20261120/repair_episode462"
+}

@@ -1,0 +1,32 @@
+{
+  "checkpoint_step": 7500,
+  "replay_steps": 10,
+  "replay_matches_original_rounded_logs": true,
+  "actual_query_update_formula_max_abs_error": 0.0,
+  "conflict_probe_count": 4,
+  "gradient_angle_conflicts": {
+    "min": 0.046629080346344394,
+    "p25": 1.341955570838278,
+    "median": 2.8204291444901033,
+    "p75": 3.906799784229671,
+    "p95": 4.002013935233799,
+    "max": 4.025817472984831
+  },
+  "adam_update_angle_conflicts": {
+    "min": 0.65612229836543,
+    "p25": 1.0686700147306467,
+    "median": 2.465618267924985,
+    "p75": 4.02144120676974,
+    "p95": 4.732778625422912,
+    "max": 4.910612980086206
+  },
+  "adam_update_relative_difference_conflicts": {
+    "min": 0.011773922763536945,
+    "p25": 0.020283989549075145,
+    "median": 0.045287402763246644,
+    "p75": 0.07518652016633634,
+    "p95": 0.09374426364817054,
+    "max": 0.0983836995186291
+  },
+  "note": "Ten sequential steps replayed on an in-memory ON-path copy. Counterfactual OFF update uses the same current ON weights/moments, not the independently trained OFF trajectory. This is a local mechanism diagnostic, not a generalization or performance test."
+}

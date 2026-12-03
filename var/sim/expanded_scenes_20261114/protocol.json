@@ -1,0 +1,31 @@
+{
+  "episodes": [
+    365,
+    389,
+    411,
+    435,
+    459,
+    483,
+    507,
+    531
+  ],
+  "selection": "Eight predeclared regularly spaced Task2 episodes; no outcome based filtering. All five blocks detected at frame0.",
+  "seed": 1030,
+  "seconds": 35,
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "calibration": "Frozen ep353 current and cumulative scene for all new episodes. Native initial observation state; block XY/yaw estimated from initial Top bounding rectangles and known40x40x20mm cuboids. Not independently measured 3D ground truth. No per-episode camera, joint, contact or appearance optimization.",
+  "comparison": "Actual human/hybrid demonstration vs recorded action replay vs closed-loop865. Task2 only; first35s, not five-stack success. Old353/372 use their previous per-episode calibration.",
+  "runtime": {
+    "chunk": 50,
+    "remaining_threshold": 0.2,
+    "assumed_latency_ms": 120,
+    "fps": 30
+  },
+  "defaults_changed": false,
+  "initial_detection_manual_roi_review": {
+    "411": "Blue block ROI x280:345 y280:350; reject blue background object",
+    "435": "Blue block ROI x105:175 y170:240; reject blue background object",
+    "483": "Wood block ROI x80:155 y315:390; reject yellow block ambiguity"
+  },
+  "manual_review_timing": "All corrections use initial actual image only, completed before any policy result."
+}

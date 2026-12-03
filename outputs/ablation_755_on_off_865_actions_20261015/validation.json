@@ -1,0 +1,16 @@
+{
+  "models": [
+    "865",
+    "755_ON",
+    "755_OFF"
+  ],
+  "chunks_per_model": 2580,
+  "total_chunks": 7740,
+  "paired_contexts_and_seeds_identical": true,
+  "all_predictions_finite": true,
+  "statistics_code_sha256": "f23e0245c3c277726d4e608f0bcb1452570f8c9d86cf327f0d46eb81087f9491",
+  "confidence_interval": "5000 paired physical-episode bootstrap draws; Clean colors clustered by physical episode; branch color-stratified.",
+  "training_seed_count": 1,
+  "held_out": false,
+  "closed_loop": false
+}

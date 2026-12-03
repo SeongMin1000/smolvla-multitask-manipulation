@@ -1,0 +1,120 @@
+{
+  "real": {
+    "episodes": 30,
+    "contexts": 150,
+    "mean_equal_color_mm": {
+      "single": 1.452505274050249,
+      "joint": 1.0195642524071058,
+      "difference": -0.432941021643143,
+      "prompt_delta": 8.83585380325316,
+      "single_resid_inward_mm": 0.6511114453255626,
+      "joint_resid_inward_mm": 0.5653893165084897
+    },
+    "raw_counts": {
+      "joint": {
+        "inward_ge10": 8,
+        "inward_ge20": 0,
+        "nearer_stack_than_demo_release": 0
+      },
+      "single": {
+        "inward_ge10": 28,
+        "inward_ge20": 5,
+        "nearer_stack_than_demo_release": 2
+      }
+    },
+    "switched_prompt_more_stackward": 117
+  },
+  "added": {
+    "episodes": 120,
+    "contexts": 120,
+    "mean_equal_color_mm": {
+      "single": 10.65619361060152,
+      "joint": 22.89752897996771,
+      "difference": 12.241335369366185,
+      "prompt_delta": -8.592495750234184,
+      "single_resid_inward_mm": 8.647425833277335,
+      "joint_resid_inward_mm": 19.07617053909776
+    },
+    "raw_counts": {
+      "joint": {
+        "inward_ge10": 103,
+        "inward_ge20": 62,
+        "nearer_stack_than_demo_release": 21
+      },
+      "single": {
+        "inward_ge10": 66,
+        "inward_ge20": 25,
+        "nearer_stack_than_demo_release": 8
+      }
+    },
+    "switched_prompt_more_stackward": 14
+  },
+  "swaps": {
+    "pairs": 29,
+    "counts": {
+      "Blue": 6,
+      "Green": 5,
+      "Red": 7,
+      "Wood": 3,
+      "Yellow": 8
+    },
+    "pair_means": {
+      "change_mm": 13.727091800721537,
+      "top_mm": 3.8332072719682957,
+      "wrist_mm": 10.081754793148377,
+      "state_mm": -0.18787026439513274,
+      "tip_gap_mm": 12.876387931388287,
+      "joint_rms_deg": 3.7934289655172413
+    },
+    "wrist_positive": 26
+  },
+  "height": {
+    "0": {
+      "n": 5,
+      "released": 5,
+      "strict_slot": 5,
+      "within_20mm_slot": 5,
+      "within_20mm_stack": 0,
+      "mean_inward_mm": 1.1050395305999032,
+      "median_measured_offset_in_hand_mm": null
+    },
+    "25": {
+      "n": 5,
+      "released": 5,
+      "strict_slot": 4,
+      "within_20mm_slot": 4,
+      "within_20mm_stack": 0,
+      "mean_inward_mm": 22.07029337124868,
+      "median_measured_offset_in_hand_mm": null
+    }
+  },
+  "grasp": {
+    "-6": {
+      "n": 5,
+      "released": 5,
+      "strict_slot": 0,
+      "within_20mm_slot": 5,
+      "within_20mm_stack": 0,
+      "mean_inward_mm": 4.418681164288089,
+      "median_measured_offset_in_hand_mm": 5.745463715483918
+    },
+    "0": {
+      "n": 5,
+      "released": 5,
+      "strict_slot": 5,
+      "within_20mm_slot": 5,
+      "within_20mm_stack": 0,
+      "mean_inward_mm": 1.3570690671358154,
+      "median_measured_offset_in_hand_mm": 0.0
+    },
+    "6": {
+      "n": 5,
+      "released": 3,
+      "strict_slot": 1,
+      "within_20mm_slot": 5,
+      "within_20mm_stack": 0,
+      "mean_inward_mm": -0.6576753040269017,
+      "median_measured_offset_in_hand_mm": 5.741246663802483
+    }
+  }
+}

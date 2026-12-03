@@ -1,0 +1,31 @@
+{
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "prompts": [
+    "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position.",
+    "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block."
+  ],
+  "layout_seed": 20261115,
+  "policy_noise_seed": 1030,
+  "seconds": 90,
+  "control_hz": 30,
+  "video_hz": 10,
+  "chunk": 50,
+  "remaining_threshold": 0.2,
+  "latency_ms_assumed": 120,
+  "queue": "latest_only",
+  "gripper_block_friction": 0.5,
+  "calibration": "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113",
+  "reach_screen": "Conservative radius <=335mm; pad-center position IK <=2mm within joint limits. Not collision-free path validation.",
+  "initial_visibility": "All 8 block corners project inside Top with 12px margin; occlusion not excluded.",
+  "task1_slots": "Not scored: prior color slot coordinates are not independently calibrated.",
+  "evaluation": "90-second simulation diagnostic, not official 180/300-second physical evaluation.",
+  "source_sha256": {
+    "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113/ep353/scene.xml": "4ebafcc63b03649a57cb09ad56e9bf982f96ce0ec940cfa26b9739c10c92c5e0",
+    "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113/ep353/config.json": "e869140900921d3fcdf98f39a55b5c674d810c295bd0db5a2fd7a113901b6806",
+    "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113/wrist_response.json": "5beb079dea5ce6d726bf0de626a2e042b407b6b7ec186f6a1a82cd1bf4821084",
+    "/home/eslab/lerobot/src/lerobot/grad_project/simulation/random_task_rollouts.py": "2c520fbf5c8c7f7e93767469f788ee68f1a3953a67533f0f27b830bd9bda92d6",
+    "/home/eslab/lerobot/src/lerobot/grad_project/simulation/async_policy.py": "e869057631311ac65f652dfe5ed69c0b5033c675b8a44cd07efdf67d07db2d46",
+    "/home/eslab/lerobot/src/lerobot/grad_project/simulation/live_policy.py": "b234b222a4f093e979a59986fbd95e183897eeb602458a0ed85d1b27d8511744"
+  },
+  "cases_sha256": "d1c843975319e496f48559ed75a5a3168e1becb048d3e668be899a95c08e53f7"
+}

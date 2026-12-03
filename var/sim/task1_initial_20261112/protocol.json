@@ -1,0 +1,409 @@
+{
+  "model": {
+    "parent": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+    "processor": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9"
+  },
+  "task": 1,
+  "prompt": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position.",
+  "seed": 1032,
+  "episodes": [
+    353,
+    372
+  ],
+  "seconds_per_run": 180,
+  "fps": 30,
+  "chunk": 50,
+  "remaining_queue_threshold": 0.2,
+  "assumed_latency_ms": 120,
+  "queue": "latest_only",
+  "start": "Frame0 recorded observation.state and original image-inferred5block positions; same as previous Task2 full300s trials. No preplaced blocks, forced actions, or reset after start. Only task prompt and time limit differ.",
+  "refs": {
+    "353": {
+      "episode": 353,
+      "frame": 0,
+      "label": "\uc2dc\uc5f0 353 \u00b7 \ucd08\uae30 \uc790\uc138 \u00b7 frame 0",
+      "state": [
+        -1.6703296899795532,
+        -87.42857360839844,
+        16.571428298950195,
+        95.20879364013672,
+        -7.472527503967285,
+        44.658119201660156
+      ],
+      "image": "var/sim/multi_pickup_calibration_20261102/ep353_f0_top.png",
+      "blocks": {
+        "red": {
+          "position": [
+            0.027653747365850245,
+            0.2999948227026327,
+            0.0101
+          ],
+          "yaw_rad": -2.301478969023327
+        },
+        "yellow": {
+          "position": [
+            0.02107539636741762,
+            -0.175847133517232,
+            0.0101
+          ],
+          "yaw_rad": -1.8678808393577568
+        },
+        "wood": {
+          "position": [
+            0.14288873996380508,
+            0.08359742253867437,
+            0.0101
+          ],
+          "yaw_rad": -2.8845956970816045
+        },
+        "green": {
+          "position": [
+            0.030593148047800556,
+            -0.2756953838490151,
+            0.0101
+          ],
+          "yaw_rad": -2.435974090023658
+        },
+        "blue": {
+          "position": [
+            0.14144195576834823,
+            0.2287313762613207,
+            0.0101
+          ],
+          "yaw_rad": -1.563322919696437
+        }
+      },
+      "source_state": "var/sim/multi_pickup_calibration_20261102/ep353_actions_states.npz",
+      "block_estimation": "Original frame0 reviewed color rectangles projected onto20.1mm top plane with startup Top camera; fixed across camera edits",
+      "detections": {
+        "red": {
+          "pixel": [
+            555.7059326171875,
+            86.82351684570312
+          ],
+          "rect_pixels": [
+            [
+              561.676513671875,
+              111.20587158203125
+            ],
+            [
+              531.3824462890625,
+              93.02940368652344
+            ],
+            [
+              549.7353515625,
+              62.441165924072266
+            ],
+            [
+              580.0294189453125,
+              80.61763000488281
+            ]
+          ],
+          "area_px": 1020.5
+        },
+        "yellow": {
+          "pixel": [
+            185.67648315429688,
+            79.79412841796875
+          ],
+          "rect_pixels": [
+            [
+              200.47059631347656,
+              101.11766052246094
+            ],
+            [
+              162.58824157714844,
+              91.64706420898438
+            ],
+            [
+              170.8823699951172,
+              58.47059631347656
+            ],
+            [
+              208.7647247314453,
+              67.94119262695312
+            ]
+          ],
+          "area_px": 1083.5
+        },
+        "wood": {
+          "pixel": [
+            393.6917724609375,
+            158.67808532714844
+          ],
+          "rect_pixels": [
+            [
+              380.47943115234375,
+              184.94522094726562
+            ],
+            [
+              366.46575927734375,
+              147.57534790039062
+            ],
+            [
+              406.90411376953125,
+              132.41094970703125
+            ],
+            [
+              420.91778564453125,
+              169.78082275390625
+            ]
+          ],
+          "area_px": 1347.0
+        },
+        "green": {
+          "pixel": [
+            106.08406829833984,
+            84.73893737792969
+          ],
+          "rect_pixels": [
+            [
+              104.84070587158203,
+              107.38937377929688
+            ],
+            [
+              83.4690170288086,
+              82.964599609375
+            ],
+            [
+              107.32743072509766,
+              62.088497161865234
+            ],
+            [
+              128.69911193847656,
+              86.51327514648438
+            ]
+          ],
+          "area_px": 721.0
+        },
+        "blue": {
+          "pixel": [
+            515.0,
+            158.5
+          ],
+          "rect_pixels": [
+            [
+              534.0,
+              177.0
+            ],
+            [
+              496.0,
+              177.0
+            ],
+            [
+              496.0,
+              140.0
+            ],
+            [
+              534.0,
+              140.0
+            ]
+          ],
+          "area_px": 1247.5
+        }
+      }
+    },
+    "372": {
+      "episode": 372,
+      "frame": 0,
+      "label": "\uc2dc\uc5f0 372 \u00b7 \ucd08\uae30 \uc790\uc138 \u00b7 frame 0",
+      "state": [
+        -1.6703296899795532,
+        -86.9011001586914,
+        16.571428298950195,
+        95.20879364013672,
+        -7.736263751983643,
+        44.658119201660156
+      ],
+      "image": "var/sim/multi_pickup_calibration_20261102/ep372_f0_top.png",
+      "blocks": {
+        "red": {
+          "position": [
+            0.02807473926978521,
+            -0.349286218501989,
+            0.0101
+          ],
+          "yaw_rad": -2.5382032505802075
+        },
+        "yellow": {
+          "position": [
+            0.02980031887673118,
+            -0.24111532601953828,
+            0.0101
+          ],
+          "yaw_rad": -2.5720793531509676
+        },
+        "wood": {
+          "position": [
+            0.17642999614152738,
+            0.06629971449621692,
+            0.0101
+          ],
+          "yaw_rad": -2.0117472244087344
+        },
+        "green": {
+          "position": [
+            0.18472476955682127,
+            -0.020514585237424658,
+            0.0101
+          ],
+          "yaw_rad": -1.9246229188057657
+        },
+        "blue": {
+          "position": [
+            0.1513192831704155,
+            -0.24003023163966963,
+            0.0101
+          ],
+          "yaw_rad": -2.066959729529458
+        }
+      },
+      "source_state": "var/sim/multi_pickup_calibration_20261102/ep372_actions_states.npz",
+      "block_estimation": "Original frame0 reviewed color rectangles projected onto20.1mm top plane with startup Top camera; fixed across camera edits",
+      "detections": {
+        "red": {
+          "pixel": [
+            48.249996185302734,
+            82.75
+          ],
+          "rect_pixels": [
+            [
+              40.79411315917969,
+              108.32352447509766
+            ],
+            [
+              22.176467895507812,
+              77.29412078857422
+            ],
+            [
+              55.70587921142578,
+              57.176475524902344
+            ],
+            [
+              74.32352447509766,
+              88.20587921142578
+            ]
+          ],
+          "area_px": 1133.0
+        },
+        "yellow": {
+          "pixel": [
+            133.50001525878906,
+            84.5
+          ],
+          "rect_pixels": [
+            [
+              127.08989715576172,
+              109.9438247680664
+            ],
+            [
+              107.82023620605469,
+              79.11235809326172
+            ],
+            [
+              139.91012573242188,
+              59.056175231933594
+            ],
+            [
+              159.17977905273438,
+              89.88764190673828
+            ]
+          ],
+          "area_px": 1096.5
+        },
+        "wood": {
+          "pixel": [
+            380.637939453125,
+            182.15516662597656
+          ],
+          "rect_pixels": [
+            [
+              390.862060546875,
+              211.34481811523438
+            ],
+            [
+              353.10345458984375,
+              196.24136352539062
+            ],
+            [
+              370.413818359375,
+              152.96551513671875
+            ],
+            [
+              408.17242431640625,
+              168.0689697265625
+            ]
+          ],
+          "area_px": 1419.0
+        },
+        "green": {
+          "pixel": [
+            305.7544860839844,
+            187.71112060546875
+          ],
+          "rect_pixels": [
+            [
+              318.6588134765625,
+              211.85768127441406
+            ],
+            [
+              281.1724853515625,
+              199.7653045654297
+            ],
+            [
+              292.85015869140625,
+              163.56455993652344
+            ],
+            [
+              330.33648681640625,
+              175.6569366455078
+            ]
+          ],
+          "area_px": 1277.5
+        },
+        "blue": {
+          "pixel": [
+            118.9000015258789,
+            162.6999969482422
+          ],
+          "rect_pixels": [
+            [
+              130.8000030517578,
+              189.40000915527344
+            ],
+            [
+              90.4000015258789,
+              169.1999969482422
+            ],
+            [
+              107.00000762939453,
+              135.99998474121094
+            ],
+            [
+              147.40000915527344,
+              156.1999969482422
+            ]
+          ],
+          "area_px": 1344.5
+        }
+      }
+    }
+  },
+  "frozen_camera_files": {
+    "var/sim/wrist_per_episode_20261112/ep353/scene.xml": "460f48571c672e1960ef92957d5673e2ae45a8dbcd0f131ce743c8ea6f59e282",
+    "var/sim/wrist_per_episode_20261112/ep353/config.json": "6ef9ef8b421b6dd647f7f38c72d9eb887885689f2a9389841d5489a1c931040e",
+    "var/sim/wrist_per_episode_20261112/ep372/scene.xml": "6fbc470e5f7a1da2d3d2fbafc384f9a6c5c39692edeff00123187a0833c94f58",
+    "var/sim/wrist_per_episode_20261112/ep372/config.json": "b7a469480463b1a582b4595864bb5026862c6dc34dbd7abc066c7a0284385275"
+  },
+  "target_inner_xy_m": [
+    [
+      0.219635287782,
+      0.319635287782
+    ],
+    [
+      -0.105268642602,
+      0.094731357398
+    ]
+  ],
+  "note": "Two simulated diagnostic attempts, not estimated general success rate. Team color slots will be checked against recorded demonstrations; legacy verifier labels are inconsistent with its comments. No live/default changes."
+}

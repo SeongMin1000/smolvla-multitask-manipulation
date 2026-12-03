@@ -1,0 +1,618 @@
+[
+  {
+    "case": "current",
+    "initial_skew_deg": -30,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -31.175324238593575,
+      "block_position": [
+        0.189165983725677,
+        -0.006151075050796642,
+        0.009314222981347276
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 86.87812477382775,
+      "jaw_native": 29.063574160438552,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "current",
+    "initial_skew_deg": -20,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -22.800791871391507,
+      "block_position": [
+        0.19088096672424143,
+        -0.008012060477659908,
+        0.009901128275097678
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 74.25054895691645,
+      "jaw_native": 26.795120502068134,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "current",
+    "initial_skew_deg": -10,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -11.620121500158952,
+      "block_position": [
+        0.19261074903870531,
+        -0.010173555913103639,
+        0.010277389943169287
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 83.96991180056602,
+      "jaw_native": 23.01587795564313,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "current",
+    "initial_skew_deg": 0,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 0.14002064947223403,
+      "block_position": [
+        0.1932938675418212,
+        -0.010866510658164056,
+        0.010338913505743159
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 98.52137866235815,
+      "jaw_native": 21.47182618583086,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "current",
+    "initial_skew_deg": 10,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 13.243407289841251,
+      "block_position": [
+        0.1927992708701257,
+        -0.01006329391113117,
+        0.010158931038350024
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 87.74750910447854,
+      "jaw_native": 22.489110957832484,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "current",
+    "initial_skew_deg": 20,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 23.264357709364717,
+      "block_position": [
+        0.1895676632834007,
+        -0.005978269076581109,
+        0.00956772980013829
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 80.18475633468991,
+      "jaw_native": 28.187093786039085,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "current",
+    "initial_skew_deg": 30,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 30.812128858099,
+      "block_position": [
+        0.1895151741448735,
+        -0.005645300836782564,
+        0.009192999695870539
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 97.66906657681442,
+      "jaw_native": 30.28639798846339,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "sliding_0p5",
+    "initial_skew_deg": -30,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -18.5589032633359,
+      "block_position": [
+        0.19690301609325336,
+        -0.0071087789041493115,
+        0.009122006124594692
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 83.3535558682795,
+      "jaw_native": 24.56626240471169,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "sliding_0p5",
+    "initial_skew_deg": -20,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -9.648784955266024,
+      "block_position": [
+        0.19334425255396365,
+        -0.010267181707631993,
+        0.009681482092410156
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 86.93216143345298,
+      "jaw_native": 22.503829306838607,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "sliding_0p5",
+    "initial_skew_deg": -10,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -8.241554531692955,
+      "block_position": [
+        0.19327579904841913,
+        -0.010413132278062075,
+        0.01007112254173769
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 88.71866486599944,
+      "jaw_native": 22.341673509075306,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "sliding_0p5",
+    "initial_skew_deg": 0,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 0.1306166232189625,
+      "block_position": [
+        0.19330265488356338,
+        -0.010862579819377284,
+        0.010490042824964407
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 98.75385742483506,
+      "jaw_native": 21.490068646490062,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "sliding_0p5",
+    "initial_skew_deg": 10,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 7.173390808983939,
+      "block_position": [
+        0.1932005201343594,
+        -0.010637653673261955,
+        0.009827937877713891
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 94.90493143464622,
+      "jaw_native": 21.001150040560713,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "sliding_0p5",
+    "initial_skew_deg": 20,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 9.163167120644538,
+      "block_position": [
+        0.19248005255374467,
+        -0.011061735876782731,
+        0.009672328127199998
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 91.00118365538385,
+      "jaw_native": 21.39624922563019,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "sliding_0p5",
+    "initial_skew_deg": 30,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 23.12221395069416,
+      "block_position": [
+        0.19319460204954986,
+        -0.004665188628492303,
+        0.00921309859278542
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 93.25665875139482,
+      "jaw_native": 25.967341037366374,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "no_torsion",
+    "initial_skew_deg": -30,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -30.82990427726453,
+      "block_position": [
+        0.18929463865132923,
+        -0.0064355729758089255,
+        0.008711835234820657
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 89.99976747273789,
+      "jaw_native": 28.804479114454818,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "no_torsion",
+    "initial_skew_deg": -20,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -21.815704709101613,
+      "block_position": [
+        0.19167928363956646,
+        -0.008489237875510472,
+        0.009213797868405106
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 82.88785462082218,
+      "jaw_native": 26.02194951982462,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "no_torsion",
+    "initial_skew_deg": -10,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -10.94426537497111,
+      "block_position": [
+        0.1929131420380373,
+        -0.010305805109877926,
+        0.009717515343305397
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 86.3848683780476,
+      "jaw_native": 22.750814892208968,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "no_torsion",
+    "initial_skew_deg": 0,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 0.09925509672878263,
+      "block_position": [
+        0.19331599692539184,
+        -0.010850916609555415,
+        0.01030102028595438
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 98.3215080525113,
+      "jaw_native": 21.472054858329333,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "no_torsion",
+    "initial_skew_deg": 10,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 11.775039322762161,
+      "block_position": [
+        0.19349457362368483,
+        -0.011078959961668853,
+        0.010040858592142621
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 97.10035232126725,
+      "jaw_native": 21.505384137154138,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "no_torsion",
+    "initial_skew_deg": 20,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 22.525205682202454,
+      "block_position": [
+        0.19142379152251157,
+        -0.00811564127439817,
+        0.007623124382863276
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 91.46880828861896,
+      "jaw_native": 25.061772042736642,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "no_torsion",
+    "initial_skew_deg": 30,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 30.14529588351229,
+      "block_position": [
+        0.18966726771499842,
+        -0.005988516961182751,
+        0.008772245964012855
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 103.63081003234478,
+      "jaw_native": 30.074208132447968,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "both",
+    "initial_skew_deg": -30,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -15.68105500101549,
+      "block_position": [
+        0.19812159487097908,
+        -0.00734920529537922,
+        0.009222951082445217
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 86.32819484650378,
+      "jaw_native": 23.631502023687023,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "both",
+    "initial_skew_deg": -20,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -9.140358780560668,
+      "block_position": [
+        0.19354243723311648,
+        -0.010402426532362539,
+        0.009354139293896589
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 90.83574033740119,
+      "jaw_native": 22.30511666752142,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "both",
+    "initial_skew_deg": -10,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": -5.883379745955459,
+      "block_position": [
+        0.19342384912371077,
+        -0.01049397019053548,
+        0.00993812570878679
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 92.06571782466293,
+      "jaw_native": 22.022995809183353,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "both",
+    "initial_skew_deg": 0,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 0.01817473020393834,
+      "block_position": [
+        0.19330565559433682,
+        -0.01085981125152208,
+        0.010459748670853992
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 98.55693193244322,
+      "jaw_native": 21.49480465465432,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "both",
+    "initial_skew_deg": 10,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 4.3337145423706644,
+      "block_position": [
+        0.19284927549961287,
+        -0.011336533467030521,
+        0.009961732534105528
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 98.94599693863051,
+      "jaw_native": 21.384134987576722,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "both",
+    "initial_skew_deg": 20,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 5.442653891734963,
+      "block_position": [
+        0.19194494940255202,
+        -0.012250497036459458,
+        0.009473059085383385
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 95.95549639553822,
+      "jaw_native": 20.869285260713706,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  },
+  {
+    "case": "both",
+    "initial_skew_deg": 30,
+    "initial_contact_count": 0,
+    "final": {
+      "t": 2.966666666666667,
+      "error_deg": 22.173712241450346,
+      "block_position": [
+        0.1932996691271484,
+        -0.004738959101773436,
+        0.008763652088565676
+      ],
+      "pads": [
+        "fixed_pad",
+        "moving_pad"
+      ],
+      "normal_force_sum": 95.8145513399266,
+      "jaw_native": 25.53589899501228,
+      "other": []
+    },
+    "bilateral_last_half_second": 15
+  }
+]

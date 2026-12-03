@@ -1,0 +1,97 @@
+{
+  "base": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "base_weight_sha256": "160ef66ffea88ba9ed65c56c271c04e6ec3133abf28d96e38b7f08fff2e02dd0",
+  "control_experiment": "/mnt/sda1/lerobot_experiments/smolvla_865base_branch247_split25_fp32_pcgrad_pilot_1000step_seed42_20261016",
+  "evaluation_reference": "/mnt/sda1/lerobot_experiments/smolvla_822base_branch247_fp32_validmean_pair_v1",
+  "refreshed_control_evaluation": "/home/eslab/lerobot/var/research/pcgrad_pilot_retention_20261017/release_refresh",
+  "change_only": "Temporal FM loss weight4 inside each training demonstration release[-14,+2] frames; normalized per-task weighted valid-frame mean over all6 action dimensions.",
+  "release_weight": 4,
+  "steps": 1000,
+  "save_steps": [
+    250,
+    500,
+    1000
+  ],
+  "schedule_steps": 15000,
+  "seed": 42,
+  "batch_per_task": 16,
+  "microbatch": 8,
+  "lr": 2e-06,
+  "final_lr": 1e-06,
+  "warmup": 300,
+  "PCGrad": false,
+  "episode_split_sha256": "3c1c891c5085890d014d8fbf9e660bc996207f2b5de750f92d2f70f431a26449",
+  "release_annotations_sha256": "92b8ec8e25ffe81590631f03a275617ca33cd187c82335f37e857a87442665d1",
+  "coverage": {
+    "Task1": {
+      "train_episodes": 108,
+      "missing_landmark_episodes": [
+        56
+      ],
+      "validation_episodes": 12
+    },
+    "Task2": {
+      "train_episodes": 114,
+      "missing_landmark_episodes": [],
+      "validation_episodes": 13
+    }
+  },
+  "datasets": {
+    "Task1": {
+      "identifier": "eslab1234/smolvla_task1_hil_575_285k_v4_120ep_trimmed_merged",
+      "path": "/home/eslab/.cache/huggingface/lerobot/eslab1234/smolvla_task1_hil_575_285k_v4_120ep_trimmed_merged",
+      "fps": 30,
+      "episodes": 120,
+      "parquet_sha256": {
+        "data/chunk-000/file-000.parquet": "8f46a715e49150b4ba4975e12c8ca64275fe8ba8c2fc8923332f61dca1be8ce7",
+        "data/chunk-000/file-001.parquet": "94a86e8f52033ee201be677cf13001632ac7f0557abe6d0e2e62ff2888ffeb5e",
+        "data/chunk-000/file-002.parquet": "2644e1a950d7a83aaa7392a3c6b0dc3cd1a95285f88268131d48f9e4f23ffc3e",
+        "data/chunk-000/file-003.parquet": "3d3813cc923b552f68255984b45314a1c9911d36a3a916421fe2d2b1813fdc10",
+        "data/chunk-000/file-004.parquet": "3a5f31684a5b7480aa61e1fad475b7793c49a8c37ae1033fc2a35b6f672ee2bd",
+        "data/chunk-000/file-005.parquet": "e2d2dbb46c95bc8fc5efa5b5c445ce17ddb5e09a518cead67434b712acb0655c",
+        "data/chunk-000/file-006.parquet": "086431ac5125a83ee0ea4dc8e8015a0c9629ae17bf55647ac17bb588261bb4b5",
+        "data/chunk-000/file-007.parquet": "96314b05949d005c7b0003ae9582f5ee053c32764b5242b8ba5c607df9105c47"
+      }
+    },
+    "Task2": {
+      "identifier": "eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged",
+      "path": "/home/eslab/.cache/huggingface/lerobot/eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged",
+      "fps": 30,
+      "episodes": 127,
+      "parquet_sha256": {
+        "data/chunk-000/file-000.parquet": "9449c5b598306125fea3b9c4c211a3e30f92d99afa8bb2937a8f5b5aad3ed97b",
+        "data/chunk-000/file-001.parquet": "90c9cf51cf2c9ed4477ce937778c2aa6cc52e77caf787b5a43f39abf4937a20e",
+        "data/chunk-000/file-002.parquet": "b705a934e23fba30d8fefd240c40be176ada88485e202d5fe6cdd61c14b3611d",
+        "data/chunk-000/file-003.parquet": "b9250560246edd59abd9655507c49f971d26dbd1d863336df7d9d4432d028d5b",
+        "data/chunk-000/file-004.parquet": "541b8a6a476d60a5f82b61083eaeccd4e8c03e393a1969dd8c4e05ebc656bf91",
+        "data/chunk-000/file-005.parquet": "d74a42157969c39f1025eefb2e5b500d54b7ea122da2cfdac63a9d3d6490ec77",
+        "data/chunk-000/file-006.parquet": "632f515eaa2b399ff95105928f29950dc621cbe51cbe19ebf38fee26418bdb24"
+      }
+    }
+  },
+  "source_sha256": {
+    "run_smolvla_release_weighted_pilot.py": "b68b4110765940c19d08a3c96c23839a3a13908b3162d93cd269e0bea657f791",
+    "evaluate_smolvla_release_weighted_pilot.py": "6ff2166d178e016348b59965768cacded3dfa4be18db644fabf453ae1b6c490b",
+    "analyze_smolvla_pcgrad_pilot_retention.py": "140bee3cf8ae0fb93f580962800924f4b114e84eb0d2d64377380853427ed653",
+    "test_smolvla_release_weighting.py": "a8a1ee11d5c33f194f54fdfa4b9d668ea16a4708d5fcad9f789554043aab3d33",
+    "train_smolvla_release_weighted_pilot.py": "cf9c2682c9e50bc02f74c630f11b85a8216a2da564cea169a2f148f64387c9fb",
+    "base/evaluate_smolvla_descent.py": "3f7bfc2545f23b960cc57ac88f30c14d5d20618cb04b81b990c4a3650c170794",
+    "base/train_smolvla_pcgrad_pilot.py": "4635d32e9669066dbf51bb14c4ef7e9cbea00887198c259a873bbec7a85f53e9",
+    "base/analyze_smolvla_descent_slot_direction.py": "793f4b2fbb2ae44df4e2696c2236987de8993d60557dc7576bef325dd6d184cd",
+    "base/analyze_smolvla_transport_direction.py": "c331f7cfe957aa8c6764acd8cb76711ff84fb2a47303b8c7a1076e65e15e002b",
+    "base/evaluate_smolvla_pcgrad_pilot.py": "632f559b704e08bdad5ffedafdb1abd5f45ec2b8290dfba4e90bd2f8e55e0da2",
+    "base/analyze_smolvla_gradient_conflict.py": "10cc39533eac8c0dfced62b6a66443eb1dc1eb11be462ebacf1e350b555d6f48",
+    "base/run_smolvla_865_pcgrad_pilot.py": "60d44c6707b6410c31f3464793a32c5facb614bed52b126abc8176528d6380e5",
+    "base/evaluate_smolvla_task1_retention.py": "81533323af195eac7312b056da68a9183c414b2a788250ae0f5e1092fbdba942",
+    "base/evaluate_smolvla_pcgrad_learning_curve.py": "57b5067dd4b9d460a3575e1b187be2d9aa52405cc703c2a183753fd2155766a5",
+    "base/train_smolvla_same_color_pcgrad.py": "c6276cfbb2fe819b70ab87980913311572126dfaf69fcebf96a8f1e7ad8d6400",
+    "base/smolvla_module_pcgrad.py": "7790cf9dbecba7b0d059f8342ff015b154f4799bf68c561c804059f0ddc7d499"
+  },
+  "decision": "Inspect every saved checkpoint; primary1000-step refreshed Task2 Clean absolute opening delay and opening3D error; retain Placement and Task1 metrics, full50 opening coverage, and both timing protocols. No selecting favorable endpoint after evaluation.",
+  "hypothesis": "Increasing release-window loss mass may improve release timing; its low frequency is not established as the cause.",
+  "limitations": [
+    "One seed, short training, pilot validation may overlap parent training.",
+    "Recorded-observation FK command predictions; no physical success claims.",
+    "Spatial goals differ between old Clean and corrected Placement; no new replay or goal relabeling in this experiment."
+  ]
+}

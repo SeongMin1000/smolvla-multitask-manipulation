@@ -1,0 +1,14 @@
+import json,shutil
+from pathlib import Path
+import numpy as np,pyarrow.parquet as pq,mujoco
+from lerobot.grad_project.simulation.environment import SO101Environment
+from lerobot.grad_project.simulation.calibration import MotorUnits
+P=Path('/home/eslab/lerobot/var/sim/gripper_mapping_audit_20261113');B=P.parent/'joint_wrist_bundle_fixedmasks_20261113';D=Path('/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017');offset=json.load(open(P/'offset_candidate.json'))['delta_native'];real=pq.read_table(D/'data/chunk-000/file-000.parquet',columns=['episode_index','frame_index','observation.state','action'],filters=[('episode_index','in',[353,372])]).to_pylist();segments=json.load(open(P/'real_segments.json'));rows=[]
+for ep in [353,372]:
+ raw=sorted([r for r in real if r['episode_index']==ep],key=lambda r:r['frame_index']);seg=next(r for r in segments if r['episode']==ep)
+ for mode,ofs,kp in [('baseline',0,80),('offset_only',offset,80),('offset_gain10',offset,10)]:
+  cfg=json.load(open(B/f'ep{ep}/config.json'));e=SO101Environment(B/f'ep{ep}/scene.xml',cfg,render=False);e.units=MotorUnits(cfg['jaw_unit_mapping'][0]+ofs*cfg['jaw_unit_mapping'][1]/100,cfg['jaw_unit_mapping'][1],tuple(cfg['joint_offsets_deg']));aid=e.id('actuator','gripper');e.model.actuator_gainprm[aid,0]=kp;e.model.actuator_biasprm[aid,1]=-kp;e.reset(raw[0]['observation.state'],cfg['initial_blocks']);trace=[]
+  for i in range(450):
+   before=float(e.state()[5]);e.step(raw[i]['action']);trace.append({'frame':i,'before_state_native':before,'state_native':float(e.state()[5]),'command_native':float(raw[i]['action'][5]),'real_before_state_native':float(raw[i]['observation.state'][5]),'red_xyz':e.block_positions()['red'].tolist(),'actuator_torque_Nm':float(e.data.actuator_force[aid])})
+  s=np.array([r['before_state_native'] for r in trace]);realstate=np.array([r['real_before_state_native'] for r in trace]);strong=np.arange(seg['strong_end']-15,seg['strong_end']);hold=np.arange(seg['hold_start'],seg['hold_end']+1);red=np.array([r['red_xyz'] for r in trace]);rows.append({'episode':ep,'condition':mode,'strong_median_state':float(np.median(s[strong])),'hold_median_state':float(np.median(s[hold])),'state_change_native':float(np.median(s[hold])-np.median(s[strong])),'strong_mae_native':float(np.mean(abs(s[strong]-realstate[strong]))),'hold_mae_native':float(np.mean(abs(s[hold]-realstate[hold]))),'red_max_height_mm':float(red[:,2].max()*1000),'final_red_height_mm':float(red[-1,2]*1000),'final_red_goal_xy_mm':float(np.linalg.norm(red[-1,:2]-[.269635287782,-.005268642602])*1000)});(P/f'replay_ep{ep}_{mode}.json').write_text(json.dumps(trace));e.close()
+(P/'replay_results.json').write_text(json.dumps(rows,indent=2));shutil.copy2('/tmp/so101_jaw_mapping_replay.py',P/'scripts/so101_jaw_mapping_replay.py');print(json.dumps(rows,indent=2))

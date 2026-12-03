@@ -1,0 +1,14 @@
+{
+  "trainable_parameter_elements_by_dtype": {
+    "torch.float32": 99849312
+  },
+  "trainable_tensors": 153,
+  "modules": 21,
+  "frozen_backbone": true,
+  "frozen_state_projection": true,
+  "frozen_parameter_fingerprint_before": "f6511044b9e718ce3e3a0d049a623118",
+  "optimizer_moment_dtypes": [
+    "torch.float32"
+  ],
+  "all_frozen_parameters_unchanged": true
+}

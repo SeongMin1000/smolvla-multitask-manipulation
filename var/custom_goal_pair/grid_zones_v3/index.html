@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>동적 스폰 구역</title>
+<style>body{font:17px sans-serif;background:#17232c;color:#eee;margin:24px}img{width:32%;min-width:280px}td,th{padding:8px;border:1px solid #567}button,select{font-size:18px;padding:8px}</style>
+<h1>동적 그리드 — 12개, 구역 8.0 cm</h1>
+<p>그리드 X=world Y(좌우), 그리드 Y=world X(앞뒤). world Y=0 기준 좌우 대칭.<br>초기 배치 확인용 화면입니다. 모델 실행 결과가 아닙니다. 회색은 추가 방해 블록입니다.</p>
+<select id="seed"><option>0</option><option>1</option><option>2</option></select>
+<label><input type="checkbox" id="overlay" checked> 구역 경계·Zone ID·Target Area 표시</label>
+<div><img id="agentview"><img id="topview"><img id="robot0_eye_in_hand"></div>
+<p>외부 카메라 / 위에서 본 구역 / 손목 카메라. 학습용 수집에서는 오버레이 OFF.</p>
+<table><tr><th>행 Y (m, world X)</th><th>왼쪽</th><th>중앙</th><th>오른쪽</th><th>ID</th></tr><tr><td>-0.18</td><td>1</td><td>0</td><td>1</td><td>Z01 Z02</td></tr><tr><td>-0.10</td><td>1</td><td>0</td><td>1</td><td>Z03 Z04</td></tr><tr><td>+0.06</td><td>2</td><td>1</td><td>2</td><td>Z05 Z06 Z07 Z08 Z09</td></tr><tr><td>+0.14</td><td>1</td><td>1</td><td>1</td><td>Z10 Z11 Z12</td></tr></table>
+<p>카메라 프러스텀과 구역 내 9개 지점의 파지·상공 자세/회전각 3종 IK를 검사했습니다.
+이는 연속 이동 경로·동적 충돌·일시적 가림을 모두 보장하는 검사는 아닙니다.</p>
+<a href="report.json">전체 검사 보고서</a>
+<script>const s=document.getElementById('seed'),o=document.getElementById('overlay');function update(){for(const c of ['agentview','topview','robot0_eye_in_hand'])document.getElementById(c).src=s.value+'_'+Number(o.checked)+'_'+c+'.jpg';}s.onchange=o.onchange=update;update();</script>

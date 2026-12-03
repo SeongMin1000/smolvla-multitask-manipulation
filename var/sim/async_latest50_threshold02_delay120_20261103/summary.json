@@ -1,0 +1,156 @@
+{
+  "plan": {
+    "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+    "task": 2,
+    "chunk": 50,
+    "aggregate": "latest_only",
+    "remaining_threshold": 0.2,
+    "nominal_response_ms": 120,
+    "control_hz": 30,
+    "delivery_ticks": 4,
+    "quantized_response_ms": 133.33333333333334,
+    "latency_scope": "Assumed lumped processing+transport delay, plus server mailbox waiting; user unsure120ms definition. Offline deterministic virtual time, not actual network.",
+    "server_mailbox": 1,
+    "server_joint_L2_filter": 1,
+    "state_stamp": "max(latest_executed_action,0)",
+    "source_config_sha256": "88bf31097d3c7180b3b17d4cfc07ddb3bf435ce77b497b1472dff4b4042e5132",
+    "baseline": "var/sim/async_latest50_threshold08_delay120_20261103",
+    "no_forced_actions_or_intermediate_resets": true,
+    "scene": "var/sim/async_latest50_threshold08_delay120_20261103/scene/scene.xml",
+    "change": "Only threshold .8 -> .2, first request after40consumed"
+  },
+  "rows": [
+    {
+      "seed": 1030,
+      "wall_s": 38.56551568512805,
+      "calls": 226,
+      "hold_frames": 8,
+      "response_ms_mean": 133.33333333333331,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.6,
+          "first_release_proxy_s": 21.0,
+          "held_air_near_goal_s": 7.766666666666667,
+          "final_goal_cm": 2.6912072533446083
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "seed": 1031,
+      "wall_s": 37.6506224910263,
+      "calls": 221,
+      "hold_frames": 6,
+      "response_ms_mean": 133.33333333333331,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.566666666666666,
+          "first_release_proxy_s": 19.666666666666668,
+          "held_air_near_goal_s": 4.633333333333334,
+          "final_goal_cm": 6.5305815807838865
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "seed": 1032,
+      "wall_s": 39.82698649703525,
+      "calls": 238,
+      "hold_frames": 4,
+      "response_ms_mean": 133.33333333333331,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.433333333333334,
+          "first_release_proxy_s": 22.333333333333332,
+          "held_air_near_goal_s": 7.4,
+          "final_goal_cm": 11.378868995475539
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 10.620324518164159
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "held_air_near_goal_s": 0.0,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    }
+  ]
+}

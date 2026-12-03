@@ -1,0 +1,9 @@
+import json,shutil
+from pathlib import Path
+import numpy as np
+P=Path('var/sim/jaw_timing_audit_20261113');rr=[r for r in json.loads((P/'bidirectional.json').read_text()) if 'best_lag_frames' in r];lags=np.array([x['lag'] for x in rr[0]['lag_curve']]);loss=np.array([[x['mae'] for x in r['lag_curve']] for r in rr]);train=np.array([r['episode'] in [35,51,67] for r in rr]);fitlag=float(lags[loss[train].mean(0).argmin()]);idx=int(np.argmin(abs(lags-fitlag)));zero=int(np.argmin(abs(lags)));per=[{'episode':r['episode'],'split':'fit' if train[i] else 'check','same_time_mae_native':float(loss[i,zero]),'shared_lag_mae_native':float(loss[i,idx]),'episode_fitted_lag_frames':r['best_lag_frames']} for i,r in enumerate(rr)];z=np.load(P/'jaw_timeseries.npz');hold=[]
+for ep,event in [(353,172),(372,209)]:
+ ids=np.where(z['episode']==ep)[0];f=z['frame'][ids];q=z['state'][ids];a=z['action'][ids]
+ for lag in range(4):
+  before=np.arange(event-15,event-4)-lag;after=np.arange(event+15,event+25)-lag;v0=float(np.median(np.interp(before,f,q)));v1=float(np.median(np.interp(after,f,q)));hold.append({'episode':ep,'shift_frames':lag,'strong_median':v0,'hold_median':v1,'difference':v1-v0})
+out={'same_camera_method':'Match identical image opening in opening/closing within each episode; no sim mapping; assuming direction-independent mechanical relation. Apparent lag can absorb backlash, motion blur, camera flex, segmentation bias.','fit_episodes':[35,51,67],'check_episodes':[83,99],'shared_lag_frames':fitlag,'shared_lag_ms':fitlag/30*1000,'per_episode':per,'check_mean_before':float(loss[~train,zero].mean()),'check_mean_after':float(loss[~train,idx].mean()),'held_plateau_recheck':hold};(P/'validation.json').write_text(json.dumps(out,indent=2));shutil.copy2(__file__,P/'scripts'/Path(__file__).name);print(json.dumps(out,indent=2))

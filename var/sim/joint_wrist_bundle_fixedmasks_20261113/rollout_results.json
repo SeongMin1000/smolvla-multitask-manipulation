@@ -1,0 +1,70 @@
+[
+  {
+    "episode": 353,
+    "start_frame": 326,
+    "condition": "before",
+    "seed": 1030,
+    "seconds": 15,
+    "sustained_red_clearance_s": 4.466666666666667,
+    "sustained_yellow_approach_s": 8.166666666666666,
+    "max_tcp_rise_cm": 15.96953834564488,
+    "final_red_xyz": [
+      0.26616512203975146,
+      -0.009386056704107882,
+      0.009938798431985382
+    ],
+    "video": "ep353_before_rollout.mp4",
+    "requests": 21
+  },
+  {
+    "episode": 353,
+    "start_frame": 326,
+    "condition": "appearance",
+    "seed": 1030,
+    "seconds": 15,
+    "sustained_red_clearance_s": 2.533333333333333,
+    "sustained_yellow_approach_s": 5.1,
+    "max_tcp_rise_cm": 16.249249352650367,
+    "final_red_xyz": [
+      0.26598340100772405,
+      -0.009679194936984941,
+      0.009938798431985377
+    ],
+    "video": "ep353_appearance_rollout.mp4",
+    "requests": 20
+  },
+  {
+    "episode": 372,
+    "start_frame": 354,
+    "condition": "before",
+    "seed": 1030,
+    "seconds": 15,
+    "sustained_red_clearance_s": null,
+    "sustained_yellow_approach_s": null,
+    "max_tcp_rise_cm": -0.11287278749404217,
+    "final_red_xyz": [
+      0.26493069612897147,
+      -0.014224369003014782,
+      0.0099387984319854
+    ],
+    "video": "ep372_before_rollout.mp4",
+    "requests": 18
+  },
+  {
+    "episode": 372,
+    "start_frame": 354,
+    "condition": "appearance",
+    "seed": 1030,
+    "seconds": 15,
+    "sustained_red_clearance_s": null,
+    "sustained_yellow_approach_s": null,
+    "max_tcp_rise_cm": -0.11338643080615121,
+    "final_red_xyz": [
+      0.2689217971356286,
+      -0.019997111883608577,
+      0.010332930603810554
+    ],
+    "video": "ep372_appearance_rollout.mp4",
+    "requests": 20
+  }
+]

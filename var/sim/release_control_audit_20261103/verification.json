@@ -1,0 +1,88 @@
+{
+  "runs": 13,
+  "finite_steps": 70200,
+  "model_calls": 2015,
+  "active_config_sha256": "88bf31097d3c7180b3b17d4cfc07ddb3bf435ce77b497b1472dff4b4042e5132",
+  "default_changed": false,
+  "results": [
+    {
+      "run": "capNone_seed1030",
+      "root": "var/sim/release_control_audit_20261103",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "capNone_seed1031",
+      "root": "var/sim/release_control_audit_20261103",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "capNone_seed1032",
+      "root": "var/sim/release_control_audit_20261103",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "cap1.75_seed1030",
+      "root": "var/sim/release_control_audit_20261103",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "cap1.75_seed1031",
+      "root": "var/sim/release_control_audit_20261103",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "cap1.75_seed1032",
+      "root": "var/sim/release_control_audit_20261103",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "seed1030",
+      "root": "var/sim/fixed_finger_camera_20261103/native865",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "seed1031",
+      "root": "var/sim/fixed_finger_camera_20261103/native865",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "seed1032",
+      "root": "var/sim/fixed_finger_camera_20261103/native865",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "ep353_seed1030",
+      "root": "var/sim/recorded_layout_native_20261103",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "ep353_seed1031",
+      "root": "var/sim/recorded_layout_native_20261103",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "ep415_seed1030",
+      "root": "var/sim/recorded_layout_native_20261103",
+      "red_lift": true,
+      "other_color_lifts": []
+    },
+    {
+      "run": "ep415_seed1031",
+      "root": "var/sim/recorded_layout_native_20261103",
+      "red_lift": true,
+      "other_color_lifts": []
+    }
+  ],
+  "conclusion": "No tested intervention solved transition from red to next block. Do not promote camera or control candidate as a placement fix. No real-world model ranking."
+}

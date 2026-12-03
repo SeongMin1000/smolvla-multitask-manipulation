@@ -1,0 +1,30 @@
+{
+  "seed": 20261120,
+  "passed": true,
+  "episodes_per_task": 250,
+  "preserved_first_138": true,
+  "source_hashes": {
+    "Task1_138ep_Scenario.csv": "a56f417afa44c22a9bd4bccfde4ae83cb16e126610a2f80898eaa6dab125eb2b",
+    "Task2_138ep_Scenario.csv": "5b5fe49bc76de8efeb5f9d1803653b3650125d1e3fe955827e0d1b4eec8d9227"
+  },
+  "spacing": {
+    "passed": true,
+    "required_m": 0.075,
+    "micro_offset_m": 0.002,
+    "guaranteed_min_m": 0.09362812094883319,
+    "checked_episodes": 500
+  },
+  "angle_counts_per_color": {
+    "0": 63,
+    "20": 63,
+    "45": 62,
+    "75": 62
+  },
+  "color_zone_counts": [
+    5,
+    6
+  ],
+  "micro_counts_per_color": 50,
+  "all4angles_per_color_zone": true,
+  "same_ep_task_zone_overlap": 0
+}

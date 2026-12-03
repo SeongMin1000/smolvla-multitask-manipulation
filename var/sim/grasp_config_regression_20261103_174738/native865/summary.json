@@ -1,0 +1,171 @@
+{
+  "parent": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "processor": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "task": 2,
+  "refresh": 35,
+  "chunk": 50,
+  "timing": "synchronous physics paused during inference",
+  "rows": [
+    {
+      "case": "current",
+      "seed": 1030,
+      "seconds": 60,
+      "wall_seconds": 9.231522117042914,
+      "calls": 52,
+      "stable_lift_colors": 0,
+      "colors": [
+        {
+          "color": "red",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 1.0756562812498578
+        },
+        {
+          "color": "yellow",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985382
+        },
+        {
+          "color": "wood",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985382
+        },
+        {
+          "color": "green",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985384
+        },
+        {
+          "color": "blue",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985384
+        }
+      ]
+    },
+    {
+      "case": "restored_offsets",
+      "seed": 1030,
+      "seconds": 60,
+      "wall_seconds": 9.006868036929518,
+      "calls": 52,
+      "stable_lift_colors": 1,
+      "colors": [
+        {
+          "color": "red",
+          "stable_lift": true,
+          "first_lift_seconds": 6.5,
+          "max_z_cm": 8.996738066012167
+        },
+        {
+          "color": "yellow",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985382
+        },
+        {
+          "color": "wood",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985382
+        },
+        {
+          "color": "green",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985385
+        },
+        {
+          "color": "blue",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985384
+        }
+      ]
+    },
+    {
+      "case": "current",
+      "seed": 1031,
+      "seconds": 60,
+      "wall_seconds": 9.13273044093512,
+      "calls": 52,
+      "stable_lift_colors": 1,
+      "colors": [
+        {
+          "color": "red",
+          "stable_lift": true,
+          "first_lift_seconds": 7.333333333333333,
+          "max_z_cm": 13.208984137636323
+        },
+        {
+          "color": "yellow",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985382
+        },
+        {
+          "color": "wood",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985382
+        },
+        {
+          "color": "green",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985384
+        },
+        {
+          "color": "blue",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985384
+        }
+      ]
+    },
+    {
+      "case": "restored_offsets",
+      "seed": 1031,
+      "seconds": 60,
+      "wall_seconds": 8.969137202948332,
+      "calls": 52,
+      "stable_lift_colors": 1,
+      "colors": [
+        {
+          "color": "red",
+          "stable_lift": true,
+          "first_lift_seconds": 6.733333333333333,
+          "max_z_cm": 11.91053105929111
+        },
+        {
+          "color": "yellow",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985382
+        },
+        {
+          "color": "wood",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985382
+        },
+        {
+          "color": "green",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985384
+        },
+        {
+          "color": "blue",
+          "stable_lift": false,
+          "first_lift_seconds": null,
+          "max_z_cm": 0.9938798431985384
+        }
+      ]
+    }
+  ],
+  "scope": "Short two-noise-seed calibration A/B; no physical robot, task completion or statistical efficacy claim"
+}

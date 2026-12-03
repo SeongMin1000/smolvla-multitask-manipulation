@@ -1,0 +1,20 @@
+{
+  "models": [
+    "822",
+    "865"
+  ],
+  "diagnostics_per_model": {
+    "822": 30,
+    "865": 30
+  },
+  "all_values_finite": true,
+  "common153_expert_tensors_fp32": true,
+  "original_parameters_restored_after_every_candidate": true,
+  "update_probe_episode_sets_disjoint": true,
+  "nonconflicting_candidates_identical": true,
+  "optimizer": "Fresh AdamW at1e-07; no historical moments; same starting checkpoint for every probe.",
+  "interpretation": "ON minus OFF negative means lower masked FM loss on fixed disjoint-probe episodes, not generated-action accuracy or real robot success.",
+  "uncertainty": "Three batch/noise draws per source/color/phase; diagnostics share episodes and are not independent training replicates. Exploratory, no efficacy significance test.",
+  "matched_lr_contexts_noise_and_baseline_losses_verified": true,
+  "original_checkpoint_file_hashes_unchanged": true
+}

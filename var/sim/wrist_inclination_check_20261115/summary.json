@@ -1,0 +1,65 @@
+{
+  "mount_-10": {
+    "angle_from_downward_vertical_deg": 28.87853181342001,
+    "wrist_robot_boundary_px": 42.540653228759766,
+    "wrist_red_boundary_px": 51.286617279052734,
+    "red_size_error_pct": 18.156509781692577,
+    "red_center_error_px": 88.42926697068143,
+    "goal_error_px": 107.98317841473228,
+    "max_floor_mm_all12": 0.7140027906354027
+  },
+  "mount_-5": {
+    "angle_from_downward_vertical_deg": 23.90936401342871,
+    "wrist_robot_boundary_px": 24.351338863372803,
+    "wrist_red_boundary_px": 28.369406700134277,
+    "red_size_error_pct": 17.326026332492034,
+    "red_center_error_px": 40.88669594550788,
+    "goal_error_px": 52.368160051906855,
+    "max_floor_mm_all12": 0.7140027906354027
+  },
+  "mount_+0": {
+    "angle_from_downward_vertical_deg": 18.958796905871402,
+    "wrist_robot_boundary_px": 7.418572038412094,
+    "wrist_red_boundary_px": 25.169769525527954,
+    "red_size_error_pct": 18.572678568852048,
+    "red_center_error_px": 30.458004520430205,
+    "goal_error_px": 5.792154529059841,
+    "max_floor_mm_all12": 0.7140027906354027
+  },
+  "mount_+5": {
+    "angle_from_downward_vertical_deg": 14.053860204613864,
+    "wrist_robot_boundary_px": 24.41979169845581,
+    "wrist_red_boundary_px": 48.59127759933472,
+    "red_size_error_pct": 18.830798468658955,
+    "red_center_error_px": 79.74026484583207,
+    "goal_error_px": 65.34609311587901,
+    "max_floor_mm_all12": 0.7140027906354027
+  },
+  "mount_+10": {
+    "angle_from_downward_vertical_deg": 9.32124616501644,
+    "wrist_robot_boundary_px": 38.74986410140991,
+    "wrist_red_boundary_px": 72.84710597991943,
+    "red_size_error_pct": 18.351362882627164,
+    "red_center_error_px": 135.57145825513481,
+    "goal_error_px": 129.71435532606404,
+    "max_floor_mm_all12": 0.7140027906354027
+  },
+  "wristflex_-5": {
+    "angle_from_downward_vertical_deg": 14.154625030976522,
+    "wrist_robot_boundary_px": 7.418572038412094,
+    "wrist_red_boundary_px": 56.70510149002075,
+    "red_size_error_pct": 24.45070333308556,
+    "red_center_error_px": 92.99390662954389,
+    "goal_error_px": 68.18532715293532,
+    "max_floor_mm_all12": 0.0
+  },
+  "wristflex_+5": {
+    "angle_from_downward_vertical_deg": 23.85597795234493,
+    "wrist_robot_boundary_px": 7.418572038412094,
+    "wrist_red_boundary_px": 36.392319202423096,
+    "red_size_error_pct": 11.83827073226554,
+    "red_center_error_px": 61.13678062100238,
+    "goal_error_px": 58.77600825315823,
+    "max_floor_mm_all12": 2.2889843654319844
+  }
+}

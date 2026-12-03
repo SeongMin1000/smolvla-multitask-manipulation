@@ -1,0 +1,8 @@
+{
+  "checked_episode_noise_scores": 750,
+  "maximum_metric_difference": 1.509903313490213e-14,
+  "all_forecasts_finite": true,
+  "full_descent_frames_covered_exactly_once": true,
+  "original_source_episode_ranges_verified": true,
+  "caveat": "Training-domain command geometry; color-specific errors and total planar errors must be interpreted jointly. Not a physical task success or Task1-specific historical cause test."
+}

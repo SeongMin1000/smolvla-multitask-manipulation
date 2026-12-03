@@ -1,0 +1,34 @@
+{
+  "updated": "2026-10-26T16:14:43+0900",
+  "main_ON_status": {
+    "state": "training",
+    "mode": "ON",
+    "pid": 2633169,
+    "step": 170,
+    "total": 40000,
+    "elapsed_seconds": 297.2966184678953,
+    "mean_step_seconds": 1.7488036380464431,
+    "remaining_seconds": 69654.84890338982,
+    "updated": "2026-10-26T16:14:39+0900",
+    "fm_loss": 0.11848949640989304,
+    "goal_loss": 0.6895922273397446,
+    "peak_vram_gib": 10.307988166809082
+  },
+  "main_ON_first12_inputs_match_final_smoke": {
+    "step": true,
+    "batch_fingerprint": true,
+    "input_fingerprint": true,
+    "fm_fingerprint": true,
+    "lr": true,
+    "lambda": true
+  },
+  "initial_core_head_hashes_match_smoke": true,
+  "first_forward_fm_diff": 0.0,
+  "first_forward_goal_diff": 0.0,
+  "postupdate_bitwise_training_reproduction": false,
+  "smoke_main_first12_fm_max_abs_diff": 0.0012010834179818908,
+  "smoke_main_first12_aux_max_abs_diff": 0.004094377160072327,
+  "precision_note": "Same raw inputs/noise/initial weights and first forward. Independent GPU backward traces are not bitwise identical (initial total gradient norm delta0.000869); exact-cause attribution not established. Main runs both include identical baseline diagnostics unlike smoke. Do not infer efficacy from smoke-vs-main differences. MainOFF/ON controls are compared separately after both runs.",
+  "on_then_off_then_frozen_evaluation": true,
+  "no_new_efficacy_result": true
+}

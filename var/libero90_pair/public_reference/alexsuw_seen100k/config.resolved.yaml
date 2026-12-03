@@ -1,0 +1,82 @@
+{
+  "action": {
+    "dim": 7
+  },
+  "checkpoint": {
+    "atomic": true,
+    "every_steps": 5000,
+    "milestones": [
+      10000,
+      20000,
+      40000,
+      60000,
+      80000,
+      100000
+    ],
+    "save_steps": [],
+    "verify_fresh_load": true
+  },
+  "dataset": {
+    "episodes": "all",
+    "max_episodes": null,
+    "max_tasks": null,
+    "repo_id": "nvidia/LIBERO_LeRobot_v3",
+    "revision": "e5907374380b8f96511957e6ba5582be52a1e179",
+    "suite": "libero_90"
+  },
+  "env": {
+    "control_mode": "relative",
+    "hard_reset": true
+  },
+  "kind": "train",
+  "method": "expert",
+  "model": {
+    "repo_id": "lerobot/smolvla_base",
+    "revision": "c83c3163b8ca9b7e67c509fffd9121e66cb96205"
+  },
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08,
+    "lr": 0.0001,
+    "name": "adamw",
+    "weight_decay": 0.01
+  },
+  "peft": null,
+  "replay": null,
+  "scheduler": {
+    "min_lr": 1e-05,
+    "name": "cosine",
+    "warmup_steps": 1000
+  },
+  "schema_version": 1,
+  "stage": "seen",
+  "tracking": {
+    "csv_enabled": true,
+    "jsonl_events_enabled": true,
+    "tensorboard_enabled": true,
+    "wandb_enabled": false
+  },
+  "trainable_scope": {
+    "freeze_vision_encoder": true,
+    "freeze_vlm_backbone": true,
+    "strict_allowlist": true,
+    "train_action_expert": true,
+    "train_action_projections": true,
+    "train_state_projection": true
+  },
+  "training": {
+    "effective_batch_size": 32,
+    "epochs": null,
+    "gradient_accumulation": 1,
+    "max_grad_norm": 1.0,
+    "max_steps": 100000,
+    "mixed_precision": "auto",
+    "num_workers": 8,
+    "physical_batch_size": 32,
+    "sample_with_replacement": false,
+    "seed": 42
+  }
+}

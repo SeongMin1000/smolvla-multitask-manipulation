@@ -1,0 +1,102 @@
+{
+  "media": {
+    "120-slot": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "120-stack": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "121-slot": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "121-stack": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "122-slot": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "122-stack": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "123-slot": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "123-stack": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "124-slot": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "124-stack": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "125-slot": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    },
+    "125-stack": {
+      "frames": 1800,
+      "duration": 90.0,
+      "first_40_distinct_frames": 40
+    }
+  },
+  "original_differences": {
+    "121-stack": {
+      "lifted": [
+        [
+          "red",
+          "yellow"
+        ],
+        [
+          "red",
+          "yellow",
+          "green"
+        ]
+      ],
+      "placed_order": [
+        [
+          "yellow"
+        ],
+        [
+          "yellow",
+          "red"
+        ]
+      ]
+    },
+    "124-stack": {
+      "final_at_goal": [
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          false
+        ]
+      ]
+    }
+  }
+}

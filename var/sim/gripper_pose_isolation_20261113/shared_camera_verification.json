@@ -1,0 +1,82 @@
+{
+  "physical_array_max_changes": {
+    "body_pos": 0.0,
+    "body_quat": 0.0,
+    "jnt_pos": 0.0,
+    "jnt_axis": 0.0,
+    "jnt_range": 0.0,
+    "geom_pos": 0.0,
+    "geom_quat": 0.0,
+    "geom_size": 0.0,
+    "geom_friction": 0.0,
+    "actuator_gainprm": 0.0,
+    "actuator_biasprm": 0.0,
+    "actuator_ctrlrange": 0.0
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "stage": "initial",
+      "top_changed_pixels": 0,
+      "shared_camera_fixed_tip_y": 151,
+      "shared_camera_outer_median_signed_dy": 2.0,
+      "shared_camera_outer_median_abs_dy": 2.0
+    },
+    {
+      "frame": 148,
+      "stage": "pregrasp",
+      "top_changed_pixels": 0,
+      "shared_camera_fixed_tip_y": 151,
+      "shared_camera_outer_median_signed_dy": 4.0,
+      "shared_camera_outer_median_abs_dy": 4.0
+    },
+    {
+      "frame": 176,
+      "stage": "lifted",
+      "top_changed_pixels": 0,
+      "shared_camera_fixed_tip_y": 151,
+      "shared_camera_outer_median_signed_dy": 1.0,
+      "shared_camera_outer_median_abs_dy": 1.0
+    },
+    {
+      "frame": 230,
+      "stage": "transport",
+      "top_changed_pixels": 0,
+      "shared_camera_fixed_tip_y": 151,
+      "shared_camera_outer_median_signed_dy": 3.0,
+      "shared_camera_outer_median_abs_dy": 3.0
+    },
+    {
+      "frame": 280,
+      "stage": "hover",
+      "top_changed_pixels": 0,
+      "shared_camera_fixed_tip_y": 151,
+      "shared_camera_outer_median_signed_dy": 2.0,
+      "shared_camera_outer_median_abs_dy": 3.0
+    },
+    {
+      "frame": 320,
+      "stage": "descent",
+      "top_changed_pixels": 0,
+      "shared_camera_fixed_tip_y": 151,
+      "shared_camera_outer_median_signed_dy": 2.0,
+      "shared_camera_outer_median_abs_dy": 2.0
+    },
+    {
+      "frame": 354,
+      "stage": "release",
+      "top_changed_pixels": 0,
+      "shared_camera_fixed_tip_y": 151,
+      "shared_camera_outer_median_signed_dy": 3.0,
+      "shared_camera_outer_median_abs_dy": 3.0
+    },
+    {
+      "frame": 415,
+      "stage": "return",
+      "top_changed_pixels": 0,
+      "shared_camera_fixed_tip_y": 151,
+      "shared_camera_outer_median_signed_dy": 3.0,
+      "shared_camera_outer_median_abs_dy": 3.0
+    }
+  ]
+}

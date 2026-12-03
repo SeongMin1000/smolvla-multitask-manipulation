@@ -1,0 +1,125 @@
+{
+  "offset_deg": -82.83081918684013,
+  "fit_episodes": [
+    0,
+    353
+  ],
+  "check_episodes": [
+    20,
+    400
+  ],
+  "grid": [
+    {
+      "offset_deg": -120.0,
+      "score_px": 49.421525909487876
+    },
+    {
+      "offset_deg": -115.0,
+      "score_px": 49.33139060718767
+    },
+    {
+      "offset_deg": -110.0,
+      "score_px": 47.584332107182114
+    },
+    {
+      "offset_deg": -105.0,
+      "score_px": 44.097066055611876
+    },
+    {
+      "offset_deg": -100.0,
+      "score_px": 40.55335272961628
+    },
+    {
+      "offset_deg": -95.0,
+      "score_px": 39.10730392543893
+    },
+    {
+      "offset_deg": -90.0,
+      "score_px": 33.65915740419935
+    },
+    {
+      "offset_deg": -85.0,
+      "score_px": 28.54183948648207
+    },
+    {
+      "offset_deg": -80.0,
+      "score_px": 29.03711338782556
+    },
+    {
+      "offset_deg": -75.0,
+      "score_px": 34.18943834116689
+    },
+    {
+      "offset_deg": -70.0,
+      "score_px": 39.16197490447867
+    },
+    {
+      "offset_deg": -65.0,
+      "score_px": 39.16789106810775
+    },
+    {
+      "offset_deg": -60.0,
+      "score_px": 38.7807891094316
+    },
+    {
+      "offset_deg": -55.0,
+      "score_px": 38.89173506459588
+    },
+    {
+      "offset_deg": -50.0,
+      "score_px": 39.54488085940211
+    },
+    {
+      "offset_deg": -45.0,
+      "score_px": 40.77237743806832
+    },
+    {
+      "offset_deg": -40.0,
+      "score_px": 42.61466245993756
+    }
+  ],
+  "rows": [
+    {
+      "episode": 0,
+      "offset0_px": 50.0,
+      "offset90_px": 37.78289200076433,
+      "candidate_px": 24.052612621609555
+    },
+    {
+      "episode": 20,
+      "offset0_px": 50.0,
+      "offset90_px": 39.2102962008458,
+      "candidate_px": 36.424896186957
+    },
+    {
+      "episode": 353,
+      "offset0_px": 47.549466513687975,
+      "offset90_px": 29.535422807634372,
+      "candidate_px": 33.457166444381485
+    },
+    {
+      "episode": 400,
+      "offset0_px": 48.745124296543196,
+      "offset90_px": 24.87864820786633,
+      "candidate_px": 25.09751676674995
+    }
+  ],
+  "fixed_camera": {
+    "position": [
+      -0.010890695692535953,
+      0.047514337969578276,
+      -0.03051683844358668
+    ],
+    "xyaxes": [
+      0.9948700196163156,
+      0.005803563323560329,
+      0.10099486482678934,
+      0.06314031148087715,
+      0.7443912032947476,
+      -0.6647518616171719
+    ],
+    "fovy": 40.13872784359762,
+    "calibration_status": "24recorded views;3fit episodes/3geometry-check episodes;robot/object/background mask fit with CAD held pose;not independently measured"
+  },
+  "method": "1D CAD wrist zero from observed target-border point-set alignment with fixed camera extrinsics. Not a physically identified motor zero."
+}

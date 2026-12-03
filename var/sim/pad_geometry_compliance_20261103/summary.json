@@ -1,0 +1,91 @@
+{
+  "user_material": "hard3Dprinted filament; no soft rubber/foam pad confirmed",
+  "selected_diagnostic_preset": "project/config/simulation/so101_cad_contact_hard.json",
+  "canonical_default_changed": false,
+  "decision": "Use geometry-faithful hard-contact candidate as separate diagnostic; not adopted as improved grasp solution. Lower overlaps do not establish real calibration.",
+  "source_of_geometry": "actual local CAD triangles sliced at stepped finger faces,9convexparts; cavities/holes filled per piece; mesh reduction outward facet residual<50um",
+  "changes": [
+    "replace ghost-volume boxes with CAD segments",
+    "pad-block solref.004,1 and solimp.99,.999,.001,.5,2",
+    "friction2 retained; jaw mapping,motorforce,poses,cameras unchanged"
+  ],
+  "rows": [
+    {
+      "case": "current",
+      "replay_lifts": 26,
+      "replay_attempts": 30,
+      "fixture_held": 62,
+      "fixture_attempts": 63,
+      "initial20deg_close_abs_median_deg": 18.978717542995174,
+      "penetration_contact_frame_p95_mm": 5.087283729469771,
+      "penetration_max_mm": 5.541573316795393
+    },
+    {
+      "case": "cad_original_compliance",
+      "replay_lifts": 22,
+      "replay_attempts": 30,
+      "fixture_held": 62,
+      "fixture_attempts": 63,
+      "initial20deg_close_abs_median_deg": 19.039916730475603,
+      "penetration_contact_frame_p95_mm": 3.996607682144057,
+      "penetration_max_mm": 4.729219364150227
+    },
+    {
+      "case": "cad_stiff",
+      "replay_lifts": 23,
+      "replay_attempts": 30,
+      "fixture_held": 61,
+      "fixture_attempts": 63,
+      "initial20deg_close_abs_median_deg": 19.85801944105524,
+      "penetration_contact_frame_p95_mm": 1.4832208475649293,
+      "penetration_max_mm": 2.5721365149854534
+    },
+    {
+      "case": "cad_less_stiff",
+      "replay_lifts": 21,
+      "replay_attempts": 30,
+      "fixture_held": 56,
+      "fixture_attempts": 63,
+      "initial20deg_close_abs_median_deg": 21.927473966955947,
+      "penetration_contact_frame_p95_mm": 7.176408444617824,
+      "penetration_max_mm": 10.584703472782287
+    },
+    {
+      "case": "cad_hard_mu2",
+      "replay_lifts": 20,
+      "replay_attempts": 30,
+      "fixture_held": 61,
+      "fixture_attempts": 63,
+      "initial20deg_close_abs_median_deg": 19.946128424745417,
+      "penetration_contact_frame_p95_mm": 0.27098969165257086,
+      "penetration_max_mm": 0.5572318810197319
+    },
+    {
+      "case": "cad_hard_mu1",
+      "replay_lifts": 16,
+      "replay_attempts": 30,
+      "fixture_held": 39,
+      "fixture_attempts": 63,
+      "initial20deg_close_abs_median_deg": 19.768436884371113,
+      "penetration_contact_frame_p95_mm": 0.2714022646526576,
+      "penetration_max_mm": 0.48596863421952163
+    },
+    {
+      "case": "cad_hard_mu0p5",
+      "replay_lifts": 15,
+      "replay_attempts": 30,
+      "fixture_held": 31,
+      "fixture_attempts": 63,
+      "initial20deg_close_abs_median_deg": 15.973288223233396,
+      "penetration_contact_frame_p95_mm": 0.26699310354876643,
+      "penetration_max_mm": 0.44196639442433033
+    }
+  ],
+  "limitations": [
+    "real polymer/forces/friction/encoder-to-CAD map unidentified",
+    "simulation replay is prescribed demonstration commands, not VLA success",
+    "synthetic fixture initial poses reference old geometry to keep inputs matched",
+    "automatic squaring of skewed blocks not solved",
+    "measured penetration is numerical collider overlap, not measured plastic compression"
+  ]
+}

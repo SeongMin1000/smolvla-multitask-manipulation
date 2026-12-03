@@ -1,0 +1,46 @@
+[
+  {
+    "episode": 0,
+    "before": {
+      "lift": 4,
+      "target_proxy": 1
+    },
+    "after": {
+      "lift": 3,
+      "target_proxy": 0
+    }
+  },
+  {
+    "episode": 20,
+    "before": {
+      "lift": 4,
+      "target_proxy": 2
+    },
+    "after": {
+      "lift": 4,
+      "target_proxy": 1
+    }
+  },
+  {
+    "episode": 48,
+    "before": {
+      "lift": 3,
+      "target_proxy": 2
+    },
+    "after": {
+      "lift": 2,
+      "target_proxy": 2
+    }
+  },
+  {
+    "episode": 400,
+    "before": {
+      "lift": 5,
+      "target_proxy": 5
+    },
+    "after": {
+      "lift": 5,
+      "target_proxy": 5
+    }
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "smooth_angles_46_mixed_v2": {
+    "episodes": 6,
+    "success": 6,
+    "max_final_drift_mm": 0.06713558700176214,
+    "zones": [
+      "Z14",
+      "Z16",
+      "Z19",
+      "Z21",
+      "Z26",
+      "Z29",
+      "Z30",
+      "Z31",
+      "Z32",
+      "Z33",
+      "Z34",
+      "Z39",
+      "Z42"
+    ]
+  },
+  "smooth_angles_46_force0": {
+    "episodes": 2,
+    "success": 2,
+    "max_final_drift_mm": 0.06777315254146211,
+    "zones": [
+      "Z16",
+      "Z30",
+      "Z32",
+      "Z34",
+      "Z42"
+    ]
+  },
+  "smooth_angles_46_force20": {
+    "episodes": 2,
+    "success": 2,
+    "max_final_drift_mm": 0.06616422595949688,
+    "zones": [
+      "Z16",
+      "Z30",
+      "Z32",
+      "Z34",
+      "Z42"
+    ]
+  },
+  "smooth_angles_46_force45": {
+    "episodes": 2,
+    "success": 2,
+    "max_final_drift_mm": 0.06594722999202561,
+    "zones": [
+      "Z16",
+      "Z30",
+      "Z32",
+      "Z34",
+      "Z42"
+    ]
+  },
+  "smooth_angles_46_force75": {
+    "episodes": 2,
+    "success": 2,
+    "max_final_drift_mm": 0.06719781332156478,
+    "zones": [
+      "Z16",
+      "Z30",
+      "Z32",
+      "Z34",
+      "Z42"
+    ]
+  }
+}

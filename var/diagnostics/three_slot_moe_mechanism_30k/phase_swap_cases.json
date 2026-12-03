@@ -1,0 +1,326 @@
+[
+  {
+    "layout_id": 9,
+    "task": "left",
+    "prefix": "vanilla",
+    "suffix": "vanilla",
+    "initial": "72e49395da820e2e25721e762c47a3ff8f196b311e79ed5ec5887b9d85fadc95",
+    "at_cut": {
+      "digest": "7672da8b21fffa2b02e6a4689f69e878adf2e5afa2d80d5e3af556355fd618bf",
+      "xyz": [
+        -0.10579098941930128,
+        0.07630599535626262,
+        0.9483889752970145
+      ],
+      "holding": true,
+      "dz_mm": 138.38897529701444,
+      "hover_center_xy_mm": [
+        -5.790989419301271,
+        -21.694004643737387
+      ],
+      "hand_to_block_mm": [
+        -0.20276086267029259,
+        -0.02510630537680414,
+        9.442478470435889
+      ]
+    },
+    "first_open": [
+      280,
+      29.878111278538285
+    ],
+    "touchdown": [
+      279,
+      29.318770415115665
+    ],
+    "steps": 500,
+    "placed": false,
+    "success": false,
+    "failure": "outside_or_crosses_border",
+    "xy_error_mm": 30.285942908831828,
+    "lateral_mm": -27.64542271254683,
+    "original_xy_mm": 30.285942908831828
+  },
+  {
+    "layout_id": 9,
+    "task": "left",
+    "prefix": "vanilla",
+    "suffix": "moe",
+    "initial": "72e49395da820e2e25721e762c47a3ff8f196b311e79ed5ec5887b9d85fadc95",
+    "at_cut": {
+      "digest": "7672da8b21fffa2b02e6a4689f69e878adf2e5afa2d80d5e3af556355fd618bf",
+      "xyz": [
+        -0.10579098941930128,
+        0.07630599535626262,
+        0.9483889752970145
+      ],
+      "holding": true,
+      "dz_mm": 138.38897529701444,
+      "hover_center_xy_mm": [
+        -5.790989419301271,
+        -21.694004643737387
+      ],
+      "hand_to_block_mm": [
+        -0.20276086267029259,
+        -0.02510630537680414,
+        9.442478470435889
+      ]
+    },
+    "first_open": [
+      280,
+      31.996646110505857
+    ],
+    "touchdown": [
+      278,
+      31.883917364820388
+    ],
+    "steps": 500,
+    "placed": false,
+    "success": false,
+    "failure": "outside_or_crosses_border",
+    "xy_error_mm": 32.17369461669522,
+    "lateral_mm": -30.37270148861234
+  },
+  {
+    "layout_id": 9,
+    "task": "left",
+    "prefix": "moe",
+    "suffix": "moe",
+    "initial": "72e49395da820e2e25721e762c47a3ff8f196b311e79ed5ec5887b9d85fadc95",
+    "at_cut": {
+      "digest": "f284863d6153ddcc964572117363b0924e318098851eab562b210351920dff94",
+      "xyz": [
+        -0.10669175839321166,
+        0.06612642693281695,
+        0.9409652608918708
+      ],
+      "holding": true,
+      "dz_mm": 130.96526089187077,
+      "hover_center_xy_mm": [
+        -6.69175839321165,
+        -31.873573067183052
+      ],
+      "hand_to_block_mm": [
+        0.3315238931372727,
+        -0.004911136433194407,
+        10.649355843210362
+      ]
+    },
+    "first_open": [
+      268,
+      42.328453007803546
+    ],
+    "touchdown": [
+      272,
+      47.40438049526079
+    ],
+    "steps": 500,
+    "placed": false,
+    "success": false,
+    "failure": "outside_or_crosses_border",
+    "xy_error_mm": 47.738285124840914,
+    "lateral_mm": -46.230001861090614,
+    "original_xy_mm": 47.738285124840914
+  },
+  {
+    "layout_id": 9,
+    "task": "left",
+    "prefix": "moe",
+    "suffix": "vanilla",
+    "initial": "72e49395da820e2e25721e762c47a3ff8f196b311e79ed5ec5887b9d85fadc95",
+    "at_cut": {
+      "digest": "f284863d6153ddcc964572117363b0924e318098851eab562b210351920dff94",
+      "xyz": [
+        -0.10669175839321166,
+        0.06612642693281695,
+        0.9409652608918708
+      ],
+      "holding": true,
+      "dz_mm": 130.96526089187077,
+      "hover_center_xy_mm": [
+        -6.69175839321165,
+        -31.873573067183052
+      ],
+      "hand_to_block_mm": [
+        0.3315238931372727,
+        -0.004911136433194407,
+        10.649355843210362
+      ]
+    },
+    "first_open": [
+      278,
+      45.545442775708324
+    ],
+    "touchdown": [
+      272,
+      45.33257776390287
+    ],
+    "steps": 500,
+    "placed": false,
+    "success": false,
+    "failure": "outside_or_crosses_border",
+    "xy_error_mm": 45.653952965656195,
+    "lateral_mm": -43.81474392389362
+  },
+  {
+    "layout_id": 10,
+    "task": "left",
+    "prefix": "vanilla",
+    "suffix": "vanilla",
+    "initial": "6f2f52d40af6e7f9319e7b44ebf269b0d214b9dd4fa91b39987d19f6429c188c",
+    "at_cut": {
+      "digest": "572bcebd250d86b46b98fa431e842bef1535c19c88a0bda80f04906fed8748df",
+      "xyz": [
+        -0.06530711343122021,
+        -0.04089444689446669,
+        0.9323033367174279
+      ],
+      "holding": true,
+      "dz_mm": 122.3033367174279,
+      "hover_center_xy_mm": [
+        -20.307113431220206,
+        -51.89444689446669
+      ],
+      "hand_to_block_mm": [
+        0.30881311055673544,
+        -0.028623519973493272,
+        10.710562141765468
+      ]
+    },
+    "first_open": [
+      257,
+      68.15207779862571
+    ],
+    "touchdown": [
+      265,
+      70.25527145265009
+    ],
+    "steps": 500,
+    "placed": false,
+    "success": false,
+    "failure": "outside_or_crosses_border",
+    "xy_error_mm": 70.19937811691703,
+    "lateral_mm": -54.52100257307876,
+    "original_xy_mm": 70.19937811691703
+  },
+  {
+    "layout_id": 10,
+    "task": "left",
+    "prefix": "vanilla",
+    "suffix": "moe",
+    "initial": "6f2f52d40af6e7f9319e7b44ebf269b0d214b9dd4fa91b39987d19f6429c188c",
+    "at_cut": {
+      "digest": "572bcebd250d86b46b98fa431e842bef1535c19c88a0bda80f04906fed8748df",
+      "xyz": [
+        -0.06530711343122021,
+        -0.04089444689446669,
+        0.9323033367174279
+      ],
+      "holding": true,
+      "dz_mm": 122.3033367174279,
+      "hover_center_xy_mm": [
+        -20.307113431220206,
+        -51.89444689446669
+      ],
+      "hand_to_block_mm": [
+        0.30881311055673544,
+        -0.028623519973493272,
+        10.710562141765468
+      ]
+    },
+    "first_open": [
+      256,
+      69.81804357855246
+    ],
+    "touchdown": [
+      262,
+      71.61330008316222
+    ],
+    "steps": 500,
+    "placed": false,
+    "success": false,
+    "failure": "outside_or_crosses_border",
+    "xy_error_mm": 71.82341849507132,
+    "lateral_mm": -59.56324878029784
+  },
+  {
+    "layout_id": 10,
+    "task": "left",
+    "prefix": "moe",
+    "suffix": "moe",
+    "initial": "6f2f52d40af6e7f9319e7b44ebf269b0d214b9dd4fa91b39987d19f6429c188c",
+    "at_cut": {
+      "digest": "fa1eaf749dbe01449116b941d52db0f527970ea66abee78142d3f784eba6c750",
+      "xyz": [
+        -0.045441458292046995,
+        0.0087676798948498,
+        0.9182210390425802
+      ],
+      "holding": true,
+      "dz_mm": 108.22103904258019,
+      "hover_center_xy_mm": [
+        -0.4414582920469895,
+        -2.232320105150199
+      ],
+      "hand_to_block_mm": [
+        0.9050027510728864,
+        -0.05558503645135271,
+        12.328079239080637
+      ]
+    },
+    "first_open": [
+      250,
+      2.311128906428743
+    ],
+    "touchdown": [
+      254,
+      4.265434689713665
+    ],
+    "steps": 346,
+    "placed": true,
+    "success": true,
+    "failure": null,
+    "xy_error_mm": 4.193339883729092,
+    "lateral_mm": -3.3113154747805296,
+    "original_xy_mm": 4.193339883729092
+  },
+  {
+    "layout_id": 10,
+    "task": "left",
+    "prefix": "moe",
+    "suffix": "vanilla",
+    "initial": "6f2f52d40af6e7f9319e7b44ebf269b0d214b9dd4fa91b39987d19f6429c188c",
+    "at_cut": {
+      "digest": "fa1eaf749dbe01449116b941d52db0f527970ea66abee78142d3f784eba6c750",
+      "xyz": [
+        -0.045441458292046995,
+        0.0087676798948498,
+        0.9182210390425802
+      ],
+      "holding": true,
+      "dz_mm": 108.22103904258019,
+      "hover_center_xy_mm": [
+        -0.4414582920469895,
+        -2.232320105150199
+      ],
+      "hand_to_block_mm": [
+        0.9050027510728864,
+        -0.05558503645135271,
+        12.328079239080637
+      ]
+    },
+    "first_open": [
+      249,
+      2.4885960653835353
+    ],
+    "touchdown": [
+      251,
+      2.3903788406641118
+    ],
+    "steps": 345,
+    "placed": true,
+    "success": true,
+    "failure": null,
+    "xy_error_mm": 2.6030667600486583,
+    "lateral_mm": -1.4555243911639066
+  }
+]

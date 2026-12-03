@@ -1,0 +1,59 @@
+{
+  "vanilla": {
+    "all_average": 16.056445907226905,
+    "failed_average": 30.006055576872406,
+    "failed_median": 25.085205158686463,
+    "failed_ge20": 21,
+    "failed_center_out": 4,
+    "failed_region_center_out": 4,
+    "replay_over_slot": 24,
+    "replay_over_region": 18,
+    "replay_over_slot_among_orig_contact": 14,
+    "replay_end_contact_counts": {
+      "(False, True)": 12,
+      "(True, False)": 2,
+      "(True, True)": 11
+    },
+    "replay_touchdown_count": 25,
+    "replay_touchdown_out": 25,
+    "replay_label_changes": {
+      "05-left": [
+        "outside_or_crosses_border",
+        null
+      ],
+      "27-left": [
+        "not_released_or_unsupported",
+        "outside_or_crosses_border"
+      ]
+    },
+    "replay_max_shift": 23.508283904297564,
+    "replay_past_outer_tape": 12,
+    "replay_past_slot_tape": 16,
+    "replay_median_overhang": 7.226632143319804,
+    "replay_overhang_gt10": 9
+  },
+  "corl": {
+    "all_average": 16.88287066478463,
+    "failed_average": 30.721846846902963,
+    "failed_median": 25.396606061561467,
+    "failed_ge20": 19,
+    "failed_center_out": 5,
+    "failed_region_center_out": 4,
+    "replay_over_slot": 21,
+    "replay_over_region": 14,
+    "replay_over_slot_among_orig_contact": 16,
+    "replay_end_contact_counts": {
+      "(True, True)": 15,
+      "(True, False)": 5,
+      "(False, True)": 5
+    },
+    "replay_touchdown_count": 25,
+    "replay_touchdown_out": 22,
+    "replay_label_changes": {},
+    "replay_max_shift": 1.0928423038483528,
+    "replay_past_outer_tape": 10,
+    "replay_past_slot_tape": 16,
+    "replay_median_overhang": 6.1765520600988655,
+    "replay_overhang_gt10": 10
+  }
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1030,
+    "end_dz_mm": 8.438660016482864,
+    "end_jaw": 42.30692672729492
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1031,
+    "end_dz_mm": 21.085500132802753,
+    "end_jaw": 41.95514678955078
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1032,
+    "end_dz_mm": 5.1363103679562885,
+    "end_jaw": 40.685157775878906
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1030,
+    "end_dz_mm": 3.7624993333786536,
+    "end_jaw": 47.84127426147461
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1031,
+    "end_dz_mm": 1.308426949976349,
+    "end_jaw": 47.48949432373047
+  },
+  {
+    "episode": 353,
+    "frame": 311,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1032,
+    "end_dz_mm": 0.34782385002782995,
+    "end_jaw": 48.09722900390625
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1030,
+    "end_dz_mm": 125.06318019411921,
+    "end_jaw": 40.585304260253906
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1031,
+    "end_dz_mm": 126.04151676817644,
+    "end_jaw": 41.59577560424805
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1032,
+    "end_dz_mm": 109.51859666007086,
+    "end_jaw": 40.03828430175781
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1030,
+    "end_dz_mm": 67.51851152167657,
+    "end_jaw": 43.75564956665039
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1031,
+    "end_dz_mm": 71.39687573981665,
+    "end_jaw": 42.88951873779297
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1032,
+    "end_dz_mm": 49.56453440657378,
+    "end_jaw": 43.65447998046875
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1030,
+    "end_dz_mm": 150.89950584153237,
+    "end_jaw": 38.1230354309082
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1031,
+    "end_dz_mm": 147.88164947728563,
+    "end_jaw": 39.439537048339844
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1032,
+    "end_dz_mm": 141.2796796844574,
+    "end_jaw": 34.442169189453125
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1030,
+    "end_dz_mm": 66.78784606453506,
+    "end_jaw": 43.02117919921875
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1031,
+    "end_dz_mm": 69.64971428873822,
+    "end_jaw": 42.242645263671875
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1032,
+    "end_dz_mm": 49.863887428873824,
+    "end_jaw": 43.3535041809082
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1030,
+    "end_dz_mm": 139.7040376780607,
+    "end_jaw": 40.36181640625
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1031,
+    "end_dz_mm": 138.11073706655682,
+    "end_jaw": 40.84109115600586
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1032,
+    "end_dz_mm": 136.24519098387404,
+    "end_jaw": 39.76875305175781
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1030,
+    "end_dz_mm": 137.27225579863298,
+    "end_jaw": 40.42470932006836
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1031,
+    "end_dz_mm": 139.01593817966315,
+    "end_jaw": 41.0926513671875
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1032,
+    "end_dz_mm": 135.2609507254656,
+    "end_jaw": 39.87656784057617
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1030,
+    "end_dz_mm": 10.825804136327243,
+    "end_jaw": 39.99795150756836
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1031,
+    "end_dz_mm": 28.857608575463914,
+    "end_jaw": 39.583282470703125
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1032,
+    "end_dz_mm": 7.542987389935842,
+    "end_jaw": 38.60977554321289
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1030,
+    "end_dz_mm": -0.053137866284580504,
+    "end_jaw": 42.60790252685547
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1031,
+    "end_dz_mm": -1.7339255499729533,
+    "end_jaw": 41.77545928955078
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1032,
+    "end_dz_mm": -4.175892639640528,
+    "end_jaw": 43.2187385559082
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1030,
+    "end_dz_mm": 113.41692908261194,
+    "end_jaw": 37.02610397338867
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1031,
+    "end_dz_mm": 115.70609613052943,
+    "end_jaw": 39.15203857421875
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1032,
+    "end_dz_mm": 94.52258082964573,
+    "end_jaw": 34.101890563964844
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1030,
+    "end_dz_mm": 23.567944152947515,
+    "end_jaw": 28.78312110900879
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1031,
+    "end_dz_mm": 28.691598417794832,
+    "end_jaw": 31.713010787963867
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1032,
+    "end_dz_mm": 13.833679736694652,
+    "end_jaw": 24.284822463989258
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1030,
+    "end_dz_mm": 129.49014412349086,
+    "end_jaw": 40.72063064575195
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1031,
+    "end_dz_mm": 128.86316149548682,
+    "end_jaw": 41.05671691894531
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1032,
+    "end_dz_mm": 113.42355553694628,
+    "end_jaw": 40.21010971069336
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1030,
+    "end_dz_mm": 25.125327068822546,
+    "end_jaw": 44.22283172607422
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1031,
+    "end_dz_mm": 31.42903735891761,
+    "end_jaw": 39.331722259521484
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1032,
+    "end_dz_mm": 18.711073798382674,
+    "end_jaw": 44.076744079589844
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1030,
+    "end_dz_mm": -3.529052584519528,
+    "end_jaw": 45.190895080566406
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1031,
+    "end_dz_mm": 9.85561138670922,
+    "end_jaw": 42.38639450073242
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "candidate_wrist_real_top",
+    "seed": 1032,
+    "end_dz_mm": -6.191526181695176,
+    "end_jaw": 44.65623092651367
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1030,
+    "end_dz_mm": -13.11958011442689,
+    "end_jaw": 46.0174560546875
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1031,
+    "end_dz_mm": -8.938053650101134,
+    "end_jaw": 44.86607360839844
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "condition": "candidate_wrist_sim_top",
+    "seed": 1032,
+    "end_dz_mm": -15.047021594664574,
+    "end_jaw": 45.50075912475586
+  }
+]

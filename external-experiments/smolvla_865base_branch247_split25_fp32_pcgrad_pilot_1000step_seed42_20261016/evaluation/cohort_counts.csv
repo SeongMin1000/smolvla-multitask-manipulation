@@ -1,0 +1,7 @@
+task,source,pilot_split,contexts,episodes
+T1,branch,pilot_train,321,107
+T1,branch,pilot_validation,36,12
+T1,clean,clean_reference,285,20
+T2,branch,pilot_train,114,114
+T2,branch,pilot_validation,13,13
+T2,clean,clean_reference,100,20

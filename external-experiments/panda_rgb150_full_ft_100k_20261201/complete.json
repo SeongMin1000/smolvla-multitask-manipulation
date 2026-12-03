@@ -1,0 +1,13 @@
+{
+  "step": 100000,
+  "conflicts": {
+    "vision": 25869,
+    "connector": 14835,
+    "language": 13141,
+    "expert": 5413,
+    "projections": 6022,
+    "vlm": 13006,
+    "action": 5698,
+    "all": 5587
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "completed": true,
+  "base": "865",
+  "data": "Original pre-correction Clean episodes0:575",
+  "main_conditions": 30,
+  "smaller_lr_conditions": 10,
+  "Task2_probe_episodes": 4,
+  "main_lr": 2e-06,
+  "changes": [
+    {
+      "candidate": "MIX",
+      "reference": "BASELINE",
+      "positive_slot_mm": 0.1605270203800931,
+      "peak_positive_slot_mm": 0.2712871612951466,
+      "planar_rmse_mm": 0.1097849219781221
+    },
+    {
+      "candidate": "PCGRAD",
+      "reference": "BASELINE",
+      "positive_slot_mm": 0.1645702569120209,
+      "peak_positive_slot_mm": 0.2795643887414693,
+      "planar_rmse_mm": 0.1116129133706147
+    },
+    {
+      "candidate": "PCGRAD",
+      "reference": "MIX",
+      "positive_slot_mm": 0.0040432365319278,
+      "peak_positive_slot_mm": 0.0082772274463227,
+      "planar_rmse_mm": 0.0018279913924925
+    },
+    {
+      "candidate": "T1_ONLY",
+      "reference": "BASELINE",
+      "positive_slot_mm": 0.1177763414186014,
+      "peak_positive_slot_mm": 0.2037904986165734,
+      "planar_rmse_mm": 0.0726214622069813
+    },
+    {
+      "candidate": "T2_ONLY",
+      "reference": "BASELINE",
+      "positive_slot_mm": 0.1582272669773225,
+      "peak_positive_slot_mm": 0.2373839209594658,
+      "planar_rmse_mm": 0.181594184148025
+    }
+  ],
+  "interpretation": {
+    "Task1_updates_can_increase_slotward_error_on_fixed_Task2_probes": true,
+    "Task1_specific_interference_identified": false,
+    "PCGrad_added_suppression_demonstrated": false,
+    "replacement_projection_effectiveness_established": false
+  },
+  "limitations": [
+    "Single fresh-Adam expert update; not original full-FT training.",
+    "Repeated conditions share four recorded Task2 probe episodes; not independent robot success trials.",
+    "Task2-only also increases mean slotward error.",
+    "Update-batch loss improvement does not establish Task1 generalization.",
+    "Command FK errors with recorded observations; no closed-loop state propagation or physical success measurement."
+  ]
+}

@@ -1,0 +1,1322 @@
+[
+  {
+    "case": "current",
+    "episode": 20,
+    "stats": [
+      {
+        "color": "red",
+        "close": 126,
+        "opening": 215,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 57,
+        "yaw_abs_median_deg": 3.2163864392504706,
+        "max_z_cm": 14.590198467158878
+      },
+      {
+        "color": "yellow",
+        "close": 405,
+        "opening": 500,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 55,
+        "yaw_abs_median_deg": 0.7005262939715067,
+        "max_z_cm": 13.575871142835844
+      },
+      {
+        "color": "wood",
+        "close": 708,
+        "opening": 822,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 76,
+        "yaw_abs_median_deg": 7.306398174851559,
+        "max_z_cm": 16.938025747190526
+      },
+      {
+        "color": "green",
+        "close": 1076,
+        "opening": 1171,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 45,
+        "yaw_abs_median_deg": 15.89304333517115,
+        "max_z_cm": 10.009431149924664
+      },
+      {
+        "color": "blue",
+        "close": 1373,
+        "opening": 1481,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 62,
+        "yaw_abs_median_deg": 17.83431544868951,
+        "max_z_cm": 10.818840384789933
+      }
+    ],
+    "stable_lifts": 5,
+    "max_penetration_mm": 5.024145567139412,
+    "contact_frame_p95_penetration_mm": 4.273921268644017,
+    "peak_normal_force_sum_N": 170.3669943512456
+  },
+  {
+    "case": "current",
+    "episode": 48,
+    "stats": [
+      {
+        "color": "red",
+        "close": 112,
+        "opening": 202,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 64,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 15.23905260025816
+      },
+      {
+        "color": "yellow",
+        "close": 378,
+        "opening": 443,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 36,
+        "yaw_abs_median_deg": 26.9106870498688,
+        "max_z_cm": 9.571915791930138
+      },
+      {
+        "color": "wood",
+        "close": 613,
+        "opening": 713,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9938798431985375
+      },
+      {
+        "color": "green",
+        "close": 897,
+        "opening": 986,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 50,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 12.810376031665447
+      },
+      {
+        "color": "blue",
+        "close": 1187,
+        "opening": 1282,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 53,
+        "yaw_abs_median_deg": 13.48448476286012,
+        "max_z_cm": 11.217715800640967
+      }
+    ],
+    "stable_lifts": 4,
+    "max_penetration_mm": 5.401160850097165,
+    "contact_frame_p95_penetration_mm": 5.330082694970092,
+    "peak_normal_force_sum_N": 156.90191459023507
+  },
+  {
+    "case": "current",
+    "episode": 353,
+    "stats": [
+      {
+        "color": "red",
+        "close": 121,
+        "opening": 311,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 139,
+        "yaw_abs_median_deg": 11.810360387744396,
+        "max_z_cm": 15.464483906832207
+      },
+      {
+        "color": "yellow",
+        "close": 545,
+        "opening": 731,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 33,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 7.771839019917713
+      },
+      {
+        "color": "wood",
+        "close": 947,
+        "opening": 1112,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 159,
+        "yaw_abs_median_deg": 1.6168499831805292,
+        "max_z_cm": 16.952362269292806
+      },
+      {
+        "color": "green",
+        "close": 1325,
+        "opening": 1518,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 181,
+        "yaw_abs_median_deg": 7.03835557953451,
+        "max_z_cm": 16.17806417535408
+      },
+      {
+        "color": "blue",
+        "close": 1727,
+        "opening": 1889,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 37,
+        "yaw_abs_median_deg": 31.47879123585571,
+        "max_z_cm": 7.651483011288453
+      }
+    ],
+    "stable_lifts": 5,
+    "max_penetration_mm": 4.290581199226396,
+    "contact_frame_p95_penetration_mm": 3.63769230558247,
+    "peak_normal_force_sum_N": 106.48582856499041
+  },
+  {
+    "case": "current",
+    "episode": 372,
+    "stats": [
+      {
+        "color": "red",
+        "close": 150,
+        "opening": 339,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 48,
+        "yaw_abs_median_deg": 12.86966062321028,
+        "max_z_cm": 9.868817357401252
+      },
+      {
+        "color": "yellow",
+        "close": 549,
+        "opening": 752,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 147,
+        "yaw_abs_median_deg": 4.57167440705382,
+        "max_z_cm": 15.831244569506541
+      },
+      {
+        "color": "wood",
+        "close": 978,
+        "opening": 1144,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 152,
+        "yaw_abs_median_deg": 34.269313188240645,
+        "max_z_cm": 15.953975409858767
+      },
+      {
+        "color": "green",
+        "close": 1367,
+        "opening": 1521,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 133,
+        "yaw_abs_median_deg": 18.150859385343516,
+        "max_z_cm": 16.943304741076062
+      },
+      {
+        "color": "blue",
+        "close": 1714,
+        "opening": 1902,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9978625917985736
+      }
+    ],
+    "stable_lifts": 4,
+    "max_penetration_mm": 5.541573316795393,
+    "contact_frame_p95_penetration_mm": 4.812460305461874,
+    "peak_normal_force_sum_N": 134.00068824820974
+  },
+  {
+    "case": "current",
+    "episode": 380,
+    "stats": [
+      {
+        "color": "red",
+        "close": 139,
+        "opening": 342,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 85,
+        "yaw_abs_median_deg": 36.74202330460935,
+        "max_z_cm": 13.46151711965446
+      },
+      {
+        "color": "yellow",
+        "close": 579,
+        "opening": 801,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 199,
+        "yaw_abs_median_deg": 26.22321202070792,
+        "max_z_cm": 16.28022538945124
+      },
+      {
+        "color": "wood",
+        "close": 999,
+        "opening": 1177,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.1972996251312944
+      },
+      {
+        "color": "green",
+        "close": 1373,
+        "opening": 1564,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 178,
+        "yaw_abs_median_deg": 18.46182522630894,
+        "max_z_cm": 16.086739377212016
+      },
+      {
+        "color": "blue",
+        "close": 1776,
+        "opening": 1966,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.0144796963180909
+      }
+    ],
+    "stable_lifts": 3,
+    "max_penetration_mm": 5.215679920140431,
+    "contact_frame_p95_penetration_mm": 4.239573798401455,
+    "peak_normal_force_sum_N": 122.39985696461137
+  },
+  {
+    "case": "current",
+    "episode": 415,
+    "stats": [
+      {
+        "color": "red",
+        "close": 118,
+        "opening": 303,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 148,
+        "yaw_abs_median_deg": 22.7920022501876,
+        "max_z_cm": 15.917681364113486
+      },
+      {
+        "color": "yellow",
+        "close": 537,
+        "opening": 728,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 173,
+        "yaw_abs_median_deg": 20.714726892572443,
+        "max_z_cm": 17.02068335414602
+      },
+      {
+        "color": "wood",
+        "close": 958,
+        "opening": 1152,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 27,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 6.630045583777509
+      },
+      {
+        "color": "green",
+        "close": 1413,
+        "opening": 1568,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 138,
+        "yaw_abs_median_deg": 7.016710554969819,
+        "max_z_cm": 16.374478888790424
+      },
+      {
+        "color": "blue",
+        "close": 1788,
+        "opening": 1976,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 30,
+        "yaw_abs_median_deg": 28.485053174307396,
+        "max_z_cm": 7.3733244713318875
+      }
+    ],
+    "stable_lifts": 5,
+    "max_penetration_mm": 5.433111564193473,
+    "contact_frame_p95_penetration_mm": 5.2258913229281285,
+    "peak_normal_force_sum_N": 117.33893934796828
+  },
+  {
+    "case": "cad_original_compliance",
+    "episode": 20,
+    "stats": [
+      {
+        "color": "red",
+        "close": 126,
+        "opening": 215,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 57,
+        "yaw_abs_median_deg": 1.954050540845742,
+        "max_z_cm": 14.952706354090367
+      },
+      {
+        "color": "yellow",
+        "close": 405,
+        "opening": 500,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 54,
+        "yaw_abs_median_deg": 0.9020737968803871,
+        "max_z_cm": 13.399707415138867
+      },
+      {
+        "color": "wood",
+        "close": 708,
+        "opening": 822,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 76,
+        "yaw_abs_median_deg": 6.048394634027908,
+        "max_z_cm": 16.995081393306446
+      },
+      {
+        "color": "green",
+        "close": 1076,
+        "opening": 1171,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 44,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 10.001208869821177
+      },
+      {
+        "color": "blue",
+        "close": 1373,
+        "opening": 1481,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 62,
+        "yaw_abs_median_deg": 20.361844454955254,
+        "max_z_cm": 10.84190993596043
+      }
+    ],
+    "stable_lifts": 5,
+    "max_penetration_mm": 4.729219364150227,
+    "contact_frame_p95_penetration_mm": 3.978432749962529,
+    "peak_normal_force_sum_N": 121.88600636092434
+  },
+  {
+    "case": "cad_original_compliance",
+    "episode": 48,
+    "stats": [
+      {
+        "color": "red",
+        "close": 112,
+        "opening": 202,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 64,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 15.32850080804629
+      },
+      {
+        "color": "yellow",
+        "close": 378,
+        "opening": 443,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 35,
+        "yaw_abs_median_deg": 29.570405255825733,
+        "max_z_cm": 9.41158341022081
+      },
+      {
+        "color": "wood",
+        "close": 613,
+        "opening": 713,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9938798431985363
+      },
+      {
+        "color": "green",
+        "close": 897,
+        "opening": 986,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.0829932747396789
+      },
+      {
+        "color": "blue",
+        "close": 1187,
+        "opening": 1282,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 2.5702447546459157
+      }
+    ],
+    "stable_lifts": 2,
+    "max_penetration_mm": 4.400852283403903,
+    "contact_frame_p95_penetration_mm": 4.02867198818865,
+    "peak_normal_force_sum_N": 131.27985345139956
+  },
+  {
+    "case": "cad_original_compliance",
+    "episode": 353,
+    "stats": [
+      {
+        "color": "red",
+        "close": 121,
+        "opening": 311,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.514280504674481
+      },
+      {
+        "color": "yellow",
+        "close": 545,
+        "opening": 731,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 34,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 8.244925940653646
+      },
+      {
+        "color": "wood",
+        "close": 947,
+        "opening": 1112,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 160,
+        "yaw_abs_median_deg": 1.442270574587539,
+        "max_z_cm": 17.040436409393354
+      },
+      {
+        "color": "green",
+        "close": 1325,
+        "opening": 1518,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 181,
+        "yaw_abs_median_deg": 14.294872211940401,
+        "max_z_cm": 16.38813918491417
+      },
+      {
+        "color": "blue",
+        "close": 1727,
+        "opening": 1889,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 37,
+        "yaw_abs_median_deg": 31.402706976452862,
+        "max_z_cm": 7.958556435754451
+      }
+    ],
+    "stable_lifts": 4,
+    "max_penetration_mm": 4.241205120959372,
+    "contact_frame_p95_penetration_mm": 4.091227149181587,
+    "peak_normal_force_sum_N": 99.91467439196308
+  },
+  {
+    "case": "cad_original_compliance",
+    "episode": 372,
+    "stats": [
+      {
+        "color": "red",
+        "close": 150,
+        "opening": 339,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 48,
+        "yaw_abs_median_deg": 9.241150760888303,
+        "max_z_cm": 10.016225113327259
+      },
+      {
+        "color": "yellow",
+        "close": 549,
+        "opening": 752,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 192,
+        "yaw_abs_median_deg": 5.073929162221276,
+        "max_z_cm": 16.123687014813004
+      },
+      {
+        "color": "wood",
+        "close": 978,
+        "opening": 1144,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 152,
+        "yaw_abs_median_deg": 31.27557514098556,
+        "max_z_cm": 16.16032478527271
+      },
+      {
+        "color": "green",
+        "close": 1367,
+        "opening": 1521,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 133,
+        "yaw_abs_median_deg": 19.83152874934538,
+        "max_z_cm": 16.977176509021096
+      },
+      {
+        "color": "blue",
+        "close": 1714,
+        "opening": 1902,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.0754333874224489
+      }
+    ],
+    "stable_lifts": 4,
+    "max_penetration_mm": 4.708246068784678,
+    "contact_frame_p95_penetration_mm": 3.8401536919637467,
+    "peak_normal_force_sum_N": 122.14513316319662
+  },
+  {
+    "case": "cad_original_compliance",
+    "episode": 380,
+    "stats": [
+      {
+        "color": "red",
+        "close": 139,
+        "opening": 342,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.0578143737294865
+      },
+      {
+        "color": "yellow",
+        "close": 579,
+        "opening": 801,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 200,
+        "yaw_abs_median_deg": 25.420616735306112,
+        "max_z_cm": 16.54322681663865
+      },
+      {
+        "color": "wood",
+        "close": 999,
+        "opening": 1177,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9938798431985375
+      },
+      {
+        "color": "green",
+        "close": 1373,
+        "opening": 1564,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 178,
+        "yaw_abs_median_deg": 16.511563675682467,
+        "max_z_cm": 16.167733083576767
+      },
+      {
+        "color": "blue",
+        "close": 1776,
+        "opening": 1966,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9938798431985375
+      }
+    ],
+    "stable_lifts": 2,
+    "max_penetration_mm": 4.031543969804281,
+    "contact_frame_p95_penetration_mm": 3.988461712341436,
+    "peak_normal_force_sum_N": 108.81703388648735
+  },
+  {
+    "case": "cad_original_compliance",
+    "episode": 415,
+    "stats": [
+      {
+        "color": "red",
+        "close": 118,
+        "opening": 303,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 149,
+        "yaw_abs_median_deg": 21.212440921649346,
+        "max_z_cm": 16.07027752093516
+      },
+      {
+        "color": "yellow",
+        "close": 537,
+        "opening": 728,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 173,
+        "yaw_abs_median_deg": 20.551127362431373,
+        "max_z_cm": 17.05559812119541
+      },
+      {
+        "color": "wood",
+        "close": 958,
+        "opening": 1152,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 27,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 6.546024508132133
+      },
+      {
+        "color": "green",
+        "close": 1413,
+        "opening": 1568,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 139,
+        "yaw_abs_median_deg": 15.156432619338347,
+        "max_z_cm": 16.50317701238938
+      },
+      {
+        "color": "blue",
+        "close": 1788,
+        "opening": 1976,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 30,
+        "yaw_abs_median_deg": 30.71584263530582,
+        "max_z_cm": 7.405676039724551
+      }
+    ],
+    "stable_lifts": 5,
+    "max_penetration_mm": 3.618484139299559,
+    "contact_frame_p95_penetration_mm": 3.3661215931387694,
+    "peak_normal_force_sum_N": 124.30490829703389
+  },
+  {
+    "case": "cad_stiff",
+    "episode": 20,
+    "stats": [
+      {
+        "color": "red",
+        "close": 126,
+        "opening": 215,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 58,
+        "yaw_abs_median_deg": 1.7877986886951192,
+        "max_z_cm": 14.664808402176904
+      },
+      {
+        "color": "yellow",
+        "close": 405,
+        "opening": 500,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 54,
+        "yaw_abs_median_deg": 0.8064642043001413,
+        "max_z_cm": 13.349307165396082
+      },
+      {
+        "color": "wood",
+        "close": 708,
+        "opening": 822,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 76,
+        "yaw_abs_median_deg": 6.637241890194026,
+        "max_z_cm": 16.953754034245236
+      },
+      {
+        "color": "green",
+        "close": 1076,
+        "opening": 1171,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 45,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 10.087141073575195
+      },
+      {
+        "color": "blue",
+        "close": 1373,
+        "opening": 1481,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 62,
+        "yaw_abs_median_deg": 19.374962701735484,
+        "max_z_cm": 10.728762369594481
+      }
+    ],
+    "stable_lifts": 5,
+    "max_penetration_mm": 2.5721365149854534,
+    "contact_frame_p95_penetration_mm": 1.3263784580779816,
+    "peak_normal_force_sum_N": 160.74713748209393
+  },
+  {
+    "case": "cad_stiff",
+    "episode": 48,
+    "stats": [
+      {
+        "color": "red",
+        "close": 112,
+        "opening": 202,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 63,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 15.112985547721669
+      },
+      {
+        "color": "yellow",
+        "close": 378,
+        "opening": 443,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 35,
+        "yaw_abs_median_deg": 34.055074907960744,
+        "max_z_cm": 9.444074946807257
+      },
+      {
+        "color": "wood",
+        "close": 613,
+        "opening": 713,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9938798431985363
+      },
+      {
+        "color": "green",
+        "close": 897,
+        "opening": 986,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9938798431985397
+      },
+      {
+        "color": "blue",
+        "close": 1187,
+        "opening": 1282,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 2.5593529892488234
+      }
+    ],
+    "stable_lifts": 2,
+    "max_penetration_mm": 1.427378108419405,
+    "contact_frame_p95_penetration_mm": 1.1396563951118082,
+    "peak_normal_force_sum_N": 80.18477909952477
+  },
+  {
+    "case": "cad_stiff",
+    "episode": 353,
+    "stats": [
+      {
+        "color": "red",
+        "close": 121,
+        "opening": 311,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 140,
+        "yaw_abs_median_deg": 12.705934964270739,
+        "max_z_cm": 15.637711335432982
+      },
+      {
+        "color": "yellow",
+        "close": 545,
+        "opening": 731,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 33,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 7.976278859562394
+      },
+      {
+        "color": "wood",
+        "close": 947,
+        "opening": 1112,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 159,
+        "yaw_abs_median_deg": 1.1280640611207104,
+        "max_z_cm": 16.993426444724168
+      },
+      {
+        "color": "green",
+        "close": 1325,
+        "opening": 1518,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 181,
+        "yaw_abs_median_deg": 11.008719849557053,
+        "max_z_cm": 16.28182740261408
+      },
+      {
+        "color": "blue",
+        "close": 1727,
+        "opening": 1889,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 37,
+        "yaw_abs_median_deg": 30.18362458958609,
+        "max_z_cm": 7.884813167212467
+      }
+    ],
+    "stable_lifts": 5,
+    "max_penetration_mm": 1.5405702795090919,
+    "contact_frame_p95_penetration_mm": 1.3723579037199163,
+    "peak_normal_force_sum_N": 106.4563909449382
+  },
+  {
+    "case": "cad_stiff",
+    "episode": 372,
+    "stats": [
+      {
+        "color": "red",
+        "close": 150,
+        "opening": 339,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 48,
+        "yaw_abs_median_deg": 0.14977423964765535,
+        "max_z_cm": 9.639932211457221
+      },
+      {
+        "color": "yellow",
+        "close": 549,
+        "opening": 752,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 191,
+        "yaw_abs_median_deg": 6.412360366591514,
+        "max_z_cm": 16.000073873209473
+      },
+      {
+        "color": "wood",
+        "close": 978,
+        "opening": 1144,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 152,
+        "yaw_abs_median_deg": 31.57556490037622,
+        "max_z_cm": 16.0219117667262
+      },
+      {
+        "color": "green",
+        "close": 1367,
+        "opening": 1521,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 133,
+        "yaw_abs_median_deg": 19.796343315834378,
+        "max_z_cm": 16.97909431178764
+      },
+      {
+        "color": "blue",
+        "close": 1714,
+        "opening": 1902,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.3273159243402823
+      }
+    ],
+    "stable_lifts": 4,
+    "max_penetration_mm": 2.123160486012817,
+    "contact_frame_p95_penetration_mm": 1.4424820992496266,
+    "peak_normal_force_sum_N": 156.23358400976747
+  },
+  {
+    "case": "cad_stiff",
+    "episode": 380,
+    "stats": [
+      {
+        "color": "red",
+        "close": 139,
+        "opening": 342,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9987056852014222
+      },
+      {
+        "color": "yellow",
+        "close": 579,
+        "opening": 801,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 200,
+        "yaw_abs_median_deg": 24.15501805297521,
+        "max_z_cm": 16.495448601161087
+      },
+      {
+        "color": "wood",
+        "close": 999,
+        "opening": 1177,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.993879843198537
+      },
+      {
+        "color": "green",
+        "close": 1373,
+        "opening": 1564,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 178,
+        "yaw_abs_median_deg": 15.928180262828782,
+        "max_z_cm": 16.06690082681304
+      },
+      {
+        "color": "blue",
+        "close": 1776,
+        "opening": 1966,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.993879843198537
+      }
+    ],
+    "stable_lifts": 2,
+    "max_penetration_mm": 2.1692442308953095,
+    "contact_frame_p95_penetration_mm": 1.2199674855805152,
+    "peak_normal_force_sum_N": 133.60823394556965
+  },
+  {
+    "case": "cad_stiff",
+    "episode": 415,
+    "stats": [
+      {
+        "color": "red",
+        "close": 118,
+        "opening": 303,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 148,
+        "yaw_abs_median_deg": 20.826439276808003,
+        "max_z_cm": 15.947219123722405
+      },
+      {
+        "color": "yellow",
+        "close": 537,
+        "opening": 728,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 173,
+        "yaw_abs_median_deg": 20.6023569543771,
+        "max_z_cm": 16.992901191353692
+      },
+      {
+        "color": "wood",
+        "close": 958,
+        "opening": 1152,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 27,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 6.573939361396406
+      },
+      {
+        "color": "green",
+        "close": 1413,
+        "opening": 1568,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 139,
+        "yaw_abs_median_deg": 14.168193050850249,
+        "max_z_cm": 16.479340253407997
+      },
+      {
+        "color": "blue",
+        "close": 1788,
+        "opening": 1976,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 31,
+        "yaw_abs_median_deg": 39.580160338646266,
+        "max_z_cm": 7.942081140518215
+      }
+    ],
+    "stable_lifts": 5,
+    "max_penetration_mm": 1.9926852747426524,
+    "contact_frame_p95_penetration_mm": 1.4910327788038413,
+    "peak_normal_force_sum_N": 173.06977491478216
+  },
+  {
+    "case": "cad_less_stiff",
+    "episode": 20,
+    "stats": [
+      {
+        "color": "red",
+        "close": 126,
+        "opening": 215,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 2.2802636427677476
+      },
+      {
+        "color": "yellow",
+        "close": 405,
+        "opening": 500,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 55,
+        "yaw_abs_median_deg": 2.1228570535437825,
+        "max_z_cm": 13.542679780289612
+      },
+      {
+        "color": "wood",
+        "close": 708,
+        "opening": 822,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 76,
+        "yaw_abs_median_deg": 6.6331097679756965,
+        "max_z_cm": 17.009130028647764
+      },
+      {
+        "color": "green",
+        "close": 1076,
+        "opening": 1171,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 45,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 10.092983019463054
+      },
+      {
+        "color": "blue",
+        "close": 1373,
+        "opening": 1481,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 65,
+        "yaw_abs_median_deg": 15.73593438749387,
+        "max_z_cm": 11.254749714241425
+      }
+    ],
+    "stable_lifts": 4,
+    "max_penetration_mm": 7.824483289601218,
+    "contact_frame_p95_penetration_mm": 7.584422814244499,
+    "peak_normal_force_sum_N": 96.48169546952306
+  },
+  {
+    "case": "cad_less_stiff",
+    "episode": 48,
+    "stats": [
+      {
+        "color": "red",
+        "close": 112,
+        "opening": 202,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 66,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 15.453665420435634
+      },
+      {
+        "color": "yellow",
+        "close": 378,
+        "opening": 443,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 37,
+        "yaw_abs_median_deg": 33.23157039095034,
+        "max_z_cm": 9.72654674158284
+      },
+      {
+        "color": "wood",
+        "close": 613,
+        "opening": 713,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9938798431985373
+      },
+      {
+        "color": "green",
+        "close": 897,
+        "opening": 986,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.049434568081537
+      },
+      {
+        "color": "blue",
+        "close": 1187,
+        "opening": 1282,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 2.7441476668397304
+      }
+    ],
+    "stable_lifts": 2,
+    "max_penetration_mm": 7.763325075577892,
+    "contact_frame_p95_penetration_mm": 7.415492316700991,
+    "peak_normal_force_sum_N": 117.5623589388643
+  },
+  {
+    "case": "cad_less_stiff",
+    "episode": 353,
+    "stats": [
+      {
+        "color": "red",
+        "close": 121,
+        "opening": 311,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 37,
+        "yaw_abs_median_deg": 38.94356741602887,
+        "max_z_cm": 17.595453948343636
+      },
+      {
+        "color": "yellow",
+        "close": 545,
+        "opening": 731,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 30,
+        "yaw_abs_median_deg": 16.226253532598335,
+        "max_z_cm": 5.853170352755824
+      },
+      {
+        "color": "wood",
+        "close": 947,
+        "opening": 1112,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 160,
+        "yaw_abs_median_deg": 0.9256729384837143,
+        "max_z_cm": 17.054731125489404
+      },
+      {
+        "color": "green",
+        "close": 1325,
+        "opening": 1518,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 181,
+        "yaw_abs_median_deg": 2.23174796882347,
+        "max_z_cm": 16.360219380191484
+      },
+      {
+        "color": "blue",
+        "close": 1727,
+        "opening": 1889,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 39,
+        "yaw_abs_median_deg": 33.094969595557984,
+        "max_z_cm": 8.126034004815114
+      }
+    ],
+    "stable_lifts": 5,
+    "max_penetration_mm": 10.584703472782287,
+    "contact_frame_p95_penetration_mm": 7.1513518370621005,
+    "peak_normal_force_sum_N": 105.80441531853357
+  },
+  {
+    "case": "cad_less_stiff",
+    "episode": 372,
+    "stats": [
+      {
+        "color": "red",
+        "close": 150,
+        "opening": 339,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 52,
+        "yaw_abs_median_deg": 0.39738249632154066,
+        "max_z_cm": 16.517477394691703
+      },
+      {
+        "color": "yellow",
+        "close": 549,
+        "opening": 752,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.8293277882562635
+      },
+      {
+        "color": "wood",
+        "close": 978,
+        "opening": 1144,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 152,
+        "yaw_abs_median_deg": 36.25480170585544,
+        "max_z_cm": 16.222922864324264
+      },
+      {
+        "color": "green",
+        "close": 1367,
+        "opening": 1521,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 133,
+        "yaw_abs_median_deg": 18.99107399223618,
+        "max_z_cm": 17.017953763820596
+      },
+      {
+        "color": "blue",
+        "close": 1714,
+        "opening": 1902,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.303724855194844
+      }
+    ],
+    "stable_lifts": 3,
+    "max_penetration_mm": 7.596339418147964,
+    "contact_frame_p95_penetration_mm": 6.797092702428892,
+    "peak_normal_force_sum_N": 100.3604724512121
+  },
+  {
+    "case": "cad_less_stiff",
+    "episode": 380,
+    "stats": [
+      {
+        "color": "red",
+        "close": 139,
+        "opening": 342,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 1.0203854050405634
+      },
+      {
+        "color": "yellow",
+        "close": 579,
+        "opening": 801,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 200,
+        "yaw_abs_median_deg": 26.91532837375435,
+        "max_z_cm": 16.674262854376774
+      },
+      {
+        "color": "wood",
+        "close": 999,
+        "opening": 1177,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9938798431985373
+      },
+      {
+        "color": "green",
+        "close": 1373,
+        "opening": 1564,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 178,
+        "yaw_abs_median_deg": 13.94330550547923,
+        "max_z_cm": 16.256639897883062
+      },
+      {
+        "color": "blue",
+        "close": 1776,
+        "opening": 1966,
+        "stable_lift": false,
+        "longest_bilateral_airborne_frames": 0,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 0.9938798431985388
+      }
+    ],
+    "stable_lifts": 2,
+    "max_penetration_mm": 10.40743331753827,
+    "contact_frame_p95_penetration_mm": 9.907339495186466,
+    "peak_normal_force_sum_N": 103.11964584018115
+  },
+  {
+    "case": "cad_less_stiff",
+    "episode": 415,
+    "stats": [
+      {
+        "color": "red",
+        "close": 118,
+        "opening": 303,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 149,
+        "yaw_abs_median_deg": 23.843087528182593,
+        "max_z_cm": 16.084665937157755
+      },
+      {
+        "color": "yellow",
+        "close": 537,
+        "opening": 728,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 173,
+        "yaw_abs_median_deg": 20.240182257359848,
+        "max_z_cm": 17.106856824071382
+      },
+      {
+        "color": "wood",
+        "close": 958,
+        "opening": 1152,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 28,
+        "yaw_abs_median_deg": null,
+        "max_z_cm": 6.664474356885733
+      },
+      {
+        "color": "green",
+        "close": 1413,
+        "opening": 1568,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 139,
+        "yaw_abs_median_deg": 13.917693559389477,
+        "max_z_cm": 16.4522467762541
+      },
+      {
+        "color": "blue",
+        "close": 1788,
+        "opening": 1976,
+        "stable_lift": true,
+        "longest_bilateral_airborne_frames": 32,
+        "yaw_abs_median_deg": 23.906839702566216,
+        "max_z_cm": 7.694846329959872
+      }
+    ],
+    "stable_lifts": 5,
+    "max_penetration_mm": 7.949735614635257,
+    "contact_frame_p95_penetration_mm": 6.854335609784595,
+    "peak_normal_force_sum_N": 106.89775109081043
+  }
+]

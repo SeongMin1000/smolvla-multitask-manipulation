@@ -1,0 +1,118 @@
+{
+  "task": "slot",
+  "layout_index": 1,
+  "success": true,
+  "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+  "stable_valid_frames": 150,
+  "stable_required_frames": 150,
+  "drift_m": 0.0,
+  "destinations": {
+    "red": [
+      0.27,
+      -0.05,
+      0.01
+    ],
+    "yellow": [
+      0.27,
+      0.05,
+      0.01
+    ]
+  },
+  "events": [
+    {
+      "stage": "block_hover",
+      "color": "red",
+      "tcp": [
+        0.2101882742346749,
+        -0.06595059773334305,
+        0.06518602433928396
+      ]
+    },
+    {
+      "stage": "pregrasp_clearance",
+      "color": "red",
+      "clearance_m": {
+        "fixed": 0.004745202963112994,
+        "moving": 0.044869193049848786
+      },
+      "descent_contact_frames": 0
+    },
+    {
+      "stage": "lift",
+      "color": "red",
+      "success": true
+    },
+    {
+      "stage": "red_return_observe",
+      "pose": "observe",
+      "max_joint_error_deg": 0.037242287320224186,
+      "tcp": [
+        0.15495291267708983,
+        -0.012689172877722626,
+        0.2071937494959501
+      ]
+    },
+    {
+      "stage": "block_hover",
+      "color": "yellow",
+      "tcp": [
+        0.21000667113699403,
+        0.08376033570366818,
+        0.06500154787180329
+      ]
+    },
+    {
+      "stage": "pregrasp_clearance",
+      "color": "yellow",
+      "clearance_m": {
+        "fixed": 0.004764483346219255,
+        "moving": 0.044873258543065744
+      },
+      "descent_contact_frames": 0
+    },
+    {
+      "stage": "lift",
+      "color": "yellow",
+      "success": true
+    },
+    {
+      "stage": "task_complete",
+      "pose": "task_complete",
+      "max_joint_error_deg": 0.03724228089429511,
+      "tcp": [
+        0.15496931033558062,
+        -0.012538210940701771,
+        0.20719375281704297
+      ]
+    }
+  ],
+  "sim_seconds": 46.766666666640376,
+  "max_finger_penetration_m": 0.00018946135667459064,
+  "final_positions": {
+    "red": [
+      0.2699940897149808,
+      -0.04998252096843878,
+      0.009938798431985365
+    ],
+    "yellow": [
+      0.27002277407163844,
+      0.050177272584313766,
+      0.009938798431985366
+    ],
+    "wood": [
+      0.4,
+      -0.14999999999999997,
+      0.009938798431985384
+    ],
+    "green": [
+      0.4,
+      -0.08999999999999997,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.4,
+      -0.030000000000000217,
+      0.009938798431985382
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "pairs": 16,
+  "layouts": 10,
+  "events": {
+    "near": {
+      "visible": 16,
+      "hidden": 16,
+      "both": 16,
+      "only_visible": 0,
+      "only_hidden": 0
+    },
+    "opened_at_goal": {
+      "visible": 9,
+      "hidden": 8,
+      "both": 8,
+      "only_visible": 1,
+      "only_hidden": 0
+    },
+    "correct": {
+      "visible": 2,
+      "hidden": 3,
+      "both": 2,
+      "only_visible": 0,
+      "only_hidden": 1
+    },
+    "tower_contact": {
+      "visible": 16,
+      "hidden": 16,
+      "both": 16,
+      "only_visible": 0,
+      "only_hidden": 0
+    },
+    "contact_by_first_open": {
+      "visible": 8,
+      "hidden": 9,
+      "both": 8,
+      "only_visible": 0,
+      "only_hidden": 1
+    }
+  },
+  "by_color": {
+    "wood": {
+      "near": {
+        "visible": 10,
+        "hidden": 10,
+        "both": 10,
+        "only_visible": 0,
+        "only_hidden": 0
+      },
+      "opened_at_goal": {
+        "visible": 8,
+        "hidden": 8,
+        "both": 8,
+        "only_visible": 0,
+        "only_hidden": 0
+      },
+      "correct": {
+        "visible": 2,
+        "hidden": 3,
+        "both": 2,
+        "only_visible": 0,
+        "only_hidden": 1
+      },
+      "tower_contact": {
+        "visible": 10,
+        "hidden": 10,
+        "both": 10,
+        "only_visible": 0,
+        "only_hidden": 0
+      },
+      "contact_by_first_open": {
+        "visible": 2,
+        "hidden": 3,
+        "both": 2,
+        "only_visible": 0,
+        "only_hidden": 1
+      }
+    },
+    "green": {
+      "near": {
+        "visible": 6,
+        "hidden": 6,
+        "both": 6,
+        "only_visible": 0,
+        "only_hidden": 0
+      },
+      "opened_at_goal": {
+        "visible": 1,
+        "hidden": 0,
+        "both": 0,
+        "only_visible": 1,
+        "only_hidden": 0
+      },
+      "correct": {
+        "visible": 0,
+        "hidden": 0,
+        "both": 0,
+        "only_visible": 0,
+        "only_hidden": 0
+      },
+      "tower_contact": {
+        "visible": 6,
+        "hidden": 6,
+        "both": 6,
+        "only_visible": 0,
+        "only_hidden": 0
+      },
+      "contact_by_first_open": {
+        "visible": 6,
+        "hidden": 6,
+        "both": 6,
+        "only_visible": 0,
+        "only_hidden": 0
+      }
+    }
+  },
+  "before_tower_contact": {
+    "descent_50mm": {
+      "pairs": 0
+    },
+    "descent_30mm": {
+      "pairs": 8,
+      "layouts": 8,
+      "visible_mean_mm": 0.05393126744879845,
+      "hidden_mean_mm": 0.9190738231558814,
+      "visible_minus_hidden_mean_mm": -0.8651425557070829,
+      "median_mm": -0.667257884527193,
+      "min_mm": -2.8991589358796834,
+      "max_mm": 1.7201118395496442,
+      "visible_more_inward": 3,
+      "visible_more_inward_ge10": 0,
+      "hidden_more_inward_ge10": 0,
+      "layout_bootstrap_95_mm": [
+        -1.8759421244271732,
+        0.1886872642578953
+      ]
+    },
+    "descent_20mm": {
+      "pairs": 8,
+      "layouts": 8,
+      "visible_mean_mm": -0.2299298050657893,
+      "hidden_mean_mm": 0.6076618031917483,
+      "visible_minus_hidden_mean_mm": -0.8375916082575376,
+      "median_mm": -1.1170666326428242,
+      "min_mm": -2.925239829840139,
+      "max_mm": 1.8495732707148398,
+      "visible_more_inward": 3,
+      "visible_more_inward_ge10": 0,
+      "hidden_more_inward_ge10": 0,
+      "layout_bootstrap_95_mm": [
+        -1.8231350611383865,
+        0.2323343069183184
+      ]
+    },
+    "change_50_to_20mm": {
+      "pairs": 0
+    },
+    "at_1s": {
+      "pairs": 16,
+      "layouts": 10,
+      "visible_mean_mm": 37.465716336097536,
+      "hidden_mean_mm": 37.564050992591575,
+      "visible_minus_hidden_mean_mm": -0.09833465649404691,
+      "median_mm": -0.05639605137176318,
+      "min_mm": -4.4513683070995285,
+      "max_mm": 3.046464553759769,
+      "visible_more_inward": 7,
+      "visible_more_inward_ge10": 0,
+      "hidden_more_inward_ge10": 0,
+      "layout_bootstrap_95_mm": [
+        -0.8162572838387143,
+        0.7176613486124961
+      ]
+    },
+    "last_common_precontact": {
+      "pairs": 16,
+      "layouts": 10,
+      "visible_mean_mm": 22.996693612113642,
+      "hidden_mean_mm": 22.939221305393584,
+      "visible_minus_hidden_mean_mm": 0.05747230672005521,
+      "median_mm": -0.3713038517849615,
+      "min_mm": -3.4102155421827405,
+      "max_mm": 10.62569271040206,
+      "visible_more_inward": 7,
+      "visible_more_inward_ge10": 1,
+      "hidden_more_inward_ge10": 0,
+      "layout_bootstrap_95_mm": [
+        -1.2390635085965267,
+        1.8549724769434401
+      ]
+    }
+  },
+  "archive_correct_matches": 16,
+  "archive_length_matches": 16,
+  "largest_archive_trace_delta_mm": 0.40558034182592784,
+  "initial_changed_pixels_per_camera": [
+    [
+      0,
+      1831
+    ],
+    [
+      0,
+      21819
+    ]
+  ],
+  "contact_without_opening_in_both": {
+    "count": 7,
+    "cases": [
+      [
+        50,
+        "green"
+      ],
+      [
+        70,
+        "green"
+      ],
+      [
+        79,
+        "wood"
+      ],
+      [
+        80,
+        "green"
+      ],
+      [
+        131,
+        "green"
+      ],
+      [
+        139,
+        "green"
+      ],
+      [
+        139,
+        "wood"
+      ]
+    ],
+    "heights_mm": {
+      "visible": [
+        40.963283087464,
+        45.23865220797951,
+        35.77593361445752,
+        43.30637285986949,
+        44.71465569624522,
+        48.464407979073584,
+        39.24561633189827
+      ],
+      "hidden": [
+        41.76965029189128,
+        44.74180451726861,
+        36.095101991521105,
+        44.44766421812374,
+        46.208575436313296,
+        48.352219655905635,
+        39.31801257707601
+      ]
+    }
+  }
+}

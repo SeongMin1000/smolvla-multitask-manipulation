@@ -1,0 +1,197 @@
+{
+  "full_episodes": [
+    {
+      "name": "slot_000_random",
+      "success": true,
+      "seconds": 113.3,
+      "preclose_contact_frames": 0,
+      "max_block_tilt_descent_deg": 0.41393521240890924,
+      "max_descent_xy_range_mm": 3.559331173040302,
+      "min_final_retreat_mm": 202.67684368620567,
+      "max_transport_block_center_mm": 58.62585878517168,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 8.944667923005412e-15
+      },
+      "other_contact_counts": {
+        "('descend_place', 'blue', 'wood')": 4
+      }
+    },
+    {
+      "name": "stack_000_random",
+      "success": true,
+      "seconds": 112.8,
+      "preclose_contact_frames": 0,
+      "max_block_tilt_descent_deg": 0.427970279208698,
+      "max_descent_xy_range_mm": 4.299966429636149,
+      "min_final_retreat_mm": 122.7156824590029,
+      "max_transport_block_center_mm": 142.69271647824144,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.06142637487665755
+      },
+      "other_contact_counts": {
+        "('release', 'yellow', 'red')": 17,
+        "('retreat', 'yellow', 'red')": 35,
+        "('return_observe', 'yellow', 'red')": 72,
+        "('release', 'wood', 'yellow')": 17,
+        "('retreat', 'wood', 'yellow')": 35,
+        "('return_observe', 'wood', 'yellow')": 72,
+        "('release', 'green', 'wood')": 17,
+        "('retreat', 'green', 'wood')": 35,
+        "('return_observe', 'green', 'wood')": 72,
+        "('release', 'blue', 'green')": 17,
+        "('retreat', 'blue', 'green')": 35,
+        "('return_observe', 'blue', 'green')": 72
+      }
+    },
+    {
+      "name": "slot_001_random",
+      "success": true,
+      "seconds": 118.45,
+      "preclose_contact_frames": 0,
+      "max_block_tilt_descent_deg": 0.5394228221986649,
+      "max_descent_xy_range_mm": 3.7288704135789916,
+      "min_final_retreat_mm": 202.59212492688917,
+      "max_transport_block_center_mm": 58.81332463448374,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 4.5875304423292906e-14
+      },
+      "other_contact_counts": {
+        "('descend_place', 'blue', 'wood')": 9,
+        "('release', 'blue', 'wood')": 9,
+        "('retreat', 'blue', 'wood')": 3
+      }
+    },
+    {
+      "name": "stack_001_random",
+      "success": true,
+      "seconds": 118.5,
+      "preclose_contact_frames": 0,
+      "max_block_tilt_descent_deg": 0.5547451344538359,
+      "max_descent_xy_range_mm": 4.552844873466602,
+      "min_final_retreat_mm": 122.78535336331093,
+      "max_transport_block_center_mm": 142.44631854981014,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.08058208706671331
+      },
+      "other_contact_counts": {
+        "('release', 'yellow', 'red')": 17,
+        "('retreat', 'yellow', 'red')": 35,
+        "('return_observe', 'yellow', 'red')": 72,
+        "('release', 'wood', 'yellow')": 17,
+        "('retreat', 'wood', 'yellow')": 35,
+        "('return_observe', 'wood', 'yellow')": 72,
+        "('release', 'green', 'wood')": 17,
+        "('retreat', 'green', 'wood')": 35,
+        "('return_observe', 'green', 'wood')": 72,
+        "('release', 'blue', 'green')": 17,
+        "('retreat', 'blue', 'green')": 35,
+        "('return_observe', 'blue', 'green')": 72
+      }
+    },
+    {
+      "name": "slot_002_random",
+      "success": true,
+      "seconds": 116.75,
+      "preclose_contact_frames": 0,
+      "max_block_tilt_descent_deg": 0.43026064241073597,
+      "max_descent_xy_range_mm": 3.194038985021797,
+      "min_final_retreat_mm": 202.61787873205444,
+      "max_transport_block_center_mm": 58.981095787405735,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 4.274467065024101e-14
+      },
+      "other_contact_counts": {
+        "('release', 'green', 'red')": 1,
+        "('descend_place', 'blue', 'wood')": 4
+      }
+    },
+    {
+      "name": "stack_002_random",
+      "success": true,
+      "seconds": 115.0,
+      "preclose_contact_frames": 0,
+      "max_block_tilt_descent_deg": 0.5292482633057622,
+      "max_descent_xy_range_mm": 4.146748476067037,
+      "min_final_retreat_mm": 122.72847521178282,
+      "max_transport_block_center_mm": 142.76442587695703,
+      "stability": {
+        "stable_seconds": 5,
+        "max_block_motion_mm": 0.06867647356378004
+      },
+      "other_contact_counts": {
+        "('release', 'yellow', 'red')": 17,
+        "('retreat', 'yellow', 'red')": 35,
+        "('return_observe', 'yellow', 'red')": 72,
+        "('release', 'wood', 'yellow')": 17,
+        "('retreat', 'wood', 'yellow')": 35,
+        "('return_observe', 'wood', 'yellow')": 72,
+        "('release', 'green', 'wood')": 17,
+        "('retreat', 'green', 'wood')": 35,
+        "('return_observe', 'green', 'wood')": 72,
+        "('release', 'blue', 'green')": 17,
+        "('retreat', 'blue', 'green')": 35,
+        "('return_observe', 'blue', 'green')": 72
+      }
+    }
+  ],
+  "edge_probes": [
+    {
+      "name": "slot_000_Z01",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "stack_000_Z01",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "slot_000_Z04",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "stack_000_Z04",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "slot_000_Z41",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "stack_000_Z41",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "slot_000_Z46",
+      "success": true,
+      "preclose_contact_frames": 0
+    },
+    {
+      "name": "stack_000_Z46",
+      "success": true,
+      "preclose_contact_frames": 0
+    }
+  ],
+  "full_episode_zone_coverage": [
+    "Z13",
+    "Z14",
+    "Z16",
+    "Z19",
+    "Z30",
+    "Z32",
+    "Z33",
+    "Z34",
+    "Z36",
+    "Z39",
+    "Z42"
+  ]
+}

@@ -1,0 +1,9 @@
+protocol,arm,step,T2_placement_validation_rmse_mm,T2_clean_rmse_mm,T1_clean_rmse_mm,T2_clean_contains_open_rate,T2_clean_contains_open25_rate,T2_clean_gt_contains_open_rate,T2_clean_peak_ge10_rate,opening_window_frames
+original_release_minus47,BASE,0,8.215262126843006,3.9186273142482215,6.794388399953753,0.74,0.97,1.0,0.03,"48-50, variable"
+original_release_minus47,OFF,1000,6.154911692694337,6.711847592383284,9.785808149075551,0.0,0.05,1.0,0.31,"48-50, variable"
+original_release_minus47,GLOBAL,1000,6.138126737332364,6.712335115359421,9.745160518755958,0.0,0.06,1.0,0.3,"48-50, variable"
+original_release_minus47,MODULE,1000,6.13984690441854,6.737123098896172,9.824673513286708,0.0,0.06,1.0,0.3,"48-50, variable"
+refreshed_release_minus5,BASE,0,3.718969136297349,2.366951646677188,4.576008253527815,0.38,0.77,1.0,0.0,"6-8, variable"
+refreshed_release_minus5,OFF,1000,3.4647234208211986,3.2368380312711933,4.845210103866306,0.04,0.21,1.0,0.0,"6-8, variable"
+refreshed_release_minus5,GLOBAL,1000,3.4718931322338493,3.2699659441687268,4.86982682440181,0.04,0.21,1.0,0.0,"6-8, variable"
+refreshed_release_minus5,MODULE,1000,3.466606706132063,3.224784955599772,4.837112973918299,0.04,0.21,1.0,0.0,"6-8, variable"

@@ -1,0 +1,218 @@
+[
+  {
+    "index": 0,
+    "episode": 0,
+    "frame": 0,
+    "color": "initial"
+  },
+  {
+    "index": 1,
+    "episode": 20,
+    "frame": 0,
+    "color": "initial"
+  },
+  {
+    "index": 2,
+    "episode": 48,
+    "frame": 0,
+    "color": "initial"
+  },
+  {
+    "index": 3,
+    "episode": 353,
+    "frame": 0,
+    "color": "initial"
+  },
+  {
+    "index": 4,
+    "episode": 372,
+    "frame": 0,
+    "color": "initial"
+  },
+  {
+    "index": 5,
+    "episode": 400,
+    "frame": 0,
+    "color": "initial"
+  },
+  {
+    "index": 6,
+    "episode": 0,
+    "frame": 112,
+    "color": "red"
+  },
+  {
+    "index": 7,
+    "episode": 0,
+    "frame": 379,
+    "color": "yellow"
+  },
+  {
+    "index": 8,
+    "episode": 0,
+    "frame": 673,
+    "color": "wood"
+  },
+  {
+    "index": 9,
+    "episode": 0,
+    "frame": 938,
+    "color": "green"
+  },
+  {
+    "index": 10,
+    "episode": 0,
+    "frame": 1227,
+    "color": "blue"
+  },
+  {
+    "index": 11,
+    "episode": 20,
+    "frame": 124,
+    "color": "red"
+  },
+  {
+    "index": 12,
+    "episode": 20,
+    "frame": 403,
+    "color": "yellow"
+  },
+  {
+    "index": 13,
+    "episode": 20,
+    "frame": 706,
+    "color": "wood"
+  },
+  {
+    "index": 14,
+    "episode": 20,
+    "frame": 1074,
+    "color": "green"
+  },
+  {
+    "index": 15,
+    "episode": 20,
+    "frame": 1371,
+    "color": "blue"
+  },
+  {
+    "index": 16,
+    "episode": 353,
+    "frame": 119,
+    "color": "red"
+  },
+  {
+    "index": 17,
+    "episode": 353,
+    "frame": 543,
+    "color": "yellow"
+  },
+  {
+    "index": 18,
+    "episode": 353,
+    "frame": 945,
+    "color": "wood"
+  },
+  {
+    "index": 19,
+    "episode": 353,
+    "frame": 1323,
+    "color": "green"
+  },
+  {
+    "index": 20,
+    "episode": 353,
+    "frame": 1725,
+    "color": "blue"
+  },
+  {
+    "index": 21,
+    "episode": 48,
+    "frame": 110,
+    "color": "red"
+  },
+  {
+    "index": 22,
+    "episode": 48,
+    "frame": 376,
+    "color": "yellow"
+  },
+  {
+    "index": 23,
+    "episode": 48,
+    "frame": 611,
+    "color": "wood"
+  },
+  {
+    "index": 24,
+    "episode": 48,
+    "frame": 895,
+    "color": "green"
+  },
+  {
+    "index": 25,
+    "episode": 48,
+    "frame": 1185,
+    "color": "blue"
+  },
+  {
+    "index": 26,
+    "episode": 372,
+    "frame": 148,
+    "color": "red"
+  },
+  {
+    "index": 27,
+    "episode": 372,
+    "frame": 547,
+    "color": "yellow"
+  },
+  {
+    "index": 28,
+    "episode": 372,
+    "frame": 976,
+    "color": "wood"
+  },
+  {
+    "index": 29,
+    "episode": 372,
+    "frame": 1365,
+    "color": "green"
+  },
+  {
+    "index": 30,
+    "episode": 372,
+    "frame": 1712,
+    "color": "blue"
+  },
+  {
+    "index": 31,
+    "episode": 400,
+    "frame": 113,
+    "color": "red"
+  },
+  {
+    "index": 32,
+    "episode": 400,
+    "frame": 499,
+    "color": "yellow"
+  },
+  {
+    "index": 33,
+    "episode": 400,
+    "frame": 930,
+    "color": "wood"
+  },
+  {
+    "index": 34,
+    "episode": 400,
+    "frame": 1343,
+    "color": "green"
+  },
+  {
+    "index": 35,
+    "episode": 400,
+    "frame": 1762,
+    "color": "blue"
+  }
+]

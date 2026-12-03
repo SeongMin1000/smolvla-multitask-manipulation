@@ -1,0 +1,272 @@
+{
+  "criterion": "Task2 hover-to-release only; 10mm same-time FK error toward same-color Task1 slot for at least3 consecutive predicted frames.",
+  "primary_protocol": "Refresh recorded observation every5 frames; use first5 predicted actions, never propagate model-predicted states.",
+  "observed_counts": [
+    {
+      "model": "725",
+      "color": "Green",
+      "episodes": 22,
+      "toward_peak_ge10_count": 21,
+      "toward_ge10_for3frames_count": 18,
+      "toward_ge10_for5frames_count": 12,
+      "mean_positive_slot_error_mm": 3.5865708746022618,
+      "peak_positive_slot_error_mm": 16.712116506226394,
+      "last15_signed_mm": -0.8751675354640064,
+      "at_least3frames_rate": 0.8181818181818182
+    },
+    {
+      "model": "725",
+      "color": "Red",
+      "episodes": 40,
+      "toward_peak_ge10_count": 37,
+      "toward_ge10_for3frames_count": 29,
+      "toward_ge10_for5frames_count": 16,
+      "mean_positive_slot_error_mm": 3.2774033955172426,
+      "peak_positive_slot_error_mm": 15.728630584504122,
+      "last15_signed_mm": -2.609825633512762,
+      "at_least3frames_rate": 0.725
+    },
+    {
+      "model": "725",
+      "color": "Wood",
+      "episodes": 25,
+      "toward_peak_ge10_count": 19,
+      "toward_ge10_for3frames_count": 13,
+      "toward_ge10_for5frames_count": 8,
+      "mean_positive_slot_error_mm": 3.486755914567673,
+      "peak_positive_slot_error_mm": 13.649375528456222,
+      "last15_signed_mm": 2.340819201637707,
+      "at_least3frames_rate": 0.52
+    },
+    {
+      "model": "755_ON",
+      "color": "Green",
+      "episodes": 22,
+      "toward_peak_ge10_count": 18,
+      "toward_ge10_for3frames_count": 14,
+      "toward_ge10_for5frames_count": 7,
+      "mean_positive_slot_error_mm": 2.742838317860587,
+      "peak_positive_slot_error_mm": 13.325929345242066,
+      "last15_signed_mm": -0.659345354505983,
+      "at_least3frames_rate": 0.6363636363636364
+    },
+    {
+      "model": "755_ON",
+      "color": "Red",
+      "episodes": 40,
+      "toward_peak_ge10_count": 33,
+      "toward_ge10_for3frames_count": 21,
+      "toward_ge10_for5frames_count": 7,
+      "mean_positive_slot_error_mm": 2.576474186234857,
+      "peak_positive_slot_error_mm": 13.553616250911512,
+      "last15_signed_mm": -2.392383736102647,
+      "at_least3frames_rate": 0.525
+    },
+    {
+      "model": "755_ON",
+      "color": "Wood",
+      "episodes": 25,
+      "toward_peak_ge10_count": 17,
+      "toward_ge10_for3frames_count": 14,
+      "toward_ge10_for5frames_count": 6,
+      "mean_positive_slot_error_mm": 2.940967918447846,
+      "peak_positive_slot_error_mm": 12.833793254874898,
+      "last15_signed_mm": 1.4891159237621965,
+      "at_least3frames_rate": 0.56
+    },
+    {
+      "model": "822",
+      "color": "Green",
+      "episodes": 22,
+      "toward_peak_ge10_count": 20,
+      "toward_ge10_for3frames_count": 14,
+      "toward_ge10_for5frames_count": 6,
+      "mean_positive_slot_error_mm": 3.071124114239818,
+      "peak_positive_slot_error_mm": 14.03762524105032,
+      "last15_signed_mm": -0.1212168883558122,
+      "at_least3frames_rate": 0.6363636363636364
+    },
+    {
+      "model": "822",
+      "color": "Red",
+      "episodes": 40,
+      "toward_peak_ge10_count": 29,
+      "toward_ge10_for3frames_count": 15,
+      "toward_ge10_for5frames_count": 4,
+      "mean_positive_slot_error_mm": 2.2342517874455305,
+      "peak_positive_slot_error_mm": 12.653304267815496,
+      "last15_signed_mm": -2.0297792328108337,
+      "at_least3frames_rate": 0.375
+    },
+    {
+      "model": "822",
+      "color": "Wood",
+      "episodes": 25,
+      "toward_peak_ge10_count": 19,
+      "toward_ge10_for3frames_count": 13,
+      "toward_ge10_for5frames_count": 7,
+      "mean_positive_slot_error_mm": 3.119482393668973,
+      "peak_positive_slot_error_mm": 13.223922385982732,
+      "last15_signed_mm": 1.343103215684916,
+      "at_least3frames_rate": 0.52
+    },
+    {
+      "model": "865",
+      "color": "Green",
+      "episodes": 22,
+      "toward_peak_ge10_count": 22,
+      "toward_ge10_for3frames_count": 22,
+      "toward_ge10_for5frames_count": 21,
+      "mean_positive_slot_error_mm": 7.033299809512092,
+      "peak_positive_slot_error_mm": 23.73618516555138,
+      "last15_signed_mm": 1.0205061834472118,
+      "at_least3frames_rate": 1.0
+    },
+    {
+      "model": "865",
+      "color": "Red",
+      "episodes": 40,
+      "toward_peak_ge10_count": 40,
+      "toward_ge10_for3frames_count": 40,
+      "toward_ge10_for5frames_count": 39,
+      "mean_positive_slot_error_mm": 7.696798718722315,
+      "peak_positive_slot_error_mm": 25.29774563059798,
+      "last15_signed_mm": -0.7373153297934282,
+      "at_least3frames_rate": 1.0
+    },
+    {
+      "model": "865",
+      "color": "Wood",
+      "episodes": 25,
+      "toward_peak_ge10_count": 13,
+      "toward_ge10_for3frames_count": 10,
+      "toward_ge10_for5frames_count": 4,
+      "mean_positive_slot_error_mm": 2.507134115474141,
+      "peak_positive_slot_error_mm": 10.796603308418048,
+      "last15_signed_mm": 1.753932698463698,
+      "at_least3frames_rate": 0.4
+    },
+    {
+      "model": "FP32_OFF",
+      "color": "Green",
+      "episodes": 22,
+      "toward_peak_ge10_count": 0,
+      "toward_ge10_for3frames_count": 0,
+      "toward_ge10_for5frames_count": 0,
+      "mean_positive_slot_error_mm": 0.9748372815965128,
+      "peak_positive_slot_error_mm": 5.1732538977894444,
+      "last15_signed_mm": 0.2428825897225514,
+      "at_least3frames_rate": 0.0
+    },
+    {
+      "model": "FP32_OFF",
+      "color": "Red",
+      "episodes": 40,
+      "toward_peak_ge10_count": 3,
+      "toward_ge10_for3frames_count": 1,
+      "toward_ge10_for5frames_count": 1,
+      "mean_positive_slot_error_mm": 1.0941591494239746,
+      "peak_positive_slot_error_mm": 5.682123491737888,
+      "last15_signed_mm": -0.7232535660478597,
+      "at_least3frames_rate": 0.025
+    },
+    {
+      "model": "FP32_OFF",
+      "color": "Wood",
+      "episodes": 25,
+      "toward_peak_ge10_count": 10,
+      "toward_ge10_for3frames_count": 5,
+      "toward_ge10_for5frames_count": 2,
+      "mean_positive_slot_error_mm": 1.44250841379011,
+      "peak_positive_slot_error_mm": 8.49802782815931,
+      "last15_signed_mm": -0.2787228281249119,
+      "at_least3frames_rate": 0.2
+    },
+    {
+      "model": "FP32_ON",
+      "color": "Green",
+      "episodes": 22,
+      "toward_peak_ge10_count": 0,
+      "toward_ge10_for3frames_count": 0,
+      "toward_ge10_for5frames_count": 0,
+      "mean_positive_slot_error_mm": 0.9674828842300688,
+      "peak_positive_slot_error_mm": 5.159954495951786,
+      "last15_signed_mm": 0.2249802077527945,
+      "at_least3frames_rate": 0.0
+    },
+    {
+      "model": "FP32_ON",
+      "color": "Red",
+      "episodes": 40,
+      "toward_peak_ge10_count": 3,
+      "toward_ge10_for3frames_count": 1,
+      "toward_ge10_for5frames_count": 1,
+      "mean_positive_slot_error_mm": 1.07817740084091,
+      "peak_positive_slot_error_mm": 5.652784292367696,
+      "last15_signed_mm": -0.7700187415541498,
+      "at_least3frames_rate": 0.025
+    },
+    {
+      "model": "FP32_ON",
+      "color": "Wood",
+      "episodes": 25,
+      "toward_peak_ge10_count": 10,
+      "toward_ge10_for3frames_count": 6,
+      "toward_ge10_for5frames_count": 2,
+      "mean_positive_slot_error_mm": 1.4531410710267791,
+      "peak_positive_slot_error_mm": 8.514234889214926,
+      "last15_signed_mm": -0.2480883387950866,
+      "at_least3frames_rate": 0.24
+    }
+  ],
+  "matched_ON_OFF_transitions": {
+    "Blue": {
+      "episodes": 20,
+      "peak10_removed": 0,
+      "peak10_added": 0,
+      "sustained3_removed": 0,
+      "sustained3_added": 0
+    },
+    "Green": {
+      "episodes": 22,
+      "peak10_removed": 0,
+      "peak10_added": 0,
+      "sustained3_removed": 0,
+      "sustained3_added": 0
+    },
+    "Red": {
+      "episodes": 40,
+      "peak10_removed": 0,
+      "peak10_added": 0,
+      "sustained3_removed": 0,
+      "sustained3_added": 0
+    },
+    "Wood": {
+      "episodes": 25,
+      "peak10_removed": 0,
+      "peak10_added": 0,
+      "sustained3_removed": 0,
+      "sustained3_added": 1
+    },
+    "Yellow": {
+      "episodes": 18,
+      "peak10_removed": 0,
+      "peak10_added": 0,
+      "sustained3_removed": 0,
+      "sustained3_added": 0
+    }
+  },
+  "conclusion": [
+    "Large slotward bias reduced in the corrected822-base FP32 ON and OFF models compared with older checkpoints.",
+    "Residual sustained bias remains especially onWood:ON6/25,OFF5/25; RedON1/40,OFF1/40; GreenON0/22,OFF0/22.",
+    "All125 identifiable episodes have the identical ON/OFF indicator for any10mm slotward error, including unsustained events.",
+    "The1cm/3frame criterion does not establish zero residual error, success or generalization.",
+    "Cross-generation differences are not causal estimates of PCGrad; data/targets/freeze scope/additional training differ."
+  ],
+  "limitations": [
+    "Same later Placement demonstrations; may overlap model training.",
+    "URDF gripper-frame command predictions, not measured block motion/contact/closed-loop rollout.",
+    "TwoYellow episodes excluded because slot and Task2 reference are within5mm; RGB episodes all retained.",
+    "One noise draw perTask2 context, fixed checkpoints, one training seed; no universal absence claim."
+  ]
+}

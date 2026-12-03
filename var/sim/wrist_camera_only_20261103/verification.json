@@ -1,0 +1,42 @@
+{
+  "changed_only": "cameras.wrist",
+  "old_camera": {
+    "position": [
+      -0.010890695692535953,
+      0.047514337969578276,
+      -0.03051683844358668
+    ],
+    "xyaxes": [
+      0.9948700196163156,
+      0.005803563323560329,
+      0.10099486482678934,
+      0.06314031148087715,
+      0.7443912032947476,
+      -0.6647518616171719
+    ],
+    "fovy": 40.13872784359762,
+    "calibration_status": "24recorded views;3fit episodes/3geometry-check episodes;robot/object/background mask fit with CAD held pose;not independently measured"
+  },
+  "new_camera": {
+    "position": [
+      -0.014261591080603106,
+      0.030383442248445216,
+      -0.054475418354978745
+    ],
+    "xyaxes": [
+      0.9266711997743365,
+      0.24212926229135753,
+      0.28749592666859564,
+      0.05270015470516698,
+      0.6736243242789934,
+      -0.7371926230190593
+    ],
+    "fovy": 74.17937354859579,
+    "calibration_status": "User-requested provisional camera-only starting-view adjustment2026-11-03. Both fingers visible, target slope closer; target size/pose residuals remain. Native observe/global joint offsets/Top unchanged. Not physical metrology or policy validation."
+  },
+  "initial_state_unchanged": true,
+  "top_pixels_equal": true,
+  "physics_after30_same_commands_exactly_equal": true,
+  "canonical_sha256": "8d8b54204a190f885950318e549e6f803c47f57206c689475b3c0f6b7ac62216",
+  "scope": "Static visual adjustment; no model rollout test"
+}

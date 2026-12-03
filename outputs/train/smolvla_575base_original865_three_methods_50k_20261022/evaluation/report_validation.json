@@ -1,0 +1,9 @@
+{
+  "independent_fk_reaggregation_cases": 7,
+  "independent_fk_reaggregation_episode_horizon_rows": 350,
+  "max_abs_discrepancy_mm": 3.552713678800501e-15,
+  "all_color_tail_counts_reconstructed": true,
+  "paired_episode_intervals": "Exploratory conditional on reused recorded episodes,10k stratified bootstrap draws; not training-seed uncertainty or confirmatory inference",
+  "training_seed_count": 1,
+  "new_training_or_robot_execution": false
+}

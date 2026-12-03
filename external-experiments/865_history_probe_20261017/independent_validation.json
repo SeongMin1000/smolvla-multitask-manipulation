@@ -1,0 +1,17 @@
+{
+  "native575_control_max_forecast_difference_deg": 0.0,
+  "independent_scores_checked": 1025,
+  "independent_max_metric_difference": 2.1316282072803006e-14,
+  "normalization_control": "Same stored575 weights, config, camera mapping and all native processor steps; only state/action mean/std replaced by865.",
+  "replaced_normalizer_fields": [
+    "policy_preprocessor_step_5_normalizer_processor.safetensors:action.mean",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors:action.std",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors:observation.state.mean",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors:observation.state.std",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors:action.mean",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors:action.std",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors:observation.state.mean",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors:observation.state.std"
+  ],
+  "all_dense_frames_covered_once": true
+}

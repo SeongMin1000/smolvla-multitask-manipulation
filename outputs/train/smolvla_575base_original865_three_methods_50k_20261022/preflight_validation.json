@@ -1,0 +1,149 @@
+{
+  "resource_probes": {
+    "575base_50k_resource_probe_20261022_m4": {
+      "success": false,
+      "microbatch": 4,
+      "effective_batch": 16,
+      "peak_device_used_mib": 24184,
+      "min_device_free_mib": 67,
+      "stable_two_job_candidate": false,
+      "returncodes": {
+        "OFF": 1,
+        "LORASP": -15
+      },
+      "profiles": {},
+      "failure": "A disposable training probe failed; inspect its console log",
+      "original_checkpoints_modified": false,
+      "note": "Disposable40-update real-data probes, not efficacy training. No model checkpoint written."
+    },
+    "575base_50k_resource_probe_20261022_m2": {
+      "success": true,
+      "microbatch": 2,
+      "effective_batch": 16,
+      "peak_device_used_mib": 20583,
+      "min_device_free_mib": 3668,
+      "stable_two_job_candidate": true,
+      "returncodes": {
+        "OFF": 0,
+        "LORASP": 0
+      },
+      "profiles": {
+        "OFF": {
+          "max_allocated_gib": 11.913572311401367,
+          "max_reserved_gib": 12.326171875,
+          "steps_run": 40,
+          "microbatch": 2
+        },
+        "LORASP": {
+          "max_allocated_gib": 6.732370853424072,
+          "max_reserved_gib": 6.814453125,
+          "steps_run": 40,
+          "microbatch": 2
+        }
+      },
+      "failure": null,
+      "original_checkpoints_modified": false,
+      "note": "Disposable40-update real-data probes, not efficacy training. No model checkpoint written."
+    },
+    "575base_50k_resource_probe_20261022_single_off_m4": {
+      "success": true,
+      "microbatch": 4,
+      "effective_batch": 16,
+      "peak_device_used_mib": 15015,
+      "min_device_free_mib": 9236,
+      "stable_two_job_candidate": true,
+      "returncodes": {
+        "OFF": 0
+      },
+      "profiles": {
+        "OFF": {
+          "max_allocated_gib": 13.612656116485596,
+          "max_reserved_gib": 14.021484375,
+          "steps_run": 40,
+          "microbatch": 4
+        }
+      },
+      "failure": null,
+      "original_checkpoints_modified": false,
+      "note": "Disposable40-update real-data probes, not efficacy training. No model checkpoint written.",
+      "single": "OFF"
+    },
+    "575base_50k_resource_probe_20261022_single_lora_m4": {
+      "success": true,
+      "microbatch": 4,
+      "effective_batch": 16,
+      "peak_device_used_mib": 10086,
+      "min_device_free_mib": 14165,
+      "stable_two_job_candidate": true,
+      "returncodes": {
+        "LORASP": 0
+      },
+      "profiles": {
+        "LORASP": {
+          "max_allocated_gib": 9.060787677764893,
+          "max_reserved_gib": 9.208984375,
+          "steps_run": 40,
+          "microbatch": 4
+        }
+      },
+      "failure": null,
+      "original_checkpoints_modified": false,
+      "note": "Disposable40-update real-data probes, not efficacy training. No model checkpoint written.",
+      "single": "LORASP"
+    }
+  },
+  "speeds": {
+    "575base_50k_resource_probe_20261022_m4/OFF": {
+      "updates": 0,
+      "mean_last20_seconds": NaN,
+      "median_last20_seconds": NaN
+    },
+    "575base_50k_resource_probe_20261022_m4/LORASP": {
+      "updates": 4,
+      "mean_last20_seconds": 2.007555612537544,
+      "median_last20_seconds": 2.0120316970860586
+    },
+    "575base_50k_resource_probe_20261022_m2/OFF": {
+      "updates": 40,
+      "mean_last20_seconds": 2.667104732140433,
+      "median_last20_seconds": 2.6682450369698927
+    },
+    "575base_50k_resource_probe_20261022_m2/LORASP": {
+      "updates": 40,
+      "mean_last20_seconds": 3.012465247383807,
+      "median_last20_seconds": 2.828901356901042
+    },
+    "575base_50k_resource_probe_20261022_single_off_m4/OFF": {
+      "updates": 40,
+      "mean_last20_seconds": 1.3474142596707679,
+      "median_last20_seconds": 1.3225454239873216
+    },
+    "575base_50k_resource_probe_20261022_single_lora_m4/LORASP": {
+      "updates": 40,
+      "mean_last20_seconds": 1.7887213151436299,
+      "median_last20_seconds": 1.78728829883039
+    }
+  },
+  "first40_lora_batches_match_original_fullft": {
+    "batch_fingerprint": true,
+    "input_fingerprint": true,
+    "fm_fingerprint": true
+  },
+  "initial_native_fm_loss_difference": 2.6193450186617895e-10,
+  "selected_execution": "sequential micro4, effective batch16; no clear total-throughput gain demonstrated by micro2 pairing",
+  "authorized_total_steps": 50000,
+  "learning_rate_horizon": 150000,
+  "new_tests_passed": 10,
+  "baseline_evaluation_smoke": {
+    "baseline_forecast_max_abs_vs_prior": 0.0,
+    "all_weights_unchanged": true,
+    "same_contexts_prompts_and_initial_noise": true,
+    "contexts_per_model": 56,
+    "models_completed": [
+      "BASE575"
+    ],
+    "physical_evaluation": false
+  },
+  "global_setup": "Pre-existing missing active.env; all actual model/data/processor paths explicit",
+  "physical_or_external_mutations": false
+}

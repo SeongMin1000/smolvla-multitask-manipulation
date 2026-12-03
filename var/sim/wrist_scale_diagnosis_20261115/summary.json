@@ -1,0 +1,57 @@
+{
+  "baseline": {
+    "parameters": [],
+    "late_release_size_error_pct": 20.167208181667597,
+    "late_release_center_error_px": 27.987565565667012,
+    "finger_boundary_px_all12": 7.746332446734111,
+    "top_robot_boundary_px_all12": 2.5713267078002295,
+    "goal_error_px_available": 6.186989800555805,
+    "max_floor_penetration_mm": 0.7140027906354027
+  },
+  "fov": {
+    "parameters": [
+      -7.8139664088782315
+    ],
+    "late_release_size_error_pct": 4.027598921133474,
+    "late_release_center_error_px": 30.857700518786647,
+    "finger_boundary_px_all12": 17.016688187917072,
+    "top_robot_boundary_px_all12": 2.5713267078002295,
+    "goal_error_px_available": 49.71406863202025,
+    "max_floor_penetration_mm": 0.7140027906354027
+  },
+  "mount_depth": {
+    "parameters": [
+      24.394076762173704
+    ],
+    "late_release_size_error_pct": 1.5748397338073872,
+    "late_release_center_error_px": 31.439395058958596,
+    "finger_boundary_px_all12": 27.611277898152668,
+    "top_robot_boundary_px_all12": 2.5713267078002295,
+    "goal_error_px_available": 38.97130668330523,
+    "max_floor_penetration_mm": 0.7140027906354027
+  },
+  "joint_offsets": {
+    "parameters": [
+      2.126156755502114,
+      2.7033959201844375,
+      1.353094552468557
+    ],
+    "late_release_size_error_pct": 3.796776555278339,
+    "late_release_center_error_px": 52.11922371558593,
+    "finger_boundary_px_all12": 9.421890437602997,
+    "top_robot_boundary_px_all12": 3.8562162866195044,
+    "goal_error_px_available": 46.33099890362154,
+    "max_floor_penetration_mm": 17.651503712214023
+  },
+  "block_height_control": {
+    "parameters": [
+      25.76980494378091
+    ],
+    "late_release_size_error_pct": 1.481831433360703,
+    "late_release_center_error_px": 62.13373129592229,
+    "finger_boundary_px_all12": 9.051083902517954,
+    "top_robot_boundary_px_all12": 2.575851912299792,
+    "goal_error_px_available": 6.186989800555805,
+    "max_floor_penetration_mm": 0.7140027906354027
+  }
+}

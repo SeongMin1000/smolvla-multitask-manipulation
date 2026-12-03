@@ -1,0 +1,1132 @@
+{
+  "scope": "Two-block scripted expert; three development layouts per task. Not a learned-policy success rate.",
+  "clearance_measure": "Lower bound from finger mesh bounds in oriented block frame; avoids unstable GJK zero on parallel faces.",
+  "runs": [
+    {
+      "task": "slot",
+      "layout_index": 0,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 0.0,
+      "destinations": {
+        "red": [
+          0.27,
+          -0.05,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0.05,
+          0.01
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.19508326756596592,
+            -0.07492417436561068,
+            0.06518037072829114
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004752864821437542,
+            "moving": 0.037448586080880156
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.03724228413409717,
+          "tcp": [
+            0.1549529131730959,
+            -0.012689172879805104,
+            0.20719375029120135
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.19508322013916313,
+            0.07490864984784909,
+            0.06518035916318163
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.004753153051198351,
+            "moving": 0.03744984998955192
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.03724227767899606,
+          "tcp": [
+            0.1549693103163125,
+            -0.012538210915173214,
+            0.20719375278212948
+          ]
+        }
+      ],
+      "sim_seconds": 46.766666666640376,
+      "max_finger_penetration_m": 0.00027947651408944643,
+      "final_positions": {
+        "red": [
+          0.2699488631126567,
+          -0.05006705586653133,
+          0.009938798431985385
+        ],
+        "yellow": [
+          0.2698202299643964,
+          0.05008644779221526,
+          0.00993879843198539
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985384
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985382
+        ]
+      },
+      "run": "smooth_verified_slot0",
+      "trajectory_metrics": [
+        {
+          "phase": "red_slot_arc",
+          "color": "red",
+          "block_center_peak_m": 0.05975534499882162,
+          "max_gripper_tilt_deg": 0.14200732854717804,
+          "block_xy_span_m": [
+            0.07452816643993801,
+            0.02495858551141368
+          ],
+          "tcp_xy_span_m": [
+            0.0745291180469845,
+            0.02498585974336605
+          ],
+          "max_tracking_error_m": 0.002209381116511867
+        },
+        {
+          "phase": "yellow_slot_arc",
+          "color": "yellow",
+          "block_center_peak_m": 0.05975714166844711,
+          "max_gripper_tilt_deg": 0.14159202296961432,
+          "block_xy_span_m": [
+            0.07467811181439551,
+            0.025002798271562494
+          ],
+          "tcp_xy_span_m": [
+            0.07470001064271198,
+            0.02503199907099729
+          ],
+          "max_tracking_error_m": 0.002230517466235647
+        }
+      ],
+      "video": "smooth_slot0/rollout.mp4",
+      "video_trajectory_exact_match": true
+    },
+    {
+      "task": "slot",
+      "layout_index": 1,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 0.0,
+      "destinations": {
+        "red": [
+          0.27,
+          -0.05,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0.05,
+          0.01
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.2101882742346749,
+            -0.06595059773334305,
+            0.06518602433928396
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004745202963112996,
+            "moving": 0.03745692482538851
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.037242287320224186,
+          "tcp": [
+            0.15495291267708983,
+            -0.012689172877722626,
+            0.2071937494959501
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.21000667113699403,
+            0.08376033570366818,
+            0.06500154787180329
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.004764483346219255,
+            "moving": 0.03745661626731422
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.03724228089429511,
+          "tcp": [
+            0.15496931033558062,
+            -0.012538210940701771,
+            0.20719375281704297
+          ]
+        }
+      ],
+      "sim_seconds": 46.766666666640376,
+      "max_finger_penetration_m": 0.00018946135667459064,
+      "final_positions": {
+        "red": [
+          0.2699940897149808,
+          -0.04998252096843878,
+          0.009938798431985365
+        ],
+        "yellow": [
+          0.27002277407163844,
+          0.050177272584313766,
+          0.009938798431985366
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985384
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985382
+        ]
+      },
+      "run": "smooth_verified_slot1",
+      "trajectory_metrics": [
+        {
+          "phase": "red_slot_arc",
+          "color": "red",
+          "block_center_peak_m": 0.05975112137994271,
+          "max_gripper_tilt_deg": 0.1704743302332554,
+          "block_xy_span_m": [
+            0.05935473169783381,
+            0.01599264328681404
+          ],
+          "tcp_xy_span_m": [
+            0.05935038091108144,
+            0.01601560340346604
+          ],
+          "max_tracking_error_m": 0.002014394921241357
+        },
+        {
+          "phase": "yellow_slot_arc",
+          "color": "yellow",
+          "block_center_peak_m": 0.059746018793668726,
+          "max_gripper_tilt_deg": 0.20284849124850246,
+          "block_xy_span_m": [
+            0.05967700532779255,
+            0.03395822554063233
+          ],
+          "tcp_xy_span_m": [
+            0.059679046309292716,
+            0.03397513436521898
+          ],
+          "max_tracking_error_m": 0.002100379884933336
+        }
+      ]
+    },
+    {
+      "task": "slot",
+      "layout_index": 2,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 0.0,
+      "destinations": {
+        "red": [
+          0.27,
+          -0.05,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0.05,
+          0.01
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.1851953894401089,
+            -0.08389300119497113,
+            0.06517744383601179
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004761342124700387,
+            "moving": 0.037443283566237995
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.03724228092733472,
+          "tcp": [
+            0.15495291334373407,
+            -0.012689172880242303,
+            0.20719375056439426
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.18518472176635667,
+            0.06595427958916047,
+            0.06517206033643373
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.0047522055867154425,
+            "moving": 0.037440185619512664
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.037242274480197714,
+          "tcp": [
+            0.15496930996932418,
+            -0.012538210891917432,
+            0.20719375222024655
+          ]
+        }
+      ],
+      "sim_seconds": 46.766666666640376,
+      "max_finger_penetration_m": 0.000280077984766372,
+      "final_positions": {
+        "red": [
+          0.2699835079366361,
+          -0.05016414359325481,
+          0.009938798431985389
+        ],
+        "yellow": [
+          0.26986411378635355,
+          0.050042397761965694,
+          0.009938798431985377
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985384
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985382
+        ]
+      },
+      "run": "smooth_verified_slot2",
+      "trajectory_metrics": [
+        {
+          "phase": "red_slot_arc",
+          "color": "red",
+          "block_center_peak_m": 0.05975776777082943,
+          "max_gripper_tilt_deg": 0.14143140118396533,
+          "block_xy_span_m": [
+            0.08446541163931073,
+            0.03400909905202743
+          ],
+          "tcp_xy_span_m": [
+            0.08447272075093229,
+            0.0340379516373464
+          ],
+          "max_tracking_error_m": 0.00236813763139737
+        },
+        {
+          "phase": "yellow_slot_arc",
+          "color": "yellow",
+          "block_center_peak_m": 0.05976906796309116,
+          "max_gripper_tilt_deg": 0.13978632817003417,
+          "block_xy_span_m": [
+            0.08435416013039237,
+            0.015950429787793707
+          ],
+          "tcp_xy_span_m": [
+            0.08434884580690319,
+            0.015981928349792646
+          ],
+          "max_tracking_error_m": 0.002307327947577562
+        }
+      ]
+    },
+    {
+      "task": "stack",
+      "layout_index": 0,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 5.299425892899942e-10,
+      "destinations": {
+        "red": [
+          0.27,
+          0,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0,
+          0.03
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.19508326756596592,
+            -0.07492417436561068,
+            0.06518037072829114
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004752864821437542,
+            "moving": 0.037448586080880156
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "red",
+          "tcp": [
+            0.27004776594213276,
+            -0.00017082820094841393,
+            0.07623901472924392
+          ],
+          "block_center": [
+            0.2699221272794404,
+            -0.00019060543989607207,
+            0.07481875046733578
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.03724228087558073,
+          "tcp": [
+            0.15496931102012002,
+            -0.012538211779393717,
+            0.2071937519132543
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.19508322013959065,
+            0.07490864984808128,
+            0.06518035916360428
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.00475315305120232,
+            "moving": 0.03744984998955159
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "yellow",
+          "tcp": [
+            0.26992096666087906,
+            0.00014103167390083416,
+            0.07621804771438052
+          ],
+          "block_center": [
+            0.26996264468572345,
+            0.00019150400875413959,
+            0.07482475924656697
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.03724228094701599,
+          "tcp": [
+            0.1549693106442498,
+            -0.01253821232500162,
+            0.20719375351274605
+          ]
+        }
+      ],
+      "sim_seconds": 50.299999999970495,
+      "max_finger_penetration_m": 0.00027947651408944643,
+      "final_positions": {
+        "red": [
+          0.27022941733462946,
+          -0.00011883990115240193,
+          0.009879220388442326
+        ],
+        "yellow": [
+          0.2700447387909442,
+          0.00013522415682832897,
+          0.029824749209736892
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985387
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985382
+        ]
+      },
+      "run": "smooth_verified_stack0",
+      "trajectory_metrics": [
+        {
+          "phase": "red_stack_hover",
+          "color": "red",
+          "block_center_peak_m": 0.07480909443304778,
+          "max_gripper_tilt_deg": 0.12018546227938665,
+          "block_xy_span_m": [
+            0.07478533843591978,
+            0.0748454819917479
+          ],
+          "tcp_xy_span_m": [
+            0.07478438278450639,
+            0.07489452209955236
+          ],
+          "max_tracking_error_m": 0.0033199223246222786
+        },
+        {
+          "phase": "red_stack_vertical_descent",
+          "color": "red",
+          "block_center_peak_m": 0.07481224079284728,
+          "max_gripper_tilt_deg": 0.14624450746205514,
+          "block_xy_span_m": [
+            0.00014472063279602487,
+            4.8051449557578167e-05
+          ],
+          "tcp_xy_span_m": [
+            0.0001430074769578904,
+            4.798720210801545e-05
+          ],
+          "max_tracking_error_m": 0.0019949287372383637
+        },
+        {
+          "phase": "yellow_stack_hover",
+          "color": "yellow",
+          "block_center_peak_m": 0.07481478005316128,
+          "max_gripper_tilt_deg": 0.11913832463655814,
+          "block_xy_span_m": [
+            0.07500341373015407,
+            0.0748901203023366
+          ],
+          "tcp_xy_span_m": [
+            0.07496169601856623,
+            0.07494021437819788
+          ],
+          "max_tracking_error_m": 0.003296877396092696
+        },
+        {
+          "phase": "yellow_stack_vertical_descent",
+          "color": "yellow",
+          "block_center_peak_m": 0.07481828629585383,
+          "max_gripper_tilt_deg": 0.14676967102290886,
+          "block_xy_span_m": [
+            0.0001482615506417373,
+            4.9170687117287484e-05
+          ],
+          "tcp_xy_span_m": [
+            0.00014680152620910603,
+            4.911671902825441e-05
+          ],
+          "max_tracking_error_m": 0.001356071006127619
+        }
+      ],
+      "video": "smooth_stack0/rollout.mp4",
+      "video_trajectory_exact_match": true
+    },
+    {
+      "task": "stack",
+      "layout_index": 1,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 3.9771371999823836e-10,
+      "destinations": {
+        "red": [
+          0.27,
+          0,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0,
+          0.03
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.2101882742346749,
+            -0.06595059773334305,
+            0.06518602433928396
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004745202963112996,
+            "moving": 0.03745692482538851
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "red",
+          "tcp": [
+            0.26993975838787543,
+            -9.595963624780708e-05,
+            0.0762857949358345
+          ],
+          "block_center": [
+            0.2699226910061703,
+            -0.00018210950418882265,
+            0.07481575073919679
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.0372422808712679,
+          "tcp": [
+            0.15496931102482892,
+            -0.012538211762628667,
+            0.20719375191489564
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.2100066711369907,
+            0.08376033570367501,
+            0.06500154787180318
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.004764483346205283,
+            "moving": 0.03745661626731495
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "yellow",
+          "tcp": [
+            0.2699434250941741,
+            -2.9991992268566556e-05,
+            0.07626335662594423
+          ],
+          "block_center": [
+            0.2699228701372028,
+            0.00017178327921050718,
+            0.07481429226376496
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.037242280957028376,
+          "tcp": [
+            0.1549693106406015,
+            -0.012538212352657124,
+            0.20719375351225558
+          ]
+        }
+      ],
+      "sim_seconds": 50.299999999970495,
+      "max_finger_penetration_m": 0.00018946135667568902,
+      "final_positions": {
+        "red": [
+          0.27019767087713,
+          -9.292225374873947e-05,
+          0.009879220230607279
+        ],
+        "yellow": [
+          0.27017711019671337,
+          0.00014191957405340437,
+          0.029824756793092055
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985384
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985382
+        ]
+      },
+      "run": "smooth_verified_stack1",
+      "trajectory_metrics": [
+        {
+          "phase": "red_stack_hover",
+          "color": "red",
+          "block_center_peak_m": 0.07480608127999716,
+          "max_gripper_tilt_deg": 0.12402036400018408,
+          "block_xy_span_m": [
+            0.059481044742513534,
+            0.06591000024933223
+          ],
+          "tcp_xy_span_m": [
+            0.05948928098734066,
+            0.06594803733095173
+          ],
+          "max_tracking_error_m": 0.002925761057995129
+        },
+        {
+          "phase": "red_stack_vertical_descent",
+          "color": "red",
+          "block_center_peak_m": 0.07480927172736569,
+          "max_gripper_tilt_deg": 0.14633359211948785,
+          "block_xy_span_m": [
+            0.00014500786369320284,
+            3.962658007237806e-05
+          ],
+          "tcp_xy_span_m": [
+            0.00014308714582644821,
+            3.9630080381819485e-05
+          ],
+          "max_tracking_error_m": 0.001995543435028858
+        },
+        {
+          "phase": "yellow_stack_hover",
+          "color": "yellow",
+          "block_center_peak_m": 0.07480448111321682,
+          "max_gripper_tilt_deg": 0.1486398722765752,
+          "block_xy_span_m": [
+            0.05965903362582489,
+            0.08391100118352325
+          ],
+          "tcp_xy_span_m": [
+            0.05962161333405688,
+            0.08394930175129126
+          ],
+          "max_tracking_error_m": 0.0032435333174024262
+        },
+        {
+          "phase": "yellow_stack_vertical_descent",
+          "color": "yellow",
+          "block_center_peak_m": 0.07480783252899001,
+          "max_gripper_tilt_deg": 0.1466970169710206,
+          "block_xy_span_m": [
+            0.0001459527879136835,
+            2.958103898583134e-05
+          ],
+          "tcp_xy_span_m": [
+            0.00014375823978562963,
+            2.9287490103642717e-05
+          ],
+          "max_tracking_error_m": 0.0013559878627949623
+        }
+      ]
+    },
+    {
+      "task": "stack",
+      "layout_index": 2,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 5.469703611753073e-10,
+      "destinations": {
+        "red": [
+          0.27,
+          0,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0,
+          0.03
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.1851953894401089,
+            -0.08389300119497113,
+            0.06517744383601179
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004761342124700387,
+            "moving": 0.037443283566237995
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "red",
+          "tcp": [
+            0.27004544965436794,
+            -7.109465107404558e-06,
+            0.07617915761112624
+          ],
+          "block_center": [
+            0.26992179287105045,
+            -0.0001940315690407887,
+            0.07482113931462245
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.03724228086452512,
+          "tcp": [
+            0.1549693110247032,
+            -0.012538211739988508,
+            0.20719375191345432
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.18518472176635445,
+            0.0659542795891692,
+            0.06517206033643515
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.004752205586737876,
+            "moving": 0.03744018561953279
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "yellow",
+          "tcp": [
+            0.2699411391145452,
+            0.00019775545489666957,
+            0.07618879676354716
+          ],
+          "block_center": [
+            0.26992240673155055,
+            0.00020358411897449075,
+            0.07483081734710377
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.037242280944051714,
+          "tcp": [
+            0.15496931064437403,
+            -0.012538212317318513,
+            0.20719375351222435
+          ]
+        }
+      ],
+      "sim_seconds": 50.299999999970495,
+      "max_finger_penetration_m": 0.000280077984766372,
+      "final_positions": {
+        "red": [
+          0.27029091568682345,
+          -0.00013213896396114416,
+          0.009879220411925677
+        ],
+        "yellow": [
+          0.2701234693801503,
+          0.00014539706461147442,
+          0.029824748078163574
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985385
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985382
+        ]
+      },
+      "run": "smooth_verified_stack2",
+      "trajectory_metrics": [
+        {
+          "phase": "red_stack_hover",
+          "color": "red",
+          "block_center_peak_m": 0.07481140730400157,
+          "max_gripper_tilt_deg": 0.11886072246267826,
+          "block_xy_span_m": [
+            0.08473341560564573,
+            0.08389704738813103
+          ],
+          "tcp_xy_span_m": [
+            0.08470740999228124,
+            0.08397786234941286
+          ],
+          "max_tracking_error_m": 0.0036384124706115347
+        },
+        {
+          "phase": "red_stack_vertical_descent",
+          "color": "red",
+          "block_center_peak_m": 0.07481462501982516,
+          "max_gripper_tilt_deg": 0.14624591151738436,
+          "block_xy_span_m": [
+            0.00014464474366970848,
+            5.150619918427136e-05
+          ],
+          "tcp_xy_span_m": [
+            0.0001430595446604288,
+            5.143930464412966e-05
+          ],
+          "max_tracking_error_m": 0.0019948885216660678
+        },
+        {
+          "phase": "yellow_stack_hover",
+          "color": "yellow",
+          "block_center_peak_m": 0.07482074833149309,
+          "max_gripper_tilt_deg": 0.11412073181083936,
+          "block_xy_span_m": [
+            0.08461940865012421,
+            0.06582599208391451
+          ],
+          "tcp_xy_span_m": [
+            0.08460705969212931,
+            0.06588314670914346
+          ],
+          "max_tracking_error_m": 0.00335060015917972
+        },
+        {
+          "phase": "yellow_stack_vertical_descent",
+          "color": "yellow",
+          "block_center_peak_m": 0.07482435691653856,
+          "max_gripper_tilt_deg": 0.14669560600337345,
+          "block_xy_span_m": [
+            0.00014584783851556704,
+            6.143747985967409e-05
+          ],
+          "tcp_xy_span_m": [
+            0.000143834415487043,
+            6.116933688309496e-05
+          ],
+          "max_tracking_error_m": 0.0013583207933570997
+        }
+      ]
+    }
+  ]
+}

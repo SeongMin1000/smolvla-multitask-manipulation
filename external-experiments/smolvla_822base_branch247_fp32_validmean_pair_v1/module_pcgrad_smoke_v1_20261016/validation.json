@@ -1,0 +1,25 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "common153_fp32_tensors": true,
+  "module_count": 21,
+  "original_files_unchanged": true,
+  "all_candidates_start_identical": true,
+  "update_probe_episodes_disjoint": true,
+  "nonconflicting_global_matches_OFF_exactly": true,
+  "historical_training_seen": true,
+  "held_out": false,
+  "closed_loop": false,
+  "conditions_per_model": 1,
+  "noise_draws": 3,
+  "limitations": [
+    "Update and probe episodes disjoint per condition, but historically training-seen; no unseen generalization.",
+    "Fresh-optimizer one-step screening does not predict long-run convergence.",
+    "Repeated conditions share episodes; noise draws and phases are not independent robot trials.",
+    "Recorded observations; commanded URDF gripper-frame positions, not actual block/contact/motor dynamics.",
+    "Task1 descent boundaries inferred from candidate URDF, not exhaustive manual contact annotation.",
+    "One original training seed; exploratory selection after earlier null results."
+  ]
+}

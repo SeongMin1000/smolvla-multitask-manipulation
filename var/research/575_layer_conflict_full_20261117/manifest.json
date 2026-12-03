@@ -1,0 +1,2144 @@
+{
+  "checkpoint": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+  "weight_sha256": "b8db29ccdad218723b3e32fc10b17849e75b6312b4634f9e1b9dede5d21bc5cd",
+  "checkpoint_files": {
+    "train_config.json": "8fedef60297b20f2268567403c700e79081813f57850853065bd7c78f5588837",
+    "policy_preprocessor.json": "922072d52b24a67f894ef692eb71f9f4b8c3c57cabbf3b1c71725b310d5bc335",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "6c8c05125997af344a6ffb879dfcf26e78ece87d5274762b24a682512722e3fb",
+    "config.json": "7ac26e2268effce1c9fe8e7298f550a5674341bacb04a6026cbb8ab5fec4878c",
+    "policy_postprocessor.json": "2b78bb742065288df2ec63b0ee35f97a1f6950171cf2272f7e34b1fe3873b17b",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": "6c8c05125997af344a6ffb879dfcf26e78ece87d5274762b24a682512722e3fb"
+  },
+  "source_plan_sha256": "d757d5f28ab647756054ca6e98ba891d8f36a1bdc456f876c6713dbc12d1368b",
+  "annotation_sha256": "fdd5d18a2ab74acd670fcba0ee8863cdaa043d0dc68ddb8592e47368ca13027b",
+  "data_root": "/home/eslab/lerobot/eslab1234/smolvla_rwfm_general_masked575_topgrasp_755ep_v1",
+  "config": {
+    "output": "/home/eslab/lerobot/var/research/575_layer_conflict_full_20261117",
+    "repeats": 2,
+    "batch_size": 2,
+    "max_conditions": null,
+    "seed": 20261117,
+    "windows": [
+      15,
+      50
+    ]
+  },
+  "plan": [
+    {
+      "condition": 0,
+      "color": "Red",
+      "repeat": 0,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 102,
+          "frame": 82,
+          "index": 141170,
+          "close_frame": 112,
+          "release_frame": 208
+        },
+        {
+          "episode": 5,
+          "frame": 65,
+          "index": 7576,
+          "close_frame": 95,
+          "release_frame": 190
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 228,
+          "frame": 96,
+          "index": 311673,
+          "close_frame": 126,
+          "release_frame": 215
+        },
+        {
+          "episode": 191,
+          "frame": 70,
+          "index": 261935,
+          "close_frame": 100,
+          "release_frame": 187
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 535,
+          "frame": 76,
+          "index": 858317,
+          "close_frame": 106,
+          "release_frame": 295
+        },
+        {
+          "episode": 440,
+          "frame": 65,
+          "index": 670907,
+          "close_frame": 95,
+          "release_frame": 262
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 519,
+          "frame": 114,
+          "index": 828529,
+          "close_frame": 144,
+          "release_frame": 308
+        },
+        {
+          "episode": 527,
+          "frame": 86,
+          "index": 843464,
+          "close_frame": 116,
+          "release_frame": 279
+        }
+      ]
+    },
+    {
+      "condition": 1,
+      "color": "Red",
+      "repeat": 0,
+      "stage": "post_grasp_transport",
+      "Task1A": [
+        {
+          "episode": 102,
+          "frame": 132,
+          "index": 141220,
+          "close_frame": 112,
+          "release_frame": 208
+        },
+        {
+          "episode": 5,
+          "frame": 115,
+          "index": 7626,
+          "close_frame": 95,
+          "release_frame": 190
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 228,
+          "frame": 146,
+          "index": 311723,
+          "close_frame": 126,
+          "release_frame": 215
+        },
+        {
+          "episode": 191,
+          "frame": 120,
+          "index": 261985,
+          "close_frame": 100,
+          "release_frame": 187
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 535,
+          "frame": 126,
+          "index": 858367,
+          "close_frame": 106,
+          "release_frame": 295
+        },
+        {
+          "episode": 440,
+          "frame": 115,
+          "index": 670957,
+          "close_frame": 95,
+          "release_frame": 262
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 519,
+          "frame": 164,
+          "index": 828579,
+          "close_frame": 144,
+          "release_frame": 308
+        },
+        {
+          "episode": 527,
+          "frame": 136,
+          "index": 843514,
+          "close_frame": 116,
+          "release_frame": 279
+        }
+      ]
+    },
+    {
+      "condition": 2,
+      "color": "Red",
+      "repeat": 0,
+      "stage": "pre_release",
+      "Task1A": [
+        {
+          "episode": 102,
+          "frame": 194,
+          "index": 141282,
+          "close_frame": 112,
+          "release_frame": 208
+        },
+        {
+          "episode": 5,
+          "frame": 176,
+          "index": 7687,
+          "close_frame": 95,
+          "release_frame": 190
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 228,
+          "frame": 201,
+          "index": 311778,
+          "close_frame": 126,
+          "release_frame": 215
+        },
+        {
+          "episode": 191,
+          "frame": 173,
+          "index": 262038,
+          "close_frame": 100,
+          "release_frame": 187
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 535,
+          "frame": 281,
+          "index": 858522,
+          "close_frame": 106,
+          "release_frame": 295
+        },
+        {
+          "episode": 440,
+          "frame": 248,
+          "index": 671090,
+          "close_frame": 95,
+          "release_frame": 262
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 519,
+          "frame": 294,
+          "index": 828709,
+          "close_frame": 144,
+          "release_frame": 308
+        },
+        {
+          "episode": 527,
+          "frame": 265,
+          "index": 843643,
+          "close_frame": 116,
+          "release_frame": 279
+        }
+      ]
+    },
+    {
+      "condition": 3,
+      "color": "Red",
+      "repeat": 1,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 35,
+          "frame": 86,
+          "index": 50530,
+          "close_frame": 116,
+          "release_frame": 220
+        },
+        {
+          "episode": 92,
+          "frame": 63,
+          "index": 127862,
+          "close_frame": 93,
+          "release_frame": 191
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 157,
+          "frame": 62,
+          "index": 216559,
+          "close_frame": 92,
+          "release_frame": 173
+        },
+        {
+          "episode": 102,
+          "frame": 82,
+          "index": 141170,
+          "close_frame": 112,
+          "release_frame": 208
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 567,
+          "frame": 106,
+          "index": 918057,
+          "close_frame": 136,
+          "release_frame": 321
+        },
+        {
+          "episode": 371,
+          "frame": 96,
+          "index": 531207,
+          "close_frame": 126,
+          "release_frame": 318
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 389,
+          "frame": 75,
+          "index": 566880,
+          "close_frame": 105,
+          "release_frame": 313
+        },
+        {
+          "episode": 430,
+          "frame": 90,
+          "index": 651403,
+          "close_frame": 120,
+          "release_frame": 311
+        }
+      ]
+    },
+    {
+      "condition": 4,
+      "color": "Red",
+      "repeat": 1,
+      "stage": "post_grasp_transport",
+      "Task1A": [
+        {
+          "episode": 35,
+          "frame": 136,
+          "index": 50580,
+          "close_frame": 116,
+          "release_frame": 220
+        },
+        {
+          "episode": 92,
+          "frame": 113,
+          "index": 127912,
+          "close_frame": 93,
+          "release_frame": 191
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 157,
+          "frame": 112,
+          "index": 216609,
+          "close_frame": 92,
+          "release_frame": 173
+        },
+        {
+          "episode": 102,
+          "frame": 132,
+          "index": 141220,
+          "close_frame": 112,
+          "release_frame": 208
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 567,
+          "frame": 156,
+          "index": 918107,
+          "close_frame": 136,
+          "release_frame": 321
+        },
+        {
+          "episode": 371,
+          "frame": 146,
+          "index": 531257,
+          "close_frame": 126,
+          "release_frame": 318
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 389,
+          "frame": 125,
+          "index": 566930,
+          "close_frame": 105,
+          "release_frame": 313
+        },
+        {
+          "episode": 430,
+          "frame": 140,
+          "index": 651453,
+          "close_frame": 120,
+          "release_frame": 311
+        }
+      ]
+    },
+    {
+      "condition": 5,
+      "color": "Red",
+      "repeat": 1,
+      "stage": "pre_release",
+      "Task1A": [
+        {
+          "episode": 35,
+          "frame": 206,
+          "index": 50650,
+          "close_frame": 116,
+          "release_frame": 220
+        },
+        {
+          "episode": 92,
+          "frame": 177,
+          "index": 127976,
+          "close_frame": 93,
+          "release_frame": 191
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 157,
+          "frame": 159,
+          "index": 216656,
+          "close_frame": 92,
+          "release_frame": 173
+        },
+        {
+          "episode": 102,
+          "frame": 194,
+          "index": 141282,
+          "close_frame": 112,
+          "release_frame": 208
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 567,
+          "frame": 307,
+          "index": 918258,
+          "close_frame": 136,
+          "release_frame": 321
+        },
+        {
+          "episode": 371,
+          "frame": 304,
+          "index": 531415,
+          "close_frame": 126,
+          "release_frame": 318
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 389,
+          "frame": 299,
+          "index": 567104,
+          "close_frame": 105,
+          "release_frame": 313
+        },
+        {
+          "episode": 430,
+          "frame": 297,
+          "index": 651610,
+          "close_frame": 120,
+          "release_frame": 311
+        }
+      ]
+    },
+    {
+      "condition": 6,
+      "color": "Yellow",
+      "repeat": 0,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 47,
+          "frame": 322,
+          "index": 67099,
+          "close_frame": 352,
+          "release_frame": 453
+        },
+        {
+          "episode": 231,
+          "frame": 354,
+          "index": 315889,
+          "close_frame": 384,
+          "release_frame": 474
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 124,
+          "frame": 321,
+          "index": 171505,
+          "close_frame": 351,
+          "release_frame": 439
+        },
+        {
+          "episode": 315,
+          "frame": 374,
+          "index": 441280,
+          "close_frame": 404,
+          "release_frame": 499
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 514,
+          "frame": 478,
+          "index": 819326,
+          "close_frame": 508,
+          "release_frame": 682
+        },
+        {
+          "episode": 484,
+          "frame": 549,
+          "index": 760848,
+          "close_frame": 579,
+          "release_frame": 763
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 411,
+          "frame": 510,
+          "index": 612230,
+          "close_frame": 540,
+          "release_frame": 745
+        },
+        {
+          "episode": 370,
+          "frame": 442,
+          "index": 529645,
+          "close_frame": 472,
+          "release_frame": 658
+        }
+      ]
+    },
+    {
+      "condition": 7,
+      "color": "Yellow",
+      "repeat": 0,
+      "stage": "post_grasp_transport",
+      "Task1A": [
+        {
+          "episode": 47,
+          "frame": 372,
+          "index": 67149,
+          "close_frame": 352,
+          "release_frame": 453
+        },
+        {
+          "episode": 231,
+          "frame": 404,
+          "index": 315939,
+          "close_frame": 384,
+          "release_frame": 474
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 124,
+          "frame": 371,
+          "index": 171555,
+          "close_frame": 351,
+          "release_frame": 439
+        },
+        {
+          "episode": 315,
+          "frame": 424,
+          "index": 441330,
+          "close_frame": 404,
+          "release_frame": 499
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 514,
+          "frame": 528,
+          "index": 819376,
+          "close_frame": 508,
+          "release_frame": 682
+        },
+        {
+          "episode": 484,
+          "frame": 599,
+          "index": 760898,
+          "close_frame": 579,
+          "release_frame": 763
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 411,
+          "frame": 560,
+          "index": 612280,
+          "close_frame": 540,
+          "release_frame": 745
+        },
+        {
+          "episode": 370,
+          "frame": 492,
+          "index": 529695,
+          "close_frame": 472,
+          "release_frame": 658
+        }
+      ]
+    },
+    {
+      "condition": 8,
+      "color": "Yellow",
+      "repeat": 0,
+      "stage": "pre_release",
+      "Task1A": [
+        {
+          "episode": 47,
+          "frame": 439,
+          "index": 67216,
+          "close_frame": 352,
+          "release_frame": 453
+        },
+        {
+          "episode": 231,
+          "frame": 460,
+          "index": 315995,
+          "close_frame": 384,
+          "release_frame": 474
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 124,
+          "frame": 425,
+          "index": 171609,
+          "close_frame": 351,
+          "release_frame": 439
+        },
+        {
+          "episode": 315,
+          "frame": 485,
+          "index": 441391,
+          "close_frame": 404,
+          "release_frame": 499
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 514,
+          "frame": 668,
+          "index": 819516,
+          "close_frame": 508,
+          "release_frame": 682
+        },
+        {
+          "episode": 484,
+          "frame": 749,
+          "index": 761048,
+          "close_frame": 579,
+          "release_frame": 763
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 411,
+          "frame": 731,
+          "index": 612451,
+          "close_frame": 540,
+          "release_frame": 745
+        },
+        {
+          "episode": 370,
+          "frame": 644,
+          "index": 529847,
+          "close_frame": 472,
+          "release_frame": 658
+        }
+      ]
+    },
+    {
+      "condition": 9,
+      "color": "Yellow",
+      "repeat": 1,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 309,
+          "frame": 408,
+          "index": 432702,
+          "close_frame": 438,
+          "release_frame": 573
+        },
+        {
+          "episode": 173,
+          "frame": 357,
+          "index": 238681,
+          "close_frame": 387,
+          "release_frame": 471
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 300,
+          "frame": 481,
+          "index": 418307,
+          "close_frame": 511,
+          "release_frame": 643
+        },
+        {
+          "episode": 341,
+          "frame": 365,
+          "index": 480073,
+          "close_frame": 395,
+          "release_frame": 487
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 537,
+          "frame": 449,
+          "index": 862372,
+          "close_frame": 479,
+          "release_frame": 682
+        },
+        {
+          "episode": 355,
+          "frame": 475,
+          "index": 500994,
+          "close_frame": 505,
+          "release_frame": 695
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 573,
+          "frame": 448,
+          "index": 929642,
+          "close_frame": 478,
+          "release_frame": 659
+        },
+        {
+          "episode": 508,
+          "frame": 465,
+          "index": 808025,
+          "close_frame": 495,
+          "release_frame": 674
+        }
+      ]
+    },
+    {
+      "condition": 10,
+      "color": "Yellow",
+      "repeat": 1,
+      "stage": "post_grasp_transport",
+      "Task1A": [
+        {
+          "episode": 309,
+          "frame": 458,
+          "index": 432752,
+          "close_frame": 438,
+          "release_frame": 573
+        },
+        {
+          "episode": 173,
+          "frame": 407,
+          "index": 238731,
+          "close_frame": 387,
+          "release_frame": 471
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 300,
+          "frame": 531,
+          "index": 418357,
+          "close_frame": 511,
+          "release_frame": 643
+        },
+        {
+          "episode": 341,
+          "frame": 415,
+          "index": 480123,
+          "close_frame": 395,
+          "release_frame": 487
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 537,
+          "frame": 499,
+          "index": 862422,
+          "close_frame": 479,
+          "release_frame": 682
+        },
+        {
+          "episode": 355,
+          "frame": 525,
+          "index": 501044,
+          "close_frame": 505,
+          "release_frame": 695
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 573,
+          "frame": 498,
+          "index": 929692,
+          "close_frame": 478,
+          "release_frame": 659
+        },
+        {
+          "episode": 508,
+          "frame": 515,
+          "index": 808075,
+          "close_frame": 495,
+          "release_frame": 674
+        }
+      ]
+    },
+    {
+      "condition": 11,
+      "color": "Yellow",
+      "repeat": 1,
+      "stage": "pre_release",
+      "Task1A": [
+        {
+          "episode": 309,
+          "frame": 559,
+          "index": 432853,
+          "close_frame": 438,
+          "release_frame": 573
+        },
+        {
+          "episode": 173,
+          "frame": 457,
+          "index": 238781,
+          "close_frame": 387,
+          "release_frame": 471
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 300,
+          "frame": 629,
+          "index": 418455,
+          "close_frame": 511,
+          "release_frame": 643
+        },
+        {
+          "episode": 341,
+          "frame": 473,
+          "index": 480181,
+          "close_frame": 395,
+          "release_frame": 487
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 537,
+          "frame": 668,
+          "index": 862591,
+          "close_frame": 479,
+          "release_frame": 682
+        },
+        {
+          "episode": 355,
+          "frame": 681,
+          "index": 501200,
+          "close_frame": 505,
+          "release_frame": 695
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 573,
+          "frame": 645,
+          "index": 929839,
+          "close_frame": 478,
+          "release_frame": 659
+        },
+        {
+          "episode": 508,
+          "frame": 660,
+          "index": 808220,
+          "close_frame": 495,
+          "release_frame": 674
+        }
+      ]
+    },
+    {
+      "condition": 12,
+      "color": "Wood",
+      "repeat": 0,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 42,
+          "frame": 634,
+          "index": 60730,
+          "close_frame": 664,
+          "release_frame": 764
+        },
+        {
+          "episode": 267,
+          "frame": 622,
+          "index": 367872,
+          "close_frame": 652,
+          "release_frame": 747
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 114,
+          "frame": 585,
+          "index": 158018,
+          "close_frame": 615,
+          "release_frame": 713
+        },
+        {
+          "episode": 214,
+          "frame": 658,
+          "index": 293340,
+          "close_frame": 688,
+          "release_frame": 802
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 371,
+          "frame": 837,
+          "index": 531948,
+          "close_frame": 867,
+          "release_frame": 1035
+        },
+        {
+          "episode": 500,
+          "frame": 814,
+          "index": 793054,
+          "close_frame": 844,
+          "release_frame": 1015
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 416,
+          "frame": 925,
+          "index": 622964,
+          "close_frame": 955,
+          "release_frame": 1141
+        },
+        {
+          "episode": 484,
+          "frame": 918,
+          "index": 761217,
+          "close_frame": 948,
+          "release_frame": 1170
+        }
+      ]
+    },
+    {
+      "condition": 13,
+      "color": "Wood",
+      "repeat": 0,
+      "stage": "post_grasp_transport",
+      "Task1A": [
+        {
+          "episode": 42,
+          "frame": 684,
+          "index": 60780,
+          "close_frame": 664,
+          "release_frame": 764
+        },
+        {
+          "episode": 267,
+          "frame": 672,
+          "index": 367922,
+          "close_frame": 652,
+          "release_frame": 747
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 114,
+          "frame": 635,
+          "index": 158068,
+          "close_frame": 615,
+          "release_frame": 713
+        },
+        {
+          "episode": 214,
+          "frame": 708,
+          "index": 293390,
+          "close_frame": 688,
+          "release_frame": 802
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 371,
+          "frame": 887,
+          "index": 531998,
+          "close_frame": 867,
+          "release_frame": 1035
+        },
+        {
+          "episode": 500,
+          "frame": 864,
+          "index": 793104,
+          "close_frame": 844,
+          "release_frame": 1015
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 416,
+          "frame": 975,
+          "index": 623014,
+          "close_frame": 955,
+          "release_frame": 1141
+        },
+        {
+          "episode": 484,
+          "frame": 968,
+          "index": 761267,
+          "close_frame": 948,
+          "release_frame": 1170
+        }
+      ]
+    },
+    {
+      "condition": 14,
+      "color": "Wood",
+      "repeat": 0,
+      "stage": "pre_release",
+      "Task1A": [
+        {
+          "episode": 42,
+          "frame": 750,
+          "index": 60846,
+          "close_frame": 664,
+          "release_frame": 764
+        },
+        {
+          "episode": 267,
+          "frame": 733,
+          "index": 367983,
+          "close_frame": 652,
+          "release_frame": 747
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 114,
+          "frame": 699,
+          "index": 158132,
+          "close_frame": 615,
+          "release_frame": 713
+        },
+        {
+          "episode": 214,
+          "frame": 788,
+          "index": 293470,
+          "close_frame": 688,
+          "release_frame": 802
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 371,
+          "frame": 1021,
+          "index": 532132,
+          "close_frame": 867,
+          "release_frame": 1035
+        },
+        {
+          "episode": 500,
+          "frame": 1001,
+          "index": 793241,
+          "close_frame": 844,
+          "release_frame": 1015
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 416,
+          "frame": 1127,
+          "index": 623166,
+          "close_frame": 955,
+          "release_frame": 1141
+        },
+        {
+          "episode": 484,
+          "frame": 1156,
+          "index": 761455,
+          "close_frame": 948,
+          "release_frame": 1170
+        }
+      ]
+    },
+    {
+      "condition": 15,
+      "color": "Wood",
+      "repeat": 1,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 268,
+          "frame": 601,
+          "index": 369186,
+          "close_frame": 631,
+          "release_frame": 716
+        },
+        {
+          "episode": 42,
+          "frame": 634,
+          "index": 60730,
+          "close_frame": 664,
+          "release_frame": 764
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 129,
+          "frame": 615,
+          "index": 178684,
+          "close_frame": 645,
+          "release_frame": 754
+        },
+        {
+          "episode": 147,
+          "frame": 634,
+          "index": 203259,
+          "close_frame": 664,
+          "release_frame": 745
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 480,
+          "frame": 907,
+          "index": 752803,
+          "close_frame": 937,
+          "release_frame": 1146
+        },
+        {
+          "episode": 436,
+          "frame": 837,
+          "index": 664056,
+          "close_frame": 867,
+          "release_frame": 1040
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 416,
+          "frame": 925,
+          "index": 622964,
+          "close_frame": 955,
+          "release_frame": 1141
+        },
+        {
+          "episode": 512,
+          "frame": 889,
+          "index": 815932,
+          "close_frame": 919,
+          "release_frame": 1141
+        }
+      ]
+    },
+    {
+      "condition": 16,
+      "color": "Wood",
+      "repeat": 1,
+      "stage": "post_grasp_transport",
+      "Task1A": [
+        {
+          "episode": 268,
+          "frame": 651,
+          "index": 369236,
+          "close_frame": 631,
+          "release_frame": 716
+        },
+        {
+          "episode": 42,
+          "frame": 684,
+          "index": 60780,
+          "close_frame": 664,
+          "release_frame": 764
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 129,
+          "frame": 665,
+          "index": 178734,
+          "close_frame": 645,
+          "release_frame": 754
+        },
+        {
+          "episode": 147,
+          "frame": 684,
+          "index": 203309,
+          "close_frame": 664,
+          "release_frame": 745
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 480,
+          "frame": 957,
+          "index": 752853,
+          "close_frame": 937,
+          "release_frame": 1146
+        },
+        {
+          "episode": 436,
+          "frame": 887,
+          "index": 664106,
+          "close_frame": 867,
+          "release_frame": 1040
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 416,
+          "frame": 975,
+          "index": 623014,
+          "close_frame": 955,
+          "release_frame": 1141
+        },
+        {
+          "episode": 512,
+          "frame": 939,
+          "index": 815982,
+          "close_frame": 919,
+          "release_frame": 1141
+        }
+      ]
+    },
+    {
+      "condition": 17,
+      "color": "Wood",
+      "repeat": 1,
+      "stage": "pre_release",
+      "Task1A": [
+        {
+          "episode": 268,
+          "frame": 702,
+          "index": 369287,
+          "close_frame": 631,
+          "release_frame": 716
+        },
+        {
+          "episode": 42,
+          "frame": 750,
+          "index": 60846,
+          "close_frame": 664,
+          "release_frame": 764
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 129,
+          "frame": 740,
+          "index": 178809,
+          "close_frame": 645,
+          "release_frame": 754
+        },
+        {
+          "episode": 147,
+          "frame": 731,
+          "index": 203356,
+          "close_frame": 664,
+          "release_frame": 745
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 480,
+          "frame": 1132,
+          "index": 753028,
+          "close_frame": 937,
+          "release_frame": 1146
+        },
+        {
+          "episode": 436,
+          "frame": 1026,
+          "index": 664245,
+          "close_frame": 867,
+          "release_frame": 1040
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 416,
+          "frame": 1127,
+          "index": 623166,
+          "close_frame": 955,
+          "release_frame": 1141
+        },
+        {
+          "episode": 512,
+          "frame": 1127,
+          "index": 816170,
+          "close_frame": 919,
+          "release_frame": 1141
+        }
+      ]
+    },
+    {
+      "condition": 18,
+      "color": "Green",
+      "repeat": 0,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 250,
+          "frame": 872,
+          "index": 346002,
+          "close_frame": 902,
+          "release_frame": 1000
+        },
+        {
+          "episode": 261,
+          "frame": 840,
+          "index": 360355,
+          "close_frame": 870,
+          "release_frame": 943
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 183,
+          "frame": 837,
+          "index": 252372,
+          "close_frame": 867,
+          "release_frame": 962
+        },
+        {
+          "episode": 163,
+          "frame": 890,
+          "index": 225645,
+          "close_frame": 920,
+          "release_frame": 1017
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 557,
+          "frame": 1145,
+          "index": 900211,
+          "close_frame": 1175,
+          "release_frame": 1321
+        },
+        {
+          "episode": 573,
+          "frame": 1192,
+          "index": 930386,
+          "close_frame": 1222,
+          "release_frame": 1401
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 436,
+          "frame": 1204,
+          "index": 664423,
+          "close_frame": 1234,
+          "release_frame": 1420
+        },
+        {
+          "episode": 550,
+          "frame": 1111,
+          "index": 887370,
+          "close_frame": 1141,
+          "release_frame": 1301
+        }
+      ]
+    },
+    {
+      "condition": 19,
+      "color": "Green",
+      "repeat": 0,
+      "stage": "post_grasp_transport",
+      "Task1A": [
+        {
+          "episode": 250,
+          "frame": 922,
+          "index": 346052,
+          "close_frame": 902,
+          "release_frame": 1000
+        },
+        {
+          "episode": 261,
+          "frame": 890,
+          "index": 360405,
+          "close_frame": 870,
+          "release_frame": 943
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 183,
+          "frame": 887,
+          "index": 252422,
+          "close_frame": 867,
+          "release_frame": 962
+        },
+        {
+          "episode": 163,
+          "frame": 940,
+          "index": 225695,
+          "close_frame": 920,
+          "release_frame": 1017
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 557,
+          "frame": 1195,
+          "index": 900261,
+          "close_frame": 1175,
+          "release_frame": 1321
+        },
+        {
+          "episode": 573,
+          "frame": 1242,
+          "index": 930436,
+          "close_frame": 1222,
+          "release_frame": 1401
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 436,
+          "frame": 1254,
+          "index": 664473,
+          "close_frame": 1234,
+          "release_frame": 1420
+        },
+        {
+          "episode": 550,
+          "frame": 1161,
+          "index": 887420,
+          "close_frame": 1141,
+          "release_frame": 1301
+        }
+      ]
+    },
+    {
+      "condition": 20,
+      "color": "Green",
+      "repeat": 0,
+      "stage": "pre_release",
+      "Task1A": [
+        {
+          "episode": 250,
+          "frame": 986,
+          "index": 346116,
+          "close_frame": 902,
+          "release_frame": 1000
+        },
+        {
+          "episode": 261,
+          "frame": 929,
+          "index": 360444,
+          "close_frame": 870,
+          "release_frame": 943
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 183,
+          "frame": 948,
+          "index": 252483,
+          "close_frame": 867,
+          "release_frame": 962
+        },
+        {
+          "episode": 163,
+          "frame": 1003,
+          "index": 225758,
+          "close_frame": 920,
+          "release_frame": 1017
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 557,
+          "frame": 1307,
+          "index": 900373,
+          "close_frame": 1175,
+          "release_frame": 1321
+        },
+        {
+          "episode": 573,
+          "frame": 1387,
+          "index": 930581,
+          "close_frame": 1222,
+          "release_frame": 1401
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 436,
+          "frame": 1406,
+          "index": 664625,
+          "close_frame": 1234,
+          "release_frame": 1420
+        },
+        {
+          "episode": 550,
+          "frame": 1287,
+          "index": 887546,
+          "close_frame": 1141,
+          "release_frame": 1301
+        }
+      ]
+    },
+    {
+      "condition": 21,
+      "color": "Green",
+      "repeat": 1,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 86,
+          "frame": 876,
+          "index": 120517,
+          "close_frame": 906,
+          "release_frame": 1017
+        },
+        {
+          "episode": 250,
+          "frame": 872,
+          "index": 346002,
+          "close_frame": 902,
+          "release_frame": 1000
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 249,
+          "frame": 912,
+          "index": 344663,
+          "close_frame": 942,
+          "release_frame": 1017
+        },
+        {
+          "episode": 182,
+          "frame": 805,
+          "index": 251075,
+          "close_frame": 835,
+          "release_frame": 936
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 550,
+          "frame": 1111,
+          "index": 887370,
+          "close_frame": 1141,
+          "release_frame": 1301
+        },
+        {
+          "episode": 368,
+          "frame": 1251,
+          "index": 526480,
+          "close_frame": 1281,
+          "release_frame": 1468
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 461,
+          "frame": 1471,
+          "index": 714632,
+          "close_frame": 1501,
+          "release_frame": 1693
+        },
+        {
+          "episode": 548,
+          "frame": 1180,
+          "index": 883794,
+          "close_frame": 1210,
+          "release_frame": 1374
+        }
+      ]
+    },
+    {
+      "condition": 22,
+      "color": "Green",
+      "repeat": 1,
+      "stage": "post_grasp_transport",
+      "Task1A": [
+        {
+          "episode": 86,
+          "frame": 926,
+          "index": 120567,
+          "close_frame": 906,
+          "release_frame": 1017
+        },
+        {
+          "episode": 250,
+          "frame": 922,
+          "index": 346052,
+          "close_frame": 902,
+          "release_frame": 1000
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 249,
+          "frame": 962,
+          "index": 344713,
+          "close_frame": 942,
+          "release_frame": 1017
+        },
+        {
+          "episode": 182,
+          "frame": 855,
+          "index": 251125,
+          "close_frame": 835,
+          "release_frame": 936
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 550,
+          "frame": 1161,
+          "index": 887420,
+          "close_frame": 1141,
+          "release_frame": 1301
+        },
+        {
+          "episode": 368,
+          "frame": 1301,
+          "index": 526530,
+          "close_frame": 1281,
+          "release_frame": 1468
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 461,
+          "frame": 1521,
+          "index": 714682,
+          "close_frame": 1501,
+          "release_frame": 1693
+        },
+        {
+          "episode": 548,
+          "frame": 1230,
+          "index": 883844,
+          "close_frame": 1210,
+          "release_frame": 1374
+        }
+      ]
+    },
+    {
+      "condition": 23,
+      "color": "Green",
+      "repeat": 1,
+      "stage": "pre_release",
+      "Task1A": [
+        {
+          "episode": 86,
+          "frame": 1003,
+          "index": 120644,
+          "close_frame": 906,
+          "release_frame": 1017
+        },
+        {
+          "episode": 250,
+          "frame": 986,
+          "index": 346116,
+          "close_frame": 902,
+          "release_frame": 1000
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 249,
+          "frame": 1003,
+          "index": 344754,
+          "close_frame": 942,
+          "release_frame": 1017
+        },
+        {
+          "episode": 182,
+          "frame": 922,
+          "index": 251192,
+          "close_frame": 835,
+          "release_frame": 936
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 550,
+          "frame": 1287,
+          "index": 887546,
+          "close_frame": 1141,
+          "release_frame": 1301
+        },
+        {
+          "episode": 368,
+          "frame": 1454,
+          "index": 526683,
+          "close_frame": 1281,
+          "release_frame": 1468
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 461,
+          "frame": 1679,
+          "index": 714840,
+          "close_frame": 1501,
+          "release_frame": 1693
+        },
+        {
+          "episode": 548,
+          "frame": 1360,
+          "index": 883974,
+          "close_frame": 1210,
+          "release_frame": 1374
+        }
+      ]
+    },
+    {
+      "condition": 24,
+      "color": "Blue",
+      "repeat": 0,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 76,
+          "frame": 1138,
+          "index": 107362,
+          "close_frame": 1168,
+          "release_frame": 1274
+        },
+        {
+          "episode": 320,
+          "frame": 1276,
+          "index": 449717,
+          "close_frame": 1306,
+          "release_frame": 1422
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 319,
+          "frame": 1381,
+          "index": 448244,
+          "close_frame": 1411,
+          "release_frame": 1509
+        },
+        {
+          "episode": 308,
+          "frame": 1087,
+          "index": 432080,
+          "close_frame": 1117,
+          "release_frame": 1228
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 513,
+          "frame": 1575,
+          "index": 818508,
+          "close_frame": 1605,
+          "release_frame": 1827
+        },
+        {
+          "episode": 522,
+          "frame": 1604,
+          "index": 835838,
+          "close_frame": 1634,
+          "release_frame": 1800
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 425,
+          "frame": 1686,
+          "index": 642873,
+          "close_frame": 1716,
+          "release_frame": 1875
+        },
+        {
+          "episode": 496,
+          "frame": 1629,
+          "index": 786131,
+          "close_frame": 1659,
+          "release_frame": 1834
+        }
+      ]
+    },
+    {
+      "condition": 25,
+      "color": "Blue",
+      "repeat": 0,
+      "stage": "post_grasp_transport",
+      "Task1A": [
+        {
+          "episode": 76,
+          "frame": 1188,
+          "index": 107412,
+          "close_frame": 1168,
+          "release_frame": 1274
+        },
+        {
+          "episode": 320,
+          "frame": 1326,
+          "index": 449767,
+          "close_frame": 1306,
+          "release_frame": 1422
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 319,
+          "frame": 1431,
+          "index": 448294,
+          "close_frame": 1411,
+          "release_frame": 1509
+        },
+        {
+          "episode": 308,
+          "frame": 1137,
+          "index": 432130,
+          "close_frame": 1117,
+          "release_frame": 1228
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 513,
+          "frame": 1625,
+          "index": 818558,
+          "close_frame": 1605,
+          "release_frame": 1827
+        },
+        {
+          "episode": 522,
+          "frame": 1654,
+          "index": 835888,
+          "close_frame": 1634,
+          "release_frame": 1800
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 425,
+          "frame": 1736,
+          "index": 642923,
+          "close_frame": 1716,
+          "release_frame": 1875
+        },
+        {
+          "episode": 496,
+          "frame": 1679,
+          "index": 786181,
+          "close_frame": 1659,
+          "release_frame": 1834
+        }
+      ]
+    },
+    {
+      "condition": 26,
+      "color": "Blue",
+      "repeat": 0,
+      "stage": "pre_release",
+      "Task1A": [
+        {
+          "episode": 76,
+          "frame": 1260,
+          "index": 107484,
+          "close_frame": 1168,
+          "release_frame": 1274
+        },
+        {
+          "episode": 320,
+          "frame": 1408,
+          "index": 449849,
+          "close_frame": 1306,
+          "release_frame": 1422
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 319,
+          "frame": 1495,
+          "index": 448358,
+          "close_frame": 1411,
+          "release_frame": 1509
+        },
+        {
+          "episode": 308,
+          "frame": 1214,
+          "index": 432207,
+          "close_frame": 1117,
+          "release_frame": 1228
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 513,
+          "frame": 1813,
+          "index": 818746,
+          "close_frame": 1605,
+          "release_frame": 1827
+        },
+        {
+          "episode": 522,
+          "frame": 1786,
+          "index": 836020,
+          "close_frame": 1634,
+          "release_frame": 1800
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 425,
+          "frame": 1861,
+          "index": 643048,
+          "close_frame": 1716,
+          "release_frame": 1875
+        },
+        {
+          "episode": 496,
+          "frame": 1820,
+          "index": 786322,
+          "close_frame": 1659,
+          "release_frame": 1834
+        }
+      ]
+    },
+    {
+      "condition": 27,
+      "color": "Blue",
+      "repeat": 1,
+      "stage": "approach",
+      "Task1A": [
+        {
+          "episode": 320,
+          "frame": 1276,
+          "index": 449717,
+          "close_frame": 1306,
+          "release_frame": 1422
+        },
+        {
+          "episode": 94,
+          "frame": 1139,
+          "index": 131562,
+          "close_frame": 1169,
+          "release_frame": 1257
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 30,
+          "frame": 1206,
+          "index": 44737,
+          "close_frame": 1236,
+          "release_frame": 1335
+        },
+        {
+          "episode": 253,
+          "frame": 1126,
+          "index": 350126,
+          "close_frame": 1156,
+          "release_frame": 1240
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 530,
+          "frame": 1602,
+          "index": 850733,
+          "close_frame": 1632,
+          "release_frame": 1804
+        },
+        {
+          "episode": 464,
+          "frame": 1683,
+          "index": 721296,
+          "close_frame": 1713,
+          "release_frame": 1898
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 421,
+          "frame": 1785,
+          "index": 634518,
+          "close_frame": 1815,
+          "release_frame": 2010
+        },
+        {
+          "episode": 395,
+          "frame": 1682,
+          "index": 580686,
+          "close_frame": 1712,
+          "release_frame": 1909
+        }
+      ]
+    },
+    {
+      "condition": 28,
+      "color": "Blue",
+      "repeat": 1,
+      "stage": "post_grasp_transport",
+      "Task1A": [
+        {
+          "episode": 320,
+          "frame": 1326,
+          "index": 449767,
+          "close_frame": 1306,
+          "release_frame": 1422
+        },
+        {
+          "episode": 94,
+          "frame": 1189,
+          "index": 131612,
+          "close_frame": 1169,
+          "release_frame": 1257
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 30,
+          "frame": 1256,
+          "index": 44787,
+          "close_frame": 1236,
+          "release_frame": 1335
+        },
+        {
+          "episode": 253,
+          "frame": 1176,
+          "index": 350176,
+          "close_frame": 1156,
+          "release_frame": 1240
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 530,
+          "frame": 1652,
+          "index": 850783,
+          "close_frame": 1632,
+          "release_frame": 1804
+        },
+        {
+          "episode": 464,
+          "frame": 1733,
+          "index": 721346,
+          "close_frame": 1713,
+          "release_frame": 1898
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 421,
+          "frame": 1835,
+          "index": 634568,
+          "close_frame": 1815,
+          "release_frame": 2010
+        },
+        {
+          "episode": 395,
+          "frame": 1732,
+          "index": 580736,
+          "close_frame": 1712,
+          "release_frame": 1909
+        }
+      ]
+    },
+    {
+      "condition": 29,
+      "color": "Blue",
+      "repeat": 1,
+      "stage": "pre_release",
+      "Task1A": [
+        {
+          "episode": 320,
+          "frame": 1408,
+          "index": 449849,
+          "close_frame": 1306,
+          "release_frame": 1422
+        },
+        {
+          "episode": 94,
+          "frame": 1243,
+          "index": 131666,
+          "close_frame": 1169,
+          "release_frame": 1257
+        }
+      ],
+      "Task1B": [
+        {
+          "episode": 30,
+          "frame": 1321,
+          "index": 44852,
+          "close_frame": 1236,
+          "release_frame": 1335
+        },
+        {
+          "episode": 253,
+          "frame": 1226,
+          "index": 350226,
+          "close_frame": 1156,
+          "release_frame": 1240
+        }
+      ],
+      "Task2A": [
+        {
+          "episode": 530,
+          "frame": 1790,
+          "index": 850921,
+          "close_frame": 1632,
+          "release_frame": 1804
+        },
+        {
+          "episode": 464,
+          "frame": 1884,
+          "index": 721497,
+          "close_frame": 1713,
+          "release_frame": 1898
+        }
+      ],
+      "Task2B": [
+        {
+          "episode": 421,
+          "frame": 1996,
+          "index": 634729,
+          "close_frame": 1815,
+          "release_frame": 2010
+        },
+        {
+          "episode": 395,
+          "frame": 1895,
+          "index": 580899,
+          "close_frame": 1712,
+          "release_frame": 1909
+        }
+      ]
+    }
+  ],
+  "arithmetic": "FP32, TF32 disabled, eval mode, no augmentation; original trainability retained; no optimizer",
+  "loss": "Mean FM velocity MSE over six real joints and first N episode-valid actions. N=15 local diagnostic; N=50 full real-action chunk. RWFM learn masks NOT applied.",
+  "randomness": "Same Gaussian noise and Beta(1.5,1)*.999+.001 time per sample position across four batches; new paired draw each condition",
+  "stage_definitions": {
+    "approach": "30 commands before heuristic gripper close",
+    "post_grasp_transport": "20 commands after heuristic close",
+    "pre_release": "14 commands before heuristic opening"
+  },
+  "limitations": [
+    "Original 575 data, likely training-exposed; not held-out performance.",
+    "Command heuristics are not confirmed grasp/contact or actual branch boundaries.",
+    "Same color and stage do not mean identical observation/state.",
+    "50-action horizon can cross stage boundaries; 15-action loss isolates local command window.",
+    "Repeated colors/stages/conditions can reuse episodes; no independent-rollout significance claims.",
+    "Current local gradient geometry cannot reconstruct historical training cause or establish physical harm."
+  ]
+}

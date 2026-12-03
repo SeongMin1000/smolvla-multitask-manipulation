@@ -1,0 +1,10 @@
+family,metric,auc
+clean,endpoint_planar_mm,0.9666666666666666
+clean,planar_rmse_mm,0.9666666666666666
+clean,positive_slot_mm,1.0
+later,endpoint_planar_mm,0.9880000000000001
+later,planar_rmse_mm,0.9880000000000001
+later,positive_slot_mm,1.0
+original865,endpoint_planar_mm,0.97
+original865,planar_rmse_mm,0.9720000000000001
+original865,positive_slot_mm,1.0

@@ -1,0 +1,66 @@
+[
+  {
+    "episode": 353,
+    "top": "sim",
+    "wrist": "sim",
+    "mean_mae_deg": 3.556449675242106,
+    "min_mae_deg": 3.4129761543273927,
+    "max_mae_deg": 3.831458988189697
+  },
+  {
+    "episode": 353,
+    "top": "real",
+    "wrist": "sim",
+    "mean_mae_deg": 2.536313439687093,
+    "min_mae_deg": 2.1170728034973143,
+    "max_mae_deg": 3.1111812324523926
+  },
+  {
+    "episode": 353,
+    "top": "sim",
+    "wrist": "real",
+    "mean_mae_deg": 2.7549664217631022,
+    "min_mae_deg": 2.3374995002746584,
+    "max_mae_deg": 3.0831332664489746
+  },
+  {
+    "episode": 353,
+    "top": "real",
+    "wrist": "real",
+    "mean_mae_deg": 1.5161880531311036,
+    "min_mae_deg": 1.3742480278015137,
+    "max_mae_deg": 1.7242902793884278
+  },
+  {
+    "episode": 372,
+    "top": "sim",
+    "wrist": "sim",
+    "mean_mae_deg": 7.541978636423746,
+    "min_mae_deg": 6.856629974365235,
+    "max_mae_deg": 8.896115333557129
+  },
+  {
+    "episode": 372,
+    "top": "real",
+    "wrist": "sim",
+    "mean_mae_deg": 3.3964371643066404,
+    "min_mae_deg": 3.293976493835449,
+    "max_mae_deg": 3.4577871170043943
+  },
+  {
+    "episode": 372,
+    "top": "sim",
+    "wrist": "real",
+    "mean_mae_deg": 4.154925203959148,
+    "min_mae_deg": 3.8600296554565428,
+    "max_mae_deg": 4.662958450317383
+  },
+  {
+    "episode": 372,
+    "top": "real",
+    "wrist": "real",
+    "mean_mae_deg": 2.0075611419677735,
+    "min_mae_deg": 1.9894160919189454,
+    "max_mae_deg": 2.02462345123291
+  }
+]

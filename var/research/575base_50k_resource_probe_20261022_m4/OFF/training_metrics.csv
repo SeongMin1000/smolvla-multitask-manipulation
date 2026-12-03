@@ -1,0 +1,1 @@
+step,loss_t1_contribution,loss_t2_contribution,loss,n_task1,n_task2,lr,cosine,dot,norm_t1,norm_t2,projected,gradient_relative_change,grad_norm,batch_fingerprint,input_fingerprint,fm_fingerprint,step_seconds,peak_vram_gb

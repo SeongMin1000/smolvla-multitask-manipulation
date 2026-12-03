@@ -1,0 +1,43 @@
+{
+  "models": [
+    "865",
+    "822",
+    "initial_PCGrad",
+    "725",
+    "755_ON",
+    "755_OFF",
+    "initial_PCGrad_OFF"
+  ],
+  "segments": 227,
+  "contexts_per_model": 4122,
+  "total_contexts": 28854,
+  "all_selected_phase_frames_scored_once_per_model": true,
+  "all_predictions_finite": true,
+  "transport_excluded": true,
+  "task1_excluded": true,
+  "training_seed_count": 1,
+  "held_out": false,
+  "closed_loop": false,
+  "cartesian_position_evaluation": false,
+  "training_controls": {
+    "same_step_sequence": true,
+    "same_color_sequence": true,
+    "same_hil_cadence": true,
+    "same_learning_rates": true,
+    "on_conflict_count": 5046,
+    "off_projection": false,
+    "off_cosine_log_is_placeholder": true
+  },
+  "training_controls_scope": "755 ON/OFF only",
+  "matched_initial_pcgrad_control": {
+    "steps": 15000,
+    "identical_color_sequence": true,
+    "identical_lr_sequence": true,
+    "off_projection_count": 0,
+    "on_first_projection_step": 3,
+    "initial_loss_max_abs_difference": 0.0,
+    "limitation": "Training logs record colors, not every sampled frame index; initial losses also checked as a reproducibility diagnostic.",
+    "identical_saved_normalizers": true
+  },
+  "statistics_sha256": "c70b60cd0e5eb8ca290bc82589f901fc103eb5bb3214dd2b07187c834172d086"
+}

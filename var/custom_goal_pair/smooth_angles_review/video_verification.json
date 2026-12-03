@@ -1,0 +1,14 @@
+{
+  "slot": {
+    "success": true,
+    "frames": 2366,
+    "fps": 20.0,
+    "matches_physics": true
+  },
+  "stack": {
+    "success": true,
+    "frames": 2380,
+    "fps": 20.0,
+    "matches_physics": true
+  }
+}

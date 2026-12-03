@@ -1,0 +1,141 @@
+{
+  "base": "var/sim/return_wrist_jointfit_20261112",
+  "parameters": [
+    "dx_mm",
+    "dy_mm",
+    "dz_mm",
+    "local_rotvec_x_deg",
+    "local_rotvec_y_deg",
+    "local_rotvec_z_deg",
+    "fovy_deg"
+  ],
+  "x": [
+    -0.9579626383724633,
+    -13.141441633455006,
+    12.234390177573928,
+    11.332993659000147,
+    -4.012957119860423,
+    -1.9025392654191906,
+    45.16419224136735
+  ],
+  "bounds": [
+    [
+      -40,
+      40
+    ],
+    [
+      -35,
+      45
+    ],
+    [
+      -40,
+      40
+    ],
+    [
+      -25,
+      25
+    ],
+    [
+      -25,
+      25
+    ],
+    [
+      -25,
+      25
+    ],
+    [
+      25,
+      65
+    ]
+  ],
+  "initial_pos": [
+    -0.0018095985911466116,
+    0.06779990818630768,
+    -0.03004642494296545
+  ],
+  "initial_quat": [
+    0.9066072160213895,
+    -0.41828111302549575,
+    0.0390819395896052,
+    0.039709801586165404
+  ],
+  "initial_fovy": 35.69272527899503,
+  "best_objective": {
+    "loss": 0.7633934984606434,
+    "corner_px": [
+      14.213983707737109,
+      11.486873856971123,
+      39.7895516036551
+    ],
+    "edge_px": [
+      2.7772403341043983,
+      2.046237313906866
+    ],
+    "iou": [
+      0.8204370939161252,
+      0.8570151921358355,
+      0.8263638881196345
+    ],
+    "x": [
+      -0.9579626383724633,
+      -13.141441633455006,
+      12.234390177573928,
+      11.332993659000147,
+      -4.012957119860423,
+      -1.9025392654191906,
+      45.16419224136735
+    ]
+  },
+  "optimizer": [
+    {
+      "x": [
+        3.7123172079111875,
+        -6.675422959246702,
+        3.889339754239671,
+        7.898630105719168,
+        -2.815722550065305,
+        2.002748027732461,
+        43.72036442320516
+      ],
+      "fun": 0.9571328732512987,
+      "message": "Maximum number of iterations has been exceeded."
+    },
+    {
+      "x": [
+        -1.7661105655741367,
+        -17.55949405127283,
+        10.90499611302053,
+        12.926681913925743,
+        -4.307515575824507,
+        -4.447682159416757,
+        43.50227554292122
+      ],
+      "fun": 0.7167787052135152,
+      "message": "Maximum number of iterations has been exceeded."
+    }
+  ],
+  "fit_episodes": [
+    0,
+    20,
+    353
+  ],
+  "check_episodes": [
+    48,
+    372,
+    400
+  ],
+  "metrics": null,
+  "note": "Camera-only candidate; historical calibration episodes. No physics, joints, blocks or policy changes. Initial target and manual fixed-finger contour objective; no block or action objective.",
+  "optimizer_message": "Optimization terminated successfully.",
+  "objective": "Initial ep0/20/353 target corners and full fixed-finger manual contours + ep353 f311/356 visible target-edge point-to-line distance. No check-episode fitting.",
+  "release_fit_frames": [
+    [
+      353,
+      311
+    ],
+    [
+      353,
+      356
+    ]
+  ]
+}

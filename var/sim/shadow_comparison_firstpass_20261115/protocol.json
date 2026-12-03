@@ -1,0 +1,129 @@
+{
+  "base": "/home/eslab/lerobot/var/sim/joint_wrist_bundle_fixedmasks_20261113",
+  "settings": {
+    "current": null,
+    "shadow_only": {
+      "ambient": 0.65,
+      "head_diffuse": 0.25,
+      "diffuse": 0.1,
+      "directions": [
+        [
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    "soft": {
+      "ambient": 0.55,
+      "head_diffuse": 0.15,
+      "diffuse": 0.3,
+      "directions": [
+        [
+          0.2,
+          0.15,
+          -1
+        ],
+        [
+          0.02,
+          0.15,
+          -1
+        ],
+        [
+          0.38,
+          0.15,
+          -1
+        ],
+        [
+          0.2,
+          -0.03,
+          -1
+        ],
+        [
+          0.2,
+          0.33,
+          -1
+        ]
+      ]
+    },
+    "relief": {
+      "ambient": 0.4,
+      "head_diffuse": 0.1,
+      "diffuse": 0.5,
+      "directions": [
+        [
+          0.2,
+          0.15,
+          -1
+        ],
+        [
+          0.02,
+          0.15,
+          -1
+        ],
+        [
+          0.38,
+          0.15,
+          -1
+        ],
+        [
+          0.2,
+          -0.03,
+          -1
+        ],
+        [
+          0.2,
+          0.33,
+          -1
+        ]
+      ]
+    }
+  },
+  "fixed": "Recorded native states, estimated block poses, camera poses/FOV, materials, wrist response, physics.",
+  "soft_light_approximation": "Five fixed world directional lights with differing angles; summed hard shadow maps approximate a broad ceiling source. Not a path-traced area light.",
+  "evaluation": "12 recorded-pose reconstructions, 2 cameras. No model inference, success claims, or default promotion.",
+  "limits": "Real room lighting and camera ISP unmeasured. Geometry/layout mismatch remains. White-paper RGB metrics do not identify depth accuracy.",
+  "invariants": [
+    {
+      "episode": 353,
+      "mode": "current",
+      "geometry_material_camera_physics_equal": true
+    },
+    {
+      "episode": 353,
+      "mode": "shadow_only",
+      "geometry_material_camera_physics_equal": true
+    },
+    {
+      "episode": 353,
+      "mode": "soft",
+      "geometry_material_camera_physics_equal": true
+    },
+    {
+      "episode": 353,
+      "mode": "relief",
+      "geometry_material_camera_physics_equal": true
+    },
+    {
+      "episode": 372,
+      "mode": "current",
+      "geometry_material_camera_physics_equal": true
+    },
+    {
+      "episode": 372,
+      "mode": "shadow_only",
+      "geometry_material_camera_physics_equal": true
+    },
+    {
+      "episode": 372,
+      "mode": "soft",
+      "geometry_material_camera_physics_equal": true
+    },
+    {
+      "episode": 372,
+      "mode": "relief",
+      "geometry_material_camera_physics_equal": true
+    }
+  ],
+  "source_sha256": "b7814df316ee72ee5e32d0646d87ac1a52ca825fa0b0747ded7d8bc81f3d8eaa"
+}

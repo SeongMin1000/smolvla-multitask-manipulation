@@ -1,0 +1,4 @@
+step,vision_conflict,connector_conflict,language_conflict,expert_conflict,projections_conflict,vlm_conflict,action_conflict,all_conflict
+0,1709,794,704,141,164,711,157,156
+1,2357,969,994,260,339,983,323,320
+2,2386,1058,1122,348,472,1105,435,426

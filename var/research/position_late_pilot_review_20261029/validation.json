@@ -1,0 +1,29 @@
+{
+  "recorded": "2026-10-29T18:26:00.617400+09:00",
+  "complete": true,
+  "primary_additional_updates": 1000,
+  "aggregate_rows_checked": 360,
+  "aggregate_max_abs_mm": 7.105427357601002e-15,
+  "color_threshold_checks": 7200,
+  "BASE40K_forecast_reproduction_max_abs": 0.0,
+  "input_source_hashes_unchanged": true,
+  "matched_controls": {
+    "updates_each": 1000,
+    "global_range": [
+      40001,
+      41000
+    ],
+    "same_core_optimizer_rng_checkpoint": true,
+    "same_batches_augmentation_noise_times_lr_lambda_phase_masks": true,
+    "first_fm_abs_diff": 0.0,
+    "B_mean_time_weight": 2.3854418973233966,
+    "bitwise_backward_reproduction_claim": false
+  },
+  "limits": [
+    "One seed and short1000-update pilot",
+    "Reused recorded scenes and exposed normalizer",
+    "Commanded FK, not measured block position or robot success",
+    "No generated-observation closed loop or accumulated rollout evaluation"
+  ],
+  "decision": "No consistent native final-chunk improvement from low-noise position weighting; no automatic training extension."
+}

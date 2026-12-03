@@ -1,0 +1,65 @@
+{
+  "BASE575": {
+    "weight_sha256": "b8db29ccdad218723b3e32fc10b17849e75b6312b4634f9e1b9dede5d21bc5cd",
+    "unchanged": true,
+    "input_fingerprint": "c29ae9e0061a4faabcfb7a30e276545b",
+    "native_forward_max_abs": 0.0,
+    "repeat_max_abs": 0.0,
+    "seconds": 226.51321541401558,
+    "samples": 9028
+  },
+  "OFF_001000": {
+    "weight_sha256": "f1919f8717d427687631f853037251b375749c7c59a8bc0e99d591c7906c40e4",
+    "unchanged": true,
+    "input_fingerprint": "c29ae9e0061a4faabcfb7a30e276545b",
+    "native_forward_max_abs": 0.0,
+    "repeat_max_abs": 0.0,
+    "seconds": 242.9587846660288,
+    "samples": 9028
+  },
+  "OFF_005000": {
+    "weight_sha256": "800350440152f2b7603d4b8231730af5a580c20617225f6e25a60811b9bc3d5a",
+    "unchanged": true,
+    "input_fingerprint": "c29ae9e0061a4faabcfb7a30e276545b",
+    "native_forward_max_abs": 0.0,
+    "repeat_max_abs": 0.0,
+    "seconds": 240.7056261380203,
+    "samples": 9028
+  },
+  "OFF_010000": {
+    "weight_sha256": "78a577d0d6b1de67b947b20e87968d56ca4fec882368123273a6dbb0a7893ea7",
+    "unchanged": true,
+    "input_fingerprint": "c29ae9e0061a4faabcfb7a30e276545b",
+    "native_forward_max_abs": 0.0,
+    "repeat_max_abs": 0.0,
+    "seconds": 240.1888239220716,
+    "samples": 9028
+  },
+  "GLOBAL_001000": {
+    "weight_sha256": "8a691d0526d44ac0056d9b241d1609590824a6b1ec38f410a372875f2cc32701",
+    "unchanged": true,
+    "input_fingerprint": "c29ae9e0061a4faabcfb7a30e276545b",
+    "native_forward_max_abs": 0.0,
+    "repeat_max_abs": 0.0,
+    "seconds": 242.7077928360086,
+    "samples": 9028
+  },
+  "GLOBAL_005000": {
+    "weight_sha256": "29fb729ed7054f96544da955ed67469764ecf60ba64a8e0b7939417f14561511",
+    "unchanged": true,
+    "input_fingerprint": "c29ae9e0061a4faabcfb7a30e276545b",
+    "native_forward_max_abs": 0.0,
+    "repeat_max_abs": 0.0,
+    "seconds": 242.51634058600757,
+    "samples": 9028
+  },
+  "GLOBAL_010000": {
+    "weight_sha256": "2701e504bdc849073294603efae0eeee0368891c4bf174b033b9aa06621c5b11",
+    "unchanged": true,
+    "input_fingerprint": "c29ae9e0061a4faabcfb7a30e276545b",
+    "native_forward_max_abs": 0.0,
+    "repeat_max_abs": 0.0,
+    "seconds": 242.9390626399545,
+    "samples": 9028
+  }
+}

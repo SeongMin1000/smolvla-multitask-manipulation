@@ -1,0 +1,30 @@
+[
+  {
+    "episode": 353,
+    "event": 172,
+    "start": 147,
+    "n": 76,
+    "video": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-023.mp4",
+    "video_start_seconds": 4.9,
+    "prior_frame_check": 210,
+    "neighbor_check_mae": [
+      3.617795138888889,
+      0.0,
+      2.277119140625
+    ]
+  },
+  {
+    "episode": 372,
+    "event": 209,
+    "start": 184,
+    "n": 76,
+    "video": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/videos/observation.images.top/chunk-000/file-024.mp4",
+    "video_start_seconds": 578.6666666666666,
+    "prior_frame_check": 230,
+    "neighbor_check_mae": [
+      1.957902560763889,
+      0.0,
+      0.5984299045138889
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "changed_only": "cameras.wrist",
+  "top_pixels_unchanged_at_reset_and_after30steps": true,
+  "native_initial_state_unchanged": true,
+  "physics30_steps_exactly_equal": true,
+  "fovy_before": 74.17937354859579,
+  "fovy_after": 42.59412803904548,
+  "no_policy_rollout_test": true
+}

@@ -1,0 +1,85 @@
+{
+  "checkpoint": 30000,
+  "layouts": 25,
+  "pairs": 50,
+  "mode_order": [
+    "normal",
+    "swapped"
+  ],
+  "supported_stable_releases": [
+    50.0,
+    50.0
+  ],
+  "correct_placements": [
+    50.0,
+    50.0
+  ],
+  "wrong_slots": [
+    0,
+    0
+  ],
+  "switched_placement": [],
+  "stable_release_only_n": 50,
+  "absolute_lateral_mm": {
+    "mean": [
+      2.082224258448542,
+      2.037860364504058
+    ],
+    "swapped_minus_normal": -0.04436389394448389,
+    "ci95": [
+      -0.11099074476980038,
+      0.028359672331121587
+    ]
+  },
+  "xy_mm": {
+    "mean": [
+      2.632653864513374,
+      2.621691012003018
+    ],
+    "swapped_minus_normal": -0.01096285251035527,
+    "ci95": [
+      -0.07085589796523557,
+      0.056067507388816835
+    ]
+  },
+  "inward_at_least_10mm": [
+    0,
+    0
+  ],
+  "absolute_lateral_at_least_10mm": [
+    0,
+    0
+  ],
+  "actual_endpoint_y_shift_mm": {
+    "mean": 0.17355256729330726,
+    "median": 0.12674041910567413,
+    "p95": 0.5109248505829748,
+    "max": 0.8431489678288613,
+    "max_layout": 29,
+    "max_task": "right",
+    "at_least_10mm": 0,
+    "at_least_1mm": 0
+  },
+  "first_release_mean_steps": [
+    48.04,
+    48.0
+  ],
+  "first_release_step_equal": 46,
+  "max_abs_release_frame_delta": 1.0,
+  "side_abs_lateral_mm": {
+    "left": [
+      2.2101647092259085,
+      2.1957702018617256
+    ],
+    "right": [
+      1.9542838076711748,
+      1.8799505271463897
+    ]
+  },
+  "post_hover_step_range": [
+    56,
+    62
+  ],
+  "release_definition": "First 10 consecutive control frames (20 Hz) with block supported by table, separated from gripper, displacement <1mm per frame; cutoff 500 total steps. Correct slot also requires official fit, uprightness and stability.",
+  "ci_method": "25 paired layouts resampled jointly across both tasks, 50000 replicates, percentile bootstrap, seed 42."
+}

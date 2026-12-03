@@ -1,0 +1,107 @@
+{
+  "videos": [
+    {
+      "video": "ep353_postrelease_current_s1030.mp4",
+      "seconds": "20.000000",
+      "steps": 600
+    },
+    {
+      "video": "ep353_postrelease_cumulative_s1030.mp4",
+      "seconds": "20.000000",
+      "steps": 600
+    },
+    {
+      "video": "ep353_postrelease_current_s1031.mp4",
+      "seconds": "20.000000",
+      "steps": 600
+    },
+    {
+      "video": "ep353_postrelease_cumulative_s1031.mp4",
+      "seconds": "20.000000",
+      "steps": 600
+    },
+    {
+      "video": "ep372_postrelease_current_s1030.mp4",
+      "seconds": "20.000000",
+      "steps": 600
+    },
+    {
+      "video": "ep372_postrelease_cumulative_s1030.mp4",
+      "seconds": "20.000000",
+      "steps": 600
+    },
+    {
+      "video": "ep372_postrelease_current_s1031.mp4",
+      "seconds": "20.000000",
+      "steps": 600
+    },
+    {
+      "video": "ep372_postrelease_cumulative_s1031.mp4",
+      "seconds": "20.000000",
+      "steps": 600
+    },
+    {
+      "video": "ep353_initial_current_s1030.mp4",
+      "seconds": "35.000000",
+      "steps": 1050
+    },
+    {
+      "video": "ep353_initial_cumulative_s1030.mp4",
+      "seconds": "35.000000",
+      "steps": 1050
+    },
+    {
+      "video": "ep353_initial_current_s1031.mp4",
+      "seconds": "35.000000",
+      "steps": 1050
+    },
+    {
+      "video": "ep353_initial_cumulative_s1031.mp4",
+      "seconds": "35.000000",
+      "steps": 1050
+    },
+    {
+      "video": "ep372_initial_current_s1030.mp4",
+      "seconds": "35.000000",
+      "steps": 1050
+    },
+    {
+      "video": "ep372_initial_cumulative_s1030.mp4",
+      "seconds": "35.000000",
+      "steps": 1050
+    },
+    {
+      "video": "ep372_initial_current_s1031.mp4",
+      "seconds": "35.000000",
+      "steps": 1050
+    },
+    {
+      "video": "ep372_initial_cumulative_s1031.mp4",
+      "seconds": "35.000000",
+      "steps": 1050
+    }
+  ],
+  "baseline_reproduction": [
+    {
+      "episode": 353,
+      "previous_seed1030_clearance_and_yellow_approach_exact_match": true
+    },
+    {
+      "episode": 372,
+      "previous_seed1030_clearance_and_yellow_approach_exact_match": true
+    }
+  ],
+  "git_commit": "ba3cb1be6c7d4e07550f72530629a116311224c8",
+  "source_hashes": {
+    "var/sim/cumulative_bundle_20261114/scripts/run.py": "6a4a6bd10a92331baddc00435d7dc3844742f47bf8bb1ad7c13cd61b6c405d04",
+    "var/sim/cumulative_bundle_20261114/scripts/prepare.py": "9f761c22388ca373ccfca8f71c6ae65e4262f652d20bab5f684952a12c4d49af",
+    "src/lerobot/grad_project/simulation/environment.py": "b5717620fe994eccc2f3b803298a98aba813f34d037135815532302270a5e715",
+    "src/lerobot/grad_project/simulation/async_policy.py": "e869057631311ac65f652dfe5ed69c0b5033c675b8a44cd07efdf67d07db2d46",
+    "src/lerobot/grad_project/simulation/live_policy.py": "b234b222a4f093e979a59986fbd95e183897eeb602458a0ed85d1b27d8511744",
+    "var/sim/joint_wrist_bundle_fixedmasks_20261113/wrist_response.json": "5beb079dea5ce6d726bf0de626a2e042b407b6b7ec186f6a1a82cd1bf4821084",
+    "var/sim/cumulative_bundle_20261114/ep353/scene.xml": "b68e56fa13eaa7e9dc7ec58d298b0764a7a580536d8f23c37cecef0d028980f6",
+    "var/sim/cumulative_bundle_20261114/ep372/scene.xml": "be766f46818cc82a6d2b174671c90451556e97511891e7c80a2c8240d9476b83",
+    "var/sim/cumulative_bundle_20261114/ep353/config.json": "1c03d9ca0fabbffa82874bd77c5cbaebf7a6f00287fb36cd99531b80b0356201",
+    "var/sim/cumulative_bundle_20261114/ep372/config.json": "10b1d14b0924246cf70edbce87f97d5bd1451176c93a870d7c779ac0573e8b10"
+  }
+}

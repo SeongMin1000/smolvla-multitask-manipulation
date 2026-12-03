@@ -1,0 +1,174 @@
+{
+  "episode": 274,
+  "task": 1,
+  "recorded_frames": 1235,
+  "recorded_seconds": 41.166666666666664,
+  "total_steps": 1385,
+  "layout_sha256": "eb03e0503b3a7328e4984ce2916ccd9c8d8195a3603af949e4681bd72ebc091a",
+  "action_sha256": "c86b939527fc46353ebfbdc1e16a89b397e99c5490dadb3bc5eeffbad4a05e9e",
+  "lift_s": {
+    "red": null,
+    "yellow": null,
+    "wood": 20.166666666666668,
+    "green": null,
+    "blue": 36.93333333333333
+  },
+  "stable_table_place_s": {
+    "red": null,
+    "yellow": null,
+    "wood": null,
+    "green": null,
+    "blue": 38.733333333333334
+  },
+  "lifted_colors": 2,
+  "best_stable_separate_count": 1,
+  "best_stable_ordered_tower": 0,
+  "final_positions": {
+    "red": [
+      0.333959923474052,
+      -0.1034930624196472,
+      0.00991174320819473
+    ],
+    "yellow": [
+      0.3622690619769784,
+      0.04006618200262441,
+      0.009938798431985378
+    ],
+    "wood": [
+      0.30365610484127137,
+      -0.0742123652383816,
+      0.02316416279990062
+    ],
+    "green": [
+      0.4071881206008363,
+      -0.09321182156772337,
+      0.009938798431985382
+    ],
+    "blue": [
+      0.25067119032597684,
+      -0.044209157314584954,
+      0.009938798431985394
+    ]
+  },
+  "best_flat_separate_count": 1,
+  "best_flat_ordered_tower": 0,
+  "best_image_reference_slot_count": 1,
+  "full_geometry_success": false,
+  "full_success_verified_s": null,
+  "image_reference_slots_success": false,
+  "final_stable": {
+    "placed": [
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "slots": [
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "tower": 0
+  },
+  "final_reference_error_mm": {
+    "red": 167.78386307800665,
+    "yellow": 89.84345137435497,
+    "wood": 20.506363475908433,
+    "green": 193.78444436969258,
+    "blue": 9.36891698746354
+  },
+  "final_tilt_deg": {
+    "red": 0.07570731585642165,
+    "yellow": 2.2588727439225506e-06,
+    "wood": 32.57909585649099,
+    "green": 1.2074182697257333e-06,
+    "blue": 0.0
+  },
+  "wall_seconds": 11.061881365254521,
+  "during_recording": {
+    "lift_s": {
+      "red": null,
+      "yellow": null,
+      "wood": 20.166666666666668,
+      "green": null,
+      "blue": 36.93333333333333
+    },
+    "stable_table_place_s": {
+      "red": null,
+      "yellow": null,
+      "wood": null,
+      "green": null,
+      "blue": null
+    },
+    "lifted_colors": 2,
+    "best_stable_separate_count": 0,
+    "best_stable_ordered_tower": 0,
+    "final_positions": {
+      "red": [
+        0.3339681119514298,
+        -0.10348511900306982,
+        0.009911351526359307
+      ],
+      "yellow": [
+        0.3622690619769784,
+        0.04006618200262441,
+        0.009938798431985378
+      ],
+      "wood": [
+        0.30356088968557376,
+        -0.07428200564578043,
+        0.023170296469123004
+      ],
+      "green": [
+        0.4071881206008363,
+        -0.09321182156772337,
+        0.009938798431985382
+      ],
+      "blue": [
+        0.25067119032597684,
+        -0.044209157314584954,
+        0.009938798431985394
+      ]
+    },
+    "best_flat_separate_count": 0,
+    "best_flat_ordered_tower": 0,
+    "best_image_reference_slot_count": 0,
+    "full_geometry_success": false,
+    "full_success_verified_s": null,
+    "image_reference_slots_success": false,
+    "final_stable": {
+      "placed": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slots": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "tower": 0
+    },
+    "final_reference_error_mm": {
+      "red": 167.7783339651186,
+      "yellow": 89.84345137435497,
+      "wood": 20.392581271625883,
+      "green": 193.78444436969258,
+      "blue": 9.36891698746354
+    },
+    "final_tilt_deg": {
+      "red": 0.07990560688805792,
+      "yellow": 2.2588727439225506e-06,
+      "wood": 32.70956928042751,
+      "green": 1.2074182697257333e-06,
+      "blue": 0.0
+    }
+  }
+}

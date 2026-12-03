@@ -1,0 +1,176 @@
+{
+  "same_camera_method": "Match identical image opening in opening/closing within each episode; no sim mapping; assuming direction-independent mechanical relation. Apparent lag can absorb backlash, motion blur, camera flex, segmentation bias.",
+  "fit_episodes": [
+    35,
+    51,
+    67
+  ],
+  "check_episodes": [
+    83,
+    99
+  ],
+  "shared_lag_frames": 1.5249999999999844,
+  "shared_lag_ms": 50.83333333333282,
+  "per_episode": [
+    {
+      "episode": 35,
+      "split": "fit",
+      "same_time_mae_native": 2.227415361007063,
+      "shared_lag_mae_native": 0.6629123131433508,
+      "episode_fitted_lag_frames": 2.099999999999982
+    },
+    {
+      "episode": 51,
+      "split": "fit",
+      "same_time_mae_native": 2.342908907819717,
+      "shared_lag_mae_native": 0.09730796372452666,
+      "episode_fitted_lag_frames": 1.5249999999999844
+    },
+    {
+      "episode": 67,
+      "split": "fit",
+      "same_time_mae_native": 1.051815217755213,
+      "shared_lag_mae_native": 0.5940295321310368,
+      "episode_fitted_lag_frames": 0.949999999999986
+    },
+    {
+      "episode": 83,
+      "split": "check",
+      "same_time_mae_native": 1.4088867092744075,
+      "shared_lag_mae_native": 0.3221622357002252,
+      "episode_fitted_lag_frames": 1.1749999999999847
+    },
+    {
+      "episode": 99,
+      "split": "check",
+      "same_time_mae_native": 0.6803257791923674,
+      "shared_lag_mae_native": 1.2396941528899164,
+      "episode_fitted_lag_frames": 0.49999999999998757
+    }
+  ],
+  "check_mean_before": 1.0446062442333874,
+  "check_mean_after": 0.7809281942950708,
+  "held_plateau_recheck": [
+    {
+      "episode": 353,
+      "shift_frames": 0,
+      "strong_median": 21.509971618652344,
+      "hold_median": 23.076923370361328,
+      "difference": 1.5669517517089844
+    },
+    {
+      "episode": 353,
+      "shift_frames": 1,
+      "strong_median": 21.509971618652344,
+      "hold_median": 23.076923370361328,
+      "difference": 1.5669517517089844
+    },
+    {
+      "episode": 353,
+      "shift_frames": 2,
+      "strong_median": 21.509971618652344,
+      "hold_median": 23.076923370361328,
+      "difference": 1.5669517517089844
+    },
+    {
+      "episode": 353,
+      "shift_frames": 3,
+      "strong_median": 21.509971618652344,
+      "hold_median": 23.076923370361328,
+      "difference": 1.5669517517089844
+    },
+    {
+      "episode": 372,
+      "shift_frames": 0,
+      "strong_median": 21.367521286010742,
+      "hold_median": 22.86324691772461,
+      "difference": 1.4957256317138672
+    },
+    {
+      "episode": 372,
+      "shift_frames": 1,
+      "strong_median": 21.367521286010742,
+      "hold_median": 22.86324691772461,
+      "difference": 1.4957256317138672
+    },
+    {
+      "episode": 372,
+      "shift_frames": 2,
+      "strong_median": 21.367521286010742,
+      "hold_median": 22.86324691772461,
+      "difference": 1.4957256317138672
+    },
+    {
+      "episode": 372,
+      "shift_frames": 3,
+      "strong_median": 21.367521286010742,
+      "hold_median": 22.86324691772461,
+      "difference": 1.4957256317138672
+    }
+  ],
+  "task_provenance": {
+    "source_metadata": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017/meta/episodes/chunk-000/file-000.parquet",
+    "episode_task_counts": {
+      "Task1": 523,
+      "Task2": 342
+    },
+    "selected": [
+      {
+        "episode_index": 20,
+        "tasks": [
+          "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position."
+        ]
+      },
+      {
+        "episode_index": 35,
+        "tasks": [
+          "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position."
+        ]
+      },
+      {
+        "episode_index": 51,
+        "tasks": [
+          "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position."
+        ]
+      },
+      {
+        "episode_index": 67,
+        "tasks": [
+          "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position."
+        ]
+      },
+      {
+        "episode_index": 83,
+        "tasks": [
+          "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position."
+        ]
+      },
+      {
+        "episode_index": 99,
+        "tasks": [
+          "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position."
+        ]
+      },
+      {
+        "episode_index": 353,
+        "tasks": [
+          "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block."
+        ]
+      },
+      {
+        "episode_index": 372,
+        "tasks": [
+          "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block."
+        ]
+      },
+      {
+        "episode_index": 400,
+        "tasks": [
+          "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block."
+        ]
+      }
+    ],
+    "correction": "Directory name is not a task label. Episodes20/35/51/67/83/99 are Task1;353/372/400 Task2. Prior bidirectional timing sample is Task1 auxiliary data, not Task2 latency evidence."
+  },
+  "limits": "Bidirectional sample is Task1 only. Do not transfer apparent lag to Task2."
+}

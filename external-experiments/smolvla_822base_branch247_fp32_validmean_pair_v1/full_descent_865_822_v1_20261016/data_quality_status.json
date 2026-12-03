@@ -1,0 +1,10 @@
+{
+  "status": "Preliminary boundary extraction superseded for pure-descent interpretation; do not use unfiltered summary/plot as final results.",
+  "reason": "Some Task1 >=35 opening landmarks follow a lift/return or negligible terminal descent. Final inclusion requires >=10mm net terminal descent and <=20mm slot-neighborhood path.",
+  "selected_bad_Task1_segments": 16,
+  "excluded_condition_keys": 60,
+  "valid_clean_conditions_per_model": 21,
+  "final_report": "/mnt/sda1/lerobot_experiments/smolvla_822base_branch247_fp32_validmean_pair_v1/full_descent_865_822_qualified_report_20261016",
+  "corrected_branch_experiment": "/mnt/sda1/lerobot_experiments/smolvla_822base_branch247_fp32_validmean_pair_v1/full_descent_qualified_branch_v2_20261016",
+  "note": "Data-only kinematic quality rule. Each original diagnostic restored the checkpoint; valid rows are independent of excluded candidates."
+}

@@ -1,0 +1,37 @@
+{
+  "base": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "base_weight_sha256": "160ef66ffea88ba9ed65c56c271c04e6ec3133abf28d96e38b7f08fff2e02dd0",
+  "arms": [
+    "OFF",
+    "GLOBAL",
+    "MODULE"
+  ],
+  "steps": 1000,
+  "save_steps": [
+    250,
+    500,
+    1000
+  ],
+  "schedule_steps": 15000,
+  "batch_per_task": 16,
+  "microbatch": 8,
+  "lr": 2e-06,
+  "final_lr": 1e-06,
+  "warmup": 300,
+  "source_sha256": {
+    "train_smolvla_pcgrad_pilot.py": "4635d32e9669066dbf51bb14c4ef7e9cbea00887198c259a873bbec7a85f53e9",
+    "smolvla_module_pcgrad.py": "7790cf9dbecba7b0d059f8342ff015b154f4799bf68c561c804059f0ddc7d499",
+    "train_smolvla_same_color_pcgrad.py": "c6276cfbb2fe819b70ab87980913311572126dfaf69fcebf96a8f1e7ad8d6400",
+    "evaluate_smolvla_pcgrad_pilot.py": "632f559b704e08bdad5ffedafdb1abd5f45ec2b8290dfba4e90bd2f8e55e0da2",
+    "evaluate_smolvla_pcgrad_learning_curve.py": "57b5067dd4b9d460a3575e1b187be2d9aa52405cc703c2a183753fd2155766a5",
+    "evaluate_smolvla_task1_retention.py": "81533323af195eac7312b056da68a9183c414b2a788250ae0f5e1092fbdba942",
+    "evaluate_smolvla_descent.py": "3f7bfc2545f23b960cc57ac88f30c14d5d20618cb04b81b990c4a3650c170794",
+    "analyze_smolvla_gradient_conflict.py": "10cc39533eac8c0dfced62b6a66443eb1dc1eb11be462ebacf1e350b555d6f48",
+    "analyze_smolvla_transport_direction.py": "c331f7cfe957aa8c6764acd8cb76711ff84fb2a47303b8c7a1076e65e15e002b",
+    "analyze_smolvla_descent_slot_direction.py": "793f4b2fbb2ae44df4e2696c2236987de8993d60557dc7576bef325dd6d184cd",
+    "run_smolvla_865_pcgrad_pilot.py": "60d44c6707b6410c31f3464793a32c5facb614bed52b126abc8176528d6380e5"
+  },
+  "evaluation_reference": "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1",
+  "interpretation": "Truncated1000-step pilot with the original15k LR schedule. Only gradient projection grouping changes between arms.",
+  "decision": "Inspect all saved steps, Task2 total/directional errors, Task1 and Clean retention; no cherry-picking, physical-success or fully-unseen claim."
+}

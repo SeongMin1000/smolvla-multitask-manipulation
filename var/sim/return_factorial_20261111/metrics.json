@@ -1,0 +1,136 @@
+{
+  "new_full50": {
+    "red_first_placement_s": 12.133333333333333,
+    "red_relift_count": 0,
+    "red_lift_intervals_s": [
+      [
+        5.966666666666667,
+        11.433333333333334
+      ]
+    ],
+    "return_above10cm_s": null,
+    "yellow_approach_s": null,
+    "yellow_first_lift_s": null,
+    "red_final_xyz_mm": [
+      270.5273645147013,
+      -54.18433613779196,
+      10.5830402738137
+    ],
+    "complete_50_chunks_verified": 27
+  },
+  "new_latest": {
+    "red_first_placement_s": 11.166666666666666,
+    "red_relift_count": 4,
+    "red_lift_intervals_s": [
+      [
+        6.166666666666667,
+        10.366666666666667
+      ],
+      [
+        27.4,
+        27.966666666666665
+      ],
+      [
+        31.9,
+        32.266666666666666
+      ],
+      [
+        39.733333333333334,
+        40.43333333333333
+      ],
+      [
+        44.333333333333336,
+        45.1
+      ]
+    ],
+    "return_above10cm_s": null,
+    "yellow_approach_s": null,
+    "yellow_first_lift_s": null,
+    "red_final_xyz_mm": [
+      289.9524355948597,
+      -74.67574549986735,
+      9.938798431985372
+    ]
+  },
+  "old_full50": {
+    "red_first_placement_s": null,
+    "red_relift_count": null,
+    "red_lift_intervals_s": [
+      [
+        5.933333333333334,
+        7.1
+      ],
+      [
+        9.4,
+        10.833333333333334
+      ]
+    ],
+    "return_above10cm_s": null,
+    "yellow_approach_s": null,
+    "yellow_first_lift_s": null,
+    "red_final_xyz_mm": [
+      274.9334257445481,
+      -143.72464794595422,
+      20.58836109780329
+    ],
+    "complete_50_chunks_verified": 27
+  },
+  "old_latest": {
+    "red_first_placement_s": 15.633333333333333,
+    "red_relift_count": 8,
+    "red_lift_intervals_s": [
+      [
+        6.366666666666666,
+        7.2
+      ],
+      [
+        9.133333333333333,
+        11.533333333333333
+      ],
+      [
+        14.566666666666666,
+        15.566666666666666
+      ],
+      [
+        20.133333333333333,
+        20.933333333333334
+      ],
+      [
+        23.166666666666668,
+        23.5
+      ],
+      [
+        27.166666666666668,
+        28.2
+      ],
+      [
+        31.133333333333333,
+        32.3
+      ],
+      [
+        35.36666666666667,
+        36.46666666666667
+      ],
+      [
+        39.766666666666666,
+        40.4
+      ],
+      [
+        43.86666666666667,
+        44.56666666666667
+      ],
+      [
+        47.9,
+        49.13333333333333
+      ]
+    ],
+    "return_above10cm_s": null,
+    "yellow_approach_s": null,
+    "yellow_first_lift_s": null,
+    "red_final_xyz_mm": [
+      304.51959809377695,
+      -67.28618898272559,
+      9.938798431985388
+    ]
+  }
+}

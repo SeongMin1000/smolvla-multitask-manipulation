@@ -1,0 +1,86 @@
+[
+  {
+    "episode": 353,
+    "event_frame": 172,
+    "reference_frame": 157,
+    "pre_frames": [
+      157,
+      167
+    ],
+    "post_frames": [
+      187,
+      202
+    ],
+    "block_anchor_in_reference_px": [
+      435.0,
+      220.0
+    ],
+    "relative_block_shift_xy_px": [
+      1.4518428135990007,
+      -1.0614588939023974
+    ],
+    "relative_block_shift_norm_px": 1.7984833996574903,
+    "rotation_change_deg": -0.305268570709298,
+    "scale_change_percent": 0.6968837101928083,
+    "pre_jitter_median_px": 0.11766880521759078,
+    "pre_jitter_max_px": 0.4564618195665417,
+    "feedback_pre": 21.509971618652344,
+    "feedback_post": 23.076923370361328,
+    "tracking": {
+      "finger": {
+        "initial_points": 60,
+        "min_inliers": 4,
+        "median_residual_px": 0.6053479372708751,
+        "max_median_residual_px": 1.066045352231963
+      },
+      "block": {
+        "initial_points": 100,
+        "min_inliers": 9,
+        "median_residual_px": 0.6227964540364352,
+        "max_median_residual_px": 0.9142449187138424
+      }
+    }
+  },
+  {
+    "episode": 372,
+    "event_frame": 209,
+    "reference_frame": 194,
+    "pre_frames": [
+      194,
+      204
+    ],
+    "post_frames": [
+      224,
+      239
+    ],
+    "block_anchor_in_reference_px": [
+      435.0,
+      220.0
+    ],
+    "relative_block_shift_xy_px": [
+      -0.007262517418723746,
+      -2.6344968404120834
+    ],
+    "relative_block_shift_norm_px": 2.63450685068392,
+    "rotation_change_deg": -0.780993641815501,
+    "scale_change_percent": -0.21480006558374232,
+    "pre_jitter_median_px": 0.27071669409888444,
+    "pre_jitter_max_px": 0.9006833651831432,
+    "feedback_pre": 21.367521286010742,
+    "feedback_post": 22.86324691772461,
+    "tracking": {
+      "finger": {
+        "initial_points": 100,
+        "min_inliers": 4,
+        "median_residual_px": 0.4324188418525322,
+        "max_median_residual_px": 1.2174362746882486
+      },
+      "block": {
+        "initial_points": 100,
+        "min_inliers": 3,
+        "median_residual_px": 0.42913657757211116,
+        "max_median_residual_px": 0.8486007695096229
+      }
+    }
+  }
+]

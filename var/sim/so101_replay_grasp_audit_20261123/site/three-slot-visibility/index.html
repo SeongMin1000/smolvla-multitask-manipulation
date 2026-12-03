@@ -1,0 +1,31 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Panda 세 칸 시연 · 목표구역 가림</title>
+<style>*{box-sizing:border-box}body{background:#f5f5f0;color:#1e3029;font:16px/1.55 system-ui,sans-serif;margin:0}main{max-width:1070px;padding:20px;margin:auto}h1{margin:0;letter-spacing:-.05em;font-size:clamp(25px,4vw,38px)}p{margin:6px 0 15px}section{background:white;border:1px solid #d4dcd5;border-radius:12px;padding:15px;margin:12px 0}.controls,.buttons{display:flex;gap:9px 17px;align-items:center;flex-wrap:wrap}select,button{font:inherit;padding:4px 7px;color:#163d30;border:1px solid #aab9ad;background:white;border-radius:6px}button{cursor:pointer}.cap,.four{display:grid;text-align:center}.cap{grid-template-columns:1fr 1fr;background:#23382f;color:white;border-radius:8px 8px 0 0}.four{grid-template-columns:repeat(4,1fr);font-size:.83rem}.cap span{padding:3px}.stage{margin:12px 0}.stage video,.snap{display:block;width:100%;height:auto}.stage video{background:#17251f;aspect-ratio:2}.key{font-size:.86rem;color:#42604e}.key i{display:inline-block;width:.75em;height:.75em;border-radius:3px;margin:0 .22em 0 .8em}.readout{width:100%;border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}.readout td,.readout th{padding:5px;text-align:right;border-bottom:1px solid #dce3db}.readout td:first-child,.readout th:first-child{text-align:left}summary{cursor:pointer;font-weight:600}label{font-size:.91rem}.secHead{display:flex;flex-wrap:wrap;align-items:center;gap:12px}h2{font-size:1.13rem;margin:0}.note{font-size:.85rem;color:#506255}.snap{margin-bottom:6px}@media(max-width:600px){main,section{padding:10px}.readout{font-size:.78rem}}</style>
+<main><h1>블록을 들면 목표구역이 얼마나 보일까?</h1><p>학습용 25개 배치에서 블록과 목표 중심 사이의 거리가 가장 가까운 배치, 중간 배치, 가장 먼 배치를 골랐다. 각각 왼쪽·가운데·오른쪽에 놓는 자동 시연이다.</p>
+<section><div class="controls"><label>배치 <select id="layout"><option value="08">가까움 · 11.9 cm</option><option value="17" selected>중간 · 22.6 cm</option><option value="19">멀리 · 30.0 cm</option></select></label><label>지시 <select id="slot"><option value="left">Left · 왼쪽</option><option value="center" selected>Center · 가운데</option><option value="right">Right · 오른쪽</option></select></label><label><input id="mark" type="checkbox"> 가림 표시</label></div>
+<div class="stage"><div class="cap"><span>외부 카메라</span><span>손목 카메라</span></div><video controls playsinline preload="metadata" id="vid"></video></div>
+<div class="buttons"><button data-event="lift">들어 올리기</button><button data-event="branch">중앙 상공 · 분기</button><button data-event="pre">놓기 직전</button><span id="when"></span></div>
+<div class="key"><i style="background:#e846a3"></i>팔·집게가 가림 <i style="background:#1ba3f3"></i>블록이 가림 <i style="background:#ebb62a"></i>세 칸 전체 영역의 영상 내 경계</div></section>
+<section><div class="secHead"><h2>현재 프레임의 면적 비율</h2><select id="scope" aria-label="측정 면적"><option value="all">세 칸 전체</option><option value="slot">지시한 한 칸 내부</option></select></div><table class="readout"><thead><tr><th>카메라</th><th>팔·집게</th><th>블록</th><th>화면 밖</th><th>보임</th></tr></thead><tbody id="values"></tbody></table><p class="note">작업판 위의 실제 면적을 기준으로 한다. 손목 화면 밖으로 나간 부분을 가림과 따로 계산했다. 팔과 블록이 겹치면 카메라에 더 가까운 물체로 센다.</p></section>
+<section><div class="secHead"><h2>같은 자세에서 물체를 숨겨 보기</h2><select id="snapPhase" aria-label="비교 장면"><option value="pre">놓기 직전</option><option value="branch">중앙 상공</option></select><select id="snapCam" aria-label="비교 카메라"><option value="robot0_eye_in_hand">손목 카메라</option><option value="agentview">외부 카메라</option></select></div><div class="four"><span>원본</span><span>팔·집게 숨김</span><span>블록 숨김</span><span>모두 숨김</span></div><img class="snap" id="snap" alt="같은 카메라에서 본 원본과 세 가지 가림 제거 화면"></section>
+<details><summary>측정 조건</summary><p>영상은 원본 20 fps에서 매 두 번째 프레임을 뽑아 10 fps 정상 속도로 표시한다. 가림 분석은 원래 시연 명령을 물리 시뮬에서 재생하고 매 표본의 로봇 상태와 블록 위치를 원본과 대조했다. 목표 직사각형을 1 mm 간격으로 나눈 후 각 점이 어느 물체 뒤에 있는지 카메라 투영과 MuJoCo 물체 ID로 계산했다. 화면 밖 비율도 같은 면적을 분모로 한다.</p></details></main>
+<script src="data.js"></script><script>
+const $=id=>document.getElementById(id), video=$('vid');
+let r,pending=0,play=false;
+function frame(v){return v==='pre'?r.release-2:r[v]}
+function snapshot(){$('snap').src=r.id+'_'+frame($('snapPhase').value)+'_'+$('snapCam').value+'.jpg'}
+function report(){
+ if(!r)return;
+ const index=Math.min(r.rows.length/2-1,Math.max(0,Math.floor(video.currentTime*10+.0001))), f=r.first+2*index;
+ $('when').textContent='시연 '+(f/20).toFixed(1)+'초';
+ const key=$('scope').value+'_';
+ $('values').replaceChildren(...['외부','손목'].map((name,c)=>{let s=r.rows[2*index+c],tr=document.createElement('tr');
+ [name,...['arm','block','outside','visible'].map(k=>s[key+k].toFixed(1)+'%')].forEach(t=>{let el=document.createElement('td');el.textContent=t;tr.append(el)});return tr}));
+}
+function load(keep=false){pending=keep?video.currentTime:0;play=keep&&!video.paused;r=clips[$('layout').value+'_'+$('slot').value];video.src=r.id+($('mark').checked?'_marked.mp4':'_raw.mp4');video.load();snapshot();report()}
+video.onloadedmetadata=()=>{video.currentTime=Math.min(pending,video.duration-.01);if(play)video.play().catch(()=>{});play=false;report()};
+video.ontimeupdate=video.onseeked=report;
+$('layout').onchange=$('slot').onchange=()=>load();$('mark').onchange=()=>load(true);$('scope').onchange=report;
+$('snapPhase').onchange=$('snapCam').onchange=snapshot;
+document.querySelectorAll('[data-event]').forEach(b=>b.onclick=()=>{video.pause();video.currentTime=(frame(b.dataset.event)-r.first)/20;report()});
+load();
+</script></html>

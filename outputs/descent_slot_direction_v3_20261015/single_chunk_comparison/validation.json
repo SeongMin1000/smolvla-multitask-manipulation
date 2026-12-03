@@ -1,0 +1,28 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "models": [
+    "865",
+    "822",
+    "initial_PCGrad",
+    "725",
+    "755_ON",
+    "755_OFF"
+  ],
+  "episodes_per_model": 127,
+  "forecasts": 762,
+  "mean_anchor_lead_seconds": 1.5669291338582676,
+  "protocol": "Earliest saved context whose <=50-action forecast contains demo opening; score the last15 frames ending at demo opening without refresh.",
+  "opening_definition": "Any predicted gripper command >=35 within the forecast, including up to two available frames after demo opening. Not release success or on-time opening.",
+  "uncertainty": "Episode bootstrap conditional on fixed models, noise seeds, URDF and slot reference estimates; exploratory, no multiple-comparison correction.",
+  "limitations": [
+    "Same later training-domain demos, not unseen generalization.",
+    "Gripper-frame command positions, not block position or contact simulation.",
+    "Missing opening is censored by a finite forecast window, not proof that the model would never open.",
+    "Opening-position errors are conditional on chunks containing an opening command; subsets differ between models.",
+    "Signed mean can cancel; use along-slot MAE and total planar RMSE alongside it."
+  ],
+  "source_sha256": "8071941b993233e695688a9b8a17898f9f499709aeade82c0d3af9e3162a9361"
+}

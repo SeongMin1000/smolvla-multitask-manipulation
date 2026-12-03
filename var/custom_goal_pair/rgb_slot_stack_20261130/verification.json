@@ -1,0 +1,44 @@
+{
+  "layouts": 35,
+  "attempts": 70,
+  "success_by_task": {
+    "slot": 35,
+    "stack": 35
+  },
+  "first_try_lifts": 210,
+  "placement": {
+    "slot": {
+      "mean_offset_mm": 1.8053802846425873,
+      "max_offset_mm": 3.430260241015377,
+      "yaw_deg_range": [
+        -2.199813802058221,
+        1.99312662544754
+      ]
+    },
+    "stack": {
+      "mean_offset_mm": 0.9865339135567054,
+      "max_offset_mm": 1.9425562967942076,
+      "yaw_deg_range": [
+        -2.1006320251727466,
+        1.8116651684798664
+      ]
+    }
+  },
+  "pilot_episodes": 4,
+  "pilot_frames": 4512,
+  "decoded_frames_by_camera": {
+    "observation.images.camera1": 4512,
+    "observation.images.camera2": 4512
+  },
+  "physical_prompts_exact": false,
+  "control_hz": 20,
+  "episode_seconds": [
+    56.4
+  ],
+  "paired_prefix_actions": 210,
+  "local_preview_frames": 1128,
+  "three_block_prompts": {
+    "slot": "Pick up the 3 blocks in sequence (red, yellow, green), then place each block separately into its designated target position.",
+    "stack": "Pick up the 3 blocks in sequence (red, yellow, green), then hover over the target area and stack each block on top of the previous block."
+  }
+}

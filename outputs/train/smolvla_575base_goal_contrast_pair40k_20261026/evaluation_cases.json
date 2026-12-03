@@ -1,0 +1,67 @@
+{
+  "BASE575": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+    "kind": "standard",
+    "step": 0
+  },
+  "OFF_001000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF/checkpoints/001000/pretrained_model",
+    "kind": "standard",
+    "step": 1000
+  },
+  "OFF_005000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF/checkpoints/005000/pretrained_model",
+    "kind": "standard",
+    "step": 5000
+  },
+  "OFF_010000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF/checkpoints/010000/pretrained_model",
+    "kind": "standard",
+    "step": 10000
+  },
+  "OFF_020000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF/checkpoints/020000/pretrained_model",
+    "kind": "standard",
+    "step": 20000
+  },
+  "OFF_030000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF/checkpoints/030000/pretrained_model",
+    "kind": "standard",
+    "step": 30000
+  },
+  "OFF_040000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF/checkpoints/040000/pretrained_model",
+    "kind": "standard",
+    "step": 40000
+  },
+  "ON_001000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/ON/checkpoints/001000/pretrained_model",
+    "kind": "standard",
+    "step": 1000
+  },
+  "ON_005000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/ON/checkpoints/005000/pretrained_model",
+    "kind": "standard",
+    "step": 5000
+  },
+  "ON_010000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/ON/checkpoints/010000/pretrained_model",
+    "kind": "standard",
+    "step": 10000
+  },
+  "ON_020000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/ON/checkpoints/020000/pretrained_model",
+    "kind": "standard",
+    "step": 20000
+  },
+  "ON_030000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/ON/checkpoints/030000/pretrained_model",
+    "kind": "standard",
+    "step": 30000
+  },
+  "ON_040000": {
+    "path": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/ON/checkpoints/040000/pretrained_model",
+    "kind": "standard",
+    "step": 40000
+  }
+}

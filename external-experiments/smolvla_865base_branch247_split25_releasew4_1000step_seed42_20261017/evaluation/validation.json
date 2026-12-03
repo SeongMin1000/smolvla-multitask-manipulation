@@ -1,0 +1,15 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "control_planar_scores_reproduced": true,
+  "matched_eval_noise_and_inputs": true,
+  "opening_comparisons": "Conditional on both models opening in50; paired at forecast level before noise averaging.",
+  "limitations": [
+    "One seed and1000 steps; pilot holdout may overlap parent training.",
+    "GT timestamps used for diagnostic anchors; no closed-loop or real-world success claims.",
+    "Exploratory episode-bootstrap intervals, no multiplicity/training/calibration correction.",
+    "Historical Clean spatial targets differ from corrected Placement targets; raw Clean geometric regression is not automatically undesirable."
+  ]
+}

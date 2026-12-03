@@ -1,0 +1,15 @@
+{
+  "models_checked": 13,
+  "array_group_shapes_finite_checked": 91,
+  "prior_OFF_and_BASE575_prediction_max_difference": 0.0,
+  "episode_window_rows_compared": 2275,
+  "metric_max_abs_differences": {
+    "planar_rmse_mm": 1.4210854715202004e-14,
+    "positive_toward_mm": 1.4210854715202004e-14,
+    "signed_toward_mm": 1.4210854715202004e-14,
+    "peak_planar_mm": 1.4210854715202004e-14,
+    "peak_toward_mm": 7.105427357601002e-15
+  },
+  "color_threshold_count_checks": 2080,
+  "all_pinned_sources_inputs_unchanged": true
+}

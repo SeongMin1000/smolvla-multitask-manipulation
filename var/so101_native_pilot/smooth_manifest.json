@@ -1,0 +1,5 @@
+{
+  "source": "src/lerobot/grad_project/simulation/so101_pose_flow.py",
+  "sha256": "0349c78d40272b4f1d0b2d50cf3951c5bdbd573969619b5839dea3ad446fe3b0",
+  "video_matches_final_controls_and_states": true
+}

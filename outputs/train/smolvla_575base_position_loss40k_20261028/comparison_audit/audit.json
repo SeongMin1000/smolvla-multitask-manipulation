@@ -1,0 +1,45 @@
+{
+  "updated": "2026-10-28T12:27:59+0900",
+  "training_controls": {
+    "steps_checked": 438,
+    "identical_initial_core": true,
+    "identical_batches_augmented_inputs_fm_noise_times_lr": true,
+    "native_first_fm_abs_difference": 0.0,
+    "control": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF",
+    "new_model": "/home/eslab/lerobot/outputs/train/smolvla_575base_position_loss40k_20261028/ON",
+    "bitwise_training_reproduction_claim": false
+  },
+  "prediction_rows": 1515,
+  "distinct_recorded_observation_task_inputs": 1401,
+  "all_dataset_episode_frame_offsets_match": true,
+  "all_original_data_evaluation_episodes_excluded_from_new_training": true,
+  "no_strict_unseen_claim_due_to_parent_normalizer_and_reuse": true,
+  "all_scored_commands_in_phase_and_before_or_at_release_threshold": true,
+  "release_definition": "First of3consecutive recorded gripper commands >=35 degrees away from observe pose, not measured physical block release",
+  "legacy_release_last15_definition": "frames r-14..r inclusive; release_chunk anchor r-47, commands34..48 inclusive; includes threshold frame",
+  "long50_definition": "Task2 full_descent_refresh anchor with at least50available pre-threshold-inclusive commands; same anchors for5/15/30/40/50 comparisons",
+  "clipped_prefix_warning": "Late anchors have fewer valid pre-release commands; only commonH windows guarantee H commands",
+  "noise_definition": "Dense descent anchors one fixed draw; release_chunk two fixed draws. Each model uses identical noise per context. Not1515independentepisodes.",
+  "grouping": "Within episode pool anchors/frames per draw; mean over draws; equal episode mean within color; equal color macro. Threshold events use episode maximum across anchors and noise; no chunk/seed counted as independent episode.",
+  "comparison": "Equal-step historicalOFF versus positionON; final40k main, sixcheckpoint curves and parent575 retained",
+  "same_inputs": [
+    "rawTop",
+    "rawWrist",
+    "recordedstate",
+    "tasktext",
+    "initialnoise",
+    "fixed865normalizer",
+    "FP32weights/BF16compute",
+    "native10step50actiongeneration"
+  ],
+  "scoring_target": "Recorded same-time sixjoint commands converted to gripper frame FK, projected onto fixed table plane; not measured block/robot displacement",
+  "tail_thresholds_mm": [
+    10,
+    20
+  ],
+  "models_now": "Main ON has no saved1k checkpoint yet; no efficacy claim from preflight export",
+  "inputs_sha256": {
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/manifest.json": "5ab79dc46d30b844d6264c5759c2e00fc52c5e1c23f9ff69718d6be18173070e",
+    "/home/eslab/lerobot/src/lerobot/grad_project/tools/lora_sp_long_evaluate.py": "4a6874908d8083e00e71f23759661a6f86d842969f51766ffcb6573dc737e558"
+  }
+}

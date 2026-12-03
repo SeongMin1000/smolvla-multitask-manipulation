@@ -1,0 +1,29 @@
+{
+  "baseline_max_difference_mm": 0.0,
+  "results": [
+    {
+      "condition": "real_both",
+      "mean_end_dz_cm": 13.88331533941828,
+      "count_above3cm": 24,
+      "count": 24
+    },
+    {
+      "condition": "sim_top",
+      "mean_end_dz_cm": 12.534099532374283,
+      "count_above3cm": 18,
+      "count": 24
+    },
+    {
+      "condition": "sim_wrist",
+      "mean_end_dz_cm": 5.561149659749513,
+      "count_above3cm": 16,
+      "count": 24
+    },
+    {
+      "condition": "sim_both",
+      "mean_end_dz_cm": 2.4765949769299582,
+      "count_above3cm": 9,
+      "count": 24
+    }
+  ]
+}

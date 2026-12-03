@@ -1,0 +1,49 @@
+{
+  "models": {
+    "BASE575": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+    "BASE865": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9"
+  },
+  "model_sha256": {
+    "BASE575": "b8db29ccdad218723b3e32fc10b17849e75b6312b4634f9e1b9dede5d21bc5cd",
+    "BASE865": "160ef66ffea88ba9ed65c56c271c04e6ec3133abf28d96e38b7f08fff2e02dd0"
+  },
+  "input_sha256": {
+    "/home/eslab/lerobot/src/lerobot/grad_project/tools/release_event_audit.py": "645ecd7d919aea5172e043f76c3d9e95047f77f1ac945b219f097d6d45131a47",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/manifest.json": "5ab79dc46d30b844d6264c5759c2e00fc52c5e1c23f9ff69718d6be18173070e",
+    "/home/eslab/lerobot/outputs/train/smolvla_position_late_pilot_20261029/evaluation/manifest.json": "4f74acaf5b7eb8ff18e4c6dc516740c6f71646a94ca8cb7b972dac7ef5220944",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/direction_evaluation/validation.json": "295a4c6479c45fe8c5d0bd12e61b23c790e83ac405294cf09bea75208b9abbcf",
+    "/home/eslab/lerobot/outputs/train/smolvla_822base_branch247_fp32_validmean_pair_v1/direction_evaluation/task1_slot_references.csv": "7746f7409effd19fb83eb5e04babdbc012167ebc3efc0af52987fb0465496d52",
+    "/mnt/sda1/smolvla_rl/SO-ARM100/Simulation/SO101/so101_new_calib.urdf": "3a65d2d35e68a8d2f0c2cc176d19b884506543c93ba72980145b80abe276022c",
+    "/home/eslab/lerobot/project/scripts/tools/analyze_smolvla_descent_slot_direction.py": "793f4b2fbb2ae44df4e2696c2236987de8993d60557dc7576bef325dd6d184cd",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE575_Task2_actions.npz": "468aef335add93013862107324a69e6e86c305d9f53598ef9efcb072d263fbb9",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/native_BASE865_Task2_actions.npz": "b44887e42fde0be9f18a6fa21fb3f6dad66a882849e539870b9f9881d647d052",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE575_Task2_actions.npz": "b89befdffda370ccfe3a51a0a5ce56e1767366556757f4e5070c96b420f71a2c",
+    "/home/eslab/lerobot/var/research/task_prompt_conditioning_20261019/fp32_bf16_BASE865_Task2_actions.npz": "0d2750fdf072def9c7893a350041dc6b7ef36daf0f0fafb7f82bd6d572f1f27d"
+  },
+  "task": "Task2",
+  "thresholds": [
+    25,
+    35,
+    45
+  ],
+  "primary_threshold": 35,
+  "persistence": 3,
+  "fps": 30,
+  "contexts_scored": 5780,
+  "source_roots": {
+    "original": "/mnt/sda1/lerobot_experiments/865_original_task2_data_20261017",
+    "later": "/home/eslab/.cache/huggingface/lerobot/eslab1234/smolvla_task2_hil_575_285k_v4_127ep_trimmed_merged"
+  },
+  "plots": "All native release anchors, noise0, every episode/color/source; other noise and precision retained in CSV",
+  "limits": [
+    "Saved observations, not generated feedback or executed chunks",
+    "Opening35x3 is a command proxy, not physical block release",
+    "Same nominal gripper-frame URDF and unverified hardware calibration",
+    "Own-event metrics censored if no confirmed event within50; always report coverage and common-event pairing",
+    "Clean20 block segments come from4recording episodes",
+    "Later corrected data remain separate, no pooling or tuned primary metric"
+  ],
+  "input_hashes_unchanged": true,
+  "training": false,
+  "hardware": false
+}

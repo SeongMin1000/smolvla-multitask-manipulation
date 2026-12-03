@@ -1,0 +1,22 @@
+{
+  "total_conditions": 120,
+  "total_one_step_candidates": 360,
+  "batch": "16Task1+16Task2;microbatch8",
+  "module_count": 21,
+  "tests": "11 focused tests passed; independent NumPy block projections included.",
+  "independent_validation": {
+    "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+    "rotation_determinants_one": true,
+    "gripper_command_does_not_change_frame": true,
+    "pan_analytical_jacobian_check": true,
+    "independently_recomputed_forecasts": 2880,
+    "independent_metric_max_abs_error": 5.329070518200751e-15,
+    "learning_rate_runs_same_plan_initial_predictions_and_gradients": true,
+    "action_arrays_finite": true,
+    "no_duplicate_scoring_keys": true,
+    "interpretation": "Independent arithmetic checks the offline command metrics, not URDF-to-hardware identity or physical success."
+  },
+  "original_checkpoints_unchanged": true,
+  "mean_both_planar_errors_lower_than_OFF_any_candidate": false,
+  "interpretation": "Exploratory fresh-AdamW one-step action prediction screening. Lower mean error in one task can coexist with higher error in the other. This does not establish long-run training efficacy or physical success."
+}

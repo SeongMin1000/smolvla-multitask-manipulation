@@ -1,0 +1,9 @@
+{
+  "finite_steps": 16200,
+  "only_threshold_changed": true,
+  "first_request_after40actions_verified": true,
+  "threshold_remaining10_verified": true,
+  "identical_first14control_steps": true,
+  "scene_unchanged": "88bf31097d3c7180b3b17d4cfc07ddb3bf435ce77b497b1472dff4b4042e5132",
+  "response_ticks": 4
+}

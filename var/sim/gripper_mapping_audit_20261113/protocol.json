@@ -1,0 +1,7 @@
+{
+  "real": "6historicalepisodes; automated strongclose->weakhold segments, not independentlyconfirmedcontacts. 353/372redvisuallycheckedearlier.",
+  "sim": "2naturalpostgraspforks;eachcommandfromidenticalfullphysicalstate;holdfirst5nativejointsconstant;1ssettle,reportlast.2s. Actualblockfreeandgravityenabled. No welds.",
+  "candidate": "oneglobaljawoffset fitted2strongclosepoints ONLY;testweakhold separately. Span/friction/contact/actuatorgainsunchanged. No runtime applied.",
+  "force_units": "simulatedcontactnormalN andactuatortorqueNm;notmeasuredrealgripforce",
+  "limits": "Not identifiable fromsingleblockcontactnativefeedback alone: contactdepth/tilt,structural compliance,servo response andencoderzero confounded."
+}

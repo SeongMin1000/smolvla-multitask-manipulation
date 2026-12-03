@@ -1,0 +1,18 @@
+{
+  "body_pos": true,
+  "body_quat": true,
+  "body_mass": true,
+  "body_inertia": true,
+  "jnt_range": true,
+  "geom_pos": true,
+  "geom_size": true,
+  "geom_friction": true,
+  "pair_friction": true,
+  "pair_solref": true,
+  "pair_solimp": true,
+  "actuator_gainprm": true,
+  "actuator_biasprm": true,
+  "actuator_ctrlrange": true,
+  "top_pixels_identical": true,
+  "same_commands_max_qpos_difference": 0.0
+}

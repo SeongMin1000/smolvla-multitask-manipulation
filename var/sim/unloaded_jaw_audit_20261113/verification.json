@@ -1,0 +1,92 @@
+[
+  {
+    "episode": 353,
+    "lag_only_gap_comparison": [
+      {
+        "past_state_frames": 0,
+        "mean_absolute_gap_error_px": 14.750913075038365
+      },
+      {
+        "past_state_frames": 1,
+        "mean_absolute_gap_error_px": 7.919004610606602
+      },
+      {
+        "past_state_frames": 2,
+        "mean_absolute_gap_error_px": 6.857139655521938
+      },
+      {
+        "past_state_frames": 3,
+        "mean_absolute_gap_error_px": 14.796500887189593
+      }
+    ],
+    "near_closed": {
+      "frame": 1973,
+      "state": 0.7122507095336914,
+      "real_gap_px": 23.0,
+      "baseline_gap_px": 22.0,
+      "prior_loaded_fit_offset_gap_px": 50.126836774404296
+    },
+    "isolated_unloaded_servo": {
+      "start": 1941,
+      "end": 1973,
+      "mean_abs_error_sim_before_vs_real": 0.8450861365506144,
+      "mean_abs_error_sim_after_vs_real": 1.6782448531100245,
+      "last": {
+        "frame": 1973,
+        "command": 0.0,
+        "real_state": 0.7122507095336914,
+        "sim_before": 0.24256294965744019,
+        "sim_after": 0.14109064638614655,
+        "ncon": 20,
+        "finger_contacts": []
+      },
+      "max_contact_count": 20,
+      "protocol": "Only jaw command replay; first5held at recorded final pose; blocks relocated5m away. Baseline motor gains, force, timestep unchanged. Before/after brackets unknown intra-frame hardware timing."
+    }
+  },
+  {
+    "episode": 372,
+    "lag_only_gap_comparison": [
+      {
+        "past_state_frames": 0,
+        "mean_absolute_gap_error_px": 11.613349982670375
+      },
+      {
+        "past_state_frames": 1,
+        "mean_absolute_gap_error_px": 3.336181776864188
+      },
+      {
+        "past_state_frames": 2,
+        "mean_absolute_gap_error_px": 5.788361992154803
+      },
+      {
+        "past_state_frames": 3,
+        "mean_absolute_gap_error_px": 14.29263346535819
+      }
+    ],
+    "near_closed": {
+      "frame": 2003,
+      "state": 0.5698005557060242,
+      "real_gap_px": 23.0,
+      "baseline_gap_px": 20.0,
+      "prior_loaded_fit_offset_gap_px": 46.61162328564819
+    },
+    "isolated_unloaded_servo": {
+      "start": 1968,
+      "end": 2003,
+      "mean_abs_error_sim_before_vs_real": 0.6871887892484665,
+      "mean_abs_error_sim_after_vs_real": 1.4630513249172106,
+      "last": {
+        "frame": 2003,
+        "command": 0.0,
+        "real_state": 0.5698005557060242,
+        "sim_before": 0.22443392872810364,
+        "sim_after": 0.13162609934806824,
+        "ncon": 20,
+        "finger_contacts": []
+      },
+      "max_contact_count": 20,
+      "protocol": "Only jaw command replay; first5held at recorded final pose; blocks relocated5m away. Baseline motor gains, force, timestep unchanged. Before/after brackets unknown intra-frame hardware timing."
+    }
+  }
+]

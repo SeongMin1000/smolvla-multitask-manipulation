@@ -1,0 +1,181 @@
+{
+  "image": "/home/eslab/lerobot/var/sim/so101_rebuild_20261030/clean_ep353_f0_top.png",
+  "input_config": "/home/eslab/lerobot/project/config/simulation/so101_dataset_v1.json",
+  "fixed_fovy": 45.31722385823955,
+  "camera": {
+    "position": [
+      0.6033403630689934,
+      -0.014681951019523395,
+      0.5542263722690145
+    ],
+    "xyaxes": [
+      0.007191320110715771,
+      0.9998996052526008,
+      0.012209190421930083,
+      -0.8423273572394159,
+      -0.0005229453689948871,
+      0.5389660005735085
+    ],
+    "fovy": 45.31722385823955,
+    "focal_px": 574.9046095745439,
+    "principal_point": [
+      320.0,
+      240.0
+    ],
+    "opencv_rvec": [
+      1.8970301167533465,
+      1.890175796941757,
+      -0.5404180840791435
+    ],
+    "opencv_tvec": [
+      0.003575008026327153,
+      -0.20949324440728598,
+      0.7921501278026517
+    ]
+  },
+  "points": [
+    {
+      "label": "target_rear_left",
+      "xyz_m": [
+        0.20763528778157825,
+        -0.1252686426017843,
+        0
+      ],
+      "use_for_fit": true,
+      "pixel": [
+        217,
+        211
+      ],
+      "target_edge": "outer",
+      "before_pixel": [
+        218.56028365259203,
+        207.77702322822535
+      ],
+      "after_pixel": [
+        218.1594346919274,
+        210.6294492450453
+      ],
+      "before_error_px": 3.5807910226575506,
+      "after_error_px": 1.2172085551959828
+    },
+    {
+      "label": "target_rear_right",
+      "xyz_m": [
+        0.20763528778157825,
+        0.11473135739821572,
+        0
+      ],
+      "use_for_fit": true,
+      "pixel": [
+        422,
+        211
+      ],
+      "target_edge": "outer",
+      "before_pixel": [
+        421.4397163474081,
+        207.77702322822543
+      ],
+      "after_pixel": [
+        420.9958651260918,
+        210.88164668997183
+      ],
+      "before_error_px": 3.2713142684187595,
+      "after_error_px": 1.011085728805046
+    },
+    {
+      "label": "target_front_right",
+      "xyz_m": [
+        0.34763528778157826,
+        0.11473135739821572,
+        0
+      ],
+      "use_for_fit": true,
+      "pixel": [
+        434,
+        319
+      ],
+      "target_edge": "outer",
+      "before_pixel": [
+        433.064935510569,
+        318.36073923122063
+      ],
+      "after_pixel": [
+        434.5156919359333,
+        319.0547460134041
+      ],
+      "before_error_px": 1.132695868225554,
+      "after_error_px": 0.518589721041881
+    },
+    {
+      "label": "target_front_left",
+      "xyz_m": [
+        0.34763528778157826,
+        -0.1252686426017843,
+        0
+      ],
+      "use_for_fit": true,
+      "pixel": [
+        207,
+        319
+      ],
+      "target_edge": "outer",
+      "before_pixel": [
+        206.93506448943117,
+        318.3607392312206
+      ],
+      "after_pixel": [
+        206.3773894642867,
+        319.3806097590229
+      ],
+      "before_error_px": 0.6425503490258899,
+      "after_error_px": 0.7297312298680055
+    },
+    {
+      "label": "paper_rear_left",
+      "xyz_m": [
+        -0.022364712218421734,
+        -0.4027686426017843,
+        0.0001
+      ],
+      "use_for_fit": false,
+      "pixel": [
+        19,
+        65
+      ],
+      "before_pixel": [
+        32.50677216945536,
+        68.2821673907614
+      ],
+      "after_pixel": [
+        32.472027295372754,
+        75.39772966040141
+      ],
+      "before_error_px": 13.899838747933423,
+      "after_error_px": 17.017881817019994
+    },
+    {
+      "label": "paper_rear_right",
+      "xyz_m": [
+        -0.022364712218421734,
+        0.39223135739821574,
+        0.0001
+      ],
+      "use_for_fit": false,
+      "pixel": [
+        609,
+        71
+      ],
+      "before_pixel": [
+        607.4932278305448,
+        68.28216739076166
+      ],
+      "after_pixel": [
+        600.899326972125,
+        77.98145777918086
+      ],
+      "before_error_px": 3.107567611892619,
+      "after_error_px": 10.694000945718432
+    }
+  ],
+  "limitations": "Fixed intrinsics/distortion0; assumes correct landmark XYZ and paper/target registration. Fit points are not independent validation."
+}

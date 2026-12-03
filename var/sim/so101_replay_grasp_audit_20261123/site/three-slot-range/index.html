@@ -1,0 +1,17 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Panda 목표구역 이동 범위</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#18352d;font:16px/1.55 system-ui,sans-serif}main{max-width:990px;margin:auto;padding:24px}h1{letter-spacing:-.05em;margin:0;font-size:clamp(24px,4vw,36px)}.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(230px,.7fr);gap:24px;align-items:start}.photo{position:relative;aspect-ratio:1;overflow:hidden;border-radius:10px}.photo img{width:100%;height:100%;position:absolute;inset:0}.dot{position:absolute;border-radius:99px;width:2%;aspect-ratio:1;background:#00775e;border:2px solid white;transform:translate(-50%,-50%)}label{display:block;margin:15px 0 4px;font-weight:650}input[type=range]{width:100%;accent-color:#00775e}aside{background:white;border:1px solid #d5dfd7;border-radius:10px;padding:16px}p{margin:10px 0 16px}.key{font-size:14px}.swatch{display:inline-block;width:21px;height:12px;vertical-align:middle;margin-right:5px}.green{background:#cbe4dc;border:2px solid #00775e}.purple{height:0;border-top:2px dashed #554eac}button{margin-top:12px;border-radius:6px;padding:6px 12px;background:white;border:1px solid #94ada1;cursor:pointer}output{font-variant-numeric:tabular-nums} @media(max-width:690px){main{padding:14px}.grid{grid-template-columns:1fr;gap:8px}}</style>
+<main><h1>목표구역 이동 범위</h1><p>외부 카메라에서 목표구역만 옮겨 보기. 슬라이더는 5 cm 간격으로 표시하며, 실제 수집기는 같은 범위에서 1 mm 간격으로 중심을 뽑는다.</p><div class="grid"><div class="photo"><img id="scene" src="pos_0_0.jpg" alt="Panda 외부 카메라에 보이는 세 칸과 고정된 빨강 블록"><img id="overlay" src="bounds.png" alt=""><span id="dot" class="dot"></span></div><aside>
+<strong>기준 중심에서 이동한 거리</strong><label for="x">앞뒤 X　<output id="xo"></output></label><input type="range" id="x" min="-10" max="10" step="5" value="0"><label for="y">좌우 Y　<output id="yo"></output></label><input type="range" id="y" min="-10" max="10" step="5" value="0"><p id="coord"></p><label><input type="checkbox" id="show" checked> 이동 범위 표시</label><div class="key"><p><span class="swatch green"></span> 가운데 칸 중심의 범위 (20 × 20 cm)</p><p><span class="swatch purple"></span> 바깥 테두리가 닿는 전체 범위 (44.5 × 28.5 cm)</p></div><button id="reset">기준 위치로</button></aside></div></main>
+<script src="points.js"></script><script>
+const get=id=>document.getElementById(id);
+function update(){
+ const x=Number(get('x').value), y=Number(get('y').value), fmt=n=>(n>0?'+':'')+n+' cm';
+ get('scene').src='pos_'+x+'_'+y+'.jpg';
+ const [px,py]=dots[x+','+y];
+ get('dot').style.left=px/512*100+'%';get('dot').style.top=py/512*100+'%';
+ get('xo').value=fmt(x);get('yo').value=fmt(y);get('coord').textContent='작업판 좌표 X '+fmt(x-10)+' · Y '+fmt(y);
+ get('overlay').hidden=get('dot').hidden=!get('show').checked;
+}
+for(const id of ['x','y','show'])get(id).oninput=update;
+get('reset').onclick=()=>{get('x').value=get('y').value=0; update()};update();
+</script></html>

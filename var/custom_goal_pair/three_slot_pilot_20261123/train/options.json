@@ -1,0 +1,7 @@
+{
+  "command": "collect",
+  "output": "var/custom_goal_pair/three_slot_pilot_20261123/train",
+  "layouts": 1,
+  "offset": 0,
+  "image_size": 512
+}

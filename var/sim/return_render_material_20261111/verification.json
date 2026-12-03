@@ -1,0 +1,9 @@
+{
+  "physical_camera_arrays_identical": true,
+  "conditions": [
+    "material_only",
+    "light_only",
+    "both"
+  ],
+  "live_settings_changed": false
+}

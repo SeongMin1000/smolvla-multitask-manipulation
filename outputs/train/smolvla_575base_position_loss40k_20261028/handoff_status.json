@@ -1,0 +1,27 @@
+{
+  "updated": "2026-10-28T12:22:38+0900",
+  "unit": "smolvla-575-position-loss-40k-20261028.service",
+  "training": {
+    "state": "training",
+    "mode": "ON",
+    "pid": 1948381,
+    "step": 80,
+    "total": 40000,
+    "elapsed_seconds": 76.4802180537954,
+    "mean_step_seconds": 0.9560027256724425,
+    "remaining_seconds": 38163.6288088439,
+    "updated": "2026-10-28T12:22:31+0900",
+    "fm_loss": 0.13340486865490675,
+    "position_loss": 4.391745388507843,
+    "proxy_planar_rmse_mm": 13.954240322113037,
+    "position_samples": 8,
+    "position_points": 210,
+    "phase_mask_fingerprint": "9c2992b8693c07c6b555fe45366de768",
+    "peak_vram_gib": 10.146295547485352
+  },
+  "startup_validation": "startup_validation.json",
+  "control": "../smolvla_575base_goal_contrast_pair40k_20261026/OFF",
+  "actual_new_main_models": 1,
+  "next": "1k/5k/10k/20k/30k/40k saves and fixed13checkpoint command-FK evaluation after training",
+  "scope": "Recorded-scene command position supervision; no closed-loop or physical success claim"
+}

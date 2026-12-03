@@ -1,0 +1,600 @@
+{
+  "rows": [
+    {
+      "case": "active_baseline",
+      "episode": 30,
+      "task": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position.",
+      "steps": 1400,
+      "stable_lifts": 1,
+      "stats": [
+        {
+          "color": "red",
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985381,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "yellow",
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985385,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "wood",
+          "stable_lift": false,
+          "max_z_cm": 1.125505191786628,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "green",
+          "stable_lift": false,
+          "max_z_cm": 2.1017714209220184,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 11.872052121420314,
+          "two_pad_frames": 65
+        }
+      ],
+      "final_blocks": [
+        [
+          0.027609484002531035,
+          0.25271133322686495,
+          0.00993879843198538
+        ],
+        [
+          0.14924691223226824,
+          -0.2730603230559985,
+          0.009938798431985385
+        ],
+        [
+          0.18605268340387865,
+          -0.1499448833669618,
+          0.009938798431985377
+        ],
+        [
+          0.1119800193715913,
+          0.18759348485675656,
+          0.009938798431985373
+        ],
+        [
+          0.2735302389919808,
+          -0.04985679331817618,
+          0.009938798431985375
+        ]
+      ]
+    },
+    {
+      "case": "active_baseline",
+      "episode": 380,
+      "task": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+      "steps": 2054,
+      "stable_lifts": 1,
+      "stats": [
+        {
+          "color": "red",
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985384,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 7.608751403720691,
+          "two_pad_frames": 61
+        },
+        {
+          "color": "wood",
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985384,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "green",
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985385,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "blue",
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985385,
+          "two_pad_frames": 0
+        }
+      ],
+      "final_blocks": [
+        [
+          0.3782042204704603,
+          0.12724348426664672,
+          0.009938798431985384
+        ],
+        [
+          0.2943203231312659,
+          0.008472454456487873,
+          0.009938798431985382
+        ],
+        [
+          0.32905399905686805,
+          -0.23934963045058624,
+          0.009938798431985384
+        ],
+        [
+          0.029468388258569782,
+          0.2594012944172295,
+          0.009938798431985385
+        ],
+        [
+          0.4097948039418477,
+          0.0785412928037388,
+          0.009938798431985385
+        ]
+      ]
+    },
+    {
+      "case": "active_baseline",
+      "episode": 415,
+      "task": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+      "steps": 2060,
+      "stable_lifts": 2,
+      "stats": [
+        {
+          "color": "red",
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985384,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 8.084766287029057,
+          "two_pad_frames": 64
+        },
+        {
+          "color": "wood",
+          "stable_lift": false,
+          "max_z_cm": 0.9938798431985384,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 8.871436664408382,
+          "two_pad_frames": 43
+        },
+        {
+          "color": "blue",
+          "stable_lift": false,
+          "max_z_cm": 1.2638276567019082,
+          "two_pad_frames": 0
+        }
+      ],
+      "final_blocks": [
+        [
+          0.0442545707951422,
+          -0.28515004209883915,
+          0.009938798431985384
+        ],
+        [
+          0.29947997294506334,
+          -0.001303819441134869,
+          0.009938798431985373
+        ],
+        [
+          0.37018990756452497,
+          0.041537466906120424,
+          0.009938798431985384
+        ],
+        [
+          0.1239400953956342,
+          -0.19244615714609625,
+          0.009938798431985382
+        ],
+        [
+          0.013514529124862354,
+          0.1730639168709956,
+          0.009938798431985377
+        ]
+      ]
+    },
+    {
+      "case": "offsets_kp80",
+      "episode": 30,
+      "task": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position.",
+      "steps": 1400,
+      "stable_lifts": 5,
+      "stats": [
+        {
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 14.169924116490652,
+          "two_pad_frames": 64
+        },
+        {
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 10.632226831091756,
+          "two_pad_frames": 66
+        },
+        {
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 11.597670624195612,
+          "two_pad_frames": 56
+        },
+        {
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 9.384912547371243,
+          "two_pad_frames": 64
+        },
+        {
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 11.087593530572695,
+          "two_pad_frames": 66
+        }
+      ],
+      "final_blocks": [
+        [
+          0.3115261921610029,
+          0.05892919372016331,
+          0.009938798431985384
+        ],
+        [
+          0.3069401068566659,
+          0.0008085560158818363,
+          0.009938798431985385
+        ],
+        [
+          0.30615093621480965,
+          -0.08471488099287884,
+          0.00992574619313265
+        ],
+        [
+          0.25292710667896884,
+          0.023628339466780054,
+          0.009938798431985389
+        ],
+        [
+          0.273154553365351,
+          -0.0555228671935986,
+          0.022188274393472485
+        ]
+      ]
+    },
+    {
+      "case": "offsets_kp80",
+      "episode": 380,
+      "task": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+      "steps": 2054,
+      "stable_lifts": 3,
+      "stats": [
+        {
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 10.679151936385836,
+          "two_pad_frames": 64
+        },
+        {
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 6.779613868557719,
+          "two_pad_frames": 64
+        },
+        {
+          "color": "wood",
+          "stable_lift": false,
+          "max_z_cm": 1.1972996251313004,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 9.47355140242905,
+          "two_pad_frames": 64
+        },
+        {
+          "color": "blue",
+          "stable_lift": false,
+          "max_z_cm": 1.0915495652305403,
+          "two_pad_frames": 2
+        }
+      ],
+      "final_blocks": [
+        [
+          0.3033868998493838,
+          0.027399699704174663,
+          0.009900086862372348
+        ],
+        [
+          0.2771227443951431,
+          -0.0007358092038618298,
+          0.021867306356972725
+        ],
+        [
+          0.37881059926920085,
+          -0.2091652408790059,
+          0.00993879843198537
+        ],
+        [
+          0.2726765283916991,
+          -0.009612646562678495,
+          0.040127115972735355
+        ],
+        [
+          0.4025967517246582,
+          0.11237580440897975,
+          0.009938798431985375
+        ]
+      ]
+    },
+    {
+      "case": "offsets_kp80",
+      "episode": 415,
+      "task": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+      "steps": 2060,
+      "stable_lifts": 5,
+      "stats": [
+        {
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 12.1607176407246,
+          "two_pad_frames": 64
+        },
+        {
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 7.432894349439343,
+          "two_pad_frames": 58
+        },
+        {
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 6.630045583777515,
+          "two_pad_frames": 46
+        },
+        {
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 8.002179569707076,
+          "two_pad_frames": 50
+        },
+        {
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 7.373169980373372,
+          "two_pad_frames": 47
+        }
+      ],
+      "final_blocks": [
+        [
+          0.28242969961389836,
+          -0.0032303570545974595,
+          0.009825351937989802
+        ],
+        [
+          0.29510058527709637,
+          -0.0054523010605438986,
+          0.02965713627710649
+        ],
+        [
+          0.36763918296303827,
+          0.047149226505518504,
+          0.009938798431985389
+        ],
+        [
+          0.29313976816893744,
+          -0.00706611078145034,
+          0.04963939014018815
+        ],
+        [
+          -0.011477988114200368,
+          0.1659247569615997,
+          0.009933618189199295
+        ]
+      ]
+    },
+    {
+      "case": "offsets_kp40",
+      "episode": 30,
+      "task": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then place each block separately into its designated target position.",
+      "steps": 1400,
+      "stable_lifts": 5,
+      "stats": [
+        {
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 13.828327937966648,
+          "two_pad_frames": 63
+        },
+        {
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 10.49881038726761,
+          "two_pad_frames": 65
+        },
+        {
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 11.02927969014059,
+          "two_pad_frames": 60
+        },
+        {
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 8.975598531611476,
+          "two_pad_frames": 63
+        },
+        {
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 10.701530302262235,
+          "two_pad_frames": 64
+        }
+      ],
+      "final_blocks": [
+        [
+          0.3107229552923226,
+          0.0601063657676044,
+          0.009938798431985373
+        ],
+        [
+          0.3109777341502361,
+          -0.013155444784398614,
+          0.009938798431985378
+        ],
+        [
+          0.3037238937921158,
+          -0.08102785305383725,
+          0.009931640357511679
+        ],
+        [
+          0.24958411382273182,
+          0.017402354851676145,
+          0.009938798431985385
+        ],
+        [
+          0.2706479533898675,
+          -0.05284684972634312,
+          0.02062218616639357
+        ]
+      ]
+    },
+    {
+      "case": "offsets_kp40",
+      "episode": 380,
+      "task": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+      "steps": 2054,
+      "stable_lifts": 3,
+      "stats": [
+        {
+          "color": "red",
+          "stable_lift": false,
+          "max_z_cm": 4.2496736491457705,
+          "two_pad_frames": 27
+        },
+        {
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 6.690994608454709,
+          "two_pad_frames": 63
+        },
+        {
+          "color": "wood",
+          "stable_lift": false,
+          "max_z_cm": 1.1636325083579526,
+          "two_pad_frames": 0
+        },
+        {
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 9.44313997304169,
+          "two_pad_frames": 63
+        },
+        {
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 10.821762035890542,
+          "two_pad_frames": 63
+        }
+      ],
+      "final_blocks": [
+        [
+          0.37795671192055125,
+          0.12140740036735108,
+          0.009938798431985377
+        ],
+        [
+          0.2816749841925131,
+          0.001284780477892105,
+          0.009823070508169617
+        ],
+        [
+          0.37496027526855497,
+          -0.21289277303549578,
+          0.009938798431985377
+        ],
+        [
+          0.2810224974273885,
+          -0.004913665073496567,
+          0.029746152254095222
+        ],
+        [
+          0.27394233744157165,
+          0.0021648895494487605,
+          0.0496753085916735
+        ]
+      ]
+    },
+    {
+      "case": "offsets_kp40",
+      "episode": 415,
+      "task": "Pick up the 5 blocks in sequence (red, yellow, wood, green, blue), then hover over the target area and stack each block on top of the previous block.",
+      "steps": 2060,
+      "stable_lifts": 5,
+      "stats": [
+        {
+          "color": "red",
+          "stable_lift": true,
+          "max_z_cm": 11.853896293993284,
+          "two_pad_frames": 64
+        },
+        {
+          "color": "yellow",
+          "stable_lift": true,
+          "max_z_cm": 7.108802906831356,
+          "two_pad_frames": 61
+        },
+        {
+          "color": "wood",
+          "stable_lift": true,
+          "max_z_cm": 6.036954194132537,
+          "two_pad_frames": 44
+        },
+        {
+          "color": "green",
+          "stable_lift": true,
+          "max_z_cm": 7.62939682144613,
+          "two_pad_frames": 53
+        },
+        {
+          "color": "blue",
+          "stable_lift": true,
+          "max_z_cm": 7.702606406380042,
+          "two_pad_frames": 60
+        }
+      ],
+      "final_blocks": [
+        [
+          0.28242661756915816,
+          -0.003842630632884444,
+          0.009772311467222404
+        ],
+        [
+          0.2934380348302488,
+          -0.004212510214454842,
+          0.029591070248911167
+        ],
+        [
+          0.3652814903996962,
+          0.04575894938300714,
+          0.009938798431985365
+        ],
+        [
+          0.2927148098024942,
+          -0.006044255050395172,
+          0.04954180776977545
+        ],
+        [
+          0.28256803339529407,
+          -0.004636721099241447,
+          0.06954151219317832
+        ]
+      ]
+    }
+  ],
+  "seconds_wall": 53.532100200653076,
+  "method": "Parameters frozen before these3episodes. Native recorded actions fromframe0; once-only initialization; no policy/GT resets/attachment. Source initial centers visually reviewed before simulation."
+}

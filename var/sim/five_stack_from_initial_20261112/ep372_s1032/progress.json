@@ -1,0 +1,14 @@
+{
+  "episode": 372,
+  "sim_seconds": 300.0,
+  "lift_times": {
+    "red": 8.0,
+    "yellow": null,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "max_contact_chain": 1,
+  "max_stable5s_height": 1,
+  "wall_seconds": 269.6
+}

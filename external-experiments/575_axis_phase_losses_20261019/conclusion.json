@@ -1,0 +1,262 @@
+{
+  "whole_episode_10k": {
+    "Task1_branch": {
+      "arm5": {
+        "left": "OFF_010000",
+        "right": "GLOBAL_010000",
+        "source": "Task1_branch",
+        "task": "Task1",
+        "protocol": "uniform_episode",
+        "phase": "all50",
+        "metric": "arm5",
+        "reference": 0.1395108095325417,
+        "alternative": 0.1297360668669002,
+        "delta": -0.0097747426656414,
+        "relative_reduction_percent": 7.00644107678369,
+        "ci_low": -0.0148166080273961,
+        "ci_high": -0.0047195866581253,
+        "physical_episodes": 25
+      },
+      "gripper": {
+        "left": "OFF_010000",
+        "right": "GLOBAL_010000",
+        "source": "Task1_branch",
+        "task": "Task1",
+        "protocol": "uniform_episode",
+        "phase": "all50",
+        "metric": "gripper",
+        "reference": 0.2523251217654751,
+        "alternative": 0.2334264336030954,
+        "delta": -0.0188986881623797,
+        "relative_reduction_percent": 7.489816325124069,
+        "ci_low": -0.0329299718893585,
+        "ci_high": -0.0071553806621041,
+        "physical_episodes": 25
+      }
+    },
+    "Original865_Task2": {
+      "arm5": {
+        "left": "OFF_010000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "uniform_episode",
+        "phase": "all50",
+        "metric": "arm5",
+        "reference": 0.0702386387764606,
+        "alternative": 0.063766796338573,
+        "delta": -0.0064718424378875,
+        "relative_reduction_percent": 9.214077252386224,
+        "ci_low": -0.0083484423742748,
+        "ci_high": -0.0048507780022782,
+        "physical_episodes": 25
+      },
+      "gripper": {
+        "left": "OFF_010000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "uniform_episode",
+        "phase": "all50",
+        "metric": "gripper",
+        "reference": 0.1903899235604172,
+        "alternative": 0.1914021400718029,
+        "delta": 0.0010122165113857,
+        "relative_reduction_percent": -0.5316544554756916,
+        "ci_low": -0.0088624942664927,
+        "ci_high": 0.0103103217151414,
+        "physical_episodes": 25
+      }
+    }
+  },
+  "on_training_5k_to_10k": {
+    "full_descent": {
+      "all6": {
+        "left": "GLOBAL_005000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "full_descent_refresh",
+        "phase": "full_descent",
+        "metric": "all6",
+        "reference": 0.1115038776132497,
+        "alternative": 0.0839852617679593,
+        "delta": -0.0275186158452904,
+        "relative_reduction_percent": 24.67951468086024,
+        "ci_low": -0.033555036915555,
+        "ci_high": -0.0214339325292149,
+        "physical_episodes": 25
+      },
+      "arm5": {
+        "left": "GLOBAL_005000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "full_descent_refresh",
+        "phase": "full_descent",
+        "metric": "arm5",
+        "reference": 0.0381280971384463,
+        "alternative": 0.0419837975741687,
+        "delta": 0.0038557004357223,
+        "relative_reduction_percent": -10.112491115730297,
+        "ci_low": 0.0023375647806027,
+        "ci_high": 0.0054863931881021,
+        "physical_episodes": 25
+      },
+      "gripper": {
+        "left": "GLOBAL_005000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "full_descent_refresh",
+        "phase": "full_descent",
+        "metric": "gripper",
+        "reference": 0.4783827799872669,
+        "alternative": 0.2939925827369125,
+        "delta": -0.1843901972503544,
+        "relative_reduction_percent": 38.54448884118746,
+        "ci_low": -0.2212167228733134,
+        "ci_high": -0.1479669605329775,
+        "physical_episodes": 25
+      }
+    },
+    "late": {
+      "all6": {
+        "left": "GLOBAL_005000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "full_descent_refresh",
+        "phase": "late",
+        "metric": "all6",
+        "reference": 0.1609984363679119,
+        "alternative": 0.1380291143661248,
+        "delta": -0.0229693220017871,
+        "relative_reduction_percent": 14.266798187591004,
+        "ci_low": -0.0357760168475261,
+        "ci_high": -0.010347639321018,
+        "physical_episodes": 25
+      },
+      "arm5": {
+        "left": "GLOBAL_005000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "full_descent_refresh",
+        "phase": "late",
+        "metric": "arm5",
+        "reference": 0.0215304664340887,
+        "alternative": 0.0293383198532361,
+        "delta": 0.0078078534191474,
+        "relative_reduction_percent": -36.2642093381934,
+        "ci_low": 0.0045970376628965,
+        "ci_high": 0.0110811777227382,
+        "physical_episodes": 25
+      },
+      "gripper": {
+        "left": "GLOBAL_005000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "full_descent_refresh",
+        "phase": "late",
+        "metric": "gripper",
+        "reference": 0.8583382860370277,
+        "alternative": 0.6814830869305679,
+        "delta": -0.1768551991064597,
+        "relative_reduction_percent": 20.604370326180515,
+        "ci_low": -0.2458070227405374,
+        "ci_high": -0.1065973401432552,
+        "physical_episodes": 25
+      }
+    },
+    "opening15_refresh": {
+      "all6": {
+        "left": "GLOBAL_005000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "full_descent_refresh",
+        "phase": "opening15_refresh",
+        "metric": "all6",
+        "reference": 0.1412218074006532,
+        "alternative": 0.1819029508980014,
+        "delta": 0.0406811434973482,
+        "relative_reduction_percent": -28.80655916117389,
+        "ci_low": 0.0261940662346459,
+        "ci_high": 0.0552111328914342,
+        "physical_episodes": 25
+      },
+      "arm5": {
+        "left": "GLOBAL_005000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "full_descent_refresh",
+        "phase": "opening15_refresh",
+        "metric": "arm5",
+        "reference": 0.0203732296952355,
+        "alternative": 0.0291685794137233,
+        "delta": 0.0087953497184877,
+        "relative_reduction_percent": -43.171111552061,
+        "ci_low": 0.005188201349286,
+        "ci_high": 0.0125585433957143,
+        "physical_episodes": 25
+      },
+      "gripper": {
+        "left": "GLOBAL_005000",
+        "right": "GLOBAL_010000",
+        "source": "Original865_Task2",
+        "task": "Task2",
+        "protocol": "full_descent_refresh",
+        "phase": "opening15_refresh",
+        "metric": "gripper",
+        "reference": 0.7454646959277417,
+        "alternative": 0.945574808319392,
+        "delta": 0.2001101123916504,
+        "relative_reduction_percent": -26.843673950596745,
+        "ci_low": 0.1180284762395208,
+        "ci_high": 0.2837203863359612,
+        "physical_episodes": 25
+      }
+    }
+  },
+  "descent_10k_arm_comparison": {
+    "left": "OFF_010000",
+    "right": "GLOBAL_010000",
+    "source": "Original865_Task2",
+    "task": "Task2",
+    "protocol": "full_descent_refresh",
+    "phase": "full_descent",
+    "metric": "arm5",
+    "reference": 0.041077570830887,
+    "alternative": 0.0419837975741687,
+    "delta": 0.0009062267432816,
+    "relative_reduction_percent": -2.20613518509279,
+    "ci_low": -0.0005280901344972,
+    "ci_high": 0.0024426282678491,
+    "physical_episodes": 25
+  },
+  "color_phase_descriptive_counts": {
+    "5000": {
+      "color_phase_cells": 15,
+      "both_arm_fm_and_slot_error_lower": 5
+    },
+    "10000": {
+      "color_phase_cells": 15,
+      "both_arm_fm_and_slot_error_lower": 0
+    }
+  },
+  "findings": [
+    "Whole-episode ON10k arm5 loss is lower than OFF10k for both tasks; the benefit is not solely gripper loss.",
+    "Within ON5k->10k, descent all6 FM loss decreases while arm5 FM loss increases; the aggregate improvement is driven by gripper error reduction.",
+    "Late-descent and refreshed opening15 arm losses also increase within ON5k->10k.",
+    "At10k, mean descent-prefix arm loss is higher with ON, with an exploratory interval including zero; mean slotward FK error is higher in every temporal third.",
+    "Some5k color/phase means jointly improve, but no10k color/phase cell has both lower arm FM and lower slotward error. These are descriptive reused-data checks, not independent discovery tests.",
+    "Single release-reaching chunks can have lower arm loss with ON, while refreshed short-prefix results differ. Do not collapse these observation/horizon protocols into one metric."
+  ],
+  "interpretation": "This localizes which axis/time/horizon averages produce the measured loss trends. It does not identify a unique training-gradient cause or explain cm-scale physical failures.",
+  "additional_training_started": false,
+  "decision": "Retain the preliminary whole-episode optimization finding; current evidence does not support PCGrad as a remedy for Task2 descent slotward bias.",
+  "limitations": "One training seed; four evaluation FM draws are not four training runs. Existing selected episodes and normalization statistics were reused. No physical rollout, motor tracking or contact/block-success measurement."
+}

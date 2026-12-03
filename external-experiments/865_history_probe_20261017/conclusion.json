@@ -1,0 +1,23 @@
+{
+  "completed": true,
+  "exact_run": "z3vv2w8b",
+  "history_rows": 750,
+  "recovered_steps": [
+    10000,
+    50000,
+    100000
+  ],
+  "final_step_verified": 150000,
+  "observed": "AdditionalTask1 fit improves while Red/Green Task2 slotward error increases on fixed later observations; originalClean also has smaller color-specific Red/Green increases but no aggregate final regression.",
+  "normalization_only_explains_large_Red_Green_increase": false,
+  "historical_harmful_layer_identified": false,
+  "Task1_specific_causality_identified": false,
+  "candidate_module_evidence": "Retrospective expert final layer/output/norm negative in16/30 later-Placement conditions; not a localization of physical bias.",
+  "limitations": [
+    "Four originalClean Task2 probe episodes; five branch episodes per color; in-sample and exploratory.",
+    "LaterTask2 R/G/W hover targets and recording conditions differ from original865 data.",
+    "FullFT versus prior expert-only probes; aggregate training logs do not store task/module gradients.",
+    "575/865 input-feature configuration and normalizers differ; normalization-only control isolates only state/action mean/std.",
+    "Command-space FK inference with recorded observations, not physical closed-loop rollouts."
+  ]
+}

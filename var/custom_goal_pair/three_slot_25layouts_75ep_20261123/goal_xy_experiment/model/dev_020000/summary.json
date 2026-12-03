@@ -1,0 +1,48 @@
+{
+  "left": {
+    "n": 5,
+    "success_rate": 0.2,
+    "placement_rate": 0.2,
+    "mean_distance_mm": 39.838734663913634,
+    "mean_signed_lateral_mm": 12.12253287674001,
+    "failures": {
+      "outside_or_crosses_border": 3,
+      "not_released_or_unsupported": 1
+    },
+    "destinations": {
+      "unassigned": 4,
+      "left": 1
+    }
+  },
+  "center": {
+    "n": 5,
+    "success_rate": 0.0,
+    "placement_rate": 0.2,
+    "mean_distance_mm": 33.358745420982906,
+    "mean_signed_lateral_mm": -3.0370472744095465,
+    "failures": {
+      "not_released_or_unsupported": 2,
+      "outside_or_crosses_border": 2,
+      "return_failed": 1
+    },
+    "destinations": {
+      "unassigned": 4,
+      "center": 1
+    }
+  },
+  "right": {
+    "n": 5,
+    "success_rate": 0.0,
+    "placement_rate": 0.0,
+    "mean_distance_mm": 70.81871293270714,
+    "mean_signed_lateral_mm": -6.588585533251182,
+    "failures": {
+      "outside_or_crosses_border": 2,
+      "grasp_failed": 1,
+      "not_released_or_unsupported": 2
+    },
+    "destinations": {
+      "unassigned": 5
+    }
+  }
+}

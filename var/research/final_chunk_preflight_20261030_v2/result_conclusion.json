@@ -1,0 +1,23 @@
+{
+  "native_forward_parity": true,
+  "all10steps_differentiable": true,
+  "final_position_gradient_reaches_vision_fusion_expert_and_state": true,
+  "target_action_leak": false,
+  "implementation_smoke_complete": true,
+  "efficacy_established": false,
+  "training_scene_error_reduced": true,
+  "separate_probe_improvement": false,
+  "no_model_export": true,
+  "no_long_training_started": true,
+  "first_run_preserved": "var/research/final_chunk_preflight_20261030",
+  "numerical_repeatability_limits": {
+    "raw_forecasts_checked": 180,
+    "all30case_forecasts_preserved_at_step0_and4": true,
+    "independent_NumPyFK_vs_Torch_score_max_abs_mm": 2.5030166672657117e-05,
+    "same_seed_rerun_postupdate_max_case_difference_mm": 0.4559955596923828,
+    "same_seed_rerun_is_not_replication_evidence": true,
+    "tests": "15 passed",
+    "scope": "4updates/10fixedtraining and20separateprobes; no new candidate policy saved",
+    "same_actual_input_noise_and_time_fingerprints_all_updates": true
+  }
+}

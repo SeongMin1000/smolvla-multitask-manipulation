@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "case": "pixelscale10",
+      "offsets_deg": [
+        -2.807889955803182,
+        9.393602667170478,
+        -2.5442245552200604,
+        -0.0735429111443282,
+        -72.49608434247423
+      ],
+      "fit_grasp_mean_mm": 20.984670264027546,
+      "fit_corner_mean_px": 31.220209894131106,
+      "note": "Check errors intentionally not used before fit-only physical replay selection."
+    },
+    {
+      "case": "pixelscale20",
+      "offsets_deg": [
+        -0.8471641255145816,
+        8.248310098411606,
+        -0.18828919632823854,
+        -1.5607595990364838,
+        -73.81323887389954
+      ],
+      "fit_grasp_mean_mm": 13.755258233763053,
+      "fit_corner_mean_px": 41.77841891188872,
+      "note": "Check errors intentionally not used before fit-only physical replay selection."
+    },
+    {
+      "case": "pixelscale40",
+      "offsets_deg": [
+        0.23744005259212103,
+        8.129693172736294,
+        -0.021122836470305772,
+        -1.3451003315092254,
+        -74.72715370644295
+      ],
+      "fit_grasp_mean_mm": 11.309886032295598,
+      "fit_corner_mean_px": 49.38727882935882,
+      "note": "Check errors intentionally not used before fit-only physical replay selection."
+    }
+  ],
+  "seconds": 0.15593171119689941
+}

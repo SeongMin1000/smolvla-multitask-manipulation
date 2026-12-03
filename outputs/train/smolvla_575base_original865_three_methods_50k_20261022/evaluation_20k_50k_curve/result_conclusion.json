@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "steps": [
+    20000,
+    30000,
+    40000,
+    50000
+  ],
+  "models_combined": 13,
+  "joint_improvement_cases": 0,
+  "same_step_method_comparisons": 8,
+  "partial_effect": "PCGrad40k Task2 long50 slotward mean -10.38%, Task1 planar mean +5.88%",
+  "OFF_trend": "20k to40k both primary means improve;40k to50k both worsen; not proof of causal task interference",
+  "physical_evaluation": false,
+  "training_seed_count": 1,
+  "new_training_started": false,
+  "report": "result_report.txt"
+}

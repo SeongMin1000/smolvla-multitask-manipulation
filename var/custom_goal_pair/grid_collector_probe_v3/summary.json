@@ -1,0 +1,734 @@
+[
+  {
+    "name": "slot_000000",
+    "task": "slot",
+    "seed": 0,
+    "prompt": "place the red, yellow, wooden, green, and blue blocks in their matching slots without overlap, in that order",
+    "success": true,
+    "failure": null,
+    "last_color": "blue",
+    "last_phase": "stability_check",
+    "frames": 2349,
+    "train_end_exclusive": 2249,
+    "events": [
+      {
+        "color": "red",
+        "event": "lift",
+        "frame": 307
+      },
+      {
+        "color": "red",
+        "event": "placed",
+        "frame": 544
+      },
+      {
+        "color": "yellow",
+        "event": "lift",
+        "frame": 751
+      },
+      {
+        "color": "yellow",
+        "event": "placed",
+        "frame": 963
+      },
+      {
+        "color": "wood",
+        "event": "lift",
+        "frame": 1191
+      },
+      {
+        "color": "wood",
+        "event": "placed",
+        "frame": 1433
+      },
+      {
+        "color": "green",
+        "event": "lift",
+        "frame": 1627
+      },
+      {
+        "color": "green",
+        "event": "placed",
+        "frame": 1821
+      },
+      {
+        "color": "blue",
+        "event": "lift",
+        "frame": 2038
+      },
+      {
+        "color": "blue",
+        "event": "placed",
+        "frame": 2249
+      }
+    ],
+    "final": {
+      "positions": {
+        "red": [
+          -0.12687511401857604,
+          -0.06957353427258005,
+          0.8098922445797833
+        ],
+        "yellow": [
+          -0.12722806721286758,
+          0.0009805151021266623,
+          0.8098922445797833
+        ],
+        "wood": [
+          -0.1270131172841673,
+          0.07065874143647564,
+          0.8098922445797833
+        ],
+        "green": [
+          -0.07575519690266683,
+          -0.03959953413435421,
+          0.8098922445797833
+        ],
+        "blue": [
+          -0.07628435701228077,
+          0.04039450206807148,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stack_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": true,
+      "stack": false
+    },
+    "stability": {
+      "stable_seconds": 5,
+      "max_block_motion_mm": 0.0,
+      "retreat_mm": 210.02278870667067
+    },
+    "initial_state_hash": "6d869deccbf26e5e1e499df07aecb5567aec2d612f7495d0a87326d2f65d616e",
+    "initial_image_hash": null,
+    "prefix_end": 307,
+    "start_zone": null,
+    "target_block": null,
+    "spawn_layout": {
+      "red": {
+        "zone_id": "Z02",
+        "xy": [
+          -0.18596713799795822,
+          0.24428885131905081
+        ],
+        "yaw": 0.16538053420640528,
+        "extent": [
+          0.02301966930625437,
+          0.02301966930625437
+        ]
+      },
+      "yellow": {
+        "zone_id": "Z09",
+        "xy": [
+          0.06275586535715932,
+          0.1561078674472307
+        ],
+        "yaw": -0.24421402169144382,
+        "extent": [
+          0.02424242824716552,
+          0.02424242824716552
+        ]
+      },
+      "wood": {
+        "zone_id": "Z11",
+        "xy": [
+          0.14049753464298909,
+          -0.0024034573135513827
+        ],
+        "yaw": 0.19016003906551027,
+        "extent": [
+          0.02341980098675823,
+          0.02341980098675823
+        ]
+      },
+      "green": {
+        "zone_id": "Z07",
+        "xy": [
+          0.05433983605374555,
+          -0.004508600682005233
+        ],
+        "yaw": -0.040480876319008145,
+        "extent": [
+          0.02079301164846235,
+          0.02079301164846235
+        ]
+      },
+      "blue": {
+        "zone_id": "Z04",
+        "xy": [
+          -0.09823372586110901,
+          0.24138462133777505
+        ],
+        "yaw": 0.08933873462076122,
+        "extent": [
+          0.02170463778726293,
+          0.02170463778726293
+        ]
+      }
+    },
+    "video": null,
+    "file": "slot_000000.hdf5"
+  },
+  {
+    "name": "stack_000000",
+    "task": "stack",
+    "seed": 0,
+    "prompt": "stack the red, yellow, wooden, green, and blue blocks at the center of the target area, in that order",
+    "success": true,
+    "failure": null,
+    "last_color": "blue",
+    "last_phase": "stability_check",
+    "frames": 2212,
+    "train_end_exclusive": 2112,
+    "events": [
+      {
+        "color": "red",
+        "event": "lift",
+        "frame": 307
+      },
+      {
+        "color": "red",
+        "event": "placed",
+        "frame": 528
+      },
+      {
+        "color": "yellow",
+        "event": "lift",
+        "frame": 729
+      },
+      {
+        "color": "yellow",
+        "event": "placed",
+        "frame": 927
+      },
+      {
+        "color": "wood",
+        "event": "lift",
+        "frame": 1150
+      },
+      {
+        "color": "wood",
+        "event": "placed",
+        "frame": 1354
+      },
+      {
+        "color": "green",
+        "event": "lift",
+        "frame": 1543
+      },
+      {
+        "color": "green",
+        "event": "placed",
+        "frame": 1718
+      },
+      {
+        "color": "blue",
+        "event": "lift",
+        "frame": 1926
+      },
+      {
+        "color": "blue",
+        "event": "placed",
+        "frame": 2112
+      }
+    ],
+    "final": {
+      "positions": {
+        "red": [
+          -0.10151962789223284,
+          0.0008265167036789727,
+          0.80957574746558
+        ],
+        "yellow": [
+          -0.10324534441877956,
+          0.0013936512812340745,
+          0.829007506930436
+        ],
+        "wood": [
+          -0.10506673094678097,
+          0.00220175981918976,
+          0.8485172802486443
+        ],
+        "green": [
+          -0.10679558721651859,
+          0.002768537907677715,
+          0.8681360845829527
+        ],
+        "blue": [
+          -0.10841729830019174,
+          0.0030568756008857697,
+          0.8879144951473762
+        ]
+      },
+      "slot_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stack_each": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "slot": false,
+      "stack": true
+    },
+    "stability": {
+      "stable_seconds": 5,
+      "max_block_motion_mm": 0.08099046932057709,
+      "retreat_mm": 132.0952259097128
+    },
+    "initial_state_hash": "6d869deccbf26e5e1e499df07aecb5567aec2d612f7495d0a87326d2f65d616e",
+    "initial_image_hash": null,
+    "prefix_end": 307,
+    "start_zone": null,
+    "target_block": null,
+    "spawn_layout": {
+      "red": {
+        "zone_id": "Z02",
+        "xy": [
+          -0.18596713799795822,
+          0.24428885131905081
+        ],
+        "yaw": 0.16538053420640528,
+        "extent": [
+          0.02301966930625437,
+          0.02301966930625437
+        ]
+      },
+      "yellow": {
+        "zone_id": "Z09",
+        "xy": [
+          0.06275586535715932,
+          0.1561078674472307
+        ],
+        "yaw": -0.24421402169144382,
+        "extent": [
+          0.02424242824716552,
+          0.02424242824716552
+        ]
+      },
+      "wood": {
+        "zone_id": "Z11",
+        "xy": [
+          0.14049753464298909,
+          -0.0024034573135513827
+        ],
+        "yaw": 0.19016003906551027,
+        "extent": [
+          0.02341980098675823,
+          0.02341980098675823
+        ]
+      },
+      "green": {
+        "zone_id": "Z07",
+        "xy": [
+          0.05433983605374555,
+          -0.004508600682005233
+        ],
+        "yaw": -0.040480876319008145,
+        "extent": [
+          0.02079301164846235,
+          0.02079301164846235
+        ]
+      },
+      "blue": {
+        "zone_id": "Z04",
+        "xy": [
+          -0.09823372586110901,
+          0.24138462133777505
+        ],
+        "yaw": 0.08933873462076122,
+        "extent": [
+          0.02170463778726293,
+          0.02170463778726293
+        ]
+      }
+    },
+    "video": null,
+    "file": "stack_000000.hdf5"
+  },
+  {
+    "name": "slot_000001",
+    "task": "slot",
+    "seed": 1,
+    "prompt": "place the red, yellow, wooden, green, and blue blocks in their matching slots without overlap, in that order",
+    "success": true,
+    "failure": null,
+    "last_color": "blue",
+    "last_phase": "stability_check",
+    "frames": 2343,
+    "train_end_exclusive": 2243,
+    "events": [
+      {
+        "color": "red",
+        "event": "lift",
+        "frame": 264
+      },
+      {
+        "color": "red",
+        "event": "placed",
+        "frame": 499
+      },
+      {
+        "color": "yellow",
+        "event": "lift",
+        "frame": 696
+      },
+      {
+        "color": "yellow",
+        "event": "placed",
+        "frame": 904
+      },
+      {
+        "color": "wood",
+        "event": "lift",
+        "frame": 1131
+      },
+      {
+        "color": "wood",
+        "event": "placed",
+        "frame": 1372
+      },
+      {
+        "color": "green",
+        "event": "lift",
+        "frame": 1596
+      },
+      {
+        "color": "green",
+        "event": "placed",
+        "frame": 1810
+      },
+      {
+        "color": "blue",
+        "event": "lift",
+        "frame": 2029
+      },
+      {
+        "color": "blue",
+        "event": "placed",
+        "frame": 2243
+      }
+    ],
+    "final": {
+      "positions": {
+        "red": [
+          -0.12650771065343847,
+          -0.06918416873238115,
+          0.8098922445797833
+        ],
+        "yellow": [
+          -0.1271295660321605,
+          0.0011367121739423662,
+          0.8098922445797833
+        ],
+        "wood": [
+          -0.12702145553823796,
+          0.07065973325157227,
+          0.8098922445797833
+        ],
+        "green": [
+          -0.07598522672625586,
+          -0.03961776747719345,
+          0.8098922445797833
+        ],
+        "blue": [
+          -0.0761939659861531,
+          0.04048736445443924,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stack_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": true,
+      "stack": false
+    },
+    "stability": {
+      "stable_seconds": 5,
+      "max_block_motion_mm": 8.673617379884035e-16,
+      "retreat_mm": 210.02303979014962
+    },
+    "initial_state_hash": "2052856aa57dacf117320a5e65702766bb9b1cefb5cd3975354aa52697647a89",
+    "initial_image_hash": null,
+    "prefix_end": 264,
+    "start_zone": null,
+    "target_block": null,
+    "spawn_layout": {
+      "red": {
+        "zone_id": "Z04",
+        "xy": [
+          -0.0994048757479233,
+          0.2343307093589168
+        ],
+        "yaw": -0.04754322102037527,
+        "extent": [
+          0.020927906923955596,
+          0.020927906923955596
+        ]
+      },
+      "yellow": {
+        "zone_id": "Z07",
+        "xy": [
+          0.06045771975863134,
+          -0.002043219402010894
+        ],
+        "yaw": 0.13273915330024724,
+        "extent": [
+          0.022471055589675784,
+          0.022471055589675784
+        ]
+      },
+      "wood": {
+        "zone_id": "Z11",
+        "xy": [
+          0.1376383379514997,
+          -0.0005580253262321821
+        ],
+        "yaw": 0.15102091596251735,
+        "extent": [
+          0.022781310110048282,
+          0.022781310110048282
+        ]
+      },
+      "green": {
+        "zone_id": "Z03",
+        "xy": [
+          -0.10116264416263446,
+          -0.2435585371118862
+        ],
+        "yaw": -0.19161531924141612,
+        "extent": [
+          0.023442855698502903,
+          0.023442855698502903
+        ]
+      },
+      "blue": {
+        "zone_id": "Z10",
+        "xy": [
+          0.1430043760715606,
+          -0.08263509490416752
+        ],
+        "yaw": -0.1244524439206973,
+        "extent": [
+          0.022327944315058034,
+          0.022327944315058034
+        ]
+      }
+    },
+    "video": null,
+    "file": "slot_000001.hdf5"
+  },
+  {
+    "name": "stack_000001",
+    "task": "stack",
+    "seed": 1,
+    "prompt": "stack the red, yellow, wooden, green, and blue blocks at the center of the target area, in that order",
+    "success": true,
+    "failure": null,
+    "last_color": "blue",
+    "last_phase": "stability_check",
+    "frames": 2209,
+    "train_end_exclusive": 2109,
+    "events": [
+      {
+        "color": "red",
+        "event": "lift",
+        "frame": 264
+      },
+      {
+        "color": "red",
+        "event": "placed",
+        "frame": 482
+      },
+      {
+        "color": "yellow",
+        "event": "lift",
+        "frame": 674
+      },
+      {
+        "color": "yellow",
+        "event": "placed",
+        "frame": 866
+      },
+      {
+        "color": "wood",
+        "event": "lift",
+        "frame": 1088
+      },
+      {
+        "color": "wood",
+        "event": "placed",
+        "frame": 1290
+      },
+      {
+        "color": "green",
+        "event": "lift",
+        "frame": 1499
+      },
+      {
+        "color": "green",
+        "event": "placed",
+        "frame": 1696
+      },
+      {
+        "color": "blue",
+        "event": "lift",
+        "frame": 1922
+      },
+      {
+        "color": "blue",
+        "event": "placed",
+        "frame": 2109
+      }
+    ],
+    "final": {
+      "positions": {
+        "red": [
+          -0.10156173712758414,
+          0.0006209344246577724,
+          0.809575851242622
+        ],
+        "yellow": [
+          -0.10326511195143892,
+          0.0013737915919575657,
+          0.8290074156219129
+        ],
+        "wood": [
+          -0.10509125291997956,
+          0.0021903678698904413,
+          0.8485169934555358
+        ],
+        "green": [
+          -0.10681592943207699,
+          0.0028176491489515162,
+          0.8681355537436996
+        ],
+        "blue": [
+          -0.1083949405134479,
+          0.003202215554908509,
+          0.8879140420390917
+        ]
+      },
+      "slot_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stack_each": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "slot": false,
+      "stack": true
+    },
+    "stability": {
+      "stable_seconds": 5,
+      "max_block_motion_mm": 0.08163479040944473,
+      "retreat_mm": 132.09445127202383
+    },
+    "initial_state_hash": "2052856aa57dacf117320a5e65702766bb9b1cefb5cd3975354aa52697647a89",
+    "initial_image_hash": null,
+    "prefix_end": 264,
+    "start_zone": null,
+    "target_block": null,
+    "spawn_layout": {
+      "red": {
+        "zone_id": "Z04",
+        "xy": [
+          -0.0994048757479233,
+          0.2343307093589168
+        ],
+        "yaw": -0.04754322102037527,
+        "extent": [
+          0.020927906923955596,
+          0.020927906923955596
+        ]
+      },
+      "yellow": {
+        "zone_id": "Z07",
+        "xy": [
+          0.06045771975863134,
+          -0.002043219402010894
+        ],
+        "yaw": 0.13273915330024724,
+        "extent": [
+          0.022471055589675784,
+          0.022471055589675784
+        ]
+      },
+      "wood": {
+        "zone_id": "Z11",
+        "xy": [
+          0.1376383379514997,
+          -0.0005580253262321821
+        ],
+        "yaw": 0.15102091596251735,
+        "extent": [
+          0.022781310110048282,
+          0.022781310110048282
+        ]
+      },
+      "green": {
+        "zone_id": "Z03",
+        "xy": [
+          -0.10116264416263446,
+          -0.2435585371118862
+        ],
+        "yaw": -0.19161531924141612,
+        "extent": [
+          0.023442855698502903,
+          0.023442855698502903
+        ]
+      },
+      "blue": {
+        "zone_id": "Z10",
+        "xy": [
+          0.1430043760715606,
+          -0.08263509490416752
+        ],
+        "yaw": -0.1244524439206973,
+        "extent": [
+          0.022327944315058034,
+          0.022327944315058034
+        ]
+      }
+    },
+    "video": null,
+    "file": "stack_000001.hdf5"
+  }
+]

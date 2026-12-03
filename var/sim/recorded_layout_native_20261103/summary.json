@@ -1,0 +1,149 @@
+{
+  "scope": "Initial layout and initial arm state from demonstrations, all later native865 feedback. Baseline current camera/contact. 180s Task2 synchronous35. No GT replay/forced actions.",
+  "rows": [
+    {
+      "name": "ep353_seed1030",
+      "wall_s": 29.87900950596668,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 4.966666666666667,
+          "first_release_proxy_s": 21.9,
+          "final_goal_cm": 8.604586872944928
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 30.604825583468852
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 14.86678732896897
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 36.928945783247514
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 26.331132150735858
+        }
+      ]
+    },
+    {
+      "name": "ep353_seed1031",
+      "wall_s": 29.235474564833567,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 5.766666666666667,
+          "first_release_proxy_s": 21.0,
+          "final_goal_cm": 1.1747279857307784
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 30.604825583468852
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 14.86678732896897
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 36.928945783247514
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 26.331132150735858
+        }
+      ]
+    },
+    {
+      "name": "ep415_seed1030",
+      "wall_s": 30.055159598123282,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.2,
+          "first_release_proxy_s": 53.8,
+          "final_goal_cm": 7.635689212540732
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 17.848848183961096
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 16.51631425949226
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 23.206805512027636
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 28.767009816556595
+        }
+      ]
+    },
+    {
+      "name": "ep415_seed1031",
+      "wall_s": 31.083877565106377,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.266666666666667,
+          "first_release_proxy_s": 127.0,
+          "final_goal_cm": 0.4198087166160827
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 17.848848183961096
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 11.091457725186107
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 23.206805512027636
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 28.767009816556595
+        }
+      ]
+    }
+  ]
+}

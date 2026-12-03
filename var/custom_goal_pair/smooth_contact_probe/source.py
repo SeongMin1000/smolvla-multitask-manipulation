@@ -1,0 +1,181 @@
+"""Independent Panda 46-zone motion pilot; does not replace existing datasets.
+
+All motion uses the existing OSC controller and contact physics. Object poses
+are read for the scripted expert, never assigned after reset. Videos are expert
+demonstrations, not learned-policy rollouts.
+"""
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+import numpy as np
+from scipy.spatial.transform import Rotation, Slerp
+
+from lerobot.grad_project.simulation.collect_custom_goal_pair import control
+from lerobot.grad_project.simulation.collect_five_block_demos import (
+    CAMERAS, Collector, DemoFailure, write_page,
+)
+from lerobot.grad_project.simulation.five_block_goal_pair import DEFAULT_CONFIG, make_env
+
+
+class SmoothCollector(Collector):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.approach_contacts = []
+        self.motion_samples = []
+        self.other_contacts = []
+
+    def step(self, action):
+        super().step(action)
+        # Pilot saves MP4 + physics traces, not another copy of the RGB dataset.
+        for frames in self.images.values():
+            frames.clear()
+        if self.phase == 'descend_grasp':
+            for name in self.env.order:
+                if self.env.check_contact(self.env.robots[0].gripper, self.env.blocks[name]):
+                    self.approach_contacts.append(dict(frame=len(self.arrays['action']), color=name))
+        if self.phase in ('small_lift', 'transport', 'descend_place'):
+            self.motion_samples.append(dict(phase=self.phase, color=self.color,
+                xyz=self.pos(self.color).tolist(), rotation=self.rot(self.color).tolist()))
+        if self.phase in ('transport', 'descend_place', 'release', 'retreat', 'return_observe'):
+            for name in self.env.order:
+                if name != self.color and self.env.check_contact(self.env.robots[0].gripper, self.env.blocks[name]):
+                    self.other_contacts.append(dict(frame=len(self.arrays['action']), phase=self.phase,
+                                                    held=self.color, touched=name))
+
+    def path(self, phase, target, rotation, grip, seconds, *, held=None, peak=None):
+        """Quintic timing, parabolic block path, orientation-aware in-hand offset."""
+        self.phase = phase
+        c = self.env.robots[0].controller
+        r0 = c.ee_ori_mat.copy()
+        offset = r0.T @ (self.pos(held) - c.ee_pos) if held else np.zeros(3)
+        start = self.pos(held) if held else c.ee_pos.copy()
+        target = np.asarray(target, dtype=float)
+        slerp = Slerp([0, 1], Rotation.from_matrix(np.stack([r0, rotation])))
+        bump = 0.
+        if peak is not None:
+            peak = max(peak, start[2], target[2])
+            a = peak - (start[2] + target[2]) / 2
+            dz = target[2] - start[2]
+            bump = (a + np.sqrt(max(0., a*a - dz*dz/4))) / 2
+        for t in np.linspace(0, 1, round(seconds * 20) + 1)[1:]:
+            s = t**3 * (10 - 15*t + 6*t*t)
+            r = slerp(s).as_matrix()
+            point = start * (1-s) + target*s
+            point[2] += 4*bump*s*(1-s)
+            self.step(control(self.env, point - r @ offset, r, grip))
+        self.move(phase, target - rotation @ offset, rotation, grip, min_steps=5)
+
+    def run(self, block_limit=None):
+        z = self.env.cfg['table_z']
+        for _ in range(20):
+            self.step(np.array([0, 0, 0, 0, 0, 0, -1.], dtype=np.float32))
+        home = self.obs['robot0_eef_pos'].copy()
+        home_r = self.env.robots[0].controller.ee_ori_mat.copy()
+        self.events.append(dict(event='observe_pose', xyz=home.tolist()))
+        for index, name in enumerate(self.env.order):
+            self.color = name
+            source = self.pos(name)
+            rotation = self.grasp_rotation(name)
+            self.path('approach', np.r_[source[:2], z+.10], rotation, -1., 2.5)
+            grasp = source + [0, 0, .005]
+            self.path('descend_grasp', grasp, rotation, -1., 1.5)
+            self.hold('close', grasp, rotation, 1., 25)
+            self.path('small_lift', self.pos(name)+[0, 0, .015], rotation, 1., .8, held=name)
+            if self.pos(name)[2] < source[2]+.010 or not self.env._check_grasp(
+                    self.env.robots[0].gripper, self.env.blocks[name]):
+                raise DemoFailure('grasp_or_small_lift_failed')
+            self.events.append(dict(color=name, event='lift', frame=len(self.arrays['action'])))
+            if index == 0:
+                self.prefix_end = len(self.arrays['action'])
+            place_r = self.placement_rotation(name, self.env.robots[0].controller.ee_ori_mat)
+            if self.task == 'slot':
+                destination = np.r_[self.env.slot_by_color[name], z+self.env.half[2]]
+                # Peak centre height 3 block heights; transport ends just above support.
+                self.path('transport', destination+[0, 0, .008], place_r, 1., 3.5,
+                          held=name, peak=z+.06)
+            else:
+                destination = (np.r_[self.env.center, z+self.env.half[2]] if index == 0
+                               else self.pos(self.env.order[index-1])+[0, 0, 2*self.env.half[2]])
+                # Same world XY for hover and placement, level block and vertical tool.
+                self.path('transport', destination+[0, 0, .055], place_r, 1., 3.5, held=name)
+            self.path('descend_place', destination+[0, 0, .001], place_r, 1., 1.5, held=name)
+            place = self.env.robots[0].controller.ee_pos.copy()
+            self.hold('release', place, place_r, -1., 22)
+            retreat = place + [0, 0, .08]
+            self.path('retreat', retreat, place_r, -1., 1.)
+            self.path('return_observe', home, home_r, -1., 2.5)
+            self.hold('placement_check', home, home_r, -1., 12)
+            if not all(self.env.geometry()[self.task+'_each'][:index+1]):
+                raise DemoFailure(f'placement_failed_{self.env.geometry()[self.task+"_each"]}')
+            self.events.append(dict(color=name, event='placed_and_returned', frame=len(self.arrays['action'])))
+            print(f'{self.name}: placed and returned {name}', flush=True)
+            if block_limit and index+1 >= block_limit:
+                return dict(probe_blocks=index+1)
+        self.hold('task_complete', home, home_r, 1., 20)
+        self.train_end = len(self.arrays['action'])
+        self.hold('stability_check', home, home_r, 1., 100)
+        tail = self.arrays['geometry'][-100:]
+        positions = np.array([[g['positions'][n] for n in self.env.order] for g in tail])
+        drift = np.max(np.linalg.norm(positions-positions[0], axis=2))
+        if not all(g[self.task] for g in tail) or drift > .002:
+            raise DemoFailure('final_5s_stability_failed')
+        return dict(stable_seconds=5, max_block_motion_mm=float(drift*1000))
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--output', type=Path, required=True)
+    p.add_argument('--seeds', type=int, nargs='+', default=[0, 1, 2])
+    p.add_argument('--tasks', nargs='+', choices=['slot', 'stack'], default=['slot', 'stack'])
+    p.add_argument('--physics-only', action='store_true')
+    p.add_argument('--image-size', type=int, default=256)
+    p.add_argument('--start-zones', nargs='+', default=[None])
+    p.add_argument('--block-limit', type=int)
+    args = p.parse_args()
+    args.output.mkdir(parents=True, exist_ok=False)
+    (args.output/'scene_config.json').write_text(DEFAULT_CONFIG.read_text())
+    (args.output/'source.py').write_text(Path(__file__).read_text())
+    records = []
+    for zone in args.start_zones:
+        for seed in args.seeds:
+            for task in args.tasks:
+                name = f'{task}_{seed:03d}_{zone or "random"}'
+                env = make_env(task, seed, args.image_size, not args.physics_only,
+                               cameras=CAMERAS, start_zone=zone)
+                c = None
+                try:
+                    c = SmoothCollector(env, task, seed, args.output, not args.physics_only, name=name)
+                    success, failure, detail = False, None, {}
+                    try:
+                        detail = c.run(args.block_limit)
+                        success = True
+                    except DemoFailure as e:
+                        failure = str(e)
+                    record = dict(name=name, task=task, seed=seed, success=success, failure=failure,
+                        detail=detail, events=c.events, spawn_layout=env.spawn_layout,
+                        frames=len(c.arrays['action']), final=env.geometry(),
+                        approach_contacts=c.approach_contacts, motion_samples=c.motion_samples,
+                        other_contacts=c.other_contacts,
+                        initial_state_hash=c.initial_hash,
+                        source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+                        video=f'{name}.mp4' if not args.physics_only else None)
+                    np.savez_compressed(args.output/f'{name}.npz', **{
+                        k: np.asarray(c.arrays[k]) for k in ('action','state','physics','phase','color')})
+                    (args.output/f'{name}.json').write_text(json.dumps(record, indent=2))
+                    records.append(record)
+                    (args.output/'summary.json').write_text(json.dumps(records, indent=2))
+                    (args.output/'grid_report.json').write_text(json.dumps(env.zone_report, indent=2))
+                    write_page(args.output, records)
+                    print(json.dumps(dict(name=name, success=success, failure=failure)), flush=True)
+                finally:
+                    if c and c.writer:
+                        c.writer.close()
+                    env.close()
+    (args.output/'COMPLETE').write_text('See summary.json; pilot only, not training data.\n')
+
+
+if __name__ == '__main__':
+    main()

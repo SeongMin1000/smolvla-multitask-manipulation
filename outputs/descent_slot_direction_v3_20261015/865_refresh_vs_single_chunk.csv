@@ -1,0 +1,3 @@
+color,refreshed_observation_signed_mm,single_chunk_signed_mm,refreshed_observation_planar_rmse_mm,single_chunk_planar_rmse_mm,single_chunk_mean_anchor_lead_seconds
+Red,-0.7373153297934276,7.873168136675997,4.535629014462056,11.512577769333555,1.5641666666666665
+Green,1.0205061834472131,8.0823842066394,3.5479691539830784,10.7544565923682,1.571212121212121

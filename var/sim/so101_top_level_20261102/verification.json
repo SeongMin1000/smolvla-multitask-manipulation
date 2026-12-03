@@ -1,0 +1,64 @@
+{
+  "camera_adjustment_deg": 0.9748367981788068,
+  "method": "Minimum camera orientation rotation aligning image-right with worldY; exact position/FOV preserved.",
+  "lines": {
+    "target_back": {
+      "before": {
+        "angle_deg": -0.16711672032395128,
+        "height_difference_px": -0.5004994624154335
+      },
+      "after": {
+        "angle_deg": 3.7952231883623365e-14,
+        "height_difference_px": 1.1368683772161603e-13
+      }
+    },
+    "target_center": {
+      "before": {
+        "angle_deg": -0.23008298869890792,
+        "height_difference_px": -0.7157444872734118
+      },
+      "after": {
+        "angle_deg": 3.653744435928457e-14,
+        "height_difference_px": 1.1368683772161603e-13
+      }
+    },
+    "target_front": {
+      "before": {
+        "angle_deg": -0.29812162584466395,
+        "height_difference_px": -0.9647350863218094
+      },
+      "after": {
+        "angle_deg": 3.512265683494578e-14,
+        "height_difference_px": 1.1368683772161603e-13
+      }
+    },
+    "paper_front": {
+      "before": {
+        "angle_deg": -0.49744328450950703,
+        "height_difference_px": -1.792249007761768
+      },
+      "after": {
+        "angle_deg": 3.1544316283845725e-14,
+        "height_difference_px": 1.1368683772161603e-13
+      }
+    },
+    "board_back": {
+      "before": {
+        "angle_deg": 0.08835998973958796,
+        "height_difference_px": 0.2230762572984304
+      },
+      "after": {
+        "angle_deg": 2.2513084752658646e-14,
+        "height_difference_px": 5.684341886080802e-14
+      }
+    }
+  },
+  "unchanged": [
+    "Top position/FOV",
+    "Wrist camera",
+    "robot state/mapping",
+    "blocks",
+    "workspace",
+    "shadow OFF"
+  ]
+}

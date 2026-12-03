@@ -1,0 +1,31 @@
+{
+  "observed": "2026-10-25T22:02:58+0900",
+  "main_arm": "seed1003_OFF",
+  "main_status": {
+    "mode": "OFF",
+    "step": 70,
+    "total": 40000,
+    "elapsed_seconds": 98.11143476003781,
+    "mean_step_seconds": 1.4015919269594763,
+    "updated": "2026-10-25T22:02:45+0900",
+    "cosine": 0.011831013993352594,
+    "dot": 0.07832770049571991,
+    "norm_t1": 1.3622191043345822,
+    "norm_t2": 4.8601138421057115,
+    "projected": 0,
+    "gradient_relative_change": 0.0
+  },
+  "preflight_controls": {
+    "steps_each": 12,
+    "same_batches_augmented_inputs_fm_noise_time_lr": true,
+    "same_initial_parameter_probes": true,
+    "on_projection_count": 4
+  },
+  "supervisor_pid": 787077,
+  "service": "smolvla-575-pcgrad-40k-seeds1003-1004-20261025.service",
+  "service_state": "active/running;Restart=no",
+  "gpu_observed_memory_used_MiB": 15017,
+  "gpu_observed_memory_free_MiB": 9234,
+  "training_results_available": false,
+  "estimated_total_remaining_hours_initial": 62.26572135517474
+}

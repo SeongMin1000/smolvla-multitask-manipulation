@@ -1,0 +1,17 @@
+{
+  "fixed_common_paper_rgb_mae": {
+    "top": {
+      "current": 37.81285715056044,
+      "shadow_only": 36.365602542199206,
+      "soft": 34.37431131892482,
+      "relief": 33.71380974186586
+    },
+    "wrist": {
+      "current": 9.885264952576478,
+      "shadow_only": 11.210489477148775,
+      "soft": 11.006469042704923,
+      "relief": 11.713268559108158
+    }
+  },
+  "interpretation": "Descriptive brightness mismatch only; not depth estimation or policy success. Candidate is not uniformly closer: wrist white-paper MAE increased."
+}

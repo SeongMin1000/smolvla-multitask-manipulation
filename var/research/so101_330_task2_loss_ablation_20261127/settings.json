@@ -1,0 +1,36 @@
+{
+  "base": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_task1_5blocks_v3_330ep_fullft_b16_150k_v1/snapshots/9c559649187e668e0039c8a1bf84ca4434ad300a",
+  "storage": "/mnt/sda1/lerobot_experiments/so101_330_task2_loss_ablation_20261127",
+  "seed": 1000,
+  "optimizer": "FP32 AdamW, lr 1e-5, betas .9/.95, eps 1e-8, wd .01, clip 10",
+  "autocast": "BF16",
+  "learning_rate_schedule": "1500 warmup, cosine to 1e-6 at 60000",
+  "normalized_with": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_task1_5blocks_v3_330ep_fullft_b16_150k_v1/snapshots/9c559649187e668e0039c8a1bf84ca4434ad300a",
+  "augmentation": false,
+  "task1_episodes": [
+    0,
+    352
+  ],
+  "task2_episodes": [
+    353,
+    574
+  ],
+  "directions": "positive = Task2 center",
+  "task1_frames": 496633,
+  "task2_frames": 436197,
+  "batch": "shared 8+8 frames, uniform within tasks; separate task means",
+  "stages": [
+    [
+      "OFF",
+      0
+    ],
+    [
+      "ON",
+      1
+    ]
+  ],
+  "planned_schedule_steps": 60000,
+  "requested_milestone": 10000,
+  "video_backend": "pyav",
+  "checkpoint_bytes_estimate_per_arm": 5100000000
+}

@@ -1,0 +1,12 @@
+{
+  "command": "compare",
+  "output": "var/custom_goal_pair/three_slot_pilot_20261123/interface_smoke",
+  "layouts": 1,
+  "offset": 0,
+  "image_size": 512,
+  "off": "/mnt/sda1/lerobot_experiments/panda_adaptive500_expertonly_150k_20261120/train/checkpoints/150000/pretrained_model",
+  "on": "/mnt/sda1/lerobot_experiments/panda_adaptive500_expertonly_150k_20261120/train/checkpoints/150000/pretrained_model",
+  "device": "cpu",
+  "horizon": 1,
+  "replan": 10
+}

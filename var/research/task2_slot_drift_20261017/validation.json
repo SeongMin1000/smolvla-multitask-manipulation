@@ -1,0 +1,138 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "input_episodes_per_model": 127,
+  "models": [
+    "865",
+    "822",
+    "initial_PCGrad",
+    "725",
+    "755_ON",
+    "755_OFF",
+    "initial_PCGrad_OFF",
+    "FP32_ON",
+    "FP32_OFF"
+  ],
+  "direction_exclusions": [
+    {
+      "model": "865",
+      "episode": 11,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "865",
+      "episode": 12,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "822",
+      "episode": 11,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "822",
+      "episode": 12,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "initial_PCGrad",
+      "episode": 11,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "initial_PCGrad",
+      "episode": 12,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "725",
+      "episode": 11,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "725",
+      "episode": 12,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "755_ON",
+      "episode": 11,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "755_ON",
+      "episode": 12,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "755_OFF",
+      "episode": 11,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "755_OFF",
+      "episode": 12,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "initial_PCGrad_OFF",
+      "episode": 11,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "initial_PCGrad_OFF",
+      "episode": 12,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "FP32_ON",
+      "episode": 11,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "FP32_ON",
+      "episode": 12,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "FP32_OFF",
+      "episode": 11,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    },
+    {
+      "model": "FP32_OFF",
+      "episode": 12,
+      "color": "Yellow",
+      "reason": "Task1 slot and Task2 release reference are within5mm; direction not reliably identifiable."
+    }
+  ],
+  "matched_prior_last15_direction_scores": true,
+  "all_refreshed_GT_phase_frames_covered_once": true,
+  "definition": "Excess slotward motion = mean last5 signed prediction error minus mean first5 signed prediction error. Positive means growing deviation toward the Task1 slot relative to the same Task2 demonstration.",
+  "limitations": [
+    "Same later Placement demos; not unseen generalization.",
+    "Predicted command FK, not measured block motion, contact or closed-loop trajectories.",
+    "First5 recorded-observation refresh never propagates predicted states; single forecast covers only the final~1.57s of descent.",
+    "Direction alone does not prove Task1 learning caused the error; signed averages can cancel.",
+    "Episode-bootstrap intervals condition on fixed checkpoints/noise/URDF/slot references; exploratory."
+  ]
+}

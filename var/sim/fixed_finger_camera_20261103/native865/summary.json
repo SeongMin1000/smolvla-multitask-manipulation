@@ -1,0 +1,113 @@
+{
+  "scope": "Only wrist camera changed. Native865 Task2 180s x3 matched seeds; synchronous35; no modified actions/GT/reset. Release proxy is not task success.",
+  "rows": [
+    {
+      "seed": 1030,
+      "wall_s": 29.625747729092836,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.566666666666666,
+          "first_release_proxy_s": 21.966666666666665,
+          "final_goal_cm": 5.680499278048595
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "seed": 1031,
+      "wall_s": 29.207429877016693,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 6.733333333333333,
+          "first_release_proxy_s": 127.0,
+          "final_goal_cm": 4.661393093559741
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    },
+    {
+      "seed": 1032,
+      "wall_s": 29.264201655983925,
+      "colors": [
+        {
+          "color": "red",
+          "first_lift_s": 7.533333333333333,
+          "first_release_proxy_s": 29.0,
+          "final_goal_cm": 3.9568056572614543
+        },
+        {
+          "color": "yellow",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 12.975417708430962
+        },
+        {
+          "color": "wood",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 10.62032451816416
+        },
+        {
+          "color": "green",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 13.609596652141228
+        },
+        {
+          "color": "blue",
+          "first_lift_s": null,
+          "first_release_proxy_s": null,
+          "final_goal_cm": 19.637997586231364
+        }
+      ]
+    }
+  ]
+}

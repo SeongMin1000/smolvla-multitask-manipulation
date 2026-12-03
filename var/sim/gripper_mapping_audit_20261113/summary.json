@@ -1,0 +1,33 @@
+{
+  "selected_episodes": [
+    0,
+    20,
+    48,
+    353,
+    372,
+    400
+  ],
+  "automatically_detected_segments": 10,
+  "episodes_with_detected_segments": [
+    20,
+    353,
+    372,
+    400
+  ],
+  "real_median_strong_to_hold_delta_native": 1.4957270622253418,
+  "real_delta_range_native": [
+    1.3532772064208984,
+    1.5669517517089844
+  ],
+  "encoder_slope_consistent": true,
+  "candidate_promoted": false,
+  "gains_tested": [
+    5,
+    10,
+    20,
+    40,
+    80
+  ],
+  "gain_only_max_static_feedback_change_native": 0.23869609832763672,
+  "conclusion": "Simple offset or testedgain alone doesnot reproduce real strong-close/weak-holdresponse. Observedforce saturation is simmechanism,not measuredrealforce. Structural compliance/backlash/servoresponse/blocksettling remain confounded. No deploymentchanges."
+}

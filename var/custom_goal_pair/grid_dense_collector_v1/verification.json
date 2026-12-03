@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "episodes": [
+    {
+      "name": "slot_000000",
+      "frames": 2281,
+      "success": true,
+      "replayed": false,
+      "max_physics_error": 0.0,
+      "max_state_error": 0.0,
+      "max_object_error": 0.0
+    },
+    {
+      "name": "stack_000000",
+      "frames": 2168,
+      "success": true,
+      "replayed": false,
+      "max_physics_error": 0.0,
+      "max_state_error": 0.0,
+      "max_object_error": 0.0
+    }
+  ],
+  "pairs": [
+    {
+      "seed": 0,
+      "common_prefix_frames": 265
+    }
+  ],
+  "accepted_count": 0
+}

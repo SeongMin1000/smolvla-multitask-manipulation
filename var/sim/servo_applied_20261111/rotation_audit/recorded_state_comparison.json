@@ -1,0 +1,32 @@
+[
+  {
+    "frame": 156,
+    "real_roll": -52.659339904785156,
+    "action_roll": -51.78022003173828,
+    "mapped_grip_axis_deviation_deg": 42.02561257395182
+  },
+  {
+    "frame": 233,
+    "real_roll": -25.230770111083984,
+    "action_roll": -23.649131774902344,
+    "mapped_grip_axis_deviation_deg": -11.258001407785741
+  },
+  {
+    "frame": 280,
+    "real_roll": -21.098901748657227,
+    "action_roll": -20.571428298950195,
+    "mapped_grip_axis_deviation_deg": -17.40175867627535
+  },
+  {
+    "frame": 296,
+    "real_roll": -21.80219841003418,
+    "action_roll": -22.681318283081055,
+    "mapped_grip_axis_deviation_deg": -18.039673963506814
+  },
+  {
+    "frame": 310,
+    "real_roll": -21.89011001586914,
+    "action_roll": -22.41758155822754,
+    "mapped_grip_axis_deviation_deg": -19.091768699531983
+  }
+]

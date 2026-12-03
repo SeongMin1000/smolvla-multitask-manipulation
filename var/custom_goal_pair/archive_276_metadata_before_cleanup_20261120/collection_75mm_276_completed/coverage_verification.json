@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "episodes": 276,
+  "tasks": {
+    "slot": {
+      "episodes": 138,
+      "every_color_zone_visits": 3,
+      "every_zone_micro_visits": 3
+    },
+    "stack": {
+      "episodes": 138,
+      "every_color_zone_visits": 3,
+      "every_zone_micro_visits": 3
+    }
+  },
+  "same_episode_source_zone_overlap": 0,
+  "minimum_initial_center_distance_mm": 94.14523787781529
+}

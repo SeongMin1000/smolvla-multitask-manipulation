@@ -1,0 +1,12 @@
+[
+  {
+    "episode": 48,
+    "saved_replay_max_state_difference": 0.0,
+    "video": "var/sim/grasp_friction_sweep_20261103/failure_videos/ep48_red_friction20_vs05_full.mp4"
+  },
+  {
+    "episode": 372,
+    "saved_replay_max_state_difference": 0.0,
+    "video": "var/sim/grasp_friction_sweep_20261103/failure_videos/ep372_red_friction20_vs05_full.mp4"
+  }
+]

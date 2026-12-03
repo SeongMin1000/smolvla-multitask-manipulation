@@ -1,0 +1,29 @@
+{
+  "model_id": "alexsuw/smolvla-libero-fewshot-seen-expert-100k",
+  "model_revision": "96b6cfc66acf1c40c1d243961f88bbf13eb9efa9",
+  "upstream_repository": "https://github.com/alexsuw/smolvla-libero-fewshot",
+  "upstream_revision": "e580f68af6e2f67c38b7ed4ef7b3044884c46338",
+  "base_model": "lerobot/smolvla_base",
+  "base_revision": "c83c3163b8ca9b7e67c509fffd9121e66cb96205",
+  "dataset": "nvidia/LIBERO_LeRobot_v3",
+  "dataset_revision": "e5907374380b8f96511957e6ba5582be52a1e179",
+  "suite": "libero_90",
+  "files": {
+    "weights.pt": {
+      "sha256": "2cd510a594a87580f7368b782ca9b37332c0e5002d807093c759e95fbfb57c88",
+      "bytes": 906874367
+    },
+    "normalization_stats.json": {
+      "sha256": "c94365b890de21d4201d0ae15cdc3811b7cbe0ed9a243f078a022aa43f2f5076",
+      "bytes": 8849
+    },
+    "base_config.json": {
+      "sha256": "650584b56c104720f7a3c91d1ec6bec9e8de8ac11e60c92ba2fa82d93eda147d",
+      "bytes": 2299
+    },
+    "dataset_info.json": {
+      "sha256": "067e8b6f82b0428a42951361cf65575388466878446bced7bd21b298061d5e5c",
+      "bytes": 4998
+    }
+  }
+}

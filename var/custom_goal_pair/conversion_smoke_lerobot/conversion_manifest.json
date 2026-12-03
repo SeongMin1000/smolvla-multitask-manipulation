@@ -1,0 +1,210 @@
+{
+  "source": "/home/eslab/lerobot/var/custom_goal_pair/conversion_smoke_raw",
+  "repo_id": "local/five_block_conversion_smoke",
+  "episodes": [
+    {
+      "episode_index": 0,
+      "source_file": "slot_ep0001_attempt01.hdf5",
+      "sha256": "e65a63cb415d3c3a32a47578a9bdc2ce94ef35a2723aa0fa979077f65bb3f4d7",
+      "frames": 2207,
+      "original_frames": 2307,
+      "task": "slot",
+      "scenario_episode": 1,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order."
+    },
+    {
+      "episode_index": 1,
+      "source_file": "slot_ep0002_attempt01.hdf5",
+      "sha256": "524e4481da0c825d93f18d17dd46b358fdd9a36bad24c77ded00919267f422d7",
+      "frames": 2159,
+      "original_frames": 2259,
+      "task": "slot",
+      "scenario_episode": 2,
+      "prompt": "Place the red, yellow, wooden, green, blue blocks in their fixed color-specific slots without overlap, in that order."
+    },
+    {
+      "episode_index": 2,
+      "source_file": "stack_ep0002_attempt01.hdf5",
+      "sha256": "e80bbb5c8ea3832831b42fabd9fb49569c2288a80b1f46825b5de20f106467a1",
+      "frames": 2154,
+      "original_frames": 2254,
+      "task": "stack",
+      "scenario_episode": 2,
+      "prompt": "Stack the red, yellow, wooden, green, blue blocks at the center of the target area, in that order from bottom to top."
+    }
+  ],
+  "camera_mapping": {
+    "observation.images.camera1": "agentview_image",
+    "observation.images.camera2": "robot0_eye_in_hand_image"
+  },
+  "fps": 20,
+  "action_semantics": "relative OSC pose6 + gripper; +1 close",
+  "trim": "only final stability_check suffix",
+  "image_encoding": "H264 CRF0 YUV444; RGB conversion may round pixels",
+  "raw_preserved": true,
+  "protocol": {
+    "generator": "CSV scripted physics expert; no learned policy; no post-reset state forcing",
+    "scenario_mode": true,
+    "fps": 20,
+    "cameras": [
+      "agentview",
+      "robot0_eye_in_hand"
+    ],
+    "image_size": 512,
+    "image_transform": "vertical flip",
+    "physics_only": false,
+    "micro_mm": 2.0,
+    "micro_camera": "agentview",
+    "seed": 20261117,
+    "state": "eef xyz + axisangle + two gripper joints",
+    "action": "relative OSC pose6 + gripper; +1 close",
+    "acceptance": "five placements in CSV order;5s stable <=2mm;final retreat>=10cm",
+    "config_sha256": "37f85085a0d7ffeb5e4a6770b8a59d312a61fee3673e41a7efa7b42b8f5da29f",
+    "csv_sha256": [
+      "140d55a623c743c3bb6030cd7e70722680a2b9372085b6a4f0f3a79ccef26e82",
+      "b20c026b076bdc6b9b20a262cd57483ace06601cc28b5cf731dfb524ae39974b"
+    ],
+    "grid_sha256": "590b4b40ab385737b6e8e3d84f72b73937900a21161c209e7402ff8e2f1ba18f",
+    "source_sha256": {
+      "collect_grid_scenarios.py": "0cb19c2c209293cc5cf67db342b9193b2c3976c841772dc4e0fefd9e8bf01cc6",
+      "scenario_layout.py": "78a108e8c12504911b06caf501bd421d9de92d1f9a70344cc5487bf4510a1c06",
+      "five_block_goal_pair.py": "ff46267191f1c406d021f7a1686d8c25687748e4b590b2c1175279c95838ef5c",
+      "collect_five_block_demos.py": "08bb3a221739c0390775ad8fe50186dbe8aee0f39fb7bd56a48eccb21de2c86c",
+      "collect_custom_goal_pair.py": "d36700ec89dd062ac19dc4ea40a001877deaabc4c87b778f052a7a4706971511",
+      "grid_zones.py": "5cc01412f9fbab712845c80b436566b85041acc569b60b859b0ca99fb9390662",
+      "grid_zone_overlay.py": "5be0424165832f2a873b5a3f136e5ab89bc15a11cb4609de25d568a4df9f4244"
+    },
+    "versions": {
+      "robosuite": "1.4.0",
+      "mujoco": "3.8.1",
+      "h5py": "3.16.0"
+    }
+  },
+  "scene_config": {
+    "name": "panda_five_block_slot_stack_v1",
+    "table_size": [
+      0.8,
+      0.8,
+      0.05
+    ],
+    "table_z": 0.8,
+    "block_size": [
+      0.04,
+      0.04,
+      0.02
+    ],
+    "target_center": [
+      -0.1,
+      0.0
+    ],
+    "target_inner_size": [
+      0.1,
+      0.2
+    ],
+    "target_border_width": 0.02,
+    "slot_size": [
+      0.048,
+      0.048
+    ],
+    "show_slot_markers": false,
+    "show_stack_marker": false,
+    "colors": {
+      "red": [
+        0.8,
+        0.04,
+        0.04,
+        1.0
+      ],
+      "yellow": [
+        0.95,
+        0.72,
+        0.04,
+        1.0
+      ],
+      "wood": [
+        0.62,
+        0.43,
+        0.25,
+        1.0
+      ],
+      "green": [
+        0.04,
+        0.42,
+        0.12,
+        1.0
+      ],
+      "blue": [
+        0.05,
+        0.1,
+        0.65,
+        1.0
+      ]
+    },
+    "order": [
+      "red",
+      "yellow",
+      "wood",
+      "green",
+      "blue"
+    ],
+    "scenario_order_mode": "fixed",
+    "slot_offsets": [
+      [
+        0.025,
+        0.07
+      ],
+      [
+        0.025,
+        0.0
+      ],
+      [
+        0.025,
+        -0.07
+      ],
+      [
+        -0.025,
+        0.04
+      ],
+      [
+        -0.025,
+        -0.04
+      ]
+    ],
+    "spawn_bounds": [
+      [
+        -0.18,
+        -0.18
+      ],
+      [
+        0.09,
+        0.18
+      ]
+    ],
+    "spawn_min_center_distance": 0,
+    "spawn_goal_clearance": 0.045,
+    "yaw_range_degrees": [
+      -15,
+      15
+    ],
+    "prompts": {
+      "slot": "place the red, yellow, wooden, green, and blue blocks in their matching slots without overlap, in that order",
+      "stack": "stack the red, yellow, wooden, green, and blue blocks at the center of the target area, in that order"
+    },
+    "spawn_mode": "grid",
+    "show_zone_overlay": false,
+    "distractor_count": 0,
+    "grid_zones": {
+      "size_factor": 2.0,
+      "camera_names": [
+        "agentview"
+      ],
+      "fov_margin_fraction": 0.02,
+      "max_offset": 0.006,
+      "min_center_distance": 0,
+      "layout": "target_border",
+      "target_clearance": 0.005,
+      "reach_sampling": "spawn_envelope",
+      "controller_validation": false
+    }
+  }
+}

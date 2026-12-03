@@ -1,0 +1,7 @@
+{
+  "575": "/home/eslab/lerobot/outputs/train/smolvla_multitask_5blocks_v3_575ep_fullft_b16_300k/checkpoints/285000/pretrained_model",
+  "865": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "755_ON": "/home/eslab/lerobot/outputs/train/smolvla_865base_rwfm755_masked575_samecolor_pcgrad_expertonly_30k/checkpoints/020000/pretrained_model",
+  "755_OFF": "/mnt/sda1/lerobot_experiments/smolvla_865base_rwfm755_masked575_samecolor_pcgrad_OFF_expertonly_20k_seed42/checkpoints/020000/pretrained_model",
+  "725_ON": "/home/eslab/lerobot/outputs/train/smolvla_865base_rwfm725_samecolor_pcgrad_expertonly_30k/checkpoints/020000/pretrained_model"
+}

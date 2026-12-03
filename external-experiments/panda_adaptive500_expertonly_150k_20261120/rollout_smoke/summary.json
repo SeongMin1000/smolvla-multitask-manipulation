@@ -1,0 +1,122 @@
+{
+  "episodes": [
+    {
+      "episode": 27,
+      "task": "slot",
+      "success": false,
+      "steps": 2,
+      "placed_order": [],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            -0.28750000000073217,
+            0.21675000000035988,
+            0.8097816794972423
+          ],
+          "yellow": [
+            -0.13553372552236362,
+            -0.21838426146230921,
+            0.8097816794972423
+          ],
+          "wood": [
+            -0.21250000000040647,
+            -0.09374999999976874,
+            0.8097816794972423
+          ],
+          "green": [
+            0.012500000000372052,
+            -0.029250000000480388,
+            0.8097816794972423
+          ],
+          "blue": [
+            0.16250000000088602,
+            -0.09175000000002846,
+            0.8097816794972423
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 0,
+      "video": "slot_027.mp4"
+    },
+    {
+      "episode": 50,
+      "task": "stack",
+      "success": false,
+      "steps": 2,
+      "placed_order": [],
+      "final_geometry": {
+        "positions": {
+          "red": [
+            0.16448864504264007,
+            -0.09353718343216967,
+            0.8097816794972423
+          ],
+          "yellow": [
+            0.010543960592476549,
+            -0.21916702498190943,
+            0.8097816794972423
+          ],
+          "wood": [
+            0.012499999999941214,
+            -0.033250000000337315,
+            0.8097816794972423
+          ],
+          "green": [
+            -0.28750000000073217,
+            0.21875000000035988,
+            0.8097816794972423
+          ],
+          "blue": [
+            -0.13553372552128629,
+            -0.21838426146248338,
+            0.8097816794972423
+          ]
+        },
+        "slot_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "stack_each": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "slot": false,
+        "stack": false
+      },
+      "clipped_components": 0,
+      "video": "stack_050.mp4"
+    }
+  ],
+  "max_steps": 2,
+  "chunk": 50,
+  "replan": 10,
+  "criterion": "all five correct goals continuously 5s, <=2mm motion, >=10cm final retreat, first goal arrivals in prescribed color order",
+  "scope": "validation layouts; not independent final test",
+  "split": "validation",
+  "rates": {
+    "slot": 0.0,
+    "stack": 0.0
+  }
+}

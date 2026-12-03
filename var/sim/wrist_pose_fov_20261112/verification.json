@@ -1,0 +1,17 @@
+{
+  "body_pos": 0.0,
+  "body_quat": 0.0,
+  "body_mass": 0.0,
+  "body_inertia": 0.0,
+  "jnt_range": 0.0,
+  "geom_pos": 0.0,
+  "geom_quat": 0.0,
+  "geom_size": 0.0,
+  "geom_friction": 0.0,
+  "pair_friction": 0.0,
+  "actuator_gainprm": 0.0,
+  "actuator_biasprm": 0.0,
+  "top_pixel_maxdiff": 0,
+  "joint_offsets_equal": true,
+  "50command_qpos_maxdiff": 0
+}

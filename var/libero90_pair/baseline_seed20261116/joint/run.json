@@ -1,0 +1,27 @@
+{
+  "mode": "joint",
+  "steps": 5000,
+  "save_every": 2500,
+  "warmup": 500,
+  "lr": 2e-05,
+  "seed": 20261116,
+  "output": "/home/eslab/lerobot/var/libero90_pair/baseline_seed20261116/joint",
+  "base": "/home/eslab/.cache/huggingface/hub/models--lerobot--smolvla_base/snapshots/d9f33c94a60fb382c90dea2164c96845bd955e28",
+  "batch_size": 16,
+  "initialization": "same public base for every run; pilot is never a parent",
+  "sampling": "uniform within each task; joint has exactly 8 A + 8 B per update",
+  "normalization": "shared training-only stats in data manifest",
+  "chunk_size": 50,
+  "n_action_steps": 10,
+  "fps": 20,
+  "precision": "FP32 master weights + BF16 autocast",
+  "full_finetuning": true,
+  "pcgrad": false,
+  "rwfm": false,
+  "image_augmentation": false,
+  "data_manifest": "/home/eslab/lerobot/var/libero90_pair/manifest.json",
+  "samples_per_task": {
+    "A": 40000,
+    "B": 40000
+  }
+}

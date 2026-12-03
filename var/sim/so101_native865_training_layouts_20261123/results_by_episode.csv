@@ -1,0 +1,21 @@
+﻿task,episode,native865_requests,native865_lift_count,native865_lifted_colors,expert_original_best,expert_original_five_second,expert_original_nominal_final,expert_minus2_best,expert_minus2_five_second,expert_minus2_nominal_final,policy865_best,policy865_five_second,policy865_nominal_final,policy865_demo_endpoint_15mm
+1,0,112,4,red yellow wood green,4,4,4,4,4,4,2,2,1,1
+1,39,121,4,red yellow wood green,4,4,4,4,4,4,2,2,2,0
+1,78,108,3,red yellow wood,4,4,4,4,4,4,2,2,1,0
+1,117,119,5,red yellow wood green blue,5,5,5,5,5,5,3,3,2,1
+1,156,125,0,,3,3,3,3,3,3,0,0,0,0
+1,196,118,3,red yellow wood,4,4,4,4,4,4,2,2,0,1
+1,235,114,3,red yellow wood,3,3,3,3,3,3,2,2,2,2
+1,274,119,3,red yellow wood,2,2,2,2,2,2,2,2,2,1
+1,313,113,4,red yellow wood blue,0,0,0,1,1,1,2,2,2,1
+1,352,117,5,red yellow wood green blue,5,5,5,5,5,5,4,4,4,1
+2,353,111,2,red yellow,5,5,,5,5,,2,2,,
+2,378,118,3,red yellow wood,0,0,,0,0,,2,2,,
+2,402,111,3,red yellow wood,5,5,,5,5,,1,1,,
+2,427,113,2,red yellow,3,3,,3,3,,1,1,,
+2,451,120,4,red yellow wood green,5,5,,0,0,,3,3,,
+2,476,106,3,red yellow wood,0,0,,0,0,,2,2,,
+2,500,90,1,red,2,2,,2,2,,0,0,,
+2,525,105,4,red yellow wood green,4,4,,4,4,,3,3,,
+2,549,117,3,red yellow blue,1,1,,1,1,,2,2,,
+2,574,110,4,red yellow wood green,0,0,,0,0,,3,3,,

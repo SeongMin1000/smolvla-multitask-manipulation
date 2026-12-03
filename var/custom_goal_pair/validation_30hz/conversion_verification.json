@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "episodes": [
+    {
+      "episode": 0,
+      "source_file": "slot_ep0001_attempt001.hdf5",
+      "frames": 3550,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 3550,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36239531360321764
+        },
+        "observation.images.camera2": {
+          "frames": 3550,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34236070444886113
+        }
+      }
+    }
+  ],
+  "total_frames": 3550,
+  "chunk_size": 50,
+  "fps": 30,
+  "checked_loader_samples": 5,
+  "full_numeric_and_video_check": true,
+  "task_and_boundary_padding_pass": true,
+  "stats_pass": true,
+  "stats_float64_reference_difference": {
+    "action": {
+      "mean": 9.471013533548026e-09,
+      "std": 7.142253360958861e-08
+    },
+    "observation.state": {
+      "mean": 4.0048276872539645e-06,
+      "std": 0.0004150416815562538
+    }
+  },
+  "smolvla_preprocessor_pass": true,
+  "processed_shapes": {
+    "action": [
+      2,
+      50,
+      7
+    ],
+    "action_is_pad": [
+      2,
+      50
+    ],
+    "index": [
+      2
+    ],
+    "task_index": [
+      2
+    ],
+    "episode_index": [
+      2
+    ],
+    "timestamp": [
+      2
+    ],
+    "observation.images.camera1": [
+      2,
+      3,
+      512,
+      512
+    ],
+    "observation.images.camera2": [
+      2,
+      3,
+      512,
+      512
+    ],
+    "observation.state": [
+      2,
+      8
+    ],
+    "observation.language.tokens": [
+      2,
+      27
+    ],
+    "observation.language.attention_mask": [
+      2,
+      27
+    ]
+  },
+  "model_training_performed": false,
+  "upload_performed": false
+}

@@ -1,0 +1,185 @@
+[
+  {
+    "name": "slot_000000",
+    "task": "slot",
+    "seed": 0,
+    "prompt": "place the red, yellow, wooden, green, and blue blocks in their matching slots without overlap, in that order",
+    "success": true,
+    "failure": null,
+    "last_color": "blue",
+    "last_phase": "stability_check",
+    "frames": 2349,
+    "train_end_exclusive": 2249,
+    "events": [
+      {
+        "color": "red",
+        "event": "lift",
+        "frame": 307
+      },
+      {
+        "color": "red",
+        "event": "placed",
+        "frame": 544
+      },
+      {
+        "color": "yellow",
+        "event": "lift",
+        "frame": 751
+      },
+      {
+        "color": "yellow",
+        "event": "placed",
+        "frame": 963
+      },
+      {
+        "color": "wood",
+        "event": "lift",
+        "frame": 1191
+      },
+      {
+        "color": "wood",
+        "event": "placed",
+        "frame": 1433
+      },
+      {
+        "color": "green",
+        "event": "lift",
+        "frame": 1627
+      },
+      {
+        "color": "green",
+        "event": "placed",
+        "frame": 1821
+      },
+      {
+        "color": "blue",
+        "event": "lift",
+        "frame": 2038
+      },
+      {
+        "color": "blue",
+        "event": "placed",
+        "frame": 2249
+      }
+    ],
+    "final": {
+      "positions": {
+        "red": [
+          -0.12687511401857604,
+          -0.06957353427258005,
+          0.8098922445797833
+        ],
+        "yellow": [
+          -0.12722806721286758,
+          0.0009805151021266623,
+          0.8098922445797833
+        ],
+        "wood": [
+          -0.1270131172841673,
+          0.07065874143647564,
+          0.8098922445797833
+        ],
+        "green": [
+          -0.07575519690266683,
+          -0.03959953413435421,
+          0.8098922445797833
+        ],
+        "blue": [
+          -0.07628435701228077,
+          0.04039450206807148,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stack_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": true,
+      "stack": false
+    },
+    "stability": {
+      "stable_seconds": 5,
+      "max_block_motion_mm": 0.0,
+      "retreat_mm": 210.02278870667067
+    },
+    "initial_state_hash": "6d869deccbf26e5e1e499df07aecb5567aec2d612f7495d0a87326d2f65d616e",
+    "initial_image_hash": null,
+    "prefix_end": 307,
+    "start_zone": null,
+    "target_block": null,
+    "spawn_layout": {
+      "red": {
+        "zone_id": "Z02",
+        "xy": [
+          -0.18596713799795822,
+          0.24428885131905081
+        ],
+        "yaw": 0.16538053420640528,
+        "extent": [
+          0.02301966930625437,
+          0.02301966930625437
+        ]
+      },
+      "yellow": {
+        "zone_id": "Z09",
+        "xy": [
+          0.06275586535715932,
+          0.1561078674472307
+        ],
+        "yaw": -0.24421402169144382,
+        "extent": [
+          0.02424242824716552,
+          0.02424242824716552
+        ]
+      },
+      "wood": {
+        "zone_id": "Z11",
+        "xy": [
+          0.14049753464298909,
+          -0.0024034573135513827
+        ],
+        "yaw": 0.19016003906551027,
+        "extent": [
+          0.02341980098675823,
+          0.02341980098675823
+        ]
+      },
+      "green": {
+        "zone_id": "Z07",
+        "xy": [
+          0.05433983605374555,
+          -0.004508600682005233
+        ],
+        "yaw": -0.040480876319008145,
+        "extent": [
+          0.02079301164846235,
+          0.02079301164846235
+        ]
+      },
+      "blue": {
+        "zone_id": "Z04",
+        "xy": [
+          -0.09823372586110901,
+          0.24138462133777505
+        ],
+        "yaw": 0.08933873462076122,
+        "extent": [
+          0.02170463778726293,
+          0.02170463778726293
+        ]
+      }
+    },
+    "video": null,
+    "file": "slot_000000.hdf5"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "variables": "Shared first5joint offset delta and shared wrist local camera delta, retaining per-session mount baseline. No block pose/size,Top camera,friction,color,gain changes.",
+  "fit": "8 historical poses,4 mid-release check only; constrained by CAD floor and block penetration. No policy feedback.",
+  "limitation": "Masks approximate. Joint and camera fits coupled, not unique physical calibration. No visual meshes warped or real frame pasted."
+}

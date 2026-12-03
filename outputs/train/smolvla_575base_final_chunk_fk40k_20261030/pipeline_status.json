@@ -1,0 +1,8 @@
+{
+  "state": "failed",
+  "completed": [
+    "ON"
+  ],
+  "error": "RuntimeError('HistoricalOFF/newON controls differ: input_fingerprint')",
+  "updated": "2026-10-31T14:28:55+0900"
+}

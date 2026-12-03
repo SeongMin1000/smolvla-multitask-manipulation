@@ -1,0 +1,174 @@
+{
+  "mode": "evaluate_only",
+  "image": "/home/eslab/lerobot/var/sim/so101_rebuild_20261030/clean_ep353_f0_top.png",
+  "input_config": "/home/eslab/lerobot/var/sim/top_forward5mm_down03_20261102_235130/config.json",
+  "camera": {
+    "position": [
+      0.5733492416014958,
+      -0.013952133816253277,
+      0.5542263722690006
+    ],
+    "xyaxes": [
+      0.007191320110716992,
+      0.9998996052526011,
+      0.012209190421894528,
+      -0.8588395516649036,
+      -7.79105971068228e-05,
+      0.5122446860885593
+    ],
+    "fovy": 45.31722385823955,
+    "focal_px": 574.9046095745439,
+    "principal_point": [
+      320.0,
+      240.0
+    ],
+    "opencv_rvec": [
+      1.9167119416918121,
+      1.9093907058908757,
+      -0.5136098559781299
+    ],
+    "opencv_tvec": [
+      0.003060939847842016,
+      -0.2085144045004292,
+      0.7698072878094706
+    ]
+  },
+  "points": [
+    {
+      "label": "target_rear_left",
+      "xyz_m": [
+        0.20763528778157825,
+        -0.1252686426017843,
+        0
+      ],
+      "use_for_fit": false,
+      "target_edge": "outer",
+      "pixel": [
+        215,
+        210
+      ],
+      "predicted_pixel": [
+        215.12781685053685,
+        213.76172895160568
+      ],
+      "delta_sim_minus_real_px": [
+        0.12781685053684555,
+        3.7617289516056758
+      ],
+      "error_px": 3.763899819685627,
+      "before_pixel": [
+        215.12781685053685,
+        213.76172895160568
+      ],
+      "after_pixel": [
+        215.12781685053685,
+        213.76172895160568
+      ],
+      "before_error_px": 3.763899819685627,
+      "after_error_px": 3.763899819685627
+    },
+    {
+      "label": "target_rear_right",
+      "xyz_m": [
+        0.20763528778157825,
+        0.11473135739821572,
+        0
+      ],
+      "use_for_fit": false,
+      "target_edge": "outer",
+      "pixel": [
+        421,
+        210
+      ],
+      "predicted_pixel": [
+        423.10157570616025,
+        213.91205226185974
+      ],
+      "delta_sim_minus_real_px": [
+        2.101575706160247,
+        3.912052261859742
+      ],
+      "error_px": 4.440807736014347,
+      "before_pixel": [
+        423.10157570616025,
+        213.91205226185974
+      ],
+      "after_pixel": [
+        423.10157570616025,
+        213.91205226185974
+      ],
+      "before_error_px": 4.440807736014347,
+      "after_error_px": 4.440807736014347
+    },
+    {
+      "label": "target_front_right",
+      "xyz_m": [
+        0.34763528778157826,
+        0.11473135739821572,
+        0
+      ],
+      "use_for_fit": false,
+      "target_edge": "outer",
+      "pixel": [
+        206,
+        318
+      ],
+      "predicted_pixel": [
+        436.53644154739,
+        327.25401396110396
+      ],
+      "delta_sim_minus_real_px": [
+        230.53644154738998,
+        9.254013961103965
+      ],
+      "error_px": 230.72210049261744,
+      "before_pixel": [
+        436.53644154739,
+        327.25401396110396
+      ],
+      "after_pixel": [
+        436.53644154739,
+        327.25401396110396
+      ],
+      "before_error_px": 230.72210049261744,
+      "after_error_px": 230.72210049261744
+    },
+    {
+      "label": "target_front_left",
+      "xyz_m": [
+        0.34763528778157826,
+        -0.1252686426017843,
+        0
+      ],
+      "use_for_fit": false,
+      "target_edge": "outer",
+      "pixel": [
+        433,
+        318
+      ],
+      "predicted_pixel": [
+        203.3624400421474,
+        327.73873251218714
+      ],
+      "delta_sim_minus_real_px": [
+        -229.6375599578526,
+        9.738732512187141
+      ],
+      "error_px": 229.84397284753908,
+      "before_pixel": [
+        203.3624400421474,
+        327.73873251218714
+      ],
+      "after_pixel": [
+        203.3624400421474,
+        327.73873251218714
+      ],
+      "before_error_px": 229.84397284753908,
+      "after_error_px": 229.84397284753908
+    }
+  ],
+  "mean_error_px": 117.19269522396412,
+  "max_error_px": 230.72210049261744,
+  "rms_point_error_px": 162.86100456007466,
+  "limitations": "Pixel comparison only; assumes correct point identities/XYZ. No camera fitting."
+}

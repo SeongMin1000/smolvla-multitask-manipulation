@@ -1,0 +1,82 @@
+[
+  {
+    "episode": 353,
+    "frame": 311,
+    "constant_vs_baseline_allpixel_mae": 0.06064344618055555,
+    "overlap_mae": {
+      "baseline": 28.477798969715334,
+      "constant": 28.53929519972906,
+      "surface": 17.52199307201892
+    }
+  },
+  {
+    "episode": 353,
+    "frame": 326,
+    "constant_vs_baseline_allpixel_mae": 0.06064344618055555,
+    "overlap_mae": {
+      "baseline": 29.419288753480064,
+      "constant": 29.472559285134796,
+      "surface": 17.66858690386557
+    }
+  },
+  {
+    "episode": 353,
+    "frame": 341,
+    "constant_vs_baseline_allpixel_mae": 0.06290473090277778,
+    "overlap_mae": {
+      "baseline": 29.420443868648494,
+      "constant": 29.456859071995893,
+      "surface": 17.692851765612144
+    }
+  },
+  {
+    "episode": 353,
+    "frame": 356,
+    "constant_vs_baseline_allpixel_mae": 0.07328450520833334,
+    "overlap_mae": {
+      "baseline": 34.13242494467774,
+      "constant": 34.25485412927695,
+      "surface": 21.99098000267173
+    }
+  },
+  {
+    "episode": 372,
+    "frame": 339,
+    "constant_vs_baseline_allpixel_mae": 0.056034071180555554,
+    "overlap_mae": {
+      "baseline": 27.54390914086829,
+      "constant": 27.528356841912437,
+      "surface": 18.35301337241253
+    }
+  },
+  {
+    "episode": 372,
+    "frame": 354,
+    "constant_vs_baseline_allpixel_mae": 0.056034071180555554,
+    "overlap_mae": {
+      "baseline": 29.645428495749957,
+      "constant": 29.629698523923043,
+      "surface": 18.446760095355053
+    }
+  },
+  {
+    "episode": 372,
+    "frame": 369,
+    "constant_vs_baseline_allpixel_mae": 0.053515625,
+    "overlap_mae": {
+      "baseline": 29.779598877289146,
+      "constant": 29.75257688585973,
+      "surface": 18.499972953967653
+    }
+  },
+  {
+    "episode": 372,
+    "frame": 384,
+    "constant_vs_baseline_allpixel_mae": 0.06793728298611111,
+    "overlap_mae": {
+      "baseline": 31.737291979617684,
+      "constant": 31.813325086153576,
+      "surface": 19.828405643427292
+    }
+  }
+]

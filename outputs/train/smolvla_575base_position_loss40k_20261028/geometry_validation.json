@@ -1,0 +1,5 @@
+{
+  "numpy_fk_max_error_m": 1.1102230246251565e-16,
+  "finite_difference_max_gradient_error_m_per_degree": 5.738643067687565e-13,
+  "gripper_has_zero_position_gradient": true
+}

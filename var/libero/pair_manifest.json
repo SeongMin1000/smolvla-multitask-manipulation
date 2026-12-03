@@ -1,0 +1,225 @@
+{
+  "repo": "HuggingFaceVLA/libero",
+  "revision": "86958911c0f959db2bbbdb107eb3e17c5f9c798e",
+  "tasks": [
+    {
+      "task": "put the bowl on the plate",
+      "episodes": [
+        379,
+        422,
+        426,
+        431,
+        433,
+        447,
+        448,
+        451,
+        459,
+        466,
+        481,
+        483,
+        488,
+        507,
+        511,
+        513,
+        522,
+        532,
+        537,
+        549,
+        551,
+        563,
+        568,
+        582,
+        607,
+        615,
+        620,
+        621,
+        626,
+        634,
+        639,
+        642,
+        646,
+        653,
+        655,
+        670,
+        679,
+        708,
+        716,
+        718,
+        726,
+        727,
+        749,
+        750,
+        768,
+        770,
+        801,
+        803,
+        806
+      ],
+      "frames": 4563,
+      "files": [
+        "data/chunk-000/file-025.parquet",
+        "data/chunk-000/file-026.parquet",
+        "data/chunk-000/file-027.parquet",
+        "data/chunk-000/file-028.parquet",
+        "data/chunk-000/file-029.parquet",
+        "data/chunk-000/file-030.parquet",
+        "data/chunk-000/file-031.parquet",
+        "data/chunk-000/file-032.parquet",
+        "data/chunk-000/file-033.parquet",
+        "data/chunk-000/file-034.parquet",
+        "data/chunk-000/file-035.parquet",
+        "data/chunk-000/file-036.parquet",
+        "data/chunk-000/file-037.parquet"
+      ]
+    },
+    {
+      "task": "put the bowl on the stove",
+      "episodes": [
+        392,
+        394,
+        395,
+        401,
+        415,
+        424,
+        445,
+        455,
+        495,
+        500,
+        524,
+        530,
+        544,
+        545,
+        550,
+        557,
+        558,
+        565,
+        580,
+        598,
+        604,
+        612,
+        616,
+        618,
+        629,
+        637,
+        641,
+        643,
+        649,
+        673,
+        676,
+        688,
+        691,
+        692,
+        704,
+        707,
+        721,
+        740,
+        741,
+        747,
+        751,
+        763,
+        764,
+        786,
+        789,
+        796,
+        804,
+        805
+      ],
+      "frames": 4854,
+      "files": [
+        "data/chunk-000/file-025.parquet",
+        "data/chunk-000/file-026.parquet",
+        "data/chunk-000/file-027.parquet",
+        "data/chunk-000/file-028.parquet",
+        "data/chunk-000/file-029.parquet",
+        "data/chunk-000/file-030.parquet",
+        "data/chunk-000/file-031.parquet",
+        "data/chunk-000/file-032.parquet",
+        "data/chunk-000/file-033.parquet",
+        "data/chunk-000/file-034.parquet",
+        "data/chunk-000/file-035.parquet",
+        "data/chunk-000/file-036.parquet",
+        "data/chunk-000/file-037.parquet"
+      ]
+    }
+  ],
+  "metadata_file_mapping_verified": false,
+  "metadata_file_mapping_issue": "Published meta data/file_index does not match physical parquet episode ranges.",
+  "smoke_files": [
+    "data/chunk-000/file-146.parquet",
+    "data/chunk-000/file-148.parquet"
+  ],
+  "smoke_episodes": [
+    379,
+    392
+  ],
+  "checked_file_ranges": {
+    "data/chunk-000/file-188.parquet": [
+      654,
+      661
+    ],
+    "data/chunk-000/file-094.parquet": [
+      241,
+      242
+    ],
+    "data/chunk-000/file-141.parquet": [
+      363,
+      365
+    ],
+    "data/chunk-000/file-165.parquet": [
+      498,
+      503
+    ],
+    "data/chunk-000/file-153.parquet": [
+      416,
+      422
+    ],
+    "data/chunk-000/file-147.parquet": [
+      382,
+      386
+    ],
+    "data/chunk-000/file-144.parquet": [
+      373,
+      375
+    ],
+    "data/chunk-000/file-146.parquet": [
+      378,
+      381
+    ],
+    "data/chunk-000/file-145.parquet": [
+      376,
+      377
+    ],
+    "data/chunk-000/file-150.parquet": [
+      400,
+      405
+    ],
+    "data/chunk-000/file-149.parquet": [
+      393,
+      399
+    ],
+    "data/chunk-000/file-148.parquet": [
+      387,
+      392
+    ]
+  },
+  "metadata_referenced_files": [
+    "data/chunk-000/file-025.parquet",
+    "data/chunk-000/file-026.parquet",
+    "data/chunk-000/file-027.parquet",
+    "data/chunk-000/file-028.parquet",
+    "data/chunk-000/file-029.parquet",
+    "data/chunk-000/file-030.parquet",
+    "data/chunk-000/file-031.parquet",
+    "data/chunk-000/file-032.parquet",
+    "data/chunk-000/file-033.parquet",
+    "data/chunk-000/file-034.parquet",
+    "data/chunk-000/file-035.parquet",
+    "data/chunk-000/file-036.parquet",
+    "data/chunk-000/file-037.parquet"
+  ],
+  "verified_smoke_files": [
+    "data/chunk-000/file-146.parquet",
+    "data/chunk-000/file-148.parquet"
+  ],
+  "download_scope": "Two verified example episodes; full 97-episode pair not yet resolved/downloaded"
+}

@@ -1,0 +1,12 @@
+{
+  "all_cases_complete": true,
+  "cases": 36,
+  "horizon_rows": 64910,
+  "replay_rows": 77592,
+  "input_hashes_unchanged": true,
+  "common50_effective_horizon_exact": true,
+  "queue_blend_stale_threshold_synthetic_tests": true,
+  "actual_merger_and_predicate_executed": true,
+  "complete_replay_fraction": 1.0,
+  "no_hardware_or_training": true
+}

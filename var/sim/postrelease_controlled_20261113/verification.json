@@ -1,0 +1,99 @@
+{
+  "video_checks": [
+    {
+      "video": "ep353_expert.mp4",
+      "duration": "20.000000",
+      "streams": [
+        {
+          "width": 1280,
+          "height": 480,
+          "nb_frames": "200"
+        }
+      ]
+    },
+    {
+      "video": "ep353_current.mp4",
+      "duration": "20.000000",
+      "streams": [
+        {
+          "width": 1280,
+          "height": 480,
+          "nb_frames": "200"
+        }
+      ]
+    },
+    {
+      "video": "ep353_raw_wrist.mp4",
+      "duration": "20.000000",
+      "streams": [
+        {
+          "width": 1280,
+          "height": 480,
+          "nb_frames": "200"
+        }
+      ]
+    },
+    {
+      "video": "ep353_previous_camera.mp4",
+      "duration": "20.000000",
+      "streams": [
+        {
+          "width": 1280,
+          "height": 480,
+          "nb_frames": "200"
+        }
+      ]
+    },
+    {
+      "video": "ep372_expert.mp4",
+      "duration": "20.000000",
+      "streams": [
+        {
+          "width": 1280,
+          "height": 480,
+          "nb_frames": "200"
+        }
+      ]
+    },
+    {
+      "video": "ep372_current.mp4",
+      "duration": "20.000000",
+      "streams": [
+        {
+          "width": 1280,
+          "height": 480,
+          "nb_frames": "200"
+        }
+      ]
+    },
+    {
+      "video": "ep372_raw_wrist.mp4",
+      "duration": "20.000000",
+      "streams": [
+        {
+          "width": 1280,
+          "height": 480,
+          "nb_frames": "200"
+        }
+      ]
+    },
+    {
+      "video": "ep372_previous_camera.mp4",
+      "duration": "20.000000",
+      "streams": [
+        {
+          "width": 1280,
+          "height": 480,
+          "nb_frames": "200"
+        }
+      ]
+    }
+  ],
+  "git_commit": "ba3cb1be6c7d4e07550f72530629a116311224c8",
+  "source_hashes": {
+    "var/sim/postrelease_controlled_20261113/scripts/run.py": "b164caf7c6d1f9b52320aa24af607027daab162f62e7671aa05e40969c0e8a56",
+    "src/lerobot/grad_project/simulation/environment.py": "b5717620fe994eccc2f3b803298a98aba813f34d037135815532302270a5e715",
+    "src/lerobot/grad_project/simulation/async_policy.py": "e869057631311ac65f652dfe5ed69c0b5033c675b8a44cd07efdf67d07db2d46",
+    "src/lerobot/grad_project/simulation/live_policy.py": "b234b222a4f093e979a59986fbd95e183897eeb602458a0ed85d1b27d8511744"
+  }
+}

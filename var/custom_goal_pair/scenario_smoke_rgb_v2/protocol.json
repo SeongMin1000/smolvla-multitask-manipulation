@@ -1,0 +1,38 @@
+{
+  "generator": "CSV scripted physics expert; no learned policy; no post-reset state forcing",
+  "scenario_mode": true,
+  "fps": 20,
+  "cameras": [
+    "agentview",
+    "robot0_eye_in_hand"
+  ],
+  "image_size": 512,
+  "image_transform": "vertical flip",
+  "physics_only": false,
+  "micro_mm": 2.0,
+  "micro_camera": "agentview",
+  "seed": 20261117,
+  "state": "eef xyz + axisangle + two gripper joints",
+  "action": "relative OSC pose6 + gripper; +1 close",
+  "acceptance": "five placements in CSV order;5s stable <=2mm;final retreat>=10cm",
+  "config_sha256": "dd0fe65103c078342877a499b0894917e37e74af2c6c1f3439c656a5b8302633",
+  "csv_sha256": [
+    "bb7af70926778a2c4ac8ab37dfd678af2821703cfa33cfc63ad12a18cf02fd05",
+    "178fbb06977b4cb014030da8a2ba33dda15f7f6125d87bcc7db306c4b2a28a8b"
+  ],
+  "grid_sha256": "aa1e87543ce642eda314e997cddc6e592bc1159412ff148f4d271a189da996bd",
+  "source_sha256": {
+    "collect_grid_scenarios.py": "0cb19c2c209293cc5cf67db342b9193b2c3976c841772dc4e0fefd9e8bf01cc6",
+    "scenario_layout.py": "06e628d9417e8eee1316582de435498b36888e46259567aeed183fed1ca862f1",
+    "five_block_goal_pair.py": "9cb47379c12f5309e26186239c1df72e9363d5eb637b290f7c11a11dae647cd1",
+    "collect_five_block_demos.py": "08bb3a221739c0390775ad8fe50186dbe8aee0f39fb7bd56a48eccb21de2c86c",
+    "collect_custom_goal_pair.py": "d36700ec89dd062ac19dc4ea40a001877deaabc4c87b778f052a7a4706971511",
+    "grid_zones.py": "5cc01412f9fbab712845c80b436566b85041acc569b60b859b0ca99fb9390662",
+    "grid_zone_overlay.py": "5be0424165832f2a873b5a3f136e5ab89bc15a11cb4609de25d568a4df9f4244"
+  },
+  "versions": {
+    "robosuite": "1.4.0",
+    "mujoco": "3.8.1",
+    "h5py": "3.16.0"
+  }
+}

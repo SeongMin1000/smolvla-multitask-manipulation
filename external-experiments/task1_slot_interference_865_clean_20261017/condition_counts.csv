@@ -1,0 +1,9 @@
+lr,protocol,tolerance_mm,conditions,T1_only_worsens_slot_bias,MIX_worsens_slot_bias,PCGrad_better_than_MIX,PCGrad_worse_than_MIX,PCGrad_better_bias_and_planar_not_worse,T1_and_MIX_harm_conditions,PCGrad_improves_when_T1_and_MIX_harm,PCGrad_restores_baseline_when_T1_and_MIX_harm
+1e-07,full_descent_refresh,0.0001,10,8,8,0,4,0,7,0,0
+1e-07,full_descent_refresh,0.1,10,0,0,0,0,0,0,0,0
+1e-07,release_chunk,0.0001,10,7,8,0,5,0,6,0,0
+1e-07,release_chunk,0.1,10,0,0,0,0,0,0,0,0
+2e-06,full_descent_refresh,0.0001,30,21,17,7,5,3,15,3,0
+2e-06,full_descent_refresh,0.1,30,13,15,0,1,0,11,0,0
+2e-06,release_chunk,0.0001,30,22,17,5,7,1,15,0,0
+2e-06,release_chunk,0.1,30,16,17,0,1,0,12,0,0

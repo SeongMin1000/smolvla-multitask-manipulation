@@ -1,0 +1,16 @@
+{
+  "unchanged": {
+    "body_pos": true,
+    "body_quat": true,
+    "body_mass": true,
+    "body_inertia": true,
+    "jnt_range": true,
+    "geom_size": true,
+    "geom_friction": true,
+    "pair_friction": true,
+    "actuator_gainprm": true,
+    "actuator_biasprm": true
+  },
+  "changed": "camera pose/FOV; wrist_flex and wrist_roll offset mapping in config only",
+  "native_roundtrip": "8 recorded states, error <1e-4 verified during render generation"
+}

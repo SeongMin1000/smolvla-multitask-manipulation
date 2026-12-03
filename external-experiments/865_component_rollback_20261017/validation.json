@@ -1,0 +1,14 @@
+{
+  "source_checkpoints_unchanged": true,
+  "partition_exactly_covers500_tensors": true,
+  "every_candidate_expected_and_untouched_weights_checked_exactly": true,
+  "parameters_restored_after_every_candidate": true,
+  "baseline_max_difference_deg": 0.0,
+  "restored_max_difference_deg": 0.0,
+  "parent_value_rounding_elements": 0,
+  "all_forecasts_finite": true,
+  "all_dense_frames_covered_once": true,
+  "fixed865_config_processors_and_dtypes": true,
+  "cases": 16,
+  "no_optimization": true
+}

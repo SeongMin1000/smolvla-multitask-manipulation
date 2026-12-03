@@ -1,0 +1,9 @@
+{
+  "max_tcp_rise_cm": 4.837505864993925,
+  "yellow_max_lift_cm": -0.016120156801461595,
+  "yellow_min_distance_cm": 28.959362673823684,
+  "seed": 1030,
+  "seconds": 40,
+  "model": "/home/eslab/.cache/huggingface/hub/models--eslab1234--smolvla_multitask_5blocks_v3_865ep_trimmed_from575_285k_fullft_lr1e5_150k/snapshots/eb236b515e2cc0e1e8d479d455aa733ec9eaaca9",
+  "visual_mount_note": "Approximate local mount on gripper, not physically measured; optical camera pose unchanged"
+}

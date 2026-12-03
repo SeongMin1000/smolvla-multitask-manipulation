@@ -1,0 +1,22 @@
+{
+  "paper": {
+    "mask": [
+      [
+        true,
+        true,
+        false
+      ]
+    ],
+    "retained_score_energy": 0.9888889193534851
+  },
+  "upstream": {
+    "mask": [
+      [
+        true,
+        false,
+        false
+      ]
+    ],
+    "retained_score_energy": 0.7111111283302307
+  }
+}

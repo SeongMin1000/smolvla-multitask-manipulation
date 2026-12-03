@@ -1,0 +1,28 @@
+{
+  "models": [
+    "865",
+    "755_ON",
+    "755_OFF"
+  ],
+  "segments": 1237,
+  "contexts_per_model": 21273,
+  "total_contexts": 63819,
+  "all_selected_phase_frames_scored_once_per_model": true,
+  "all_predictions_finite": true,
+  "transport_excluded": true,
+  "task1_excluded": true,
+  "training_seed_count": 1,
+  "held_out": false,
+  "closed_loop": false,
+  "cartesian_position_evaluation": false,
+  "training_controls": {
+    "same_step_sequence": true,
+    "same_color_sequence": true,
+    "same_hil_cadence": true,
+    "same_learning_rates": true,
+    "on_conflict_count": 5046,
+    "off_projection": false,
+    "off_cosine_log_is_placeholder": true
+  },
+  "statistics_sha256": "67c20f42ca39ba1091281ad6f61f022e5dbe08fe7e8092dee539acd5d3430a8b"
+}

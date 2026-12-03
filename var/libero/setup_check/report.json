@@ -1,0 +1,130 @@
+{
+  "purpose": "Environment integration only; no learned policy, no grasp/success evaluation",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "versions": {
+    "hf-libero": "0.1.4",
+    "mujoco": "3.8.1",
+    "robosuite": "1.4.0",
+    "torch": "2.7.1+cu126"
+  },
+  "config": {
+    "assets": "/home/eslab/.cache/libero/assets",
+    "benchmark_root": "/home/eslab/miniconda3/envs/flowvla/lib/python3.12/site-packages/libero/libero",
+    "bddl_files": "/home/eslab/miniconda3/envs/flowvla/lib/python3.12/site-packages/libero/libero/bddl_files",
+    "init_states": "/home/eslab/miniconda3/envs/flowvla/lib/python3.12/site-packages/libero/libero/init_files",
+    "datasets": "/home/eslab/lerobot/var/libero/public_dataset"
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "name": "put_the_bowl_on_the_stove",
+      "language": "put the bowl on the stove",
+      "resets": [
+        {
+          "init_state_index": 0,
+          "steps": 40,
+          "max_eef_displacement_m": 0.023699324746781467,
+          "cameras": {
+            "image": {
+              "shape": [
+                256,
+                256,
+                3
+              ],
+              "std": 53.14068480899786
+            },
+            "image2": {
+              "shape": [
+                256,
+                256,
+                3
+              ],
+              "std": 63.659260511604856
+            }
+          },
+          "video": "put_the_bowl_on_the_stove_init0.mp4"
+        },
+        {
+          "init_state_index": 1,
+          "steps": 40,
+          "max_eef_displacement_m": 0.02359422289305203,
+          "cameras": {
+            "image": {
+              "shape": [
+                256,
+                256,
+                3
+              ],
+              "std": 53.13076744041344
+            },
+            "image2": {
+              "shape": [
+                256,
+                256,
+                3
+              ],
+              "std": 63.6303118040885
+            }
+          },
+          "video": "put_the_bowl_on_the_stove_init1.mp4"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "put_the_bowl_on_the_plate",
+      "language": "put the bowl on the plate",
+      "resets": [
+        {
+          "init_state_index": 0,
+          "steps": 40,
+          "max_eef_displacement_m": 0.024073226714249555,
+          "cameras": {
+            "image": {
+              "shape": [
+                256,
+                256,
+                3
+              ],
+              "std": 53.108384822752846
+            },
+            "image2": {
+              "shape": [
+                256,
+                256,
+                3
+              ],
+              "std": 63.66739799778673
+            }
+          },
+          "video": "put_the_bowl_on_the_plate_init0.mp4"
+        },
+        {
+          "init_state_index": 1,
+          "steps": 40,
+          "max_eef_displacement_m": 0.025615933762598502,
+          "cameras": {
+            "image": {
+              "shape": [
+                256,
+                256,
+                3
+              ],
+              "std": 53.05887956041304
+            },
+            "image2": {
+              "shape": [
+                256,
+                256,
+                3
+              ],
+              "std": 64.4704285877839
+            }
+          },
+          "video": "put_the_bowl_on_the_plate_init1.mp4"
+        }
+      ]
+    }
+  ],
+  "status": "passed"
+}

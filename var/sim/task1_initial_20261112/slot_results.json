@@ -1,0 +1,796 @@
+[
+  {
+    "episode": 353,
+    "rows": [
+      {
+        "color": "red",
+        "lift_time_s": 5.133333333333334,
+        "first_stable_release": {
+          "time_s": 10.4,
+          "position_m": [
+            0.2744885107910672,
+            0.04038879450815432,
+            0.009938798431985378
+          ],
+          "center_in_own_slot": true,
+          "entire_footprint_in_target": true,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 2.910808048773762,
+          "target_center_distance_cm": 4.591465274880598,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 35.82216022185718,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.292895358394646,
+              0.06186408173088142
+            ],
+            [
+              0.292895358394646,
+              0.06186408173088142
+            ],
+            [
+              0.2959637980137943,
+              0.02198194690457553
+            ],
+            [
+              0.2959637980137943,
+              0.02198194690457553
+            ],
+            [
+              0.25301322356834005,
+              0.05879564211173312
+            ],
+            [
+              0.25301322356834005,
+              0.05879564211173312
+            ],
+            [
+              0.2560816631874884,
+              0.018913507285427227
+            ],
+            [
+              0.2560816631874884,
+              0.018913507285427227
+            ]
+          ]
+        },
+        "final": {
+          "time_s": 180.0,
+          "position_m": [
+            0.27642757038721055,
+            0.04676988055883567,
+            0.019938798431985368
+          ],
+          "center_in_own_slot": true,
+          "entire_footprint_in_target": true,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 2.3356017536294655,
+          "target_center_distance_cm": 5.247992945641102,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 35.511700649078705,
+          "flat": false,
+          "world_xy_corners": [
+            [
+              0.27097531488123544,
+              0.06845565723152058
+            ],
+            [
+              0.2905048384217734,
+              0.06414315096722668
+            ],
+            [
+              0.26235030235264767,
+              0.02939661015044468
+            ],
+            [
+              0.2818798258931856,
+              0.02508410388615078
+            ],
+            [
+              0.2709753148812355,
+              0.06845565723152056
+            ],
+            [
+              0.29050483842177344,
+              0.06414315096722667
+            ],
+            [
+              0.2623503023526477,
+              0.029396610150444664
+            ],
+            [
+              0.28187982589318566,
+              0.025084103886150764
+            ]
+          ],
+          "stable_1s": true,
+          "correct_slot_stable": true
+        }
+      },
+      {
+        "color": "yellow",
+        "lift_time_s": 16.8,
+        "first_stable_release": {
+          "time_s": 21.1,
+          "position_m": [
+            0.31704919684446053,
+            -0.008721810684909596,
+            0.009938798431985373
+          ],
+          "center_in_own_slot": true,
+          "entire_footprint_in_target": false,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 2.267835287822016,
+          "target_center_distance_cm": 4.753949034636468,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 33.98990880931838,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.2974506768456546,
+              -0.029115388444989017
+            ],
+            [
+              0.2974506768456546,
+              -0.029115388444989017
+            ],
+            [
+              0.2966556190843811,
+              0.010876709313896287
+            ],
+            [
+              0.2966556190843811,
+              0.010876709313896287
+            ],
+            [
+              0.33744277460454,
+              -0.028320330683715478
+            ],
+            [
+              0.33744277460454,
+              -0.028320330683715478
+            ],
+            [
+              0.33664771684326644,
+              0.011671767075169827
+            ],
+            [
+              0.33664771684326644,
+              0.011671767075169827
+            ]
+          ]
+        },
+        "final": {
+          "time_s": 180.0,
+          "position_m": [
+            0.3166355784625833,
+            0.007162520838931849,
+            0.009938798431985382
+          ],
+          "center_in_own_slot": true,
+          "entire_footprint_in_target": false,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 2.5269479902153122,
+          "target_center_distance_cm": 4.86164699310273,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 34.76325370468587,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.29716513491269925,
+              -0.013353371244299136
+            ],
+            [
+              0.29716513491269925,
+              -0.013353371244299136
+            ],
+            [
+              0.2961196863793523,
+              0.02663296438881587
+            ],
+            [
+              0.2961196863793523,
+              0.02663296438881587
+            ],
+            [
+              0.33715147054581424,
+              -0.012307922710952171
+            ],
+            [
+              0.33715147054581424,
+              -0.012307922710952171
+            ],
+            [
+              0.3361060220124673,
+              0.027678412922162835
+            ],
+            [
+              0.3361060220124673,
+              0.027678412922162835
+            ]
+          ],
+          "stable_1s": true,
+          "correct_slot_stable": true
+        }
+      },
+      {
+        "color": "wood",
+        "lift_time_s": null,
+        "first_stable_release": null,
+        "final": {
+          "time_s": 180.0,
+          "position_m": [
+            0.142888739963805,
+            0.08359742253867443,
+            0.009938798431985384
+          ],
+          "center_in_own_slot": false,
+          "entire_footprint_in_target": false,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 21.729575568380078,
+          "target_center_distance_cm": 15.479620446708825,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 0.016120156801461595,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.15714834711506415,
+              0.10802412112632148
+            ],
+            [
+              0.15714834711506415,
+              0.10802412112632148
+            ],
+            [
+              0.16731543855145206,
+              0.06933781538741528
+            ],
+            [
+              0.16731543855145206,
+              0.06933781538741528
+            ],
+            [
+              0.11846204137615793,
+              0.09785702968993358
+            ],
+            [
+              0.11846204137615793,
+              0.09785702968993358
+            ],
+            [
+              0.12862913281254584,
+              0.05917072395102737
+            ],
+            [
+              0.12862913281254584,
+              0.05917072395102737
+            ]
+          ],
+          "stable_1s": true,
+          "correct_slot_stable": false
+        }
+      },
+      {
+        "color": "green",
+        "lift_time_s": null,
+        "first_stable_release": null,
+        "final": {
+          "time_s": 180.0,
+          "position_m": [
+            0.030593148047800556,
+            -0.2756953838490153,
+            0.00993879843198538
+          ],
+          "center_in_own_slot": false,
+          "entire_footprint_in_target": false,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 38.53405430112127,
+          "target_center_distance_cm": 36.093180373885694,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 0.016120156801461942,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.03284726295338884,
+              -0.24750107651593112
+            ],
+            [
+              0.03284726295338884,
+              -0.24750107651593112
+            ],
+            [
+              0.05878745538088474,
+              -0.2779494987546036
+            ],
+            [
+              0.05878745538088474,
+              -0.2779494987546036
+            ],
+            [
+              0.0023988407147163653,
+              -0.273441268943427
+            ],
+            [
+              0.0023988407147163653,
+              -0.273441268943427
+            ],
+            [
+              0.02833903314221227,
+              -0.3038896911820995
+            ],
+            [
+              0.02833903314221227,
+              -0.3038896911820995
+            ]
+          ],
+          "stable_1s": true,
+          "correct_slot_stable": false
+        }
+      },
+      {
+        "color": "blue",
+        "lift_time_s": null,
+        "first_stable_release": null,
+        "final": {
+          "time_s": 180.0,
+          "position_m": [
+            0.1414419557683484,
+            0.22873137626132092,
+            0.009938798431985384
+          ],
+          "center_in_own_slot": false,
+          "entire_footprint_in_target": false,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 30.216696458489032,
+          "target_center_distance_cm": 26.681367881125745,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 0.016120156801461595,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.12129304753325686,
+              0.24858135099515524
+            ],
+            [
+              0.12129304753325686,
+              0.24858135099515524
+            ],
+            [
+              0.1612919305021827,
+              0.24888028449641245
+            ],
+            [
+              0.1612919305021827,
+              0.24888028449641245
+            ],
+            [
+              0.12159198103451407,
+              0.2085824680262294
+            ],
+            [
+              0.12159198103451407,
+              0.2085824680262294
+            ],
+            [
+              0.16159086400343992,
+              0.2088814015274866
+            ],
+            [
+              0.16159086400343992,
+              0.2088814015274866
+            ]
+          ],
+          "stable_1s": true,
+          "correct_slot_stable": false
+        }
+      }
+    ],
+    "final_correct_slot_count": 2,
+    "first_release_correct_slot_count": 2
+  },
+  {
+    "episode": 372,
+    "rows": [
+      {
+        "color": "red",
+        "lift_time_s": 7.533333333333333,
+        "first_stable_release": {
+          "time_s": 12.3,
+          "position_m": [
+            0.296198148627141,
+            0.022216160751012123,
+            0.009938798431985384
+          ],
+          "center_in_own_slot": false,
+          "entire_footprint_in_target": true,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 3.9213020117700483,
+          "target_center_distance_cm": 3.82230295977709,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 45.8153038211031,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.2754252299159725,
+              0.04141214596196666
+            ],
+            [
+              0.2754252299159725,
+              0.04141214596196666
+            ],
+            [
+              0.31539413383809556,
+              0.042989079462180634
+            ],
+            [
+              0.31539413383809556,
+              0.042989079462180634
+            ],
+            [
+              0.27700216341618644,
+              0.0014432420398436119
+            ],
+            [
+              0.27700216341618644,
+              0.0014432420398436119
+            ],
+            [
+              0.3169710673383095,
+              0.003020175540057589
+            ],
+            [
+              0.3169710673383095,
+              0.003020175540057589
+            ]
+          ]
+        },
+        "final": {
+          "time_s": 180.0,
+          "position_m": [
+            0.2653504480804639,
+            0.029832684340950915,
+            0.009938798431985394
+          ],
+          "center_in_own_slot": false,
+          "entire_footprint_in_target": true,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 4.305778104150577,
+          "target_center_distance_cm": 3.5361886324456617,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 44.724817548022486,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.24485056443609454,
+              0.049319982013212166
+            ],
+            [
+              0.24485056443609454,
+              0.049319982013212166
+            ],
+            [
+              0.28483774575272514,
+              0.050332567985320244
+            ],
+            [
+              0.28483774575272514,
+              0.050332567985320244
+            ],
+            [
+              0.2458631504082026,
+              0.009332800696581586
+            ],
+            [
+              0.2458631504082026,
+              0.009332800696581586
+            ],
+            [
+              0.2858503317248332,
+              0.010345386668689664
+            ],
+            [
+              0.2858503317248332,
+              0.010345386668689664
+            ]
+          ],
+          "stable_1s": true,
+          "correct_slot_stable": false
+        }
+      },
+      {
+        "color": "yellow",
+        "lift_time_s": 21.1,
+        "first_stable_release": {
+          "time_s": 25.066666666666666,
+          "position_m": [
+            0.3127511784514208,
+            -0.032206460091850596,
+            0.009938798431985384
+          ],
+          "center_in_own_slot": true,
+          "entire_footprint_in_target": false,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 3.246277107492379,
+          "target_center_distance_cm": 5.08392175326681,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 35.17159780038346,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.2912318431870044,
+              -0.05056179200869819
+            ],
+            [
+              0.2912318431870044,
+              -0.05056179200869819
+            ],
+            [
+              0.29439584653457324,
+              -0.01068712482743418
+            ],
+            [
+              0.29439584653457324,
+              -0.01068712482743418
+            ],
+            [
+              0.3311065103682684,
+              -0.05372579535626701
+            ],
+            [
+              0.3311065103682684,
+              -0.05372579535626701
+            ],
+            [
+              0.3342705137158372,
+              -0.013851128175002999
+            ],
+            [
+              0.3342705137158372,
+              -0.013851128175002999
+            ]
+          ]
+        },
+        "final": {
+          "time_s": 180.0,
+          "position_m": [
+            0.30614820403244347,
+            0.0074707732875049235,
+            0.00993879843198538
+          ],
+          "center_in_own_slot": true,
+          "entire_footprint_in_target": false,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 1.717090439655105,
+          "target_center_distance_cm": 3.8671511094314224,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 37.17031455135555,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.28592141685825606,
+              -0.012299838251092675
+            ],
+            [
+              0.28592141685825606,
+              -0.012299838251092675
+            ],
+            [
+              0.28637759249384587,
+              0.02769756046169232
+            ],
+            [
+              0.28637759249384587,
+              0.02769756046169232
+            ],
+            [
+              0.3259188155710411,
+              -0.012756013886682474
+            ],
+            [
+              0.3259188155710411,
+              -0.012756013886682474
+            ],
+            [
+              0.3263749912066309,
+              0.02724138482610252
+            ],
+            [
+              0.3263749912066309,
+              0.02724138482610252
+            ]
+          ],
+          "stable_1s": true,
+          "correct_slot_stable": true
+        }
+      },
+      {
+        "color": "wood",
+        "lift_time_s": null,
+        "first_stable_release": null,
+        "final": {
+          "time_s": 180.0,
+          "position_m": [
+            0.17642999614152732,
+            0.06629971449621697,
+            0.009938798431985384
+          ],
+          "center_in_own_slot": false,
+          "entire_footprint_in_target": false,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 18.188296447739997,
+          "target_center_distance_cm": 11.75127913357668,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 0.016120156801461595,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.1668790635244567,
+              0.09292263105590623
+            ],
+            [
+              0.1668790635244567,
+              0.09292263105590623
+            ],
+            [
+              0.2030529127012166,
+              0.0758506471132876
+            ],
+            [
+              0.2030529127012166,
+              0.0758506471132876
+            ],
+            [
+              0.14980707958183806,
+              0.056748781879146344
+            ],
+            [
+              0.14980707958183806,
+              0.056748781879146344
+            ],
+            [
+              0.18598092875859795,
+              0.03967679793652771
+            ],
+            [
+              0.18598092875859795,
+              0.03967679793652771
+            ]
+          ],
+          "stable_1s": true,
+          "correct_slot_stable": false
+        }
+      },
+      {
+        "color": "green",
+        "lift_time_s": null,
+        "first_stable_release": null,
+        "final": {
+          "time_s": 180.0,
+          "position_m": [
+            0.18472476955682127,
+            -0.020514585237424617,
+            0.009938798431985384
+          ],
+          "center_in_own_slot": false,
+          "entire_footprint_in_target": false,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 8.857936116497225,
+          "target_center_distance_cm": 8.626838860272674,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 0.016120156801461595,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.1728934930726232,
+              0.005176286619218581
+            ],
+            [
+              0.1728934930726232,
+              0.005176286619218581
+            ],
+            [
+              0.21041564141346447,
+              -0.00868330875322653
+            ],
+            [
+              0.21041564141346447,
+              -0.00868330875322653
+            ],
+            [
+              0.15903389770017806,
+              -0.0323458617216227
+            ],
+            [
+              0.15903389770017806,
+              -0.0323458617216227
+            ],
+            [
+              0.19655604604101934,
+              -0.046205457094067814
+            ],
+            [
+              0.19655604604101934,
+              -0.046205457094067814
+            ]
+          ],
+          "stable_1s": true,
+          "correct_slot_stable": false
+        }
+      },
+      {
+        "color": "blue",
+        "lift_time_s": null,
+        "first_stable_release": null,
+        "final": {
+          "time_s": 180.0,
+          "position_m": [
+            0.15131928317041557,
+            -0.2400302316396697,
+            0.009938798431985382
+          ],
+          "center_in_own_slot": false,
+          "entire_footprint_in_target": false,
+          "entire_footprint_in_own_slot": false,
+          "slot_center_distance_cm": 20.698966520189842,
+          "target_center_distance_cm": 26.28910052374181,
+          "ground_contact": true,
+          "robot_contact": false,
+          "final_delta_from_initial_cm": 0.01612015680146177,
+          "flat": true,
+          "world_xy_corners": [
+            [
+              0.14325207569535356,
+              -0.21292082066203494
+            ],
+            [
+              0.14325207569535356,
+              -0.21292082066203494
+            ],
+            [
+              0.17842869414805032,
+              -0.23196302416460768
+            ],
+            [
+              0.17842869414805032,
+              -0.23196302416460768
+            ],
+            [
+              0.12420987219278082,
+              -0.2480974391147317
+            ],
+            [
+              0.12420987219278082,
+              -0.2480974391147317
+            ],
+            [
+              0.15938649064547758,
+              -0.26713964261730444
+            ],
+            [
+              0.15938649064547758,
+              -0.26713964261730444
+            ]
+          ],
+          "stable_1s": true,
+          "correct_slot_stable": false
+        }
+      }
+    ],
+    "final_correct_slot_count": 1,
+    "first_release_correct_slot_count": 1
+  }
+]

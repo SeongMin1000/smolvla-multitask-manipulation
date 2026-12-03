@@ -1,0 +1,290 @@
+[
+  {
+    "episode": 353,
+    "stage": "initial",
+    "condition": "before",
+    "mae_first5_deg": 1.9894501719474793,
+    "commonFK_dz40_cm": -4.228613485348016,
+    "commonFK_height_error_cm": 0.45030159084293064
+  },
+  {
+    "episode": 353,
+    "stage": "initial",
+    "condition": "geometry",
+    "mae_first5_deg": 1.6664874642690022,
+    "commonFK_dz40_cm": -4.06107552231889,
+    "commonFK_height_error_cm": 0.36315508830873383
+  },
+  {
+    "episode": 353,
+    "stage": "initial",
+    "condition": "appearance",
+    "mae_first5_deg": 1.7349012792110443,
+    "commonFK_dz40_cm": -4.083414983558254,
+    "commonFK_height_error_cm": 0.3386906297994625
+  },
+  {
+    "episode": 353,
+    "stage": "initial",
+    "condition": "response_only",
+    "mae_first5_deg": 2.0865096165339154,
+    "commonFK_dz40_cm": -4.442522936992987,
+    "commonFK_height_error_cm": 0.5022481067638912
+  },
+  {
+    "episode": 353,
+    "stage": "pickup",
+    "condition": "before",
+    "mae_first5_deg": 4.126279889424642,
+    "commonFK_dz40_cm": 9.82136981135537,
+    "commonFK_height_error_cm": 0.522949109765395
+  },
+  {
+    "episode": 353,
+    "stage": "pickup",
+    "condition": "geometry",
+    "mae_first5_deg": 4.305357892354329,
+    "commonFK_dz40_cm": 9.611974507840308,
+    "commonFK_height_error_cm": 0.6323537835898989
+  },
+  {
+    "episode": 353,
+    "stage": "pickup",
+    "condition": "appearance",
+    "mae_first5_deg": 4.302016019185384,
+    "commonFK_dz40_cm": 9.281292421083402,
+    "commonFK_height_error_cm": 0.7655355465976411
+  },
+  {
+    "episode": 353,
+    "stage": "pickup",
+    "condition": "response_only",
+    "mae_first5_deg": 3.9669198328653974,
+    "commonFK_dz40_cm": 9.30245669117438,
+    "commonFK_height_error_cm": 0.7191840533184397
+  },
+  {
+    "episode": 353,
+    "stage": "release",
+    "condition": "before",
+    "mae_first5_deg": 7.463121943573157,
+    "commonFK_dz40_cm": 3.0001816479701766,
+    "commonFK_height_error_cm": 8.29648632627289
+  },
+  {
+    "episode": 353,
+    "stage": "release",
+    "condition": "geometry",
+    "mae_first5_deg": 6.4322716183861095,
+    "commonFK_dz40_cm": 3.450561604994547,
+    "commonFK_height_error_cm": 7.84610636924852
+  },
+  {
+    "episode": 353,
+    "stage": "release",
+    "condition": "appearance",
+    "mae_first5_deg": 6.10510767831405,
+    "commonFK_dz40_cm": 3.596038098415363,
+    "commonFK_height_error_cm": 7.700629875827704
+  },
+  {
+    "episode": 353,
+    "stage": "release",
+    "condition": "response_only",
+    "mae_first5_deg": 6.232772104760012,
+    "commonFK_dz40_cm": 3.6585424704311147,
+    "commonFK_height_error_cm": 7.638125503811952
+  },
+  {
+    "episode": 372,
+    "stage": "initial",
+    "condition": "before",
+    "mae_first5_deg": 3.1437813526553406,
+    "commonFK_dz40_cm": -1.005358378220403,
+    "commonFK_height_error_cm": 1.9353050636067317
+  },
+  {
+    "episode": 372,
+    "stage": "initial",
+    "condition": "geometry",
+    "mae_first5_deg": 2.253827938850969,
+    "commonFK_dz40_cm": -1.575898449068049,
+    "commonFK_height_error_cm": 1.3647649927590857
+  },
+  {
+    "episode": 372,
+    "stage": "initial",
+    "condition": "appearance",
+    "mae_first5_deg": 2.0792365468107166,
+    "commonFK_dz40_cm": -1.7100168115585446,
+    "commonFK_height_error_cm": 1.2306466302685901
+  },
+  {
+    "episode": 372,
+    "stage": "initial",
+    "condition": "response_only",
+    "mae_first5_deg": 2.787860463595639,
+    "commonFK_dz40_cm": -1.178433632334039,
+    "commonFK_height_error_cm": 1.762229809493096
+  },
+  {
+    "episode": 372,
+    "stage": "pickup",
+    "condition": "before",
+    "mae_first5_deg": 3.3687865626017253,
+    "commonFK_dz40_cm": 11.876343997534219,
+    "commonFK_height_error_cm": 1.001387086325743
+  },
+  {
+    "episode": 372,
+    "stage": "pickup",
+    "condition": "geometry",
+    "mae_first5_deg": 3.672094202677409,
+    "commonFK_dz40_cm": 11.182789636855105,
+    "commonFK_height_error_cm": 0.7285777398918002
+  },
+  {
+    "episode": 372,
+    "stage": "pickup",
+    "condition": "appearance",
+    "mae_first5_deg": 3.7841049499511716,
+    "commonFK_dz40_cm": 10.93245799228305,
+    "commonFK_height_error_cm": 0.6116011784323666
+  },
+  {
+    "episode": 372,
+    "stage": "pickup",
+    "condition": "response_only",
+    "mae_first5_deg": 3.3773184356689456,
+    "commonFK_dz40_cm": 11.800734726152015,
+    "commonFK_height_error_cm": 0.9257778149435408
+  },
+  {
+    "episode": 372,
+    "stage": "release",
+    "condition": "before",
+    "mae_first5_deg": 12.024966701709976,
+    "commonFK_dz40_cm": -0.5714688791588747,
+    "commonFK_height_error_cm": 11.943121330344924
+  },
+  {
+    "episode": 372,
+    "stage": "release",
+    "condition": "geometry",
+    "mae_first5_deg": 12.038805705014616,
+    "commonFK_dz40_cm": -0.49932340739546294,
+    "commonFK_height_error_cm": 11.870975858581517
+  },
+  {
+    "episode": 372,
+    "stage": "release",
+    "condition": "appearance",
+    "mae_first5_deg": 11.907671793623516,
+    "commonFK_dz40_cm": -0.2833094235207048,
+    "commonFK_height_error_cm": 11.654961874706757
+  },
+  {
+    "episode": 372,
+    "stage": "release",
+    "condition": "response_only",
+    "mae_first5_deg": 12.022634727382412,
+    "commonFK_dz40_cm": -0.5001072599696345,
+    "commonFK_height_error_cm": 11.871759711155685
+  },
+  {
+    "episode": "all",
+    "stage": "initial",
+    "condition": "before",
+    "mae_first5_deg": 2.56661576230141,
+    "commonFK_dz40_cm": -2.6169859317842095,
+    "commonFK_height_error_cm": 1.192803327224831
+  },
+  {
+    "episode": "all",
+    "stage": "initial",
+    "condition": "geometry",
+    "mae_first5_deg": 1.9601577015599856,
+    "commonFK_dz40_cm": -2.8184869856934696,
+    "commonFK_height_error_cm": 0.8639600405339097
+  },
+  {
+    "episode": "all",
+    "stage": "initial",
+    "condition": "appearance",
+    "mae_first5_deg": 1.9070689130108802,
+    "commonFK_dz40_cm": -2.8967158975583995,
+    "commonFK_height_error_cm": 0.7846686300340262
+  },
+  {
+    "episode": "all",
+    "stage": "initial",
+    "condition": "response_only",
+    "mae_first5_deg": 2.437185040064777,
+    "commonFK_dz40_cm": -2.8104782846635126,
+    "commonFK_height_error_cm": 1.1322389581284933
+  },
+  {
+    "episode": "all",
+    "stage": "pickup",
+    "condition": "before",
+    "mae_first5_deg": 3.7475332260131835,
+    "commonFK_dz40_cm": 10.848856904444794,
+    "commonFK_height_error_cm": 0.762168098045569
+  },
+  {
+    "episode": "all",
+    "stage": "pickup",
+    "condition": "geometry",
+    "mae_first5_deg": 3.988726047515869,
+    "commonFK_dz40_cm": 10.397382072347705,
+    "commonFK_height_error_cm": 0.6804657617408495
+  },
+  {
+    "episode": "all",
+    "stage": "pickup",
+    "condition": "appearance",
+    "mae_first5_deg": 4.0430604845682785,
+    "commonFK_dz40_cm": 10.106875206683226,
+    "commonFK_height_error_cm": 0.6885683625150039
+  },
+  {
+    "episode": "all",
+    "stage": "pickup",
+    "condition": "response_only",
+    "mae_first5_deg": 3.6721191342671715,
+    "commonFK_dz40_cm": 10.551595708663198,
+    "commonFK_height_error_cm": 0.8224809341309903
+  },
+  {
+    "episode": "all",
+    "stage": "release",
+    "condition": "before",
+    "mae_first5_deg": 9.744044322641566,
+    "commonFK_dz40_cm": 1.214356384405651,
+    "commonFK_height_error_cm": 10.119803828308907
+  },
+  {
+    "episode": "all",
+    "stage": "release",
+    "condition": "geometry",
+    "mae_first5_deg": 9.235538661700364,
+    "commonFK_dz40_cm": 1.4756190987995421,
+    "commonFK_height_error_cm": 9.858541113915019
+  },
+  {
+    "episode": "all",
+    "stage": "release",
+    "condition": "appearance",
+    "mae_first5_deg": 9.006389735968783,
+    "commonFK_dz40_cm": 1.6563643374473294,
+    "commonFK_height_error_cm": 9.677795875267229
+  },
+  {
+    "episode": "all",
+    "stage": "release",
+    "condition": "response_only",
+    "mae_first5_deg": 9.127703416071212,
+    "commonFK_dz40_cm": 1.57921760523074,
+    "commonFK_height_error_cm": 9.754942607483818
+  }
+]

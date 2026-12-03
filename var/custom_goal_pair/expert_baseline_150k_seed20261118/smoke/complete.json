@@ -1,0 +1,5 @@
+{
+  "steps": 8,
+  "checkpoint": "var/custom_goal_pair/expert_baseline_150k_seed20261118/smoke/checkpoints/000008/pretrained_model",
+  "smoke_only": true
+}

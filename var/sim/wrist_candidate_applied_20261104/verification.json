@@ -1,0 +1,6 @@
+{
+  "only_camera_changed": "wrist",
+  "top_unchanged": true,
+  "physics_unchanged": true,
+  "sliding_friction": 0.5
+}

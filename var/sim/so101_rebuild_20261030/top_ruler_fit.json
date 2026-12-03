@@ -1,0 +1,10 @@
+{
+  "points": 34,
+  "point_error_mean_px": 1.7095738526981594,
+  "point_error_max_px": 3.220220076569933,
+  "coordinate_rmse_px": 1.3403163045660846,
+  "heldout_count": 7,
+  "heldout_point_error_mean_px": 1.2827693828943656,
+  "heldout_point_error_max_px": 2.5665123188281456,
+  "assumptions": "Historical ruler XYZ; fixed320,240 principal point; square pixels; distortion0; horizontal plane. Does not establish robot CAD or historical camera correctness."
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "case": "current",
+    "skew": -20,
+    "close_error_deg": -22.800791871391507,
+    "final_error_deg": -29.165399774357834,
+    "block_rise_mm": 0.03767015688769561,
+    "fixture_rise_mm": 50,
+    "bilateral_last_second": 0,
+    "final_z_mm": 9.938798431985374
+  },
+  {
+    "case": "current",
+    "skew": 0,
+    "close_error_deg": 0.14002064947223403,
+    "final_error_deg": -4.180966474207267,
+    "block_rise_mm": -0.4001150737577668,
+    "fixture_rise_mm": 50,
+    "bilateral_last_second": 0,
+    "final_z_mm": 9.938798431985392
+  },
+  {
+    "case": "current",
+    "skew": 20,
+    "close_error_deg": 23.264357709364717,
+    "final_error_deg": 42.83140899106053,
+    "block_rise_mm": 0.3710686318470907,
+    "fixture_rise_mm": 50,
+    "bilateral_last_second": 0,
+    "final_z_mm": 9.938798431985381
+  },
+  {
+    "case": "sliding_0p5",
+    "skew": -20,
+    "close_error_deg": -9.648784955266024,
+    "final_error_deg": 0.6852006794290588,
+    "block_rise_mm": 0.25731633957522604,
+    "fixture_rise_mm": 50,
+    "bilateral_last_second": 0,
+    "final_z_mm": 9.938798431985381
+  },
+  {
+    "case": "sliding_0p5",
+    "skew": 0,
+    "close_error_deg": 0.1306166232189625,
+    "final_error_deg": -1.4305621784081737,
+    "block_rise_mm": -0.5512443929790306,
+    "fixture_rise_mm": 50,
+    "bilateral_last_second": 0,
+    "final_z_mm": 9.938798431985377
+  },
+  {
+    "case": "sliding_0p5",
+    "skew": 20,
+    "close_error_deg": 9.163167120644538,
+    "final_error_deg": 10.314732712437156,
+    "block_rise_mm": 0.26647030478538747,
+    "fixture_rise_mm": 50,
+    "bilateral_last_second": 0,
+    "final_z_mm": 9.938798431985385
+  },
+  {
+    "case": "both",
+    "skew": -20,
+    "close_error_deg": -9.140358780560668,
+    "final_error_deg": -2.3919769244989624,
+    "block_rise_mm": 0.5846591380887882,
+    "fixture_rise_mm": 50,
+    "bilateral_last_second": 0,
+    "final_z_mm": 9.938798431985377
+  },
+  {
+    "case": "both",
+    "skew": 0,
+    "close_error_deg": 0.01817473020393834,
+    "final_error_deg": -2.075040595167124,
+    "block_rise_mm": -0.5209502388686116,
+    "fixture_rise_mm": 50,
+    "bilateral_last_second": 0,
+    "final_z_mm": 9.938798431985381
+  },
+  {
+    "case": "both",
+    "skew": 20,
+    "close_error_deg": 5.442653891734963,
+    "final_error_deg": -1.7522013249137274,
+    "block_rise_mm": 0.465739346602009,
+    "fixture_rise_mm": 50,
+    "bilateral_last_second": 0,
+    "final_z_mm": 9.938798431985393
+  }
+]

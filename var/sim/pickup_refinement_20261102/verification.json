@@ -1,0 +1,182 @@
+{
+  "checks": [
+    {
+      "case": "active_baseline",
+      "episode": 30,
+      "recomputed_lifts": 1,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "active_baseline",
+      "episode": 380,
+      "recomputed_lifts": 1,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "active_baseline",
+      "episode": 415,
+      "recomputed_lifts": 2,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "offsets_kp80",
+      "episode": 30,
+      "recomputed_lifts": 5,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "offsets_kp80",
+      "episode": 380,
+      "recomputed_lifts": 3,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "offsets_kp80",
+      "episode": 415,
+      "recomputed_lifts": 5,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "offsets_kp40",
+      "episode": 30,
+      "recomputed_lifts": 5,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "offsets_kp40",
+      "episode": 380,
+      "recomputed_lifts": 3,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "offsets_kp40",
+      "episode": 415,
+      "recomputed_lifts": 5,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "joint_wrist20",
+      "episode": 0,
+      "recomputed_lifts": 4,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "joint_wrist20",
+      "episode": 20,
+      "recomputed_lifts": 5,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "joint_wrist20",
+      "episode": 353,
+      "recomputed_lifts": 5,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "joint_wrist20",
+      "episode": 48,
+      "recomputed_lifts": 2,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "joint_wrist20",
+      "episode": 372,
+      "recomputed_lifts": 5,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "joint_wrist20",
+      "episode": 400,
+      "recomputed_lifts": 3,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "joint_wrist20",
+      "episode": 30,
+      "recomputed_lifts": 5,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "joint_wrist20",
+      "episode": 380,
+      "recomputed_lifts": 2,
+      "actions_exact": true,
+      "finite": true
+    },
+    {
+      "case": "joint_wrist20",
+      "episode": 415,
+      "recomputed_lifts": 5,
+      "actions_exact": true,
+      "finite": true
+    }
+  ],
+  "active_config_sha256": "6c6f32b9c529da6b6eccc830fec27fd65069e838ba5bd328b522d529de455f8b",
+  "active_config_unchanged": true,
+  "model_training": false,
+  "physical_robot_used": false,
+  "new_source_files": false,
+  "recommended_physics_mapping": "Matcheskp80_kv4 prior joint-only candidate; metadata clarified.",
+  "task_metadata_correction": "Original source root name includes task2 but0/20/30/48 areTask1,353/372/380/400/415 areTask2. Counts include both tasks.",
+  "model_trace_checks": [
+    {
+      "case": "old_offsets",
+      "seed": 1030,
+      "steps": 2700,
+      "finite": true,
+      "calls": 78
+    },
+    {
+      "case": "old_offsets",
+      "seed": 1031,
+      "steps": 2700,
+      "finite": true,
+      "calls": 78
+    },
+    {
+      "case": "old_offsets",
+      "seed": 1032,
+      "steps": 2700,
+      "finite": true,
+      "calls": 78
+    },
+    {
+      "case": "joint_wrist20",
+      "seed": 1030,
+      "steps": 2700,
+      "finite": true,
+      "calls": 78
+    },
+    {
+      "case": "joint_wrist20",
+      "seed": 1031,
+      "steps": 2700,
+      "finite": true,
+      "calls": 78
+    },
+    {
+      "case": "joint_wrist20",
+      "seed": 1032,
+      "steps": 2700,
+      "finite": true,
+      "calls": 78
+    }
+  ],
+  "baseline_seed1030_replay_max_difference": 0.0
+}

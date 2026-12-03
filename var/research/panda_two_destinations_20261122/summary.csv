@@ -1,0 +1,5 @@
+color,goal,n,near,negative_at_goal,opened_at_goal,both_xy_and_z5,stable,correct,release_at_other_goal,final_held,held_after_first_stable,final_official_geometry
+green,slot,6,6,2,1,1,1,0,0,5,0,0
+green,stack,6,6,6,6,6,6,6,0,0,0,6
+wood,slot,10,10,8,8,8,9,2,0,2,7,6
+wood,stack,10,10,10,10,10,9,9,0,1,0,9

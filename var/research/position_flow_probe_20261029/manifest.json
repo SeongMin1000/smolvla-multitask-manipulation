@@ -1,0 +1,48 @@
+{
+  "plan": "/home/eslab/lerobot/outputs/train/smolvla_575base_position_loss40k_20261028/plan.json",
+  "models": {
+    "OFF": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF/checkpoints/040000/pretrained_model",
+    "ON": "/home/eslab/lerobot/outputs/train/smolvla_575base_position_loss40k_20261028/ON/checkpoints/040000/pretrained_model"
+  },
+  "weight_sha256": {
+    "OFF": "e01364cd7793c132e5045562ce04cb955b0effb18c3181f8fc1e7ee98d98b634",
+    "ON": "e4fb3f424270a655a39fd0b783c221d3e068c567634d874e57a20c9440bbab33"
+  },
+  "source_sha256": {
+    "/home/eslab/lerobot/src/lerobot/grad_project/tools/position_flow_probe.py": "2afb6bf6527a9f7100824e0d6cc2b31a4e13bdd1cf61ffbbaced44ffcbd9cb48",
+    "/home/eslab/lerobot/src/lerobot/policies/smolvla/modeling_smolvla.py": "81e56863d30d7d3903395a1e7ea09fed6cf41372775d53f6e8b25d1657adebbc",
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_position_loss40k_20261028/plan.json": "832b52751dcb494dc5c00a06a49e49bfc68eea6ca5325971636f8783a5de42af"
+  },
+  "cases": 275,
+  "time_grid": [
+    1.0,
+    0.9,
+    0.8,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.30000000000000004,
+    0.19999999999999996,
+    0.09999999999999998
+  ],
+  "microbatch": 8,
+  "precision": "FP32weights/BF16compute; nativeEuler dtype preserved",
+  "image_augmentation": false,
+  "comparison": "Own training-pair and heldout scenes, same inputs/noise/times per OFF/ON",
+  "paths": [
+    "teacher_full",
+    "teacher_cached",
+    "generation_estimate",
+    "generation_iterate",
+    "teacher_random",
+    "generation_final",
+    "fp32_euler_final"
+  ],
+  "limits": [
+    "No training/physical rollout; denoising iteration is not physical execution time",
+    "No claim a proxy gap causes failure; extra paths are diagnostic and do not alter deployed policy",
+    "Reused heldout data/one training seed/teacher contains ground-truth interpolation",
+    "Probe training frames use unaugmented images, unlike stochastic color augmentation in training"
+  ]
+}

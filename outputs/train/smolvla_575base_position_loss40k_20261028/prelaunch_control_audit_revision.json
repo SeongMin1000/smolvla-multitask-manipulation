@@ -1,0 +1,16 @@
+{
+  "changes": [
+    {
+      "path": "/home/eslab/lerobot/src/lerobot/grad_project/training/position_preflight.py",
+      "before": "dd48ede29a9b878bff828d9116246cf88c8d3dfa1dded51fb5b7a74e83cd65f8",
+      "after": "2511a15b3efdc609e75bab42d145f6c41c7ebd60d27aafe0375920d419589bd3"
+    },
+    {
+      "path": "/home/eslab/lerobot/src/lerobot/grad_project/training/position_experiment.py",
+      "before": "943719727a47c650681f4240fe29c7fb948fa0927fd6ec1ac491c074f7c6be96",
+      "after": "d93fb15e51cd52ae8c6a89a2842911e2772d0f3e0e7b0358c444262e1be7ce5a"
+    }
+  ],
+  "reason": "Audit every native FM gradient, report independent shadowOFF update differences instead of assuming bitwise reproduction. Position loss and trainer unchanged.",
+  "prior_numerical_preflight": "numerical_preflight_initial"
+}

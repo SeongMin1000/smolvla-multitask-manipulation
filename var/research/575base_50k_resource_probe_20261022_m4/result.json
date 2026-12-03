@@ -1,0 +1,16 @@
+{
+  "success": false,
+  "microbatch": 4,
+  "effective_batch": 16,
+  "peak_device_used_mib": 24184,
+  "min_device_free_mib": 67,
+  "stable_two_job_candidate": false,
+  "returncodes": {
+    "OFF": 1,
+    "LORASP": -15
+  },
+  "profiles": {},
+  "failure": "A disposable training probe failed; inspect its console log",
+  "original_checkpoints_modified": false,
+  "note": "Disposable40-update real-data probes, not efficacy training. No model checkpoint written."
+}

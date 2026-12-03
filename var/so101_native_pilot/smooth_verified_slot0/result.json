@@ -1,0 +1,120 @@
+{
+  "task": "slot",
+  "layout_index": 0,
+  "success": true,
+  "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+  "stable_valid_frames": 150,
+  "stable_required_frames": 150,
+  "drift_m": 0.0,
+  "destinations": {
+    "red": [
+      0.27,
+      -0.05,
+      0.01
+    ],
+    "yellow": [
+      0.27,
+      0.05,
+      0.01
+    ]
+  },
+  "events": [
+    {
+      "stage": "block_hover",
+      "color": "red",
+      "tcp": [
+        0.19508326756596592,
+        -0.07492417436561068,
+        0.06518037072829114
+      ]
+    },
+    {
+      "stage": "pregrasp_clearance",
+      "color": "red",
+      "clearance_m": {
+        "fixed": 0.004752864821437542,
+        "moving": 0.037448586080880156
+      },
+      "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+      "descent_contact_frames": 0
+    },
+    {
+      "stage": "lift",
+      "color": "red",
+      "success": true
+    },
+    {
+      "stage": "red_return_observe",
+      "pose": "observe",
+      "max_joint_error_deg": 0.03724228413409717,
+      "tcp": [
+        0.1549529131730959,
+        -0.012689172879805104,
+        0.20719375029120135
+      ]
+    },
+    {
+      "stage": "block_hover",
+      "color": "yellow",
+      "tcp": [
+        0.19508322013916313,
+        0.07490864984784909,
+        0.06518035916318163
+      ]
+    },
+    {
+      "stage": "pregrasp_clearance",
+      "color": "yellow",
+      "clearance_m": {
+        "fixed": 0.004753153051198351,
+        "moving": 0.03744984998955192
+      },
+      "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+      "descent_contact_frames": 0
+    },
+    {
+      "stage": "lift",
+      "color": "yellow",
+      "success": true
+    },
+    {
+      "stage": "task_complete",
+      "pose": "task_complete",
+      "max_joint_error_deg": 0.03724227767899606,
+      "tcp": [
+        0.1549693103163125,
+        -0.012538210915173214,
+        0.20719375278212948
+      ]
+    }
+  ],
+  "sim_seconds": 46.766666666640376,
+  "max_finger_penetration_m": 0.00027947651408944643,
+  "final_positions": {
+    "red": [
+      0.2699488631126567,
+      -0.05006705586653133,
+      0.009938798431985385
+    ],
+    "yellow": [
+      0.2698202299643964,
+      0.05008644779221526,
+      0.00993879843198539
+    ],
+    "wood": [
+      0.4,
+      -0.14999999999999997,
+      0.009938798431985384
+    ],
+    "green": [
+      0.4,
+      -0.08999999999999997,
+      0.009938798431985384
+    ],
+    "blue": [
+      0.4,
+      -0.030000000000000217,
+      0.009938798431985382
+    ]
+  }
+}

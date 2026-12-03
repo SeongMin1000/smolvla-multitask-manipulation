@@ -1,0 +1,87 @@
+{
+  "delta_deg": 4.50737125291819,
+  "offset_deg": -81.52150352883656,
+  "annotations": [
+    {
+      "episode": 353,
+      "frame": 233,
+      "pixels": [
+        [
+          334,
+          186
+        ],
+        [
+          388,
+          184
+        ]
+      ],
+      "split": "fit",
+      "reference_angle_deg": -2.1210963966614536,
+      "before_angle_deg": -178.30168015488485,
+      "after_angle_deg": 179.79421035635903,
+      "before_error_deg": 3.819416241776594,
+      "after_error_deg": 1.9153067530204453
+    },
+    {
+      "episode": 353,
+      "frame": 296,
+      "pixels": [
+        [
+          298,
+          253
+        ],
+        [
+          335,
+          260
+        ]
+      ],
+      "split": "fit",
+      "reference_angle_deg": 10.713123022791036,
+      "before_angle_deg": -166.9720141967375,
+      "after_angle_deg": -170.36193106831183,
+      "before_error_deg": 2.3148627804714863,
+      "after_error_deg": -1.0750540911028565
+    },
+    {
+      "episode": 372,
+      "frame": 262,
+      "pixels": [
+        [
+          241,
+          197
+        ],
+        [
+          295,
+          208
+        ]
+      ],
+      "split": "check",
+      "reference_angle_deg": 11.513831184487012,
+      "before_angle_deg": -161.87064935689517,
+      "after_angle_deg": -164.3957744020854,
+      "before_error_deg": 6.615519458617825,
+      "after_error_deg": 4.090394413427589
+    },
+    {
+      "episode": 372,
+      "frame": 324,
+      "pixels": [
+        [
+          296,
+          251
+        ],
+        [
+          330,
+          255
+        ]
+      ],
+      "split": "check",
+      "reference_angle_deg": 6.7098368077569335,
+      "before_angle_deg": -167.30542451067453,
+      "after_angle_deg": -170.30710512731275,
+      "before_error_deg": 5.98473868156853,
+      "after_error_deg": 2.9830580649303045
+    }
+  ],
+  "method": "Manual approximate visible contact/fingertip pairs; projected pad-center line fit; hand-picked pixels are uncertain and not exact CAD landmark correspondences. Fit353, diagnostic check372. Only rotation offset, no camera change."
+}

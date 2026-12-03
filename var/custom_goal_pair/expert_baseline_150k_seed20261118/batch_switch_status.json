@@ -1,0 +1,22 @@
+{
+  "state": "ACTIVE_BATCH32",
+  "time": 1795001189.1742578,
+  "supervisor_pid": 3909404,
+  "old_pid": 666477,
+  "old_group": 666466,
+  "target_microbatch": 32,
+  "checkpoint_step": 10000,
+  "launcher_pid": 2756211,
+  "first_update": {
+    "step": 10001,
+    "loss": 0.08349717408418655,
+    "lr": 9.945534748707997e-05,
+    "grad_norm": 0.845874547958374,
+    "elapsed_s": 5.249721755739301,
+    "eta_s": 734955.7960817465,
+    "peak_allocated_gib": 8.939213752746582,
+    "microbatch": 32,
+    "accumulation": 1,
+    "action_output_weight_change": 6.302818655967712e-05
+  }
+}

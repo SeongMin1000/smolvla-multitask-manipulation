@@ -1,0 +1,19 @@
+{
+  "body_pos": true,
+  "body_quat": true,
+  "body_mass": true,
+  "body_inertia": true,
+  "jnt_range": true,
+  "geom_pos": true,
+  "geom_size": true,
+  "geom_friction": true,
+  "geom_rgba": true,
+  "mat_rgba": true,
+  "pair_friction": true,
+  "actuator_gainprm": true,
+  "actuator_biasprm": true,
+  "actuator_ctrlrange": true,
+  "all_inputs_match_dataset_states": true,
+  "all_top_pixels_identical": true,
+  "frozen_files_unchanged": true
+}

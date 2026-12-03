@@ -1,0 +1,29 @@
+{
+  "models": [
+    {
+      "model": "OFF",
+      "passive_trace_max_abs": 0.0,
+      "trace_last_update_max_abs": 0.0,
+      "inference_target_independence_max_abs": 0.0,
+      "inverse_normalizer_max_abs": 0.0,
+      "cached_vs_full_velocity_max_abs": 0.046875,
+      "last_estimate_vs_native_max_abs": 0.0007812976837158203
+    },
+    {
+      "model": "ON",
+      "passive_trace_max_abs": 0.0,
+      "trace_last_update_max_abs": 0.0,
+      "inference_target_independence_max_abs": 0.0,
+      "inverse_normalizer_max_abs": 0.0,
+      "cached_vs_full_velocity_max_abs": 0.046875,
+      "last_estimate_vs_native_max_abs": 0.0015625953674316406
+    }
+  ],
+  "all_weights_and_pinned_sources_unchanged": true,
+  "contexts": 275,
+  "no_optimizer_or_backpropagation": true,
+  "physical_evaluation": false,
+  "initial_teacher_cached_vs_native_estimate_max_metric_difference_mm": 0.0,
+  "prior_prediction_parity_summary": "{('OFF', 'Original865_Task2', 'Task2'): 0.0, ('OFF', 'Task1_branch', 'Task1'): 0.0, ('OFF', 'clean', 'Task1'): 0.0, ('OFF', 'clean', 'Task2'): 0.5839824676513672, ('ON', 'Original865_Task2', 'Task2'): 0.0, ('ON', 'Task1_branch', 'Task1'): 0.0, ('ON', 'clean', 'Task1'): 0.0, ('ON', 'clean', 'Task2'): 0.3874492645263672}",
+  "main_added_release_prior_prediction_max_abs": 0.0
+}

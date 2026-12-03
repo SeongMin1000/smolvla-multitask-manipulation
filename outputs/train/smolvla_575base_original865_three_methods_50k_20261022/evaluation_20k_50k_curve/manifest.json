@@ -1,0 +1,19 @@
+{
+  "input_manifests": [
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/evaluation/manifest.json",
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/evaluation_20k_40k/manifest.json"
+  ],
+  "analysis_plan": "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/evaluation_20k_40k/analysis_plan.json",
+  "limits": [
+    "Reused recorded observations, parent/statistics exposure; not unseen validation",
+    "Training trend association is not proof of causal interference",
+    "One seed; no physical, closed-loop or queue replay",
+    "LoRA-SP differs in capacity/LR/auxiliary; independent port"
+  ],
+  "sha256": {
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/evaluation/manifest.json": "92e573d962419be6fa76ed35a24f2e5614b35e7ad9aa2b5ea70a848e5fcd0bfb",
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/evaluation_20k_40k/manifest.json": "185c75ea9a90df7bc324f5d9aacc342402aa02a443de61bd0afc09953cf47316",
+    "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/evaluation_20k_40k/analysis_plan.json": "b83b5aab8712f51f6234065466cdb7f3fe9d42ca038397ae165fd2540c2fd7c6"
+  },
+  "metadata_clarifications": "/home/eslab/lerobot/outputs/train/smolvla_575base_original865_three_methods_50k_20261022/evaluation_20k_40k/manifest.json"
+}

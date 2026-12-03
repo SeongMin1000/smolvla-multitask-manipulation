@@ -1,0 +1,14 @@
+{
+  "training_seed_pairing_test": "passed",
+  "equal_seed_aggregation_test": "passed",
+  "phase_mask_tests": "passed",
+  "old_raw_to_native_scalar_max_abs": 1.3556595523933623e-07,
+  "original_training_and_fk_dependencies_match": {
+    "train_smolvla_575_fullft_pcgrad_pair.py": true,
+    "run_smolvla_575_fullft_pcgrad_pair.py": true,
+    "evaluate_smolvla_575_fullft_pair.py": true,
+    "evaluate_smolvla_descent.py": true,
+    "analyze_smolvla_gradient_conflict.py": true,
+    "probe_smolvla_865_component_rollback.py": true
+  }
+}

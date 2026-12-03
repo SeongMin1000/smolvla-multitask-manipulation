@@ -1,0 +1,17 @@
+{
+  "endpoint": 40000,
+  "overall_positive_effect_supported": false,
+  "all_primary_endpoint_mean_metrics_worse_vs_OFF": true,
+  "per_color_tradeoffs": true,
+  "training_completed": true,
+  "evaluation_completed": true,
+  "physical_success_evaluated": false,
+  "primary_table": "endpoint_40k_primary.csv",
+  "report": "result_report.txt",
+  "conditional_uncertainty": "conditional_episode_intervals.csv",
+  "limits": [
+    "Single training seed and reused evaluation data",
+    "Native command-FK only, not closed loop or measured block displacement",
+    "Position loss uses a sampled-time training proxy; efficacy assessed using native10step generation"
+  ]
+}

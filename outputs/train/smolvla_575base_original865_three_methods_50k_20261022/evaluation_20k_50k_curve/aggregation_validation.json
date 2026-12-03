@@ -1,0 +1,18 @@
+{
+  "both_evaluations_same_contexts_prompts_precision_source": true,
+  "baseline_all_score_tables_exact": true,
+  "models_combined": 13,
+  "new_models_evaluated": 6,
+  "all_raw_tail_counts_reconstructed": true,
+  "same_step_comparison_rows": 8,
+  "primary_criteria": [
+    "task1_planar_release15_mm",
+    "task2_slotward50_mm",
+    "task2_slotward_release15_mm",
+    "task2_slotward_ge10_count",
+    "task2_slotward_ge20_count"
+  ],
+  "physical_evaluation": false,
+  "training_seed_count": 1,
+  "training_started": false
+}

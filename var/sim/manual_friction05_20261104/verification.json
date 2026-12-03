@@ -1,0 +1,16 @@
+{
+  "pairs": 10,
+  "sliding_friction": 0.5,
+  "torque_limit": [
+    -3.35,
+    3.35
+  ],
+  "unchanged": [
+    "geometry",
+    "camera",
+    "motor gains",
+    "force limits",
+    "block-floor friction"
+  ],
+  "source": "var/sim/viewer_20261103_224732_2202765"
+}

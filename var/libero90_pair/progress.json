@@ -1,0 +1,59 @@
+{
+  "source_hashes": {
+    "src/lerobot/grad_project/training/libero_pair_data.py": "1512a0c6a4a36a750ab6b6752fd95fe38ecbe33b31eed18fc442f15cd305eac8",
+    "src/lerobot/grad_project/training/prepare_libero_pair.py": "8aea208e65b509faeeda2c52fd130a890aeecab927ff92597ce3cbd03fd4ee9f",
+    "src/lerobot/grad_project/training/train_libero_pair.py": "3d647cf614fe249ee71c48357f508a526407a4283f3d0e6dd40185194ec8a19b",
+    "src/lerobot/grad_project/simulation/libero_pair_replay.py": "9a977321756dcaa302c6cf3f6b36e0d9db6c95531157e41bbcc2ffe1d3af29fb",
+    "src/lerobot/grad_project/simulation/evaluate_libero_pair.py": "83b396ca933d8dd266a340d3e69da47e5be2ab853df06ca2755083ad241f84b2",
+    "project/scripts/gpu/train_libero90_baselines.sh": "1783c4651fc492ce87e519a9311799bd441a6dce385dc0587a83fa6b08990e5d"
+  },
+  "tasks": [
+    {
+      "key": "A",
+      "id": 14,
+      "name": "KITCHEN_SCENE2_put_the_middle_black_bowl_on_the_plate",
+      "language": "put the middle black bowl on the plate",
+      "frames": 5393,
+      "train_episodes": 45,
+      "validation_episodes": 5
+    },
+    {
+      "key": "B",
+      "id": 17,
+      "name": "KITCHEN_SCENE2_stack_the_middle_black_bowl_on_the_back_black_bowl",
+      "language": "stack the middle black bowl on the back black bowl",
+      "frames": 5730,
+      "train_episodes": 45,
+      "validation_episodes": 5
+    }
+  ],
+  "replay_success_any": 6,
+  "replay_success_final": 5,
+  "replays": 6,
+  "pilot_steps": 200,
+  "pilot_successes": 0,
+  "pilot_rollouts": 2,
+  "baseline_queue_pid": 4175429,
+  "baseline_plan": "baseline_plan.json",
+  "preview": "http://localhost:8891/libero90_pair/",
+  "execution_session_id": 87489,
+  "baseline_A_verified_running": {
+    "step": 40,
+    "loss": 1.8554199934005737,
+    "lr": 3.2000000000000003e-06,
+    "grad_norm": 13.799141883850098,
+    "elapsed_s": 29.12702380726114,
+    "eta_s": 1791.31196414656,
+    "peak_allocated_gib": 20.54351568222046
+  },
+  "baseline_completed": true,
+  "middle_checkpoint_evaluation_completed": true,
+  "checkpoint_comparison": "baseline_seed20261116/checkpoint_comparison.json",
+  "long_baseline": {
+    "root": "long_baseline_seed20261116",
+    "execution_session_id": 2405,
+    "queue_pid": 14926,
+    "status": "launched; verify status.json",
+    "plan": "long_baseline_seed20261116/plan.json"
+  }
+}

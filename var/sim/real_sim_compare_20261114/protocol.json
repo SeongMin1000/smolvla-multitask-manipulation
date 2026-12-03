@@ -1,0 +1,9 @@
+{
+  "real": "Recorded human/hybrid demonstration from original865 dataset, NOT recorded real865 policy rollout. Episodes353/372 Task2.",
+  "replay": "Current/cumulative simulator continuously executes action[0:1050]; render after steps1,4,...1048; no policy or forced pose after reset. Real reference video matches observation frame index step+1 at nominal30Hz.",
+  "model": "Existing cumulative_bundle_20261114 initial-start native865 Task2 videos, seeds1030/1031; dynamics/images evolve closed-loop. Timeline alignment only at start; later poses and task progress can differ from demonstration.",
+  "display": "Top orWrist cropped from1280x480 combinedsim video; real640x480. Overlay is visualization only; realframes never inputto policy. Recordedframe alignment does not prove physical camera exposure synchronization.",
+  "seconds": 35,
+  "fps": 10,
+  "defaults_changed": false
+}

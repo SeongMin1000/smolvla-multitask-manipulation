@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "episodes": [
+    {
+      "name": "stack_ep0002_attempt01",
+      "frames": 2254,
+      "success": true,
+      "replayed": true,
+      "max_physics_error": 0.0,
+      "max_state_error": 0.0,
+      "max_object_error": 0.0
+    },
+    {
+      "name": "slot_ep0001_attempt01",
+      "frames": 2305,
+      "success": true,
+      "replayed": true,
+      "max_physics_error": 0.0,
+      "max_state_error": 0.0,
+      "max_object_error": 0.0
+    }
+  ],
+  "pairs": [],
+  "accepted_count": 2
+}

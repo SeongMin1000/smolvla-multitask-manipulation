@@ -1,0 +1,121 @@
+seed,task,steps,lifted,placed_order,final_at_goal,success,checkpoint,elapsed_s
+126,slot,1800,[],[],"[False, False, False]",False,10000,76.98
+127,slot,1800,[],[],"[False, False, False]",False,10000,77.78
+128,slot,1800,['red'],[],"[False, False, False]",False,10000,78.46
+129,slot,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,77.48
+130,slot,1800,"['red', 'yellow']",['red'],"[True, False, False]",False,10000,77.97
+131,slot,1800,[],[],"[False, False, False]",False,10000,77.66
+132,slot,1800,[],[],"[False, False, False]",False,10000,77.61
+133,slot,1800,"['red', 'yellow', 'green']",[],"[False, False, False]",False,10000,77.58
+134,slot,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,77.44
+135,slot,1800,[],[],"[False, False, False]",False,10000,77.39
+136,slot,1800,"['red', 'yellow']","['red', 'yellow']","[True, True, False]",False,10000,77.19
+137,slot,1800,['red'],['red'],"[True, False, False]",False,10000,77.14
+138,slot,1800,['red'],['red'],"[True, False, False]",False,10000,77.59
+139,slot,1800,['red'],['red'],"[True, False, False]",False,10000,77.68
+140,slot,1800,[],[],"[False, False, False]",False,10000,77.92
+141,slot,1800,['red'],[],"[False, False, False]",False,10000,77.73
+142,slot,1800,['red'],['red'],"[True, False, False]",False,10000,77.34
+143,slot,1800,['red'],[],"[False, False, False]",False,10000,77.79
+144,slot,1800,['red'],[],"[False, False, False]",False,10000,77.23
+145,slot,1181,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,10000,51.21
+146,slot,1800,[],[],"[False, False, False]",False,10000,77.76
+147,slot,1800,['red'],[],"[False, False, False]",False,10000,78.33
+148,slot,1800,"['red', 'green']",['red'],"[True, False, False]",False,10000,77.75
+149,slot,1800,[],[],"[False, False, False]",False,10000,77.54
+150,slot,1800,['red'],['red'],"[True, False, False]",False,10000,77.4
+151,slot,1800,[],[],"[False, False, False]",False,10000,77.33
+152,slot,1800,[],[],"[False, False, False]",False,10000,77.12
+153,slot,1800,"['red', 'yellow', 'green']","['yellow', 'green']","[False, False, True]",False,10000,77.68
+154,slot,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,77.63
+155,slot,1800,[],[],"[False, False, False]",False,10000,77.68
+126,stack,1800,[],[],"[False, False, False]",False,10000,76.38
+127,stack,1800,"['red', 'yellow', 'green']",['red'],"[False, False, False]",False,10000,77.82
+128,stack,1800,['red'],['red'],"[False, False, False]",False,10000,78.12
+129,stack,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,77.53
+130,stack,1800,['red'],['red'],"[True, False, False]",False,10000,77.77
+131,stack,1800,[],[],"[False, False, False]",False,10000,77.58
+132,stack,1800,[],[],"[False, False, False]",False,10000,77.71
+133,stack,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,77.63
+134,stack,1800,['red'],[],"[False, False, False]",False,10000,77.51
+135,stack,1800,[],[],"[False, False, False]",False,10000,77.28
+136,stack,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,77.48
+137,stack,1800,['red'],[],"[False, False, False]",False,10000,77.4
+138,stack,1800,['red'],[],"[False, False, False]",False,10000,77.86
+139,stack,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,77.42
+140,stack,1800,[],[],"[False, False, False]",False,10000,77.83
+141,stack,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,77.61
+142,stack,1800,[],[],"[False, False, False]",False,10000,77.81
+143,stack,1800,"['red', 'green']",[],"[False, False, False]",False,10000,77.79
+144,stack,1800,['red'],[],"[False, False, False]",False,10000,77.11
+145,stack,1800,['red'],['red'],"[True, False, False]",False,10000,77.35
+146,stack,1800,[],[],"[False, False, False]",False,10000,77.4
+147,stack,1800,['red'],[],"[False, False, False]",False,10000,78.26
+148,stack,1800,['red'],[],"[False, False, False]",False,10000,77.95
+149,stack,1800,[],[],"[False, False, False]",False,10000,77.76
+150,stack,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,77.37
+151,stack,1800,['red'],[],"[False, False, False]",False,10000,77.84
+152,stack,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,77.58
+153,stack,1800,['red'],[],"[False, False, False]",False,10000,78.27
+154,stack,1800,['red'],[],"[False, False, False]",False,10000,77.35
+155,stack,1800,"['red', 'yellow']",[],"[False, False, False]",False,10000,72.07
+126,slot,1800,"['red', 'yellow']","['red', 'yellow']","[True, False, False]",False,30000,80.35
+127,slot,1800,['red'],[],"[False, False, False]",False,30000,77.51
+128,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.75
+129,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.61
+130,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.59
+131,slot,1800,"['red', 'yellow']","['red', 'yellow']","[True, True, False]",False,30000,77.58
+132,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.48
+133,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.59
+134,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.43
+135,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.1
+136,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.07
+137,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.06
+138,slot,1800,[],[],"[False, False, False]",False,30000,77.51
+139,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.27
+140,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.82
+141,slot,1800,['red'],[],"[False, False, False]",False,30000,77.55
+142,slot,1499,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,30000,64.67
+143,slot,1800,"['red', 'yellow']",[],"[False, False, False]",False,30000,77.66
+144,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.31
+145,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.29
+146,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.31
+147,slot,1800,"['red', 'yellow']","['red', 'yellow']","[True, True, False]",False,30000,77.56
+148,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.69
+149,slot,1800,['red'],['red'],"[True, False, False]",False,30000,77.65
+150,slot,1800,"['red', 'yellow', 'green']",[],"[False, False, False]",False,30000,77.42
+151,slot,1800,[],[],"[False, False, False]",False,30000,77.34
+152,slot,1800,['red'],['red'],"[False, False, False]",False,30000,77.3
+153,slot,1800,['red'],[],"[False, False, False]",False,30000,77.22
+154,slot,1800,['red'],['red'],"[True, False, False]",False,30000,78.02
+155,slot,1800,['red'],['red'],"[True, False, False]",False,30000,73.83
+126,stack,1800,"['red', 'yellow']","['red', 'yellow']","[True, True, False]",False,30000,80.94
+127,stack,1800,"['red', 'green']",[],"[False, False, False]",False,30000,77.48
+128,stack,1800,['red'],[],"[False, False, False]",False,30000,78.04
+129,stack,1800,['red'],['red'],"[False, False, False]",False,30000,78.17
+130,stack,1800,['red'],[],"[False, False, False]",False,30000,77.56
+131,stack,1800,['red'],['red'],"[False, False, False]",False,30000,77.61
+132,stack,1800,"['red', 'yellow', 'green']",['red'],"[False, False, False]",False,30000,77.46
+133,stack,1800,[],[],"[False, False, False]",False,30000,77.94
+134,stack,1800,['red'],['red'],"[False, False, False]",False,30000,77.9
+135,stack,1800,['red'],['red'],"[True, False, False]",False,30000,77.2
+136,stack,1800,['red'],[],"[False, False, False]",False,30000,77.66
+137,stack,1800,"['red', 'yellow']","['red', 'yellow']","[True, False, False]",False,30000,77.67
+138,stack,1800,"['red', 'yellow']",[],"[False, False, False]",False,30000,77.75
+139,stack,1800,['red'],[],"[False, False, False]",False,30000,77.6
+140,stack,1138,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,30000,49.85
+141,stack,1800,['red'],['red'],"[True, False, False]",False,30000,77.73
+142,stack,1800,['red'],['red'],"[False, False, False]",False,30000,77.79
+143,stack,1800,['red'],[],"[False, False, False]",False,30000,78.25
+144,stack,1800,['red'],['red'],"[True, False, False]",False,30000,77.14
+145,stack,1800,"['red', 'yellow']",['red'],"[True, False, False]",False,30000,78.17
+146,stack,1800,['red'],['red'],"[True, False, False]",False,30000,77.45
+147,stack,1800,"['red', 'yellow', 'green']","['red', 'yellow']","[False, True, False]",False,30000,77.73
+148,stack,1800,"['red', 'yellow', 'green']","['yellow', 'green']","[False, True, False]",False,30000,78.26
+149,stack,1800,"['red', 'yellow']","['red', 'yellow']","[True, True, False]",False,30000,77.45
+150,stack,1800,"['red', 'yellow', 'green']",[],"[False, False, False]",False,30000,78.09
+151,stack,1800,['red'],[],"[False, False, False]",False,30000,77.45
+152,stack,1800,"['red', 'yellow']","['red', 'yellow']","[True, True, False]",False,30000,77.58
+153,stack,1800,"['red', 'yellow', 'green']",[],"[False, False, False]",False,30000,77.99
+154,stack,1800,['red'],[],"[False, False, False]",False,30000,77.26
+155,stack,1800,['red'],[],"[False, False, False]",False,30000,75.48

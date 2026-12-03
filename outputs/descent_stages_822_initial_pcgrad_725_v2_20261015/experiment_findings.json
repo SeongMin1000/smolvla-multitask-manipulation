@@ -1,0 +1,24 @@
+{
+  "comparison": "All six checkpoints on identical fixed observations and noise seeds; 100 Clean segments from 20 seed-42 episodes plus all 127 later placement episodes.",
+  "model_paths": {
+    "865": "865 baseline",
+    "822": "865 -> expert-only 822 dataset, 50k",
+    "initial_PCGrad": "822 -> paired Placement247 PCGrad, 15k",
+    "725": "865 -> RWFM725 + PCGrad, 20k saved",
+    "755_ON": "865 -> RWFM755 + Clean mask + PCGrad, 20k saved",
+    "755_OFF": "Matched 755 run with projection disabled, 20k"
+  },
+  "user_observation": "User recalls that physical Green/Wood bias persisted in the general 822 model; this is retrospective qualitative evidence and is not overwritten by lower offline reference error.",
+  "observations": [
+    "Later-placement shoulder_pan error is lower in 822 than 865 and lower again in initial_PCGrad.",
+    "Initial_PCGrad also has lower late-descent arm error on later placement recordings, while Clean error rises.",
+    "725 and 755 are separate descendants of 865, not continuations of initial_PCGrad.",
+    "755 ON/OFF differences remain small; this cannot determine PCGrad contribution in the initial 822-based experiment."
+  ],
+  "limitations": [
+    "Stage comparisons vary data weighting, learning rate, update count and other settings; no causal attribution to PCGrad.",
+    "In-sample recorded-observation prediction, not closed-loop success evaluation.",
+    "One noise seed per context, one training seed; bootstrap intervals cover sampled episodes, not training or hardware variability."
+  ],
+  "next": "Use independently screened older HIL candidates as a separate recovery-state evaluation; if attributing initial-PCGrad benefit, reconstruct a matched initial 822base_branch247 projection-OFF run."
+}

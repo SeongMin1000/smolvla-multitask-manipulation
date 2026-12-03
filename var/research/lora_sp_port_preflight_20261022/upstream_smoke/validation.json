@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "parent_unchanged": true,
+  "injected_modules": 272,
+  "trainable_elements": 105971712,
+  "zero_bank_prediction_max_abs": 0.0,
+  "zero_bank_native_loss_max_abs": 0.0,
+  "all_three_module_groups_have_gradients": true,
+  "frozen_base_unchanged_after_smoke": true,
+  "adapter_parameters_changed": true,
+  "after_smoke_prediction_max_change_command_units": 17.204994201660156,
+  "portable_checkpoint_sha256": "a08e281df035f6608d53ea580819bd6f5fbb56036291d5731803ae65ede1fade",
+  "reload_prediction_max_abs": 0.0,
+  "full_policy_weight_files": 1,
+  "peak_cuda_allocated_gib": 8.346593379974365,
+  "seconds": 34.23041204398032,
+  "routing_rule": "upstream",
+  "requires_custom_loader": true,
+  "efficacy_evaluated": false,
+  "checkpoint_retained": false
+}

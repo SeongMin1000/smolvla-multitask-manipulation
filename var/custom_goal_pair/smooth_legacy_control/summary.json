@@ -1,0 +1,199 @@
+[
+  {
+    "name": "slot_000000",
+    "task": "slot",
+    "seed": 0,
+    "prompt": "place the red, yellow, wooden, green, and blue blocks in their matching slots without overlap, in that order",
+    "collector_settings": {
+      "grasp_yaw_degrees": 0.0,
+      "grasp_yaw_zones": [],
+      "stack_release_clearance": 0.001,
+      "slot_placement_yaw_degrees": 0.0
+    },
+    "order": [
+      "red",
+      "yellow",
+      "wood",
+      "green",
+      "blue"
+    ],
+    "episode_plan": null,
+    "success": true,
+    "failure": null,
+    "last_color": "blue",
+    "last_phase": "stability_check",
+    "frames": 2249,
+    "train_end_exclusive": 2149,
+    "events": [
+      {
+        "color": "red",
+        "event": "lift",
+        "frame": 265
+      },
+      {
+        "color": "red",
+        "event": "placed",
+        "frame": 467
+      },
+      {
+        "color": "yellow",
+        "event": "lift",
+        "frame": 687
+      },
+      {
+        "color": "yellow",
+        "event": "placed",
+        "frame": 901
+      },
+      {
+        "color": "wood",
+        "event": "lift",
+        "frame": 1102
+      },
+      {
+        "color": "wood",
+        "event": "placed",
+        "frame": 1302
+      },
+      {
+        "color": "green",
+        "event": "lift",
+        "frame": 1533
+      },
+      {
+        "color": "green",
+        "event": "placed",
+        "frame": 1763
+      },
+      {
+        "color": "blue",
+        "event": "lift",
+        "frame": 1949
+      },
+      {
+        "color": "blue",
+        "event": "placed",
+        "frame": 2149
+      }
+    ],
+    "final": {
+      "positions": {
+        "red": [
+          -0.07634268423365045,
+          0.07034505311959278,
+          0.8098922445797833
+        ],
+        "yellow": [
+          -0.07613985433738844,
+          0.00033131807340330496,
+          0.8098922445797833
+        ],
+        "wood": [
+          -0.07606988247137327,
+          -0.06971266065080566,
+          0.8098922445797833
+        ],
+        "green": [
+          -0.12805781532405405,
+          0.041521831251389994,
+          0.8098922445797833
+        ],
+        "blue": [
+          -0.12648452251257844,
+          -0.039200521906851735,
+          0.8098922445797833
+        ]
+      },
+      "slot_each": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stack_each": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "slot": true,
+      "stack": false
+    },
+    "stability": {
+      "stable_seconds": 5,
+      "max_block_motion_mm": 7.15573433840433e-15,
+      "retreat_mm": 210.1492687191495
+    },
+    "initial_state_hash": "fee16a69f696c849e6b3089beba25fe7a8828bef08c3cd65c0494e155d253187",
+    "initial_image_hash": null,
+    "prefix_end": 265,
+    "start_zone": null,
+    "target_block": null,
+    "spawn_layout": {
+      "red": {
+        "zone_id": "Z32",
+        "xy": [
+          0.017708522191475007,
+          0.21772215418963395
+        ],
+        "yaw": 0.2039353531755696,
+        "extent": [
+          0.023636036946082455,
+          0.023636036946082455
+        ]
+      },
+      "yellow": {
+        "zone_id": "Z16",
+        "xy": [
+          -0.1396375673070887,
+          -0.21761839963760363
+        ],
+        "yaw": 0.03745293178885641,
+        "extent": [
+          0.020734857946493854,
+          0.020734857946493854
+        ]
+      },
+      "wood": {
+        "zone_id": "Z34",
+        "xy": [
+          0.08619942800633795,
+          -0.1518581394297139
+        ],
+        "yaw": -0.08486948386269379,
+        "extent": [
+          0.021623367673630555,
+          0.021623367673630555
+        ]
+      },
+      "green": {
+        "zone_id": "Z42",
+        "xy": [
+          0.16397824573623257,
+          -0.09758226082554926
+        ],
+        "yaw": -0.14285994995721576,
+        "extent": [
+          0.02264374738175201,
+          0.02264374738175201
+        ]
+      },
+      "blue": {
+        "zone_id": "Z30",
+        "xy": [
+          0.01594517968986421,
+          0.09161974284393669
+        ],
+        "yaw": 0.17417206842125885,
+        "extent": [
+          0.023163262856577282,
+          0.023163262856577282
+        ]
+      }
+    },
+    "video": null,
+    "file": "slot_000000.hdf5"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "frames": 2386,
+  "fps": 20.0,
+  "physics_match": {
+    "action": true,
+    "state": true,
+    "physics": true,
+    "phase": true,
+    "color": true
+  }
+}

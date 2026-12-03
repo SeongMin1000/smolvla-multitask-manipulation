@@ -1,0 +1,862 @@
+{
+  "source": {
+    "repo": "yifengzhu-hf/LIBERO-datasets",
+    "revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+    "files": [
+      {
+        "path": "libero_90/KITCHEN_SCENE2_put_the_middle_black_bowl_on_the_plate_demo.hdf5",
+        "bytes": 540249340
+      },
+      {
+        "path": "libero_90/KITCHEN_SCENE2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo.hdf5",
+        "bytes": 573681919
+      }
+    ]
+  },
+  "seed": 20261116,
+  "fps": 20,
+  "tasks": [
+    {
+      "name": "KITCHEN_SCENE2_put_the_middle_black_bowl_on_the_plate",
+      "id": 14,
+      "language": "put the middle black bowl on the plate",
+      "bddl_file": "KITCHEN_SCENE2_put_the_middle_black_bowl_on_the_plate.bddl",
+      "key": "A",
+      "raw_file": "/home/eslab/lerobot/var/libero90_pair/raw/libero_90/KITCHEN_SCENE2_put_the_middle_black_bowl_on_the_plate_demo.hdf5",
+      "sha256": "6f718241c78ee1b718e0ff74027760ca6e6c66dca247d7d4e1cb074c254afb9c",
+      "frames": 5393,
+      "episodes": [
+        {
+          "demo": "demo_0",
+          "start": 0,
+          "end": 108,
+          "split": "train"
+        },
+        {
+          "demo": "demo_1",
+          "start": 108,
+          "end": 220,
+          "split": "validation"
+        },
+        {
+          "demo": "demo_2",
+          "start": 220,
+          "end": 337,
+          "split": "train"
+        },
+        {
+          "demo": "demo_3",
+          "start": 337,
+          "end": 452,
+          "split": "train"
+        },
+        {
+          "demo": "demo_4",
+          "start": 452,
+          "end": 574,
+          "split": "train"
+        },
+        {
+          "demo": "demo_5",
+          "start": 574,
+          "end": 666,
+          "split": "train"
+        },
+        {
+          "demo": "demo_6",
+          "start": 666,
+          "end": 781,
+          "split": "train"
+        },
+        {
+          "demo": "demo_7",
+          "start": 781,
+          "end": 889,
+          "split": "train"
+        },
+        {
+          "demo": "demo_8",
+          "start": 889,
+          "end": 999,
+          "split": "train"
+        },
+        {
+          "demo": "demo_9",
+          "start": 999,
+          "end": 1104,
+          "split": "train"
+        },
+        {
+          "demo": "demo_10",
+          "start": 1104,
+          "end": 1207,
+          "split": "train"
+        },
+        {
+          "demo": "demo_11",
+          "start": 1207,
+          "end": 1313,
+          "split": "validation"
+        },
+        {
+          "demo": "demo_12",
+          "start": 1313,
+          "end": 1411,
+          "split": "train"
+        },
+        {
+          "demo": "demo_13",
+          "start": 1411,
+          "end": 1528,
+          "split": "train"
+        },
+        {
+          "demo": "demo_14",
+          "start": 1528,
+          "end": 1627,
+          "split": "train"
+        },
+        {
+          "demo": "demo_15",
+          "start": 1627,
+          "end": 1740,
+          "split": "train"
+        },
+        {
+          "demo": "demo_16",
+          "start": 1740,
+          "end": 1858,
+          "split": "train"
+        },
+        {
+          "demo": "demo_17",
+          "start": 1858,
+          "end": 1953,
+          "split": "train"
+        },
+        {
+          "demo": "demo_18",
+          "start": 1953,
+          "end": 2053,
+          "split": "train"
+        },
+        {
+          "demo": "demo_19",
+          "start": 2053,
+          "end": 2152,
+          "split": "train"
+        },
+        {
+          "demo": "demo_20",
+          "start": 2152,
+          "end": 2251,
+          "split": "train"
+        },
+        {
+          "demo": "demo_21",
+          "start": 2251,
+          "end": 2344,
+          "split": "train"
+        },
+        {
+          "demo": "demo_22",
+          "start": 2344,
+          "end": 2441,
+          "split": "train"
+        },
+        {
+          "demo": "demo_23",
+          "start": 2441,
+          "end": 2545,
+          "split": "train"
+        },
+        {
+          "demo": "demo_24",
+          "start": 2545,
+          "end": 2646,
+          "split": "train"
+        },
+        {
+          "demo": "demo_25",
+          "start": 2646,
+          "end": 2751,
+          "split": "train"
+        },
+        {
+          "demo": "demo_26",
+          "start": 2751,
+          "end": 2861,
+          "split": "train"
+        },
+        {
+          "demo": "demo_27",
+          "start": 2861,
+          "end": 2976,
+          "split": "train"
+        },
+        {
+          "demo": "demo_28",
+          "start": 2976,
+          "end": 3083,
+          "split": "train"
+        },
+        {
+          "demo": "demo_29",
+          "start": 3083,
+          "end": 3196,
+          "split": "train"
+        },
+        {
+          "demo": "demo_30",
+          "start": 3196,
+          "end": 3309,
+          "split": "train"
+        },
+        {
+          "demo": "demo_31",
+          "start": 3309,
+          "end": 3418,
+          "split": "validation"
+        },
+        {
+          "demo": "demo_32",
+          "start": 3418,
+          "end": 3528,
+          "split": "train"
+        },
+        {
+          "demo": "demo_33",
+          "start": 3528,
+          "end": 3626,
+          "split": "train"
+        },
+        {
+          "demo": "demo_34",
+          "start": 3626,
+          "end": 3732,
+          "split": "train"
+        },
+        {
+          "demo": "demo_35",
+          "start": 3732,
+          "end": 3897,
+          "split": "train"
+        },
+        {
+          "demo": "demo_36",
+          "start": 3897,
+          "end": 4002,
+          "split": "validation"
+        },
+        {
+          "demo": "demo_37",
+          "start": 4002,
+          "end": 4102,
+          "split": "train"
+        },
+        {
+          "demo": "demo_38",
+          "start": 4102,
+          "end": 4220,
+          "split": "train"
+        },
+        {
+          "demo": "demo_39",
+          "start": 4220,
+          "end": 4330,
+          "split": "train"
+        },
+        {
+          "demo": "demo_40",
+          "start": 4330,
+          "end": 4445,
+          "split": "train"
+        },
+        {
+          "demo": "demo_41",
+          "start": 4445,
+          "end": 4549,
+          "split": "train"
+        },
+        {
+          "demo": "demo_42",
+          "start": 4549,
+          "end": 4656,
+          "split": "train"
+        },
+        {
+          "demo": "demo_43",
+          "start": 4656,
+          "end": 4779,
+          "split": "train"
+        },
+        {
+          "demo": "demo_44",
+          "start": 4779,
+          "end": 4885,
+          "split": "train"
+        },
+        {
+          "demo": "demo_45",
+          "start": 4885,
+          "end": 4987,
+          "split": "train"
+        },
+        {
+          "demo": "demo_46",
+          "start": 4987,
+          "end": 5088,
+          "split": "validation"
+        },
+        {
+          "demo": "demo_47",
+          "start": 5088,
+          "end": 5185,
+          "split": "train"
+        },
+        {
+          "demo": "demo_48",
+          "start": 5185,
+          "end": 5295,
+          "split": "train"
+        },
+        {
+          "demo": "demo_49",
+          "start": 5295,
+          "end": 5393,
+          "split": "train"
+        }
+      ],
+      "source_env_kwargs": {
+        "robots": [
+          "Panda"
+        ],
+        "controller_configs": {
+          "type": "OSC_POSE",
+          "input_max": 1,
+          "input_min": -1,
+          "output_max": [
+            0.05,
+            0.05,
+            0.05,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "output_min": [
+            -0.05,
+            -0.05,
+            -0.05,
+            -0.5,
+            -0.5,
+            -0.5
+          ],
+          "kp": 150,
+          "damping_ratio": 1,
+          "impedance_mode": "fixed",
+          "kp_limits": [
+            0,
+            300
+          ],
+          "damping_ratio_limits": [
+            0,
+            10
+          ],
+          "position_limits": null,
+          "orientation_limits": null,
+          "uncouple_pos_ori": true,
+          "control_delta": true,
+          "interpolation": null,
+          "ramp_ratio": 0.2
+        },
+        "bddl_file_name": "chiliocosm/bddl_files/libero_100/KITCHEN_SCENE2_put_the_black_bowl_in_the_middle_on_the_plate.bddl",
+        "has_renderer": false,
+        "has_offscreen_renderer": true,
+        "ignore_done": true,
+        "use_camera_obs": true,
+        "camera_depths": false,
+        "camera_names": [
+          "robot0_eye_in_hand",
+          "agentview"
+        ],
+        "reward_shaping": true,
+        "control_freq": 20,
+        "camera_heights": 128,
+        "camera_widths": 128,
+        "camera_segmentations": null
+      },
+      "source_problem_info": {
+        "problem_name": "libero_kitchen_tabletop_manipulation",
+        "domain_name": "robosuite",
+        "language_instruction": "put the middle black bowl on the plate"
+      },
+      "train_episodes": 45,
+      "validation_episodes": 5
+    },
+    {
+      "name": "KITCHEN_SCENE2_stack_the_middle_black_bowl_on_the_back_black_bowl",
+      "id": 17,
+      "language": "stack the middle black bowl on the back black bowl",
+      "bddl_file": "KITCHEN_SCENE2_stack_the_middle_black_bowl_on_the_back_black_bowl.bddl",
+      "key": "B",
+      "raw_file": "/home/eslab/lerobot/var/libero90_pair/raw/libero_90/KITCHEN_SCENE2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo.hdf5",
+      "sha256": "9f9053c5420a47461db110ade20f6b28973f90d22dfdab53dfe36067415a8871",
+      "frames": 5730,
+      "episodes": [
+        {
+          "demo": "demo_0",
+          "start": 0,
+          "end": 137,
+          "split": "train"
+        },
+        {
+          "demo": "demo_1",
+          "start": 137,
+          "end": 258,
+          "split": "train"
+        },
+        {
+          "demo": "demo_2",
+          "start": 258,
+          "end": 380,
+          "split": "validation"
+        },
+        {
+          "demo": "demo_3",
+          "start": 380,
+          "end": 489,
+          "split": "train"
+        },
+        {
+          "demo": "demo_4",
+          "start": 489,
+          "end": 599,
+          "split": "train"
+        },
+        {
+          "demo": "demo_5",
+          "start": 599,
+          "end": 711,
+          "split": "train"
+        },
+        {
+          "demo": "demo_6",
+          "start": 711,
+          "end": 817,
+          "split": "train"
+        },
+        {
+          "demo": "demo_7",
+          "start": 817,
+          "end": 936,
+          "split": "train"
+        },
+        {
+          "demo": "demo_8",
+          "start": 936,
+          "end": 1049,
+          "split": "validation"
+        },
+        {
+          "demo": "demo_9",
+          "start": 1049,
+          "end": 1171,
+          "split": "train"
+        },
+        {
+          "demo": "demo_10",
+          "start": 1171,
+          "end": 1287,
+          "split": "validation"
+        },
+        {
+          "demo": "demo_11",
+          "start": 1287,
+          "end": 1411,
+          "split": "train"
+        },
+        {
+          "demo": "demo_12",
+          "start": 1411,
+          "end": 1527,
+          "split": "train"
+        },
+        {
+          "demo": "demo_13",
+          "start": 1527,
+          "end": 1635,
+          "split": "train"
+        },
+        {
+          "demo": "demo_14",
+          "start": 1635,
+          "end": 1747,
+          "split": "train"
+        },
+        {
+          "demo": "demo_15",
+          "start": 1747,
+          "end": 1869,
+          "split": "train"
+        },
+        {
+          "demo": "demo_16",
+          "start": 1869,
+          "end": 2000,
+          "split": "train"
+        },
+        {
+          "demo": "demo_17",
+          "start": 2000,
+          "end": 2113,
+          "split": "train"
+        },
+        {
+          "demo": "demo_18",
+          "start": 2113,
+          "end": 2231,
+          "split": "train"
+        },
+        {
+          "demo": "demo_19",
+          "start": 2231,
+          "end": 2348,
+          "split": "train"
+        },
+        {
+          "demo": "demo_20",
+          "start": 2348,
+          "end": 2451,
+          "split": "train"
+        },
+        {
+          "demo": "demo_21",
+          "start": 2451,
+          "end": 2549,
+          "split": "train"
+        },
+        {
+          "demo": "demo_22",
+          "start": 2549,
+          "end": 2681,
+          "split": "train"
+        },
+        {
+          "demo": "demo_23",
+          "start": 2681,
+          "end": 2797,
+          "split": "train"
+        },
+        {
+          "demo": "demo_24",
+          "start": 2797,
+          "end": 2915,
+          "split": "train"
+        },
+        {
+          "demo": "demo_25",
+          "start": 2915,
+          "end": 3035,
+          "split": "train"
+        },
+        {
+          "demo": "demo_26",
+          "start": 3035,
+          "end": 3163,
+          "split": "train"
+        },
+        {
+          "demo": "demo_27",
+          "start": 3163,
+          "end": 3270,
+          "split": "train"
+        },
+        {
+          "demo": "demo_28",
+          "start": 3270,
+          "end": 3392,
+          "split": "train"
+        },
+        {
+          "demo": "demo_29",
+          "start": 3392,
+          "end": 3482,
+          "split": "train"
+        },
+        {
+          "demo": "demo_30",
+          "start": 3482,
+          "end": 3592,
+          "split": "train"
+        },
+        {
+          "demo": "demo_31",
+          "start": 3592,
+          "end": 3712,
+          "split": "validation"
+        },
+        {
+          "demo": "demo_32",
+          "start": 3712,
+          "end": 3804,
+          "split": "train"
+        },
+        {
+          "demo": "demo_33",
+          "start": 3804,
+          "end": 3910,
+          "split": "train"
+        },
+        {
+          "demo": "demo_34",
+          "start": 3910,
+          "end": 4032,
+          "split": "validation"
+        },
+        {
+          "demo": "demo_35",
+          "start": 4032,
+          "end": 4149,
+          "split": "train"
+        },
+        {
+          "demo": "demo_36",
+          "start": 4149,
+          "end": 4255,
+          "split": "train"
+        },
+        {
+          "demo": "demo_37",
+          "start": 4255,
+          "end": 4378,
+          "split": "train"
+        },
+        {
+          "demo": "demo_38",
+          "start": 4378,
+          "end": 4495,
+          "split": "train"
+        },
+        {
+          "demo": "demo_39",
+          "start": 4495,
+          "end": 4625,
+          "split": "train"
+        },
+        {
+          "demo": "demo_40",
+          "start": 4625,
+          "end": 4732,
+          "split": "train"
+        },
+        {
+          "demo": "demo_41",
+          "start": 4732,
+          "end": 4831,
+          "split": "train"
+        },
+        {
+          "demo": "demo_42",
+          "start": 4831,
+          "end": 4929,
+          "split": "train"
+        },
+        {
+          "demo": "demo_43",
+          "start": 4929,
+          "end": 5037,
+          "split": "train"
+        },
+        {
+          "demo": "demo_44",
+          "start": 5037,
+          "end": 5154,
+          "split": "train"
+        },
+        {
+          "demo": "demo_45",
+          "start": 5154,
+          "end": 5266,
+          "split": "train"
+        },
+        {
+          "demo": "demo_46",
+          "start": 5266,
+          "end": 5365,
+          "split": "train"
+        },
+        {
+          "demo": "demo_47",
+          "start": 5365,
+          "end": 5467,
+          "split": "train"
+        },
+        {
+          "demo": "demo_48",
+          "start": 5467,
+          "end": 5587,
+          "split": "train"
+        },
+        {
+          "demo": "demo_49",
+          "start": 5587,
+          "end": 5730,
+          "split": "train"
+        }
+      ],
+      "source_env_kwargs": {
+        "robots": [
+          "Panda"
+        ],
+        "controller_configs": {
+          "type": "OSC_POSE",
+          "input_max": 1,
+          "input_min": -1,
+          "output_max": [
+            0.05,
+            0.05,
+            0.05,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "output_min": [
+            -0.05,
+            -0.05,
+            -0.05,
+            -0.5,
+            -0.5,
+            -0.5
+          ],
+          "kp": 150,
+          "damping_ratio": 1,
+          "impedance_mode": "fixed",
+          "kp_limits": [
+            0,
+            300
+          ],
+          "damping_ratio_limits": [
+            0,
+            10
+          ],
+          "position_limits": null,
+          "orientation_limits": null,
+          "uncouple_pos_ori": true,
+          "control_delta": true,
+          "interpolation": null,
+          "ramp_ratio": 0.2
+        },
+        "bddl_file_name": "chiliocosm/bddl_files/libero_100/KITCHEN_SCENE2_stack_the_black_bowl_in_the_middle_on_the_black_bowl_at_the_front.bddl",
+        "has_renderer": false,
+        "has_offscreen_renderer": true,
+        "ignore_done": true,
+        "use_camera_obs": true,
+        "camera_depths": false,
+        "camera_names": [
+          "robot0_eye_in_hand",
+          "agentview"
+        ],
+        "reward_shaping": true,
+        "control_freq": 20,
+        "camera_heights": 128,
+        "camera_widths": 128,
+        "camera_segmentations": null
+      },
+      "source_problem_info": {
+        "problem_name": "libero_kitchen_tabletop_manipulation",
+        "domain_name": "robosuite",
+        "language_instruction": "stack the middle black bowl on the back black bowl"
+      },
+      "train_episodes": 45,
+      "validation_episodes": 5
+    }
+  ],
+  "image_transform": "rotate both raw OpenGL camera images 180 degrees, same as LiberoProcessorStep",
+  "action": "unchanged native relative OSC_POSE 7D actions; no resampling or relabelling",
+  "state": "ee_states (position+axis-angle) concatenated with gripper_states",
+  "normalization": "shared across models, computed from train episodes of both tasks only",
+  "language": "official benchmark filename-derived instruction, used identically at train and eval",
+  "bddl_language_note": "Stack BDDL text says front but official benchmark prompt and success predicate target back bowl (bowl_3).",
+  "train_only_stats": {
+    "observation.state": {
+      "mean": [
+        -0.07622207070051619,
+        0.10815384365393006,
+        1.0271485090386907,
+        3.2295149787135085,
+        -0.010293227442968626,
+        -0.03514208498795394,
+        0.02102588190477305,
+        -0.020770366538281636
+      ],
+      "std": [
+        0.06442752040885848,
+        0.08437684033874086,
+        0.0815518303190648,
+        0.15239050753594177,
+        0.2332047496024307,
+        0.15102911084243514,
+        0.01723261455241443,
+        0.01719140251446202
+      ],
+      "min": [
+        -0.22470708191394806,
+        -0.030618935823440552,
+        0.9140014052391052,
+        2.8869595527648926,
+        -1.2670478820800781,
+        -0.9002264142036438,
+        -0.00045408608275465667,
+        -0.03983054310083389
+      ],
+      "max": [
+        0.06607372313737869,
+        0.2754591107368469,
+        1.195127248764038,
+        3.5958316326141357,
+        0.6251424551010132,
+        0.5245274901390076,
+        0.040775272995233536,
+        -0.0006271350430324674
+      ]
+    },
+    "action": {
+      "mean": [
+        0.08749633824943805,
+        0.015935048506189667,
+        -0.13058444331156016,
+        0.006444540522535008,
+        0.005486181577291879,
+        -0.005957537272718108,
+        0.014904471341402421
+      ],
+      "std": [
+        0.3087696587812038,
+        0.39689312676273836,
+        0.45309874000319805,
+        0.04379957574010652,
+        0.06105198356530399,
+        0.03706712636223574,
+        0.999888922197894
+      ],
+      "min": [
+        -0.8946428298950195,
+        -0.9375,
+        -0.9375,
+        -0.17249999940395355,
+        -0.24321427941322327,
+        -0.22178570926189423,
+        -1.0
+      ],
+      "max": [
+        0.9375,
+        0.824999988079071,
+        0.9375,
+        0.22607143223285675,
+        0.27214285731315613,
+        0.15214285254478455,
+        1.0
+      ]
+    }
+  }
+}

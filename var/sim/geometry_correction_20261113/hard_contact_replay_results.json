@@ -1,0 +1,94 @@
+[
+  {
+    "episode": 353,
+    "mode": "joint_contact",
+    "red_max_z_m": 0.15784333902911302,
+    "red_lift_frames_gt3cm": 140,
+    "bilateral_contacts_frames": 193,
+    "max_finger_block_penetration_mm": 3.353833578285524,
+    "max_finger_table_penetration_mm": 0.22052783541207013,
+    "state_rmse_first5_deg": [
+      0.9116870311018043,
+      0.7049846104918114,
+      1.1114375667071008,
+      0.9832944340185124,
+      0.5213445840864551
+    ],
+    "final_red_xyz": [
+      0.2706703755528988,
+      -0.005518959654224683,
+      0.009938798431985382
+    ],
+    "final_red_goal_center_xy_error_mm": 1.0649250307321139,
+    "steps": 450
+  },
+  {
+    "episode": 353,
+    "mode": "joint_contact_hard",
+    "red_max_z_m": 0.1597326906833911,
+    "red_lift_frames_gt3cm": 141,
+    "bilateral_contacts_frames": 192,
+    "max_finger_block_penetration_mm": 0.28830515773076404,
+    "max_finger_table_penetration_mm": 0.2459112415724527,
+    "state_rmse_first5_deg": [
+      0.9444935846445616,
+      0.7131873590632626,
+      1.1115873790019888,
+      1.0612980858835022,
+      0.5198843894164242
+    ],
+    "final_red_xyz": [
+      0.2714242558425868,
+      -0.005205399376503039,
+      0.009938798431985378
+    ],
+    "final_red_goal_center_xy_error_mm": 1.7900855926051713,
+    "steps": 450
+  },
+  {
+    "episode": 372,
+    "mode": "joint_contact",
+    "red_max_z_m": 0.15721133771604764,
+    "red_lift_frames_gt3cm": 152,
+    "bilateral_contacts_frames": 193,
+    "max_finger_block_penetration_mm": 3.5707694228756313,
+    "max_finger_table_penetration_mm": 0,
+    "state_rmse_first5_deg": [
+      0.31072472988709665,
+      0.9050436317852748,
+      1.2647844458257333,
+      0.34831961206376993,
+      0.31788767178961475
+    ],
+    "final_red_xyz": [
+      0.27464619936658485,
+      -0.007845253616790695,
+      0.009938798431985389
+    ],
+    "final_red_goal_center_xy_error_mm": 5.634550490980245,
+    "steps": 450
+  },
+  {
+    "episode": 372,
+    "mode": "joint_contact_hard",
+    "red_max_z_m": 0.1578580142536228,
+    "red_lift_frames_gt3cm": 152,
+    "bilateral_contacts_frames": 192,
+    "max_finger_block_penetration_mm": 0.23638938253466532,
+    "max_finger_table_penetration_mm": 0.1464762836042412,
+    "state_rmse_first5_deg": [
+      0.43855905081896346,
+      0.8954880996651048,
+      1.2649313204681576,
+      0.39409360955787787,
+      0.3266816043074854
+    ],
+    "final_red_xyz": [
+      0.27427943971757507,
+      -0.007693580980999887,
+      0.009938798431985404
+    ],
+    "final_red_goal_center_xy_error_mm": 5.239129063844081,
+    "steps": 450
+  }
+]

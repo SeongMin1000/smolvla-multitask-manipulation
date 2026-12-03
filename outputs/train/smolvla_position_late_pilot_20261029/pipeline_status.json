@@ -1,0 +1,10 @@
+{
+  "state": "complete",
+  "completed": [
+    "A",
+    "B",
+    "evaluation"
+  ],
+  "updates_each": 1000,
+  "global_end": 41000
+}

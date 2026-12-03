@@ -1,0 +1,13 @@
+{
+  "source_evaluation": "outputs/descent_stages_822_initial_pcgrad_725_v2_20261015",
+  "reference_direction": "Identical fixed Task1 release reference medians and per-episode Task2 demo release point as prior FK analysis",
+  "anchor": "Earliest existing planned observation whose at-most-50-action forecast contains the demonstration opening threshold frame; 865 mean lead Red46.925/Green47.136 frames at30fps",
+  "score": "Last15 frames through demonstration opening threshold, all from that single forecast, no observation refresh",
+  "comparison": "Same reference window versus dense first5-action predictions refreshed on recorded observations",
+  "limitations": [
+    "Not a closed-loop rollout. Both conditions begin from recorded observations.",
+    "Model command opening can precede demonstration opening, so error at demo release does not by itself measure predicted release placement.",
+    "This comparison changes forecast horizon and observation-refresh conditions together; it does not establish a physical cause.",
+    "URDF mm are modeled command-space positions, not measured block displacements."
+  ]
+}

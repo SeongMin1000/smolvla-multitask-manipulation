@@ -1,0 +1,14 @@
+{
+  "mode": "dense",
+  "measured": 30,
+  "warmup": 10,
+  "ms_per_step": {
+    "zero": 0.37567752103010815,
+    "data_wait": 168.5896751160423,
+    "preprocessing": 35.46990314498544,
+    "forward": 334.20186700920266,
+    "backward": 129.98893462742367,
+    "conflict": 7.373274490237236,
+    "optimizer_and_clip": 12.890664301812649
+  }
+}

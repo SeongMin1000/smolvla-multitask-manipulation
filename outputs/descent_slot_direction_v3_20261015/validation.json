@@ -1,0 +1,41 @@
+{
+  "vector_scalar_position_max_error_m": 1.6653345369377348e-16,
+  "rotation_determinants_one": true,
+  "gripper_command_does_not_change_frame": true,
+  "pan_analytical_jacobian_check": true,
+  "urdf": "/mnt/sda1/smolvla_rl/SO-ARM100/Simulation/SO101/so101_new_calib.urdf",
+  "urdf_sha256": "3a65d2d35e68a8d2f0c2cc176d19b884506543c93ba72980145b80abe276022c",
+  "chain": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper_frame_joint"
+  ],
+  "table_plane_normal": [
+    -0.1167995025441052,
+    -0.0074878990130993195,
+    0.993127286692808
+  ],
+  "models": [
+    "865",
+    "822",
+    "initial_PCGrad",
+    "725",
+    "755_ON",
+    "755_OFF"
+  ],
+  "segments_per_model": 227,
+  "contexts_per_model": 4122,
+  "definition": "Positive dot product of planar FK(prediction)-FK(demonstration) with direction from Task2 demonstration release to same-color Task1 median release position.",
+  "uncertainty": "Episode bootstrap conditional on fixed Task1 slot references and fixed URDF. Does not cover slot-reference estimation, URDF/calibration, hardware or training-seed uncertainty.",
+  "limitations": [
+    "URDF candidate found on this machine; its exact identity with the historical robot-PC URDF has not been established.",
+    "Uses gripper_frame_link; +/-20mm local Z offsets and base XY plane are sensitivity checks, not measured block geometry.",
+    "Direction undefined where Task1/Task2 reference positions are separated by at most 5mm; these rows retain planar magnitude but omit directional scores.",
+    "Recorded observations refreshed every five frames; no predicted actions propagated to the next observation.",
+    "Direction alignment is not proof of cross-task interference or physical block displacement."
+  ],
+  "source_sha256": "793f4b2fbb2ae44df4e2696c2236987de8993d60557dc7576bef325dd6d184cd"
+}

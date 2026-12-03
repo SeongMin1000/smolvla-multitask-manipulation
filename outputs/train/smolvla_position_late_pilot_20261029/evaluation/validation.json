@@ -1,0 +1,15 @@
+{
+  "baseline_forecast_max_abs_vs_prior": 0.0,
+  "all_weights_unchanged": true,
+  "same_contexts_prompts_and_initial_noise": true,
+  "contexts_per_model": 1515,
+  "models_completed": [
+    "BASE575",
+    "BASE40K",
+    "A_040500",
+    "A_041000",
+    "B_040500",
+    "B_041000"
+  ],
+  "physical_evaluation": false
+}

@@ -1,0 +1,1 @@
+model,source,episode,color,anchor,frame,horizon,noise_repeat,seed,hover_reference,arm_mae_deg,arm_rmse_deg,gripper_mae_deg,slot_axis_projection_deg,pan_toward_slot_deg,pan_bias_deg

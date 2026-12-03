@@ -1,0 +1,362 @@
+{
+  "schema": 2,
+  "status": "DRAFT: executable dataset-guided simulation; no real-world policy-ranking validation",
+  "cad": "project/assets/simulation/so101",
+  "units": "first5 degrees;gripper0..100;positions metres",
+  "jaw_unit_mapping": [
+    -0.17453292519943295,
+    2.1542349624615724
+  ],
+  "jaw_range_rad": [
+    -0.17453292519943295,
+    1.9797020372621394
+  ],
+  "jaw_mapping_status": "Encoder-span prior from saved follower calibration; CAD zero/historical calibration correspondence unverified",
+  "motor_kp": 80,
+  "motor_kv": 4,
+  "motor_status": "Unidentified prior; validate recorded state/action tracking before efficacy",
+  "block_mass_kg": 0.03,
+  "block_friction": [
+    1,
+    0.01,
+    0.001
+  ],
+  "materials": {
+    "board": [
+      0.8765772449866063,
+      0.8956315789473686,
+      0.8752173913043478,
+      1
+    ],
+    "border": [
+      0.13173070987654323,
+      0.0945,
+      0.1236407999407357,
+      1
+    ],
+    "red": [
+      0.43521739130434783,
+      0.13153846153846155,
+      0.1325581395348837,
+      1
+    ],
+    "yellow": [
+      0.6706586826347305,
+      0.5507042253521127,
+      0.20234637742030062,
+      1
+    ],
+    "wood": [
+      0.6624342857142856,
+      0.5808393452617712,
+      0.4632835820895522,
+      1
+    ],
+    "green": [
+      0.10615384615384614,
+      0.1792452830188679,
+      0.12940179421215547,
+      1
+    ],
+    "blue": [
+      0.058414924366987024,
+      0.05454545454545456,
+      0.13698379629629634,
+      1
+    ],
+    "robot": [
+      0.2653191489361702,
+      0.14120309477756285,
+      0.4882022471910113,
+      1
+    ],
+    "motor": [
+      0.09,
+      0.09,
+      0.09,
+      1
+    ],
+    "checker_white": [
+      0.7559808612440191,
+      0.7081339712918661,
+      0.7464114832535885,
+      1.0
+    ],
+    "checker_black": [
+      0.07177033492822966,
+      0.019138755980861243,
+      0.05741626794258373,
+      1.0
+    ]
+  },
+  "initial_state": [
+    -0.967032967032967,
+    -87.42857142857143,
+    16.65934065934066,
+    95.47252747252747,
+    -7.032967032967033,
+    45.0
+  ],
+  "initial_blocks": {
+    "red": {
+      "position": [
+        0.19,
+        -0.16,
+        0.0101
+      ],
+      "yaw_rad": 0.0
+    },
+    "yellow": {
+      "position": [
+        0.19,
+        -0.08,
+        0.0101
+      ],
+      "yaw_rad": 0.0
+    },
+    "wood": {
+      "position": [
+        0.19,
+        0,
+        0.0101
+      ],
+      "yaw_rad": 0.0
+    },
+    "green": {
+      "position": [
+        0.19,
+        0.08,
+        0.0101
+      ],
+      "yaw_rad": 0.0
+    },
+    "blue": {
+      "position": [
+        0.19,
+        0.16,
+        0.0101
+      ],
+      "yaw_rad": 0.0
+    }
+  },
+  "table": {
+    "height_m": 0,
+    "target_center_m": [
+      0.304072478486394,
+      -0.005268642601784295,
+      0.0002
+    ],
+    "target_width_m": 0.1,
+    "target_length_m": 0.2,
+    "border_m": 0.02,
+    "checker": {
+      "width_m": 0.85,
+      "depth_m": 0.85,
+      "square_m": 0.034,
+      "origin_x_m": 0.01969410010801565,
+      "origin_y_m": -0.4069163099022963,
+      "phase": 1,
+      "status": "85x85cm measured. Motif size/origin/phase inferred from visible Top strip; clipped at physical edges, not independently measured cell count."
+    },
+    "board_center_x_m": 0.429072478486394,
+    "board_half_x_m": 0.425,
+    "board_center_y_m": 0.0030345097698348533,
+    "board_half_y_m": 0.425,
+    "layout": "checker_under_paper",
+    "paper": {
+      "bounds_m": [
+        0.004072478486394027,
+        0.48053459698621737,
+        -0.42196549023016516,
+        0.4280345097698348
+      ],
+      "status": "Image-derived Top paper front/side edges; rear sheet edge aligned to board/floor boundary; sheet extent not measured."
+    },
+    "mount_contact_clearance_m": [
+      -0.08,
+      0.075,
+      -0.065,
+      0.065
+    ],
+    "measurement_source": {
+      "user_confirmed": [
+        "checker85x85cm",
+        "target_inner20x10cm",
+        "paint_width2cm",
+        "robot_side_board_edge_to_first_white_inner_edge25cm",
+        "block4x4x2cm"
+      ],
+      "not_measured": [
+        "paper extent",
+        "board registration relative to robot",
+        "checker cell size/phase",
+        "support thickness/contact/motor constants"
+      ]
+    },
+    "target_datum_edge": "robot_side",
+    "target_inner_edge_distance_m": 0.25,
+    "datum_status": "User explicitly confirmed: from ROBOT-SIDE board edge to white inner target start; excludes paint."
+  },
+  "cameras": {
+    "top": {
+      "position": [
+        0.6067861759301414,
+        -0.015093976287016121,
+        0.5701451856004867
+      ],
+      "xyaxes": [
+        -1.1102230246251565e-16,
+        1.0,
+        8.326672684688674e-17,
+        -0.8663280159374658,
+        -1.1102230246251565e-16,
+        0.49947549369499006
+      ],
+      "fovy": 45.31722385823955,
+      "focal_px": 574.9046095745439,
+      "principal_point": [
+        320.0,
+        240.0
+      ],
+      "opencv_rvec": [
+        1.9272476238654712,
+        1.9272476238654717,
+        -0.5157790860890965
+      ],
+      "opencv_tvec": [
+        0.015093976287016142,
+        -0.2409023158362166,
+        0.7970075722275702
+      ],
+      "calibration_status": "Manually edited in MuJoCo; image alignment, not independent physical calibration"
+    },
+    "wrist": {
+      "position": [
+        -0.010890695692535953,
+        0.047514337969578276,
+        -0.03051683844358668
+      ],
+      "xyaxes": [
+        0.9948700196163156,
+        0.005803563323560329,
+        0.10099486482678934,
+        0.06314031148087715,
+        0.7443912032947476,
+        -0.6647518616171719
+      ],
+      "fovy": 40.13872784359762,
+      "calibration_status": "24recorded views;3fit episodes/3geometry-check episodes;robot/object/background mask fit with CAD held pose;not independently measured"
+    }
+  },
+  "held_object_local_m": [
+    0.012,
+    0.0005,
+    -0.087
+  ],
+  "finger_collision": "cad_pad_boxes",
+  "impratio": 10,
+  "noslip_iterations": 3,
+  "joint_offsets_deg": [
+    0,
+    0,
+    0,
+    0,
+    -90
+  ],
+  "held_pose_status": "CAD pad-center prior, one-time initialization in physics; repeated rigid placement is static-view diagnostics only",
+  "goals": {
+    "stack": [
+      0.304072478486394,
+      -0.005268642601784295,
+      0.07863907750986569
+    ],
+    "red": [
+      0.3259348634986005,
+      0.093717324648869,
+      0.05863177167298041
+    ],
+    "yellow": [
+      0.3280529814387315,
+      -0.009688632899283345,
+      0.05956832695355778
+    ],
+    "wood": [
+      0.3293346324663262,
+      -0.08024177598973108,
+      0.0571453254544365
+    ],
+    "green": [
+      0.2826804414489299,
+      0.04314348131778374,
+      0.048314495701178656
+    ],
+    "blue": [
+      0.2801361677407382,
+      -0.04774409565187655,
+      0.04622571965356233
+    ]
+  },
+  "goal_status": "Training-demo median nominal in-hand positions; CAD mapping, not measured real block coordinates",
+  "physics_status": "CAD pad-box contact approximation;elliptic Newton withimpratio10/noslip3;identification incomplete",
+  "initial_held_color": null,
+  "validation_limits": [
+    "Draft image/CAD alignment; not an independently calibrated digital twin",
+    "Native57572step feedback wiring passed; not a model success comparison",
+    "Expert red carry/release plausible; wood/green placement replay has discrepancies",
+    "Pre-opening height conflates support height with release clearance;4.68cm floor candidate rejected",
+    "Synchronous35command refresh only; historical latency and weighted queue mixing not emulated",
+    "2026-11-02 observe/appearance/wrist-zero audit: visual calibration only; redo expert replay before any policy ranking"
+  ],
+  "initial_pose_source": {
+    "path": "project/config/runtime.json",
+    "pose": "observe",
+    "sha256": "93a71ded448b3d77db89bc73a2f79ac6fd08eab4ba1b1d6c8ebcc9f204e4e0a5",
+    "note": "Current canonical observe; historical Task1 jaw around27 vs current45. No hardware command."
+  },
+  "joint_offset_status": "Visual mounting-zero correction: wrist_roll -90deg, other axes unchanged; matches horizontal jaw/observe target orientation. Sign/absolute angle remain image-derived, not physically measured.",
+  "joint_limits_deg": {
+    "shoulder_pan": [
+      -116.53955993652343,
+      110.00000000000006
+    ],
+    "shoulder_lift": [
+      -103.48461303710937,
+      100.00000000000041
+    ],
+    "elbow_flex": [
+      -96.82986737710912,
+      96.82986737710912
+    ],
+    "wrist_flex": [
+      -95.00000344124638,
+      99.79230651855468
+    ],
+    "wrist_roll": [
+      -157.2108697464359,
+      162.78913025356408
+    ]
+  },
+  "joint_limit_status": "Simulation envelope: union of CAD logical range and original865 recorded command extrema +0.1deg; not measured physical joint stops. CAD offsets applied to both state and limits.",
+  "lighting": {
+    "cast_shadows": false,
+    "ambient": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "headlight_diffuse": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "overhead_diffuse": [
+      0.1,
+      0.1,
+      0.1
+    ]
+  },
+  "initial_block_source": "Easy fixed near layout requested 2026-11-02: x=19cm; y=-16,-8,0,8,16cm; all free, outside goal. Simulation reach/visibility checks required; not measured demonstration coordinates.",
+  "appearance_status": "Top median-RGB fit on clean ep0/353; ep20/400 diagnostic. Image colors, not physical reflectance. Wrist white balance/textures/lighting remain approximate.",
+  "camera_audit_status": "Manual camera edits saved from viewer; recheck image geometry before model comparisons",
+  "workspace_status": "User measurements applied:85x85cm checkerboard under paper;20x10cm white goal;2cm paint;25cm robot-side-to-white edge. Native robot observe unchanged."
+}

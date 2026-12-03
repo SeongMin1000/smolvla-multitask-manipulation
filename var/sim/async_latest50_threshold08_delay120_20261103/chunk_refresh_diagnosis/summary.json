@@ -1,0 +1,231 @@
+{
+  "scope": "Exact input/noise reconstruction. Native chunk continued past actual refresh for at most remaining50 actions from exact replay state; diagnostic only, no full rollout success claim.",
+  "rows": [
+    {
+      "seed": 1030,
+      "request": 67,
+      "capture_s": 15.033333333333333,
+      "arrival_s": 15.166666666666666,
+      "used_indices": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "reproduced_command_maxdiff": 0.0,
+      "input_image_hashes_exact": true,
+      "initial_red_cm": [
+        30.042445950840367,
+        1.0171238084637224,
+        8.92435108946593
+      ],
+      "next1p5s_actual_red_end_cm": [
+        30.43079553234967,
+        1.8316961348547938,
+        11.89792465170944
+      ],
+      "remaining_chunk_without_refresh_red_end_cm": [
+        29.57805979662387,
+        1.8234232046761962,
+        6.823482801508497
+      ],
+      "actual_height_delta_cm": 2.9735735622435104,
+      "no_refresh_height_delta_cm": -2.100868287957432,
+      "remaining_chunk_jaw_min_max": [
+        16.215232849121094,
+        19.449045181274414
+      ],
+      "jaw_last10_mean": 17.113454818725586
+    },
+    {
+      "seed": 1030,
+      "request": 133,
+      "capture_s": 30.0,
+      "arrival_s": 30.133333333333333,
+      "used_indices": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "reproduced_command_maxdiff": 0.0,
+      "input_image_hashes_exact": true,
+      "initial_red_cm": [
+        30.174185186564305,
+        1.7104911130259617,
+        8.931441681122756
+      ],
+      "next1p5s_actual_red_end_cm": [
+        29.789598746688434,
+        1.2530318639913025,
+        9.75075379446551
+      ],
+      "remaining_chunk_without_refresh_red_end_cm": [
+        29.671377660791958,
+        1.2263032746136284,
+        6.47131871181918
+      ],
+      "actual_height_delta_cm": 0.8193121133427544,
+      "no_refresh_height_delta_cm": -2.4601229693035758,
+      "remaining_chunk_jaw_min_max": [
+        13.942591667175293,
+        14.945226669311523
+      ],
+      "jaw_last10_mean": 14.216331481933594
+    },
+    {
+      "seed": 1030,
+      "request": 269,
+      "capture_s": 59.93333333333333,
+      "arrival_s": 60.06666666666667,
+      "used_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "reproduced_command_maxdiff": 0.0,
+      "input_image_hashes_exact": true,
+      "initial_red_cm": [
+        29.13655280316393,
+        2.0849155472837873,
+        11.213987259186451
+      ],
+      "next1p5s_actual_red_end_cm": [
+        29.43123605525782,
+        1.5255565059865548,
+        10.749216228607104
+      ],
+      "remaining_chunk_without_refresh_red_end_cm": [
+        29.003619087892176,
+        1.0440268366354433,
+        5.433163271201024
+      ],
+      "actual_height_delta_cm": -0.4647710305793473,
+      "no_refresh_height_delta_cm": -5.7808239879854275,
+      "remaining_chunk_jaw_min_max": [
+        14.67334270477295,
+        16.802337646484375
+      ],
+      "jaw_last10_mean": 15.04094123840332
+    },
+    {
+      "seed": 1032,
+      "request": 64,
+      "capture_s": 14.933333333333334,
+      "arrival_s": 15.066666666666666,
+      "used_indices": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "reproduced_command_maxdiff": 0.0,
+      "input_image_hashes_exact": true,
+      "initial_red_cm": [
+        28.9815578799788,
+        1.9658159839553608,
+        11.898441764842078
+      ],
+      "next1p5s_actual_red_end_cm": [
+        29.08361642505728,
+        2.055794961087607,
+        13.035403806572418
+      ],
+      "remaining_chunk_without_refresh_red_end_cm": [
+        29.32216309301853,
+        1.0682706687218306,
+        5.519097076555461
+      ],
+      "actual_height_delta_cm": 1.136962041730341,
+      "no_refresh_height_delta_cm": -6.379344688286616,
+      "remaining_chunk_jaw_min_max": [
+        16.55111312866211,
+        20.32667350769043
+      ],
+      "jaw_last10_mean": 17.279186248779297
+    },
+    {
+      "seed": 1032,
+      "request": 133,
+      "capture_s": 29.966666666666665,
+      "arrival_s": 30.1,
+      "used_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "reproduced_command_maxdiff": 0.0,
+      "input_image_hashes_exact": true,
+      "initial_red_cm": [
+        29.88084457609734,
+        1.6878660418269746,
+        11.260938401143973
+      ],
+      "next1p5s_actual_red_end_cm": [
+        29.134574396339968,
+        1.49823541980953,
+        11.620311356483896
+      ],
+      "remaining_chunk_without_refresh_red_end_cm": [
+        28.957507445737345,
+        1.1363684392698152,
+        5.953401881931619
+      ],
+      "actual_height_delta_cm": 0.3593729553399219,
+      "no_refresh_height_delta_cm": -5.307536519212355,
+      "remaining_chunk_jaw_min_max": [
+        16.833667755126953,
+        18.970638275146484
+      ],
+      "jaw_last10_mean": 17.41801643371582
+    },
+    {
+      "seed": 1032,
+      "request": 269,
+      "capture_s": 60.03333333333333,
+      "arrival_s": 60.166666666666664,
+      "used_indices": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "reproduced_command_maxdiff": 0.0,
+      "input_image_hashes_exact": true,
+      "initial_red_cm": [
+        29.670639596738642,
+        1.6269975327660866,
+        9.665096062437788
+      ],
+      "next1p5s_actual_red_end_cm": [
+        30.287789098095374,
+        1.576815099687304,
+        9.433743023280304
+      ],
+      "remaining_chunk_without_refresh_red_end_cm": [
+        29.26383587248958,
+        1.4193527127941796,
+        4.989450610441553
+      ],
+      "actual_height_delta_cm": -0.23135303915748362,
+      "no_refresh_height_delta_cm": -4.6756454519962345,
+      "remaining_chunk_jaw_min_max": [
+        16.84845733642578,
+        18.54269027709961
+      ],
+      "jaw_last10_mean": 17.048791885375977
+    }
+  ]
+}

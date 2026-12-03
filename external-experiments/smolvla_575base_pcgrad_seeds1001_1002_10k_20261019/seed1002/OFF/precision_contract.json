@@ -1,0 +1,13 @@
+{
+  "trainable_tensors": 499,
+  "trainable_elements": 402737376,
+  "trainable_dtype": "float32",
+  "optimizer_moments": "float32",
+  "autocast": "bfloat16",
+  "trainable_groups": {
+    "vision": 197,
+    "vlm": 147,
+    "expert": 145,
+    "io": 10
+  }
+}

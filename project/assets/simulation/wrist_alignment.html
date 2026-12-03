@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>손목 카메라 보정</title>
+<style>
+body{margin:20px;background:#121720;color:#e8eef8;font:15px system-ui}
+h1{font-size:24px}button,select,input[type=number]{padding:7px;border:1px solid #56647a;border-radius:5px;background:#263248;color:white;font:inherit}
+button{cursor:pointer}select{max-width:100%}.layout{display:grid;grid-template-columns:320px 1fr;gap:22px}.controls label{display:block;margin-top:14px}.controls input[type=range]{width:210px;vertical-align:middle}.controls input[type=number]{width:74px}.views{display:grid;grid-template-columns:1fr 1fr;gap:12px}.picture{position:relative;aspect-ratio:4/3;background:black}.picture img{width:100%;height:100%;position:absolute;object-fit:contain}.note{line-height:1.6;color:#b6c6dc}#status{color:#8fd4ce;overflow-wrap:anywhere}pre{white-space:pre-wrap;font-size:12px}.buttons{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}h2{font-size:16px}@media(max-width:1100px){.views{grid-template-columns:1fr}}@media(max-width:700px){.layout{grid-template-columns:1fr}}
+</style>
+<h1 id="heading">실제 손목 영상에 맞춰 카메라 조정</h1>
+<div class="layout"><aside class="controls">
+<label>비교 장면</label><select id="case"></select>
+<label>시뮬 비중 <b id="alphaValue">50%</b></label><input id="alpha" type="range" min="0" max="100" value="50">
+<div class="buttons"><button id="realOnly">실제만</button><button id="half">반반</button><button id="simOnly">시뮬만</button></div>
+<div id="sliders"></div>
+<div class="buttons"><button id="reset">시작값 복원</button><button id="save">후보 저장</button></div>
+<p id="status">준비 중…</p>
+</aside><main>
+<div class="views"><section><h2>실제 시연 원본</h2><div class="picture"><img id="real"></div></section><section><h2>실제 + 조정 중인 시뮬</h2><div class="picture"><img id="overlayReal"><img id="sim" style="opacity:.5"></div></section></div>
+<p class="note" id="poseNote">실제 observation.state로 팔 자세를 고정한 상태입니다. 슬라이더는 손목 카메라만 바꿉니다. 같은 조정값이 모든 장면에 적용됩니다. 숫자 입력으로 미세 조정할 수 있습니다.</p>
+<p class="note">위치는 시작 카메라 축 기준: +좌우=오른쪽, +상하=위쪽, +앞뒤=바라보는 방향. 회전은 시작 방향에 대한 X·Y·Z 순서 각도입니다. 화각이 작을수록 확대됩니다. 투명도 0%=실제만, 100%=시뮬만.</p>
+<p class="note" id="blockNote">블록은 추정한 초기 배치입니다. 이전 작업으로 이동한 블록은 맞지 않을 수 있으니 집게 윤곽부터 확인하세요. 팔 자세·그리퍼 벌어짐 오차를 카메라만 움직여 억지로 맞추지 말고 다른 장면에서도 확인하세요.</p>
+<p class="note">저장은 별도 후보 파일에만 적용됩니다. 켜진 MuJoCo 창과 기본 설정은 자동으로 바뀌지 않습니다.</p>
+<details><summary>현재 카메라 좌표</summary><pre id="params"></pre></details>
+</main></div>
+<script>
+const $=id=>document.getElementById(id);
+const specs=[['좌우 이동 (mm)',-100,100,.1],['상하 이동 (mm)',-100,100,.1],['앞뒤 이동 (mm)',-100,100,.1],['위아래 기울기 X (°)',-90,90,.1],['좌우 방향 Y (°)',-90,90,.1],['화면 회전 Z (°)',-90,90,.1],['수직 화각 (°)',10,120,.1]];
+let initial=[],values=[],busy=false,dirty=false,timer;
+const pairs=specs.map((s,i)=>{let label=document.createElement('label');label.textContent=s[0];let row=document.createElement('div'),range=document.createElement('input'),number=document.createElement('input');range.type='range';number.type='number';for(const e of [range,number]){e.min=s[1];e.max=s[2];e.step=s[3];e.setAttribute('aria-label',s[0]);e.oninput=()=>{if(e.value===''||!Number.isFinite(+e.value))return;values[i]=Math.max(s[1],Math.min(s[2],+e.value));range.value=number.value=values[i];schedule()};row.appendChild(e)}$('sliders').append(label,row);return[range,number]});
+function controls(){pairs.forEach((p,i)=>p.forEach(e=>e.value=values[i]))}
+function alpha(n){$('alpha').value=n;$('alphaValue').textContent=n+'%';$('sim').style.opacity=n/100}
+$('alpha').oninput=()=>alpha($('alpha').value);$('realOnly').onclick=()=>alpha(0);$('half').onclick=()=>alpha(50);$('simOnly').onclick=()=>alpha(100);
+function payload(){return{case:+$('case').value,values:[...values]}}
+async function request(path,data){let r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});let j=await r.json();if(!r.ok)throw Error(j.error||r.status);return j}
+function schedule(){dirty=true;clearTimeout(timer);timer=setTimeout(render,100)}
+async function render(){if(busy)return;busy=true;$('save').disabled=true;try{while(dirty){dirty=false;let d=await request('/api/render',payload());$('real').src=$('overlayReal').src=d.real;$('sim').src=d.sim;$('params').textContent=JSON.stringify(d.camera,null,2);$('status').textContent=d.label+' · 반영 완료'}}catch(e){$('status').textContent='오류: '+e.message}finally{busy=false;$('save').disabled=false}}
+$('case').onchange=schedule;$('reset').onclick=()=>{values=[...initial];controls();schedule()};
+$('save').onclick=async()=>{if(busy)return;busy=true;$('save').disabled=true;try{let d=await request('/api/save',payload());$('status').textContent=d.message+' '+d.path}catch(e){$('status').textContent='저장 오류: '+e.message}finally{busy=false;$('save').disabled=false;if(dirty)render()}};
+fetch('/api/info').then(r=>r.json()).then(d=>{if(d.camera==='top'){document.title='Top 카메라 보정';$('heading').textContent='실제 초기 화면에 맞춰 Top 카메라 조정';$('poseNote').textContent='모든 장면은 실제 시연의 첫 프레임(frame 0)과 그때의 observation.state입니다. 팔 자세는 고정하고 Top 카메라만 조절합니다. 같은 카메라 조정값이 모든 장면에 적용됩니다.';$('blockNote').textContent='블록은 각 초기 영상에서 위치와 방향을 추정한 4×4×2cm 배치입니다. 카메라를 조절해도 블록은 자동으로 따라 움직이지 않습니다. 배치는 현재 카메라에 의존한 추정값이므로, 카메라 보정은 목표 테두리·종이·체크보드 같은 고정 기준을 우선하세요. 후보 저장 시 선택한 장면의 초기 팔 자세·블록 배치도 함께 저장합니다.';}initial=d.initial;values=[...initial];d.cases.forEach((c,i)=>$('case').add(new Option(c,i)));controls();schedule()}).catch(e=>$('status').textContent=e.message);
+</script>
+</html>

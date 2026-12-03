@@ -1,0 +1,110 @@
+{
+  "checkpoint": "/home/eslab/lerobot/var/libero90_pair/baseline_seed20261116/B/checkpoints/001250/pretrained_model",
+  "episodes": [
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 0,
+      "success": false,
+      "wrong_goal_any": false,
+      "steps": 400,
+      "clipped_action_components": 96,
+      "video": "B_init00.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 1,
+      "success": false,
+      "wrong_goal_any": false,
+      "steps": 400,
+      "clipped_action_components": 217,
+      "video": "B_init01.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 2,
+      "success": false,
+      "wrong_goal_any": false,
+      "steps": 400,
+      "clipped_action_components": 101,
+      "video": "B_init02.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 3,
+      "success": true,
+      "wrong_goal_any": false,
+      "steps": 99,
+      "clipped_action_components": 52,
+      "video": "B_init03.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 4,
+      "success": false,
+      "wrong_goal_any": false,
+      "steps": 400,
+      "clipped_action_components": 102,
+      "video": "B_init04.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 5,
+      "success": false,
+      "wrong_goal_any": false,
+      "steps": 400,
+      "clipped_action_components": 133,
+      "video": "B_init05.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 6,
+      "success": false,
+      "wrong_goal_any": false,
+      "steps": 400,
+      "clipped_action_components": 174,
+      "video": "B_init06.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 7,
+      "success": true,
+      "wrong_goal_any": false,
+      "steps": 117,
+      "clipped_action_components": 61,
+      "video": "B_init07.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 8,
+      "success": false,
+      "wrong_goal_any": false,
+      "steps": 400,
+      "clipped_action_components": 136,
+      "video": "B_init08.mp4"
+    },
+    {
+      "task": "B",
+      "language": "stack the middle black bowl on the back black bowl",
+      "init_state": 9,
+      "success": false,
+      "wrong_goal_any": false,
+      "steps": 400,
+      "clipped_action_components": 116,
+      "video": "B_init09.mp4"
+    }
+  ],
+  "criterion": "official LIBERO first-success termination",
+  "chunk_size": 50,
+  "actions_before_replan": 10,
+  "initial_states": "official fixed states; same indices and inference seeds for model comparisons",
+  "training_seed_replications": 1
+}

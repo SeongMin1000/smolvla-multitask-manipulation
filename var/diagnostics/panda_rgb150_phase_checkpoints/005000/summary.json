@@ -1,0 +1,19 @@
+{
+  "checkpoint": "/mnt/sda1/lerobot_experiments/panda_rgb150_expert_only_100k_20261130/checkpoints/005000",
+  "green_lift_place_release": [
+    [
+      820,
+      962,
+      1018
+    ]
+  ],
+  "results": {
+    "grasp": {
+      "batches": 48,
+      "negative": 0,
+      "median": 0.9088441729545593,
+      "min": 0.7536342144012451,
+      "max": 0.9746376276016235
+    }
+  }
+}

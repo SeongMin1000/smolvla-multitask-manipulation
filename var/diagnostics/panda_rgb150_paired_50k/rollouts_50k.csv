@@ -1,0 +1,73 @@
+seed,task,steps,lifted,placed_order,final_at_goal,success,checkpoint,elapsed_s
+120,slot,1505,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,50000,67.18
+121,slot,1800,"['red', 'yellow', 'green']",['red'],"[True, False, False]",False,50000,79.73
+122,slot,1522,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,50000,65.98
+123,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.91
+124,slot,1800,['red'],['red'],"[True, False, False]",False,50000,78.12
+125,slot,1800,"['red', 'yellow']","['red', 'yellow']","[True, True, False]",False,50000,77.38
+126,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.57
+127,slot,1800,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, False]",False,50000,77.6
+128,slot,1800,"['red', 'yellow']","['red', 'yellow']","[True, True, False]",False,50000,77.04
+129,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.58
+130,slot,1115,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,50000,47.96
+131,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.11
+132,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.39
+133,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.67
+134,slot,1800,"['red', 'yellow']",['red'],"[True, False, False]",False,50000,77.8
+135,slot,1800,"['red', 'yellow']",['red'],"[True, False, False]",False,50000,77.44
+136,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.83
+137,slot,1800,"['red', 'yellow']","['red', 'yellow']","[True, False, False]",False,50000,77.81
+138,slot,1800,['red'],['red'],"[False, False, False]",False,50000,77.86
+139,slot,1800,"['red', 'yellow', 'green']","['red', 'yellow']","[True, True, False]",False,50000,77.56
+140,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.41
+141,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.37
+142,slot,1800,[],[],"[False, False, False]",False,50000,77.29
+143,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.12
+144,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.49
+145,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.32
+146,slot,1800,['red'],['red'],"[False, False, False]",False,50000,77.87
+147,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.8
+148,slot,1800,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, False, False]",False,50000,77.61
+149,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.82
+150,slot,1800,['red'],['red'],"[True, False, False]",False,50000,78.01
+151,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.78
+152,slot,1112,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,50000,48.67
+153,slot,1800,"['red', 'yellow', 'green']","['red', 'yellow']","[True, False, False]",False,50000,76.11
+154,slot,1800,['red'],['red'],"[True, False, False]",False,50000,77.03
+155,slot,1800,['red'],['red'],"[True, False, False]",False,50000,54.78
+120,stack,1800,"['red', 'yellow']","['red', 'yellow']","[True, False, False]",False,50000,79.97
+121,stack,1115,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,50000,50.97
+122,stack,1800,['red'],['red'],"[False, False, False]",False,50000,77.57
+123,stack,1109,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,50000,48.14
+124,stack,1800,"['red', 'yellow']","['red', 'yellow']","[True, False, False]",False,50000,77.12
+125,stack,1800,['red'],['red'],"[True, False, False]",False,50000,77.63
+126,stack,1800,['red'],['red'],"[False, False, False]",False,50000,77.74
+127,stack,1116,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,50000,48.8
+128,stack,1800,"['red', 'yellow', 'green']",['red'],"[True, False, False]",False,50000,77.51
+129,stack,1800,"['red', 'yellow']",['red'],"[False, False, False]",False,50000,77.71
+130,stack,1800,"['red', 'yellow']","['red', 'yellow']","[True, False, False]",False,50000,77.14
+131,stack,1800,"['red', 'yellow']",['red'],"[True, False, False]",False,50000,77.36
+132,stack,1800,"['red', 'yellow']",['red'],"[True, False, False]",False,50000,77.29
+133,stack,1800,"['red', 'yellow', 'green']",['red'],"[False, False, False]",False,50000,77.16
+134,stack,1800,['red'],['red'],"[True, False, False]",False,50000,77.63
+135,stack,1800,['red'],['red'],"[False, False, False]",False,50000,77.69
+136,stack,1800,"['red', 'yellow']",['red'],"[False, False, False]",False,50000,78.0
+137,stack,1800,"['red', 'yellow']","['yellow', 'red']","[True, True, False]",False,50000,77.66
+138,stack,1800,"['red', 'yellow']","['yellow', 'red']","[True, False, False]",False,50000,77.97
+139,stack,1800,['red'],['red'],"[False, False, False]",False,50000,77.69
+140,stack,1800,['red'],['red'],"[True, False, False]",False,50000,77.46
+141,stack,1800,"['red', 'yellow']","['red', 'yellow']","[True, True, False]",False,50000,77.73
+142,stack,1800,"['red', 'yellow', 'green']",['green'],"[False, False, False]",False,50000,77.51
+143,stack,1800,"['red', 'yellow', 'green']","['red', 'yellow']","[True, True, False]",False,50000,77.4
+144,stack,1800,"['red', 'yellow', 'green']",['red'],"[True, False, False]",False,50000,77.1
+145,stack,1800,"['red', 'yellow']","['yellow', 'red']","[False, True, False]",False,50000,77.38
+146,stack,1800,"['red', 'yellow']",['red'],"[False, False, False]",False,50000,78.1
+147,stack,1800,"['red', 'yellow', 'green']",['red'],"[True, False, False]",False,50000,77.58
+148,stack,1585,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,50000,68.77
+149,stack,1800,"['red', 'yellow', 'green']","['yellow', 'red']","[False, True, False]",False,50000,77.52
+150,stack,1800,"['red', 'yellow']",['red'],"[True, False, False]",False,50000,77.7
+151,stack,1800,['red'],['red'],"[False, False, False]",False,50000,77.53
+152,stack,1094,"['red', 'yellow', 'green']","['red', 'yellow', 'green']","[True, True, True]",True,50000,47.65
+153,stack,1800,"['red', 'yellow', 'green']","['yellow', 'green']","[False, False, False]",False,50000,77.82
+154,stack,1800,"['red', 'yellow', 'green']","['red', 'yellow']","[True, True, False]",False,50000,65.89
+155,stack,1800,['red'],['red'],"[True, False, False]",False,50000,77.8

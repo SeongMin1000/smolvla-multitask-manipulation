@@ -1,0 +1,8 @@
+{
+  "conditions": 24,
+  "checked_Task2_episode_noise_scores": 1440,
+  "maximum_metric_difference": 1.5987211554602254e-14,
+  "baseline_forecasts_identical": true,
+  "nonconflicting_PCGrad_equals_MIX": true,
+  "update_probe_episodes_disjoint": true
+}

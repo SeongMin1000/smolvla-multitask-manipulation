@@ -1,0 +1,25 @@
+{
+  "checkpoint": "/home/eslab/lerobot/var/custom_goal_pair/expert_baseline_150k_seed20261118/train/checkpoints/100000/pretrained_model",
+  "checkpoint_step": 100000,
+  "selection_seed": 20361118,
+  "episode_ids": [
+    15,
+    25,
+    0,
+    103,
+    20,
+    197,
+    262,
+    212,
+    191,
+    188
+  ],
+  "selection": "five random training zone groups, one random episode/task/group; no outcome filtering",
+  "split": "train",
+  "max_steps": 3600,
+  "chunk": 50,
+  "replan": 10,
+  "split_sha256": "116e76858adff7ba85bcb6a790e78a1279820ea5c02d174ca1ab1d990dbca909",
+  "weights_sha256": "2ae065254e5283af6e89923dc370a79c3cbd51f103c7a673740445545112457c",
+  "started_at": 1795062853.8709638
+}

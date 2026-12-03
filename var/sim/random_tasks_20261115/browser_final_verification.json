@@ -1,0 +1,18 @@
+{
+  "layout_options": 10,
+  "table_rows": 10,
+  "layout6_to10_switch": true,
+  "seek_80s": true,
+  "wrist_2x_synchronized": [
+    {
+      "time": 82.00125,
+      "rate": 2,
+      "paused": false
+    },
+    {
+      "time": 82.001178,
+      "rate": 2,
+      "paused": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "finite_predictions": true,
+  "forecast_shape": [
+    3000,
+    50,
+    6
+  ],
+  "matched_repeat_forecasts": 180,
+  "max_abs_repeat_difference": 0.0,
+  "signed_metric_unit_tests_passed": true
+}

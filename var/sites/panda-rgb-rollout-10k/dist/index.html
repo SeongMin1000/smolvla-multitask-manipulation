@@ -1,0 +1,13 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Panda 롤아웃 비교</title><link rel="stylesheet" href="style.css"><script defer src="checkpoints.js"></script><script defer src="app.js?v=30k"></script></head><body>
+<header><div class="wrap brand"><span class="mark" aria-hidden="true">▦</span><strong>Panda</strong><span class="sep">/</span><span>시뮬레이션 평가</span><a href="50k/?seed=152" style="margin-left:auto;color:#d5efeb">5만 스텝 · 30개 배치</a><a href="100k/">10만 스텝 · 30개 배치</a></div></header>
+<main class="wrap"><h1>롤아웃 비교</h1><p class="sub">SmolVLA · Expert-only</p>
+<section class="checkpoint"><label for="checkpoint">체크포인트</label> <select id="checkpoint"><option value="30000">30,000스텝</option><option value="10000">10,000스텝</option></select></section>
+<div class="stats"><div><small>미학습 배치</small><b>6<span>개</span></b></div><div><small>슬롯 완주</small><b><strong id="slot-count">0</strong><span> / 6회</span></b></div><div><small>적층 완주</small><b><strong id="stack-count">0</strong><span> / 6회</span></b></div></div>
+<section aria-label="비교할 배치"><div class="row"><h2>초기 배치</h2><span class="muted">시드 선택</span></div><nav id="seeds" aria-label="초기 배치 시드"></nav></section>
+<section aria-label="슬롯 적층 영상"><div class="grid" id="cards"></div>
+<div class="transport"><button id="play" type="button">동시 재생</button><label class="sr" for="time">재생 위치</label><input id="time" type="range" min="0" max="90" step="0.1" value="0"><output id="clock">0:00 / 1:30</output><label class="sr" for="speed">재생 속도</label><select id="speed"><option value="1">1배속</option><option value="2">2배속</option><option value="4">4배속</option></select></div>
+<p class="muted note" id="note" role="status"></p></section>
+<section><h2>미학습 6개 배치의 파지 결과</h2><p class="muted note">선택한 체크포인트의 원 평가에서 각 블록을 한 번 이상 들어 올린 배치 수</p>
+<table class="counts"><thead><tr><th scope="col">태스크</th><th scope="col">빨강</th><th scope="col">노랑</th><th scope="col">초록</th></tr></thead><tbody id="lift-counts"></tbody></table></section>
+<details><summary>평가 조건과 판정 기준</summary><p>학습에 사용한 75개 배치와 다른 시드 120–125에서 두 태스크를 각각 실행했다. 초기 상태에서 시작해 20Hz로 최대 1,800스텝(90초) 동안 진행하며, 10스텝마다 다음 행동을 예측한다.</p><p>블록을 잡은 채 기준 높이보다 20mm 넘게 올리면 파지로 집계한다. 세 블록을 빨강·노랑·초록 순서대로 집고 목표에 놓은 뒤 팔이 시작 위치 15mm 이내로 돌아와 10스텝 동안 조건을 유지하면 완주다. ‘종료 시 목표’는 마지막 시점에 해당 색의 목표 조건을 만족한 블록이다.</p></details>
+</main></body></html>

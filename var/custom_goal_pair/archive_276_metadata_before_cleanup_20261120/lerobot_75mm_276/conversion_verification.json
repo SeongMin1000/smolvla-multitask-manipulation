@@ -1,0 +1,5867 @@
+{
+  "passed": true,
+  "episodes": [
+    {
+      "episode": 0,
+      "source_file": "slot_ep0001_attempt01.hdf5",
+      "frames": 2310,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2310,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3654959591952237
+        },
+        "observation.images.camera2": {
+          "frames": 2310,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3505085519897989
+        }
+      }
+    },
+    {
+      "episode": 1,
+      "source_file": "slot_ep0002_attempt01.hdf5",
+      "frames": 1995,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 1995,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36570643884695464
+        },
+        "observation.images.camera2": {
+          "frames": 1995,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34435574205696534
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "source_file": "slot_ep0003_attempt02.hdf5",
+      "frames": 2231,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2231,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36226294355222893
+        },
+        "observation.images.camera2": {
+          "frames": 2231,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34773084377469493
+        }
+      }
+    },
+    {
+      "episode": 3,
+      "source_file": "slot_ep0004_attempt01.hdf5",
+      "frames": 2115,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2115,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35907764119177565
+        },
+        "observation.images.camera2": {
+          "frames": 2115,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34948081519305
+        }
+      }
+    },
+    {
+      "episode": 4,
+      "source_file": "slot_ep0005_attempt01.hdf5",
+      "frames": 2184,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2184,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3655245219685947
+        },
+        "observation.images.camera2": {
+          "frames": 2184,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3433104935437623
+        }
+      }
+    },
+    {
+      "episode": 5,
+      "source_file": "slot_ep0006_attempt01.hdf5",
+      "frames": 2193,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2193,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3622278583722014
+        },
+        "observation.images.camera2": {
+          "frames": 2193,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3440134373456262
+        }
+      }
+    },
+    {
+      "episode": 6,
+      "source_file": "slot_ep0007_attempt01.hdf5",
+      "frames": 2148,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2148,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36127967230656516
+        },
+        "observation.images.camera2": {
+          "frames": 2148,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34251841871284094
+        }
+      }
+    },
+    {
+      "episode": 7,
+      "source_file": "slot_ep0008_attempt01.hdf5",
+      "frames": 2332,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2332,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36324399944848507
+        },
+        "observation.images.camera2": {
+          "frames": 2332,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3528060776768854
+        }
+      }
+    },
+    {
+      "episode": 8,
+      "source_file": "slot_ep0009_attempt01.hdf5",
+      "frames": 2161,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2161,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3594428831350835
+        },
+        "observation.images.camera2": {
+          "frames": 2161,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35845972508647167
+        }
+      }
+    },
+    {
+      "episode": 9,
+      "source_file": "slot_ep0010_attempt01.hdf5",
+      "frames": 2277,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2277,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3659910616108935
+        },
+        "observation.images.camera2": {
+          "frames": 2277,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35041069429487215
+        }
+      }
+    },
+    {
+      "episode": 10,
+      "source_file": "slot_ep0011_attempt01.hdf5",
+      "frames": 2169,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2169,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3631431142250953
+        },
+        "observation.images.camera2": {
+          "frames": 2169,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3464549527623347
+        }
+      }
+    },
+    {
+      "episode": 11,
+      "source_file": "slot_ep0012_attempt01.hdf5",
+      "frames": 2131,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2131,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3661467708669394
+        },
+        "observation.images.camera2": {
+          "frames": 2131,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35340382745898835
+        }
+      }
+    },
+    {
+      "episode": 12,
+      "source_file": "slot_ep0013_attempt01.hdf5",
+      "frames": 2273,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2273,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36365427861099703
+        },
+        "observation.images.camera2": {
+          "frames": 2273,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3528204270516835
+        }
+      }
+    },
+    {
+      "episode": 13,
+      "source_file": "slot_ep0014_attempt01.hdf5",
+      "frames": 2099,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2099,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36363825465604127
+        },
+        "observation.images.camera2": {
+          "frames": 2099,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34939472997531223
+        }
+      }
+    },
+    {
+      "episode": 14,
+      "source_file": "slot_ep0015_attempt01.hdf5",
+      "frames": 2127,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2127,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3630802882089452
+        },
+        "observation.images.camera2": {
+          "frames": 2127,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3511797933813136
+        }
+      }
+    },
+    {
+      "episode": 15,
+      "source_file": "slot_ep0016_attempt01.hdf5",
+      "frames": 2240,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2240,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3630750139554342
+        },
+        "observation.images.camera2": {
+          "frames": 2240,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3409969994000026
+        }
+      }
+    },
+    {
+      "episode": 16,
+      "source_file": "slot_ep0017_attempt01.hdf5",
+      "frames": 2205,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2205,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36204264980324813
+        },
+        "observation.images.camera2": {
+          "frames": 2205,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3545304169370114
+        }
+      }
+    },
+    {
+      "episode": 17,
+      "source_file": "slot_ep0018_attempt01.hdf5",
+      "frames": 2315,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2315,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36238792479853565
+        },
+        "observation.images.camera2": {
+          "frames": 2315,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34995761429173555
+        }
+      }
+    },
+    {
+      "episode": 18,
+      "source_file": "slot_ep0019_attempt01.hdf5",
+      "frames": 2229,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2229,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36090042995055266
+        },
+        "observation.images.camera2": {
+          "frames": 2229,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3525849786310323
+        }
+      }
+    },
+    {
+      "episode": 19,
+      "source_file": "slot_ep0020_attempt01.hdf5",
+      "frames": 2226,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2226,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3613454590803422
+        },
+        "observation.images.camera2": {
+          "frames": 2226,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3529480045589368
+        }
+      }
+    },
+    {
+      "episode": 20,
+      "source_file": "slot_ep0021_attempt01.hdf5",
+      "frames": 2248,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2248,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3623757967603871
+        },
+        "observation.images.camera2": {
+          "frames": 2248,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3522913622827858
+        }
+      }
+    },
+    {
+      "episode": 21,
+      "source_file": "slot_ep0022_attempt01.hdf5",
+      "frames": 2124,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2124,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3610108328254733
+        },
+        "observation.images.camera2": {
+          "frames": 2124,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35306036794103324
+        }
+      }
+    },
+    {
+      "episode": 22,
+      "source_file": "slot_ep0023_attempt01.hdf5",
+      "frames": 2161,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2161,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3649505639947823
+        },
+        "observation.images.camera2": {
+          "frames": 2161,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35204994511166676
+        }
+      }
+    },
+    {
+      "episode": 23,
+      "source_file": "slot_ep0024_attempt01.hdf5",
+      "frames": 2195,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2195,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3656966311513427
+        },
+        "observation.images.camera2": {
+          "frames": 2195,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3498271313597057
+        }
+      }
+    },
+    {
+      "episode": 24,
+      "source_file": "slot_ep0025_attempt01.hdf5",
+      "frames": 2208,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2208,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35929108760207173
+        },
+        "observation.images.camera2": {
+          "frames": 2208,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3508431064909783
+        }
+      }
+    },
+    {
+      "episode": 25,
+      "source_file": "slot_ep0026_attempt01.hdf5",
+      "frames": 2164,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2164,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36657083996709894
+        },
+        "observation.images.camera2": {
+          "frames": 2164,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34925007012179804
+        }
+      }
+    },
+    {
+      "episode": 26,
+      "source_file": "slot_ep0027_attempt01.hdf5",
+      "frames": 2264,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2264,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3627003797793978
+        },
+        "observation.images.camera2": {
+          "frames": 2264,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35080825257497905
+        }
+      }
+    },
+    {
+      "episode": 27,
+      "source_file": "slot_ep0028_attempt01.hdf5",
+      "frames": 2191,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2191,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3644663138819778
+        },
+        "observation.images.camera2": {
+          "frames": 2191,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.33899748381570144
+        }
+      }
+    },
+    {
+      "episode": 28,
+      "source_file": "slot_ep0029_attempt01.hdf5",
+      "frames": 2263,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2263,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3613291695606447
+        },
+        "observation.images.camera2": {
+          "frames": 2263,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3487019748887216
+        }
+      }
+    },
+    {
+      "episode": 29,
+      "source_file": "slot_ep0030_attempt01.hdf5",
+      "frames": 2037,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2037,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3638591794447976
+        },
+        "observation.images.camera2": {
+          "frames": 2037,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34480122344775943
+        }
+      }
+    },
+    {
+      "episode": 30,
+      "source_file": "slot_ep0031_attempt01.hdf5",
+      "frames": 2235,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2235,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3664195778297009
+        },
+        "observation.images.camera2": {
+          "frames": 2235,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3495043891832777
+        }
+      }
+    },
+    {
+      "episode": 31,
+      "source_file": "slot_ep0032_attempt01.hdf5",
+      "frames": 2101,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2101,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3667494416634053
+        },
+        "observation.images.camera2": {
+          "frames": 2101,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34385195524375173
+        }
+      }
+    },
+    {
+      "episode": 32,
+      "source_file": "slot_ep0033_attempt01.hdf5",
+      "frames": 2158,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2158,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3607204921605744
+        },
+        "observation.images.camera2": {
+          "frames": 2158,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3500803858179865
+        }
+      }
+    },
+    {
+      "episode": 33,
+      "source_file": "slot_ep0034_attempt01.hdf5",
+      "frames": 2122,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2122,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36643845069494557
+        },
+        "observation.images.camera2": {
+          "frames": 2122,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34993330787421395
+        }
+      }
+    },
+    {
+      "episode": 34,
+      "source_file": "slot_ep0035_attempt01.hdf5",
+      "frames": 2093,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2093,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3619455573550833
+        },
+        "observation.images.camera2": {
+          "frames": 2093,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34556702129171424
+        }
+      }
+    },
+    {
+      "episode": 35,
+      "source_file": "slot_ep0036_attempt01.hdf5",
+      "frames": 2217,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2217,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36498393906343973
+        },
+        "observation.images.camera2": {
+          "frames": 2217,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34620047755536054
+        }
+      }
+    },
+    {
+      "episode": 36,
+      "source_file": "slot_ep0037_attempt01.hdf5",
+      "frames": 2246,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2246,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36501819580023775
+        },
+        "observation.images.camera2": {
+          "frames": 2246,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34623326205046673
+        }
+      }
+    },
+    {
+      "episode": 37,
+      "source_file": "slot_ep0038_attempt01.hdf5",
+      "frames": 2223,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2223,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3637193533090445
+        },
+        "observation.images.camera2": {
+          "frames": 2223,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34605982579254
+        }
+      }
+    },
+    {
+      "episode": 38,
+      "source_file": "slot_ep0039_attempt01.hdf5",
+      "frames": 2333,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2333,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3649608433834228
+        },
+        "observation.images.camera2": {
+          "frames": 2333,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.347134993610799
+        }
+      }
+    },
+    {
+      "episode": 39,
+      "source_file": "slot_ep0040_attempt01.hdf5",
+      "frames": 2092,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2092,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3647832037765863
+        },
+        "observation.images.camera2": {
+          "frames": 2092,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3553944387733746
+        }
+      }
+    },
+    {
+      "episode": 40,
+      "source_file": "slot_ep0041_attempt01.hdf5",
+      "frames": 2247,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2247,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.365335376480888
+        },
+        "observation.images.camera2": {
+          "frames": 2247,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3469605275385989
+        }
+      }
+    },
+    {
+      "episode": 41,
+      "source_file": "slot_ep0042_attempt01.hdf5",
+      "frames": 2109,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2109,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36038159773928946
+        },
+        "observation.images.camera2": {
+          "frames": 2109,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.355236685933595
+        }
+      }
+    },
+    {
+      "episode": 42,
+      "source_file": "slot_ep0043_attempt01.hdf5",
+      "frames": 2258,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2258,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3634057722156436
+        },
+        "observation.images.camera2": {
+          "frames": 2258,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35248708598269524
+        }
+      }
+    },
+    {
+      "episode": 43,
+      "source_file": "slot_ep0044_attempt01.hdf5",
+      "frames": 2431,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2431,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3668749417098775
+        },
+        "observation.images.camera2": {
+          "frames": 2431,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3473762560328812
+        }
+      }
+    },
+    {
+      "episode": 44,
+      "source_file": "slot_ep0045_attempt01.hdf5",
+      "frames": 2308,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2308,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36241715495673166
+        },
+        "observation.images.camera2": {
+          "frames": 2308,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3524273597457242
+        }
+      }
+    },
+    {
+      "episode": 45,
+      "source_file": "slot_ep0046_attempt01.hdf5",
+      "frames": 2121,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2121,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36163694521700007
+        },
+        "observation.images.camera2": {
+          "frames": 2121,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35319958665396045
+        }
+      }
+    },
+    {
+      "episode": 46,
+      "source_file": "slot_ep0047_attempt01.hdf5",
+      "frames": 2209,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2209,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3623931456497213
+        },
+        "observation.images.camera2": {
+          "frames": 2209,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35157059104945915
+        }
+      }
+    },
+    {
+      "episode": 47,
+      "source_file": "slot_ep0048_attempt01.hdf5",
+      "frames": 2306,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2306,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36202956831293254
+        },
+        "observation.images.camera2": {
+          "frames": 2306,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3498971398147623
+        }
+      }
+    },
+    {
+      "episode": 48,
+      "source_file": "slot_ep0049_attempt01.hdf5",
+      "frames": 2106,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2106,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36555500217690123
+        },
+        "observation.images.camera2": {
+          "frames": 2106,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35318405245557244
+        }
+      }
+    },
+    {
+      "episode": 49,
+      "source_file": "slot_ep0050_attempt01.hdf5",
+      "frames": 2194,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2194,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36679235427657075
+        },
+        "observation.images.camera2": {
+          "frames": 2194,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3485594494152272
+        }
+      }
+    },
+    {
+      "episode": 50,
+      "source_file": "slot_ep0051_attempt01.hdf5",
+      "frames": 2081,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2081,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36403404625680763
+        },
+        "observation.images.camera2": {
+          "frames": 2081,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.348469287677394
+        }
+      }
+    },
+    {
+      "episode": 51,
+      "source_file": "slot_ep0052_attempt01.hdf5",
+      "frames": 2317,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2317,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.361290848421512
+        },
+        "observation.images.camera2": {
+          "frames": 2317,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35019586920103674
+        }
+      }
+    },
+    {
+      "episode": 52,
+      "source_file": "slot_ep0053_attempt01.hdf5",
+      "frames": 2158,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2158,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36173315817167406
+        },
+        "observation.images.camera2": {
+          "frames": 2158,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3525345112609392
+        }
+      }
+    },
+    {
+      "episode": 53,
+      "source_file": "slot_ep0054_attempt01.hdf5",
+      "frames": 2104,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2104,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3630049551998859
+        },
+        "observation.images.camera2": {
+          "frames": 2104,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3534940512914621
+        }
+      }
+    },
+    {
+      "episode": 54,
+      "source_file": "slot_ep0055_attempt01.hdf5",
+      "frames": 2137,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2137,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36472657637595385
+        },
+        "observation.images.camera2": {
+          "frames": 2137,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3436149575747114
+        }
+      }
+    },
+    {
+      "episode": 55,
+      "source_file": "slot_ep0056_attempt01.hdf5",
+      "frames": 2208,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2208,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36577646859026186
+        },
+        "observation.images.camera2": {
+          "frames": 2208,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34839472102658187
+        }
+      }
+    },
+    {
+      "episode": 56,
+      "source_file": "slot_ep0057_attempt01.hdf5",
+      "frames": 2103,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2103,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3676272410563422
+        },
+        "observation.images.camera2": {
+          "frames": 2103,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34461235436986565
+        }
+      }
+    },
+    {
+      "episode": 57,
+      "source_file": "slot_ep0058_attempt01.hdf5",
+      "frames": 2049,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2049,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3654573054862096
+        },
+        "observation.images.camera2": {
+          "frames": 2049,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3445226130338923
+        }
+      }
+    },
+    {
+      "episode": 58,
+      "source_file": "slot_ep0059_attempt01.hdf5",
+      "frames": 2168,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2168,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3618701821030433
+        },
+        "observation.images.camera2": {
+          "frames": 2168,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3514869597271946
+        }
+      }
+    },
+    {
+      "episode": 59,
+      "source_file": "slot_ep0060_attempt01.hdf5",
+      "frames": 2192,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2192,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36105480391323713
+        },
+        "observation.images.camera2": {
+          "frames": 2192,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3502417115399437
+        }
+      }
+    },
+    {
+      "episode": 60,
+      "source_file": "slot_ep0061_attempt01.hdf5",
+      "frames": 2097,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2097,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3607237662292781
+        },
+        "observation.images.camera2": {
+          "frames": 2097,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.352064528349302
+        }
+      }
+    },
+    {
+      "episode": 61,
+      "source_file": "slot_ep0062_attempt01.hdf5",
+      "frames": 2131,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2131,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3636141311165762
+        },
+        "observation.images.camera2": {
+          "frames": 2131,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34500118132098523
+        }
+      }
+    },
+    {
+      "episode": 62,
+      "source_file": "slot_ep0063_attempt01.hdf5",
+      "frames": 2326,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2326,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36301133857479956
+        },
+        "observation.images.camera2": {
+          "frames": 2326,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.348664783686613
+        }
+      }
+    },
+    {
+      "episode": 63,
+      "source_file": "slot_ep0064_attempt01.hdf5",
+      "frames": 2121,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2121,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3622491270907922
+        },
+        "observation.images.camera2": {
+          "frames": 2121,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3467229872815511
+        }
+      }
+    },
+    {
+      "episode": 64,
+      "source_file": "slot_ep0065_attempt01.hdf5",
+      "frames": 2120,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2120,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3603339189253513
+        },
+        "observation.images.camera2": {
+          "frames": 2120,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3492020852910648
+        }
+      }
+    },
+    {
+      "episode": 65,
+      "source_file": "slot_ep0066_attempt01.hdf5",
+      "frames": 2250,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2250,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36202686394585504
+        },
+        "observation.images.camera2": {
+          "frames": 2250,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35299253054018376
+        }
+      }
+    },
+    {
+      "episode": 66,
+      "source_file": "slot_ep0067_attempt01.hdf5",
+      "frames": 2329,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2329,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36311604090475363
+        },
+        "observation.images.camera2": {
+          "frames": 2329,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3469185840764475
+        }
+      }
+    },
+    {
+      "episode": 67,
+      "source_file": "slot_ep0068_attempt01.hdf5",
+      "frames": 2191,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2191,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3637265736846715
+        },
+        "observation.images.camera2": {
+          "frames": 2191,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3447416622707983
+        }
+      }
+    },
+    {
+      "episode": 68,
+      "source_file": "slot_ep0069_attempt01.hdf5",
+      "frames": 2052,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2052,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3640029472217225
+        },
+        "observation.images.camera2": {
+          "frames": 2052,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3421648997157483
+        }
+      }
+    },
+    {
+      "episode": 69,
+      "source_file": "slot_ep0070_attempt01.hdf5",
+      "frames": 2304,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2304,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3626384613690553
+        },
+        "observation.images.camera2": {
+          "frames": 2304,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3534546477927102
+        }
+      }
+    },
+    {
+      "episode": 70,
+      "source_file": "slot_ep0071_attempt01.hdf5",
+      "frames": 2216,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2216,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3652651639908516
+        },
+        "observation.images.camera2": {
+          "frames": 2216,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3474101130856217
+        }
+      }
+    },
+    {
+      "episode": 71,
+      "source_file": "slot_ep0072_attempt01.hdf5",
+      "frames": 2292,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2292,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3656497775572133
+        },
+        "observation.images.camera2": {
+          "frames": 2292,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34565057360619705
+        }
+      }
+    },
+    {
+      "episode": 72,
+      "source_file": "slot_ep0073_attempt01.hdf5",
+      "frames": 2240,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2240,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3636562812896002
+        },
+        "observation.images.camera2": {
+          "frames": 2240,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34858846210298083
+        }
+      }
+    },
+    {
+      "episode": 73,
+      "source_file": "slot_ep0074_attempt01.hdf5",
+      "frames": 2296,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2296,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3672011577016939
+        },
+        "observation.images.camera2": {
+          "frames": 2296,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34746479018916926
+        }
+      }
+    },
+    {
+      "episode": 74,
+      "source_file": "slot_ep0075_attempt01.hdf5",
+      "frames": 2250,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2250,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3638146650526259
+        },
+        "observation.images.camera2": {
+          "frames": 2250,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34979191419813366
+        }
+      }
+    },
+    {
+      "episode": 75,
+      "source_file": "slot_ep0076_attempt01.hdf5",
+      "frames": 2236,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2236,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3652961744605322
+        },
+        "observation.images.camera2": {
+          "frames": 2236,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34447156864045697
+        }
+      }
+    },
+    {
+      "episode": 76,
+      "source_file": "slot_ep0077_attempt01.hdf5",
+      "frames": 2117,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2117,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36178902343884545
+        },
+        "observation.images.camera2": {
+          "frames": 2117,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3409255166970507
+        }
+      }
+    },
+    {
+      "episode": 77,
+      "source_file": "slot_ep0078_attempt01.hdf5",
+      "frames": 2273,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2273,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3615518724626417
+        },
+        "observation.images.camera2": {
+          "frames": 2273,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35158610088696907
+        }
+      }
+    },
+    {
+      "episode": 78,
+      "source_file": "slot_ep0079_attempt01.hdf5",
+      "frames": 2162,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2162,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3639098369446648
+        },
+        "observation.images.camera2": {
+          "frames": 2162,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.345979330608075
+        }
+      }
+    },
+    {
+      "episode": 79,
+      "source_file": "slot_ep0080_attempt01.hdf5",
+      "frames": 2320,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2320,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3640390582468318
+        },
+        "observation.images.camera2": {
+          "frames": 2320,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3494553823580687
+        }
+      }
+    },
+    {
+      "episode": 80,
+      "source_file": "slot_ep0081_attempt01.hdf5",
+      "frames": 2273,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2273,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36310330072199604
+        },
+        "observation.images.camera2": {
+          "frames": 2273,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3497854921716035
+        }
+      }
+    },
+    {
+      "episode": 81,
+      "source_file": "slot_ep0082_attempt01.hdf5",
+      "frames": 2208,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2208,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36343133852677645
+        },
+        "observation.images.camera2": {
+          "frames": 2208,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34028488887105013
+        }
+      }
+    },
+    {
+      "episode": 82,
+      "source_file": "slot_ep0083_attempt01.hdf5",
+      "frames": 2285,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2285,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36400579039325337
+        },
+        "observation.images.camera2": {
+          "frames": 2285,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35065407172160634
+        }
+      }
+    },
+    {
+      "episode": 83,
+      "source_file": "slot_ep0084_attempt01.hdf5",
+      "frames": 2183,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2183,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36595028632468785
+        },
+        "observation.images.camera2": {
+          "frames": 2183,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3476759531531084
+        }
+      }
+    },
+    {
+      "episode": 84,
+      "source_file": "slot_ep0085_attempt01.hdf5",
+      "frames": 2112,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2112,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36623531700384737
+        },
+        "observation.images.camera2": {
+          "frames": 2112,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35204261541366577
+        }
+      }
+    },
+    {
+      "episode": 85,
+      "source_file": "slot_ep0086_attempt01.hdf5",
+      "frames": 2249,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2249,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3612938006400921
+        },
+        "observation.images.camera2": {
+          "frames": 2249,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34851037242138
+        }
+      }
+    },
+    {
+      "episode": 86,
+      "source_file": "slot_ep0087_attempt01.hdf5",
+      "frames": 2173,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2173,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36191900223745016
+        },
+        "observation.images.camera2": {
+          "frames": 2173,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3472079385147996
+        }
+      }
+    },
+    {
+      "episode": 87,
+      "source_file": "slot_ep0088_attempt01.hdf5",
+      "frames": 2143,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2143,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.360551235111751
+        },
+        "observation.images.camera2": {
+          "frames": 2143,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3523014956860135
+        }
+      }
+    },
+    {
+      "episode": 88,
+      "source_file": "slot_ep0089_attempt01.hdf5",
+      "frames": 2171,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2171,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3600794245858868
+        },
+        "observation.images.camera2": {
+          "frames": 2171,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35547685498706616
+        }
+      }
+    },
+    {
+      "episode": 89,
+      "source_file": "slot_ep0090_attempt01.hdf5",
+      "frames": 2246,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2246,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36708310875421324
+        },
+        "observation.images.camera2": {
+          "frames": 2246,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3516004873192533
+        }
+      }
+    },
+    {
+      "episode": 90,
+      "source_file": "slot_ep0091_attempt01.hdf5",
+      "frames": 2242,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2242,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36394436019820325
+        },
+        "observation.images.camera2": {
+          "frames": 2242,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35513202441507885
+        }
+      }
+    },
+    {
+      "episode": 91,
+      "source_file": "slot_ep0092_attempt01.hdf5",
+      "frames": 2238,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2238,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36480915500253375
+        },
+        "observation.images.camera2": {
+          "frames": 2238,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3544468315790408
+        }
+      }
+    },
+    {
+      "episode": 92,
+      "source_file": "slot_ep0093_attempt01.hdf5",
+      "frames": 2192,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2192,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3661985780200819
+        },
+        "observation.images.camera2": {
+          "frames": 2192,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3482844748346185
+        }
+      }
+    },
+    {
+      "episode": 93,
+      "source_file": "slot_ep0094_attempt01.hdf5",
+      "frames": 2310,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2310,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36536680829817425
+        },
+        "observation.images.camera2": {
+          "frames": 2310,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34719216593072183
+        }
+      }
+    },
+    {
+      "episode": 94,
+      "source_file": "slot_ep0095_attempt01.hdf5",
+      "frames": 2167,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2167,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36545734144397707
+        },
+        "observation.images.camera2": {
+          "frames": 2167,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3430904217672942
+        }
+      }
+    },
+    {
+      "episode": 95,
+      "source_file": "slot_ep0096_attempt01.hdf5",
+      "frames": 2340,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2340,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3638167220982391
+        },
+        "observation.images.camera2": {
+          "frames": 2340,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3550471477019481
+        }
+      }
+    },
+    {
+      "episode": 96,
+      "source_file": "slot_ep0097_attempt01.hdf5",
+      "frames": 2217,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2217,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36129066514316455
+        },
+        "observation.images.camera2": {
+          "frames": 2217,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3508155070253107
+        }
+      }
+    },
+    {
+      "episode": 97,
+      "source_file": "slot_ep0098_attempt01.hdf5",
+      "frames": 2201,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2201,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3626439425144776
+        },
+        "observation.images.camera2": {
+          "frames": 2201,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3427239908660052
+        }
+      }
+    },
+    {
+      "episode": 98,
+      "source_file": "slot_ep0099_attempt01.hdf5",
+      "frames": 2167,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2167,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3633572083035903
+        },
+        "observation.images.camera2": {
+          "frames": 2167,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34910778954586164
+        }
+      }
+    },
+    {
+      "episode": 99,
+      "source_file": "slot_ep0100_attempt01.hdf5",
+      "frames": 2162,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2162,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3615810201376116
+        },
+        "observation.images.camera2": {
+          "frames": 2162,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35648975142938577
+        }
+      }
+    },
+    {
+      "episode": 100,
+      "source_file": "slot_ep0101_attempt01.hdf5",
+      "frames": 2194,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2194,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36089438372055327
+        },
+        "observation.images.camera2": {
+          "frames": 2194,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3471890741914502
+        }
+      }
+    },
+    {
+      "episode": 101,
+      "source_file": "slot_ep0102_attempt01.hdf5",
+      "frames": 2150,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2150,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36398462753887323
+        },
+        "observation.images.camera2": {
+          "frames": 2150,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3484921382933624
+        }
+      }
+    },
+    {
+      "episode": 102,
+      "source_file": "slot_ep0103_attempt01.hdf5",
+      "frames": 2211,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2211,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3661545359960746
+        },
+        "observation.images.camera2": {
+          "frames": 2211,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34859342674279525
+        }
+      }
+    },
+    {
+      "episode": 103,
+      "source_file": "slot_ep0104_attempt01.hdf5",
+      "frames": 2167,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2167,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36655331024700377
+        },
+        "observation.images.camera2": {
+          "frames": 2167,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3455180168298552
+        }
+      }
+    },
+    {
+      "episode": 104,
+      "source_file": "slot_ep0105_attempt01.hdf5",
+      "frames": 2113,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2113,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36235896103162835
+        },
+        "observation.images.camera2": {
+          "frames": 2113,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3454448539275329
+        }
+      }
+    },
+    {
+      "episode": 105,
+      "source_file": "slot_ep0106_attempt01.hdf5",
+      "frames": 2106,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2106,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3680668076445461
+        },
+        "observation.images.camera2": {
+          "frames": 2106,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34254878274471406
+        }
+      }
+    },
+    {
+      "episode": 106,
+      "source_file": "slot_ep0107_attempt01.hdf5",
+      "frames": 2256,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2256,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3621168852416054
+        },
+        "observation.images.camera2": {
+          "frames": 2256,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35171856947824465
+        }
+      }
+    },
+    {
+      "episode": 107,
+      "source_file": "slot_ep0108_attempt01.hdf5",
+      "frames": 2214,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2214,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36358804998538535
+        },
+        "observation.images.camera2": {
+          "frames": 2214,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35087506478897457
+        }
+      }
+    },
+    {
+      "episode": 108,
+      "source_file": "slot_ep0109_attempt01.hdf5",
+      "frames": 2124,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2124,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36259682135094057
+        },
+        "observation.images.camera2": {
+          "frames": 2124,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3486328310586339
+        }
+      }
+    },
+    {
+      "episode": 109,
+      "source_file": "slot_ep0110_attempt01.hdf5",
+      "frames": 2252,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2252,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3653059355813134
+        },
+        "observation.images.camera2": {
+          "frames": 2252,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.348850065042734
+        }
+      }
+    },
+    {
+      "episode": 110,
+      "source_file": "slot_ep0111_attempt01.hdf5",
+      "frames": 2113,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2113,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.360284411431412
+        },
+        "observation.images.camera2": {
+          "frames": 2113,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35030548172731246
+        }
+      }
+    },
+    {
+      "episode": 111,
+      "source_file": "slot_ep0112_attempt01.hdf5",
+      "frames": 2100,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2100,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3651871920388842
+        },
+        "observation.images.camera2": {
+          "frames": 2100,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3479878652663458
+        }
+      }
+    },
+    {
+      "episode": 112,
+      "source_file": "slot_ep0113_attempt01.hdf5",
+      "frames": 2089,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2089,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36367913686394104
+        },
+        "observation.images.camera2": {
+          "frames": 2089,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34549358630267857
+        }
+      }
+    },
+    {
+      "episode": 113,
+      "source_file": "slot_ep0114_attempt01.hdf5",
+      "frames": 2205,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2205,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35998986172838277
+        },
+        "observation.images.camera2": {
+          "frames": 2205,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3524077210026263
+        }
+      }
+    },
+    {
+      "episode": 114,
+      "source_file": "slot_ep0115_attempt01.hdf5",
+      "frames": 2289,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2289,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3628710325548564
+        },
+        "observation.images.camera2": {
+          "frames": 2289,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34648335252558804
+        }
+      }
+    },
+    {
+      "episode": 115,
+      "source_file": "slot_ep0116_attempt01.hdf5",
+      "frames": 2279,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2279,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3626803579047285
+        },
+        "observation.images.camera2": {
+          "frames": 2279,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3496140762782156
+        }
+      }
+    },
+    {
+      "episode": 116,
+      "source_file": "slot_ep0117_attempt01.hdf5",
+      "frames": 2116,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2116,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3629900842773591
+        },
+        "observation.images.camera2": {
+          "frames": 2116,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34352977755089265
+        }
+      }
+    },
+    {
+      "episode": 117,
+      "source_file": "slot_ep0118_attempt01.hdf5",
+      "frames": 2236,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2236,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36116062521436915
+        },
+        "observation.images.camera2": {
+          "frames": 2236,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3538891764432103
+        }
+      }
+    },
+    {
+      "episode": 118,
+      "source_file": "slot_ep0119_attempt01.hdf5",
+      "frames": 2275,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2275,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36148717468038144
+        },
+        "observation.images.camera2": {
+          "frames": 2275,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34995361719376
+        }
+      }
+    },
+    {
+      "episode": 119,
+      "source_file": "slot_ep0120_attempt01.hdf5",
+      "frames": 2120,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2120,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36678435667505804
+        },
+        "observation.images.camera2": {
+          "frames": 2120,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3446426829452035
+        }
+      }
+    },
+    {
+      "episode": 120,
+      "source_file": "slot_ep0121_attempt01.hdf5",
+      "frames": 2188,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2188,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36486425231245506
+        },
+        "observation.images.camera2": {
+          "frames": 2188,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3502988908292316
+        }
+      }
+    },
+    {
+      "episode": 121,
+      "source_file": "slot_ep0122_attempt01.hdf5",
+      "frames": 2348,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2348,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3614313346563856
+        },
+        "observation.images.camera2": {
+          "frames": 2348,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35322572533749913
+        }
+      }
+    },
+    {
+      "episode": 122,
+      "source_file": "slot_ep0123_attempt01.hdf5",
+      "frames": 2127,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2127,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36610579329997167
+        },
+        "observation.images.camera2": {
+          "frames": 2127,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35227917347035054
+        }
+      }
+    },
+    {
+      "episode": 123,
+      "source_file": "slot_ep0124_attempt01.hdf5",
+      "frames": 2161,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2161,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36450763721810286
+        },
+        "observation.images.camera2": {
+          "frames": 2161,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34414013532067494
+        }
+      }
+    },
+    {
+      "episode": 124,
+      "source_file": "slot_ep0125_attempt01.hdf5",
+      "frames": 2144,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2144,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3619359085215858
+        },
+        "observation.images.camera2": {
+          "frames": 2144,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3488157637676789
+        }
+      }
+    },
+    {
+      "episode": 125,
+      "source_file": "slot_ep0126_attempt01.hdf5",
+      "frames": 2221,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2221,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3625785355880671
+        },
+        "observation.images.camera2": {
+          "frames": 2221,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3400320339074064
+        }
+      }
+    },
+    {
+      "episode": 126,
+      "source_file": "slot_ep0127_attempt01.hdf5",
+      "frames": 2257,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2257,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3641366526218201
+        },
+        "observation.images.camera2": {
+          "frames": 2257,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34451328480970805
+        }
+      }
+    },
+    {
+      "episode": 127,
+      "source_file": "slot_ep0128_attempt01.hdf5",
+      "frames": 2189,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2189,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3603113533718248
+        },
+        "observation.images.camera2": {
+          "frames": 2189,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35695003871415254
+        }
+      }
+    },
+    {
+      "episode": 128,
+      "source_file": "slot_ep0129_attempt01.hdf5",
+      "frames": 2161,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2161,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36352927769736415
+        },
+        "observation.images.camera2": {
+          "frames": 2161,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3489372251064307
+        }
+      }
+    },
+    {
+      "episode": 129,
+      "source_file": "slot_ep0130_attempt01.hdf5",
+      "frames": 2227,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2227,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3623426249241012
+        },
+        "observation.images.camera2": {
+          "frames": 2227,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34989341264212853
+        }
+      }
+    },
+    {
+      "episode": 130,
+      "source_file": "slot_ep0131_attempt01.hdf5",
+      "frames": 2053,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2053,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36575695755691146
+        },
+        "observation.images.camera2": {
+          "frames": 2053,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34895860152036307
+        }
+      }
+    },
+    {
+      "episode": 131,
+      "source_file": "slot_ep0132_attempt01.hdf5",
+      "frames": 2208,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2208,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3652173269198137
+        },
+        "observation.images.camera2": {
+          "frames": 2208,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34594771769887583
+        }
+      }
+    },
+    {
+      "episode": 132,
+      "source_file": "slot_ep0133_attempt01.hdf5",
+      "frames": 2249,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2249,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3626501310378759
+        },
+        "observation.images.camera2": {
+          "frames": 2249,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3475705400226345
+        }
+      }
+    },
+    {
+      "episode": 133,
+      "source_file": "slot_ep0134_attempt01.hdf5",
+      "frames": 2283,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2283,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3624652272716093
+        },
+        "observation.images.camera2": {
+          "frames": 2283,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3575857426758525
+        }
+      }
+    },
+    {
+      "episode": 134,
+      "source_file": "slot_ep0135_attempt01.hdf5",
+      "frames": 2274,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2274,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36255047042430655
+        },
+        "observation.images.camera2": {
+          "frames": 2274,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3567145198574866
+        }
+      }
+    },
+    {
+      "episode": 135,
+      "source_file": "slot_ep0136_attempt01.hdf5",
+      "frames": 2277,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2277,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3673282925406551
+        },
+        "observation.images.camera2": {
+          "frames": 2277,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.344330218190453
+        }
+      }
+    },
+    {
+      "episode": 136,
+      "source_file": "slot_ep0137_attempt01.hdf5",
+      "frames": 2295,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2295,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3652389914208594
+        },
+        "observation.images.camera2": {
+          "frames": 2295,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34582494099934896
+        }
+      }
+    },
+    {
+      "episode": 137,
+      "source_file": "slot_ep0138_attempt01.hdf5",
+      "frames": 2144,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2144,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36118123958359905
+        },
+        "observation.images.camera2": {
+          "frames": 2144,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35042506486029174
+        }
+      }
+    },
+    {
+      "episode": 138,
+      "source_file": "stack_ep0001_attempt01.hdf5",
+      "frames": 2184,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2184,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36412487041673675
+        },
+        "observation.images.camera2": {
+          "frames": 2184,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3489388097919096
+        }
+      }
+    },
+    {
+      "episode": 139,
+      "source_file": "stack_ep0002_attempt01.hdf5",
+      "frames": 2207,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2207,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36281913408176575
+        },
+        "observation.images.camera2": {
+          "frames": 2207,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35536465733419675
+        }
+      }
+    },
+    {
+      "episode": 140,
+      "source_file": "stack_ep0003_attempt01.hdf5",
+      "frames": 2105,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2105,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3653988999029237
+        },
+        "observation.images.camera2": {
+          "frames": 2105,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3511024571748735
+        }
+      }
+    },
+    {
+      "episode": 141,
+      "source_file": "stack_ep0004_attempt01.hdf5",
+      "frames": 2094,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2094,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3606621427393309
+        },
+        "observation.images.camera2": {
+          "frames": 2094,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35793339663423274
+        }
+      }
+    },
+    {
+      "episode": 142,
+      "source_file": "stack_ep0005_attempt01.hdf5",
+      "frames": 2189,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2189,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3653677941385208
+        },
+        "observation.images.camera2": {
+          "frames": 2189,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3532242000202837
+        }
+      }
+    },
+    {
+      "episode": 143,
+      "source_file": "stack_ep0006_attempt01.hdf5",
+      "frames": 2111,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2111,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36399347680864524
+        },
+        "observation.images.camera2": {
+          "frames": 2111,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34732293954641735
+        }
+      }
+    },
+    {
+      "episode": 144,
+      "source_file": "stack_ep0007_attempt01.hdf5",
+      "frames": 2027,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2027,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36242073622410126
+        },
+        "observation.images.camera2": {
+          "frames": 2027,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3507620327332717
+        }
+      }
+    },
+    {
+      "episode": 145,
+      "source_file": "stack_ep0008_attempt01.hdf5",
+      "frames": 2013,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2013,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36697142983651515
+        },
+        "observation.images.camera2": {
+          "frames": 2013,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35227736883515615
+        }
+      }
+    },
+    {
+      "episode": 146,
+      "source_file": "stack_ep0009_attempt01.hdf5",
+      "frames": 2024,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2024,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3600010846757449
+        },
+        "observation.images.camera2": {
+          "frames": 2024,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35024764446715906
+        }
+      }
+    },
+    {
+      "episode": 147,
+      "source_file": "stack_ep0010_attempt01.hdf5",
+      "frames": 2060,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2060,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3643569748764285
+        },
+        "observation.images.camera2": {
+          "frames": 2060,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3489537791526819
+        }
+      }
+    },
+    {
+      "episode": 148,
+      "source_file": "stack_ep0011_attempt01.hdf5",
+      "frames": 2131,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2131,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3610572492723899
+        },
+        "observation.images.camera2": {
+          "frames": 2131,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.353633884792128
+        }
+      }
+    },
+    {
+      "episode": 149,
+      "source_file": "stack_ep0012_attempt01.hdf5",
+      "frames": 2201,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2201,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36423085022203744
+        },
+        "observation.images.camera2": {
+          "frames": 2201,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35663004194482356
+        }
+      }
+    },
+    {
+      "episode": 150,
+      "source_file": "stack_ep0013_attempt01.hdf5",
+      "frames": 2164,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2164,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36612410025323383
+        },
+        "observation.images.camera2": {
+          "frames": 2164,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34931998390954583
+        }
+      }
+    },
+    {
+      "episode": 151,
+      "source_file": "stack_ep0014_attempt03.hdf5",
+      "frames": 2173,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2173,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3656474255513406
+        },
+        "observation.images.camera2": {
+          "frames": 2173,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3459770634489239
+        }
+      }
+    },
+    {
+      "episode": 152,
+      "source_file": "stack_ep0015_attempt01.hdf5",
+      "frames": 2129,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2129,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3666666477932623
+        },
+        "observation.images.camera2": {
+          "frames": 2129,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3520768719397372
+        }
+      }
+    },
+    {
+      "episode": 153,
+      "source_file": "stack_ep0016_attempt01.hdf5",
+      "frames": 2125,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2125,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3595277207318474
+        },
+        "observation.images.camera2": {
+          "frames": 2125,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34874728094362745
+        }
+      }
+    },
+    {
+      "episode": 154,
+      "source_file": "stack_ep0017_attempt01.hdf5",
+      "frames": 2097,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2097,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36646263414830743
+        },
+        "observation.images.camera2": {
+          "frames": 2097,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3497184822544576
+        }
+      }
+    },
+    {
+      "episode": 155,
+      "source_file": "stack_ep0018_attempt01.hdf5",
+      "frames": 1897,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 1897,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3667792925367957
+        },
+        "observation.images.camera2": {
+          "frames": 1897,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3508671680290237
+        }
+      }
+    },
+    {
+      "episode": 156,
+      "source_file": "stack_ep0019_attempt01.hdf5",
+      "frames": 2099,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2099,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3628971159827317
+        },
+        "observation.images.camera2": {
+          "frames": 2099,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35162843604570193
+        }
+      }
+    },
+    {
+      "episode": 157,
+      "source_file": "stack_ep0020_attempt01.hdf5",
+      "frames": 2205,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2205,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36119340477076245
+        },
+        "observation.images.camera2": {
+          "frames": 2205,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35163310967154876
+        }
+      }
+    },
+    {
+      "episode": 158,
+      "source_file": "stack_ep0021_attempt01.hdf5",
+      "frames": 2023,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2023,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36470985444025383
+        },
+        "observation.images.camera2": {
+          "frames": 2023,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3518300102813414
+        }
+      }
+    },
+    {
+      "episode": 159,
+      "source_file": "stack_ep0022_attempt02.hdf5",
+      "frames": 2154,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2154,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36370381243418554
+        },
+        "observation.images.camera2": {
+          "frames": 2154,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3591626679996926
+        }
+      }
+    },
+    {
+      "episode": 160,
+      "source_file": "stack_ep0023_attempt02.hdf5",
+      "frames": 2148,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2148,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36273418014497955
+        },
+        "observation.images.camera2": {
+          "frames": 2148,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3483991563727144
+        }
+      }
+    },
+    {
+      "episode": 161,
+      "source_file": "stack_ep0024_attempt01.hdf5",
+      "frames": 2149,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2149,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3622131039971656
+        },
+        "observation.images.camera2": {
+          "frames": 2149,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3566464299432285
+        }
+      }
+    },
+    {
+      "episode": 162,
+      "source_file": "stack_ep0025_attempt01.hdf5",
+      "frames": 2109,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2109,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3630055360777487
+        },
+        "observation.images.camera2": {
+          "frames": 2109,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3435977449231715
+        }
+      }
+    },
+    {
+      "episode": 163,
+      "source_file": "stack_ep0026_attempt01.hdf5",
+      "frames": 2075,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2075,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3622797599087757
+        },
+        "observation.images.camera2": {
+          "frames": 2075,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3562498075799291
+        }
+      }
+    },
+    {
+      "episode": 164,
+      "source_file": "stack_ep0027_attempt01.hdf5",
+      "frames": 2057,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2057,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3666003166499159
+        },
+        "observation.images.camera2": {
+          "frames": 2057,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3513629018845077
+        }
+      }
+    },
+    {
+      "episode": 165,
+      "source_file": "stack_ep0028_attempt01.hdf5",
+      "frames": 2113,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2113,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3652965336835879
+        },
+        "observation.images.camera2": {
+          "frames": 2113,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.346232897928036
+        }
+      }
+    },
+    {
+      "episode": 166,
+      "source_file": "stack_ep0029_attempt01.hdf5",
+      "frames": 2105,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2105,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3626980749086454
+        },
+        "observation.images.camera2": {
+          "frames": 2105,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35521995683369517
+        }
+      }
+    },
+    {
+      "episode": 167,
+      "source_file": "stack_ep0030_attempt01.hdf5",
+      "frames": 2065,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2065,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3611336992092918
+        },
+        "observation.images.camera2": {
+          "frames": 2065,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35636046612041433
+        }
+      }
+    },
+    {
+      "episode": 168,
+      "source_file": "stack_ep0031_attempt01.hdf5",
+      "frames": 2040,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2040,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.362323638816285
+        },
+        "observation.images.camera2": {
+          "frames": 2040,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3505144275091832
+        }
+      }
+    },
+    {
+      "episode": 169,
+      "source_file": "stack_ep0032_attempt01.hdf5",
+      "frames": 2240,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2240,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3626497251646859
+        },
+        "observation.images.camera2": {
+          "frames": 2240,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35304346709024337
+        }
+      }
+    },
+    {
+      "episode": 170,
+      "source_file": "stack_ep0033_attempt01.hdf5",
+      "frames": 2162,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2162,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36594688704893835
+        },
+        "observation.images.camera2": {
+          "frames": 2162,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3562905943544419
+        }
+      }
+    },
+    {
+      "episode": 171,
+      "source_file": "stack_ep0034_attempt01.hdf5",
+      "frames": 2192,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2192,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36237295816704596
+        },
+        "observation.images.camera2": {
+          "frames": 2192,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35350981303955226
+        }
+      }
+    },
+    {
+      "episode": 172,
+      "source_file": "stack_ep0035_attempt01.hdf5",
+      "frames": 2036,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2036,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.362837085086845
+        },
+        "observation.images.camera2": {
+          "frames": 2036,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3395616041731819
+        }
+      }
+    },
+    {
+      "episode": 173,
+      "source_file": "stack_ep0036_attempt01.hdf5",
+      "frames": 2294,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2294,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36645898594477955
+        },
+        "observation.images.camera2": {
+          "frames": 2294,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3484164794771105
+        }
+      }
+    },
+    {
+      "episode": 174,
+      "source_file": "stack_ep0037_attempt01.hdf5",
+      "frames": 2090,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2090,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3647075038587458
+        },
+        "observation.images.camera2": {
+          "frames": 2090,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3441766072688491
+        }
+      }
+    },
+    {
+      "episode": 175,
+      "source_file": "stack_ep0038_attempt01.hdf5",
+      "frames": 2107,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2107,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3623688807500312
+        },
+        "observation.images.camera2": {
+          "frames": 2107,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3484849300665147
+        }
+      }
+    },
+    {
+      "episode": 176,
+      "source_file": "stack_ep0039_attempt01.hdf5",
+      "frames": 2058,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2058,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3661404965879232
+        },
+        "observation.images.camera2": {
+          "frames": 2058,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3433850303528801
+        }
+      }
+    },
+    {
+      "episode": 177,
+      "source_file": "stack_ep0040_attempt01.hdf5",
+      "frames": 2168,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2168,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.363894889568784
+        },
+        "observation.images.camera2": {
+          "frames": 2168,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3497494613112559
+        }
+      }
+    },
+    {
+      "episode": 178,
+      "source_file": "stack_ep0041_attempt01.hdf5",
+      "frames": 2030,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2030,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.363347048829929
+        },
+        "observation.images.camera2": {
+          "frames": 2030,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3536665598551432
+        }
+      }
+    },
+    {
+      "episode": 179,
+      "source_file": "stack_ep0042_attempt01.hdf5",
+      "frames": 1985,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 1985,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3644786178114833
+        },
+        "observation.images.camera2": {
+          "frames": 1985,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34129337980204727
+        }
+      }
+    },
+    {
+      "episode": 180,
+      "source_file": "stack_ep0043_attempt01.hdf5",
+      "frames": 2067,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2067,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3606758013096111
+        },
+        "observation.images.camera2": {
+          "frames": 2067,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35194650547597855
+        }
+      }
+    },
+    {
+      "episode": 181,
+      "source_file": "stack_ep0044_attempt08.hdf5",
+      "frames": 2144,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2144,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36590852547640823
+        },
+        "observation.images.camera2": {
+          "frames": 2144,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34185635213235127
+        }
+      }
+    },
+    {
+      "episode": 182,
+      "source_file": "stack_ep0045_attempt01.hdf5",
+      "frames": 1981,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 1981,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36712259237721734
+        },
+        "observation.images.camera2": {
+          "frames": 1981,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3459075916180522
+        }
+      }
+    },
+    {
+      "episode": 183,
+      "source_file": "stack_ep0046_attempt01.hdf5",
+      "frames": 2100,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2100,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3674278792123946
+        },
+        "observation.images.camera2": {
+          "frames": 2100,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34851420084635415
+        }
+      }
+    },
+    {
+      "episode": 184,
+      "source_file": "stack_ep0047_attempt01.hdf5",
+      "frames": 2133,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2133,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36218539758256907
+        },
+        "observation.images.camera2": {
+          "frames": 2133,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35693831696400774
+        }
+      }
+    },
+    {
+      "episode": 185,
+      "source_file": "stack_ep0048_attempt01.hdf5",
+      "frames": 2024,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2024,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3660769500280086
+        },
+        "observation.images.camera2": {
+          "frames": 2024,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35247510726586945
+        }
+      }
+    },
+    {
+      "episode": 186,
+      "source_file": "stack_ep0049_attempt01.hdf5",
+      "frames": 2200,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2200,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36419245055227567
+        },
+        "observation.images.camera2": {
+          "frames": 2200,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35784639474117397
+        }
+      }
+    },
+    {
+      "episode": 187,
+      "source_file": "stack_ep0050_attempt01.hdf5",
+      "frames": 2064,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2064,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3637780095871721
+        },
+        "observation.images.camera2": {
+          "frames": 2064,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34977431075517523
+        }
+      }
+    },
+    {
+      "episode": 188,
+      "source_file": "stack_ep0051_attempt01.hdf5",
+      "frames": 2241,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2241,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36325544646395186
+        },
+        "observation.images.camera2": {
+          "frames": 2241,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34909515119850787
+        }
+      }
+    },
+    {
+      "episode": 189,
+      "source_file": "stack_ep0052_attempt01.hdf5",
+      "frames": 2179,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2179,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3628261724305441
+        },
+        "observation.images.camera2": {
+          "frames": 2179,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3570618573288424
+        }
+      }
+    },
+    {
+      "episode": 190,
+      "source_file": "stack_ep0053_attempt01.hdf5",
+      "frames": 1988,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 1988,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36314352689214713
+        },
+        "observation.images.camera2": {
+          "frames": 1988,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3474222083446725
+        }
+      }
+    },
+    {
+      "episode": 191,
+      "source_file": "stack_ep0054_attempt01.hdf5",
+      "frames": 2132,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2132,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36677066559639476
+        },
+        "observation.images.camera2": {
+          "frames": 2132,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35000141208212104
+        }
+      }
+    },
+    {
+      "episode": 192,
+      "source_file": "stack_ep0055_attempt01.hdf5",
+      "frames": 2196,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2196,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3651924474932746
+        },
+        "observation.images.camera2": {
+          "frames": 2196,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3472504387063986
+        }
+      }
+    },
+    {
+      "episode": 193,
+      "source_file": "stack_ep0056_attempt01.hdf5",
+      "frames": 2068,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2068,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3616667937494569
+        },
+        "observation.images.camera2": {
+          "frames": 2068,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3523973739200988
+        }
+      }
+    },
+    {
+      "episode": 194,
+      "source_file": "stack_ep0057_attempt01.hdf5",
+      "frames": 2222,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2222,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36290697074315587
+        },
+        "observation.images.camera2": {
+          "frames": 2222,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35396328710629854
+        }
+      }
+    },
+    {
+      "episode": 195,
+      "source_file": "stack_ep0058_attempt01.hdf5",
+      "frames": 2220,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2220,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36369519448495125
+        },
+        "observation.images.camera2": {
+          "frames": 2220,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3548581647443342
+        }
+      }
+    },
+    {
+      "episode": 196,
+      "source_file": "stack_ep0059_attempt01.hdf5",
+      "frames": 2132,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2132,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36666286222781147
+        },
+        "observation.images.camera2": {
+          "frames": 2132,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3509804843141557
+        }
+      }
+    },
+    {
+      "episode": 197,
+      "source_file": "stack_ep0060_attempt01.hdf5",
+      "frames": 2119,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2119,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3639806165660686
+        },
+        "observation.images.camera2": {
+          "frames": 2119,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3451530590960491
+        }
+      }
+    },
+    {
+      "episode": 198,
+      "source_file": "stack_ep0061_attempt01.hdf5",
+      "frames": 2038,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2038,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36215187811484945
+        },
+        "observation.images.camera2": {
+          "frames": 2038,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34585597057298856
+        }
+      }
+    },
+    {
+      "episode": 199,
+      "source_file": "stack_ep0062_attempt01.hdf5",
+      "frames": 2188,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2188,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36644397749543406
+        },
+        "observation.images.camera2": {
+          "frames": 2188,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3483679589522023
+        }
+      }
+    },
+    {
+      "episode": 200,
+      "source_file": "stack_ep0063_attempt01.hdf5",
+      "frames": 1996,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 1996,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36827561117922697
+        },
+        "observation.images.camera2": {
+          "frames": 1996,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34354983032267333
+        }
+      }
+    },
+    {
+      "episode": 201,
+      "source_file": "stack_ep0064_attempt01.hdf5",
+      "frames": 2166,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2166,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36739519259569353
+        },
+        "observation.images.camera2": {
+          "frames": 2166,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3520591368342077
+        }
+      }
+    },
+    {
+      "episode": 202,
+      "source_file": "stack_ep0065_attempt01.hdf5",
+      "frames": 2086,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2086,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3608734299101057
+        },
+        "observation.images.camera2": {
+          "frames": 2086,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3601770538154522
+        }
+      }
+    },
+    {
+      "episode": 203,
+      "source_file": "stack_ep0066_attempt01.hdf5",
+      "frames": 2122,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2122,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36362981781283904
+        },
+        "observation.images.camera2": {
+          "frames": 2122,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35363635663300086
+        }
+      }
+    },
+    {
+      "episode": 204,
+      "source_file": "stack_ep0067_attempt01.hdf5",
+      "frames": 2017,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2017,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36500043527013387
+        },
+        "observation.images.camera2": {
+          "frames": 2017,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3553261347909227
+        }
+      }
+    },
+    {
+      "episode": 205,
+      "source_file": "stack_ep0068_attempt01.hdf5",
+      "frames": 2125,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2125,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3610226296817555
+        },
+        "observation.images.camera2": {
+          "frames": 2125,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3507851484710095
+        }
+      }
+    },
+    {
+      "episode": 206,
+      "source_file": "stack_ep0069_attempt01.hdf5",
+      "frames": 2058,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2058,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3613554432741986
+        },
+        "observation.images.camera2": {
+          "frames": 2058,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3546833313897778
+        }
+      }
+    },
+    {
+      "episode": 207,
+      "source_file": "stack_ep0070_attempt01.hdf5",
+      "frames": 1929,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 1929,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3669130098887711
+        },
+        "observation.images.camera2": {
+          "frames": 1929,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34960324722640723
+        }
+      }
+    },
+    {
+      "episode": 208,
+      "source_file": "stack_ep0071_attempt01.hdf5",
+      "frames": 2082,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2082,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36477008188072396
+        },
+        "observation.images.camera2": {
+          "frames": 2082,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34579023946908055
+        }
+      }
+    },
+    {
+      "episode": 209,
+      "source_file": "stack_ep0072_attempt01.hdf5",
+      "frames": 2044,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2044,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3646823331878921
+        },
+        "observation.images.camera2": {
+          "frames": 2044,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35081336736212504
+        }
+      }
+    },
+    {
+      "episode": 210,
+      "source_file": "stack_ep0073_attempt01.hdf5",
+      "frames": 2196,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2196,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3641846198780868
+        },
+        "observation.images.camera2": {
+          "frames": 2196,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35241820005916
+        }
+      }
+    },
+    {
+      "episode": 211,
+      "source_file": "stack_ep0074_attempt01.hdf5",
+      "frames": 2069,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2069,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3648436158986719
+        },
+        "observation.images.camera2": {
+          "frames": 2069,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3471294444253023
+        }
+      }
+    },
+    {
+      "episode": 212,
+      "source_file": "stack_ep0075_attempt01.hdf5",
+      "frames": 2163,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2163,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36522603780834934
+        },
+        "observation.images.camera2": {
+          "frames": 2163,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3510132335628157
+        }
+      }
+    },
+    {
+      "episode": 213,
+      "source_file": "stack_ep0076_attempt01.hdf5",
+      "frames": 2111,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2111,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3659802245129986
+        },
+        "observation.images.camera2": {
+          "frames": 2111,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34386165202671026
+        }
+      }
+    },
+    {
+      "episode": 214,
+      "source_file": "stack_ep0077_attempt01.hdf5",
+      "frames": 2043,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2043,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3613754250054492
+        },
+        "observation.images.camera2": {
+          "frames": 2043,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35303284142024755
+        }
+      }
+    },
+    {
+      "episode": 215,
+      "source_file": "stack_ep0078_attempt01.hdf5",
+      "frames": 2084,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2084,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3657505257497288
+        },
+        "observation.images.camera2": {
+          "frames": 2084,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35119538298037595
+        }
+      }
+    },
+    {
+      "episode": 216,
+      "source_file": "stack_ep0079_attempt01.hdf5",
+      "frames": 2294,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2294,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36791058578868135
+        },
+        "observation.images.camera2": {
+          "frames": 2294,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34592724040440787
+        }
+      }
+    },
+    {
+      "episode": 217,
+      "source_file": "stack_ep0080_attempt01.hdf5",
+      "frames": 2080,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2080,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3655857159541203
+        },
+        "observation.images.camera2": {
+          "frames": 2080,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34744612926091906
+        }
+      }
+    },
+    {
+      "episode": 218,
+      "source_file": "stack_ep0081_attempt01.hdf5",
+      "frames": 2193,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2193,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3608158254790114
+        },
+        "observation.images.camera2": {
+          "frames": 2193,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3549065086178041
+        }
+      }
+    },
+    {
+      "episode": 219,
+      "source_file": "stack_ep0082_attempt01.hdf5",
+      "frames": 2117,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2117,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36200384297083354
+        },
+        "observation.images.camera2": {
+          "frames": 2117,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34345919285171933
+        }
+      }
+    },
+    {
+      "episode": 220,
+      "source_file": "stack_ep0083_attempt01.hdf5",
+      "frames": 2051,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2051,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3657513238270457
+        },
+        "observation.images.camera2": {
+          "frames": 2051,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35440929021638484
+        }
+      }
+    },
+    {
+      "episode": 221,
+      "source_file": "stack_ep0084_attempt01.hdf5",
+      "frames": 2154,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2154,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36158924639981366
+        },
+        "observation.images.camera2": {
+          "frames": 2154,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35945652011598606
+        }
+      }
+    },
+    {
+      "episode": 222,
+      "source_file": "stack_ep0085_attempt01.hdf5",
+      "frames": 2182,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2182,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36227764778824856
+        },
+        "observation.images.camera2": {
+          "frames": 2182,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3518019424750832
+        }
+      }
+    },
+    {
+      "episode": 223,
+      "source_file": "stack_ep0086_attempt01.hdf5",
+      "frames": 2084,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2084,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3654076648841511
+        },
+        "observation.images.camera2": {
+          "frames": 2084,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3510188733013639
+        }
+      }
+    },
+    {
+      "episode": 224,
+      "source_file": "stack_ep0087_attempt01.hdf5",
+      "frames": 2114,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2114,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3634464524965939
+        },
+        "observation.images.camera2": {
+          "frames": 2114,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34423803523751473
+        }
+      }
+    },
+    {
+      "episode": 225,
+      "source_file": "stack_ep0088_attempt01.hdf5",
+      "frames": 2149,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2149,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3642293445746326
+        },
+        "observation.images.camera2": {
+          "frames": 2149,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3591847284387133
+        }
+      }
+    },
+    {
+      "episode": 226,
+      "source_file": "stack_ep0089_attempt01.hdf5",
+      "frames": 2031,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2031,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3597844667120088
+        },
+        "observation.images.camera2": {
+          "frames": 2031,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34860153235806907
+        }
+      }
+    },
+    {
+      "episode": 227,
+      "source_file": "stack_ep0090_attempt01.hdf5",
+      "frames": 2037,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2037,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36291017440274037
+        },
+        "observation.images.camera2": {
+          "frames": 2037,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35328896543902005
+        }
+      }
+    },
+    {
+      "episode": 228,
+      "source_file": "stack_ep0091_attempt01.hdf5",
+      "frames": 2054,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2054,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36087685535187
+        },
+        "observation.images.camera2": {
+          "frames": 2054,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3529463906986146
+        }
+      }
+    },
+    {
+      "episode": 229,
+      "source_file": "stack_ep0092_attempt01.hdf5",
+      "frames": 2137,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2137,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36309898351473846
+        },
+        "observation.images.camera2": {
+          "frames": 2137,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35508939855798993
+        }
+      }
+    },
+    {
+      "episode": 230,
+      "source_file": "stack_ep0093_attempt01.hdf5",
+      "frames": 2061,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2061,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3620575255952798
+        },
+        "observation.images.camera2": {
+          "frames": 2061,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3578471208918197
+        }
+      }
+    },
+    {
+      "episode": 231,
+      "source_file": "stack_ep0094_attempt01.hdf5",
+      "frames": 2039,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2039,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36277296856101754
+        },
+        "observation.images.camera2": {
+          "frames": 2039,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3504315473410903
+        }
+      }
+    },
+    {
+      "episode": 232,
+      "source_file": "stack_ep0095_attempt01.hdf5",
+      "frames": 2122,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2122,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3656419855298166
+        },
+        "observation.images.camera2": {
+          "frames": 2122,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3446693875824847
+        }
+      }
+    },
+    {
+      "episode": 233,
+      "source_file": "stack_ep0096_attempt01.hdf5",
+      "frames": 2042,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2042,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36701358131361367
+        },
+        "observation.images.camera2": {
+          "frames": 2042,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.353081417675311
+        }
+      }
+    },
+    {
+      "episode": 234,
+      "source_file": "stack_ep0097_attempt01.hdf5",
+      "frames": 2202,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2202,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3615787695510222
+        },
+        "observation.images.camera2": {
+          "frames": 2202,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35148715770789574
+        }
+      }
+    },
+    {
+      "episode": 235,
+      "source_file": "stack_ep0098_attempt01.hdf5",
+      "frames": 2118,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2118,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35997585504355956
+        },
+        "observation.images.camera2": {
+          "frames": 2118,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34790181828475725
+        }
+      }
+    },
+    {
+      "episode": 236,
+      "source_file": "stack_ep0099_attempt01.hdf5",
+      "frames": 2247,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2247,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36618565841061373
+        },
+        "observation.images.camera2": {
+          "frames": 2247,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3485013177744661
+        }
+      }
+    },
+    {
+      "episode": 237,
+      "source_file": "stack_ep0100_attempt01.hdf5",
+      "frames": 2145,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2145,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36389270773578636
+        },
+        "observation.images.camera2": {
+          "frames": 2145,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35606757507087095
+        }
+      }
+    },
+    {
+      "episode": 238,
+      "source_file": "stack_ep0101_attempt01.hdf5",
+      "frames": 2121,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2121,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36337851009222016
+        },
+        "observation.images.camera2": {
+          "frames": 2121,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3423761262583429
+        }
+      }
+    },
+    {
+      "episode": 239,
+      "source_file": "stack_ep0102_attempt01.hdf5",
+      "frames": 2190,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2190,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36505153661812095
+        },
+        "observation.images.camera2": {
+          "frames": 2190,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34836479256686553
+        }
+      }
+    },
+    {
+      "episode": 240,
+      "source_file": "stack_ep0103_attempt01.hdf5",
+      "frames": 2141,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2141,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3626928708086722
+        },
+        "observation.images.camera2": {
+          "frames": 2141,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3598494223117012
+        }
+      }
+    },
+    {
+      "episode": 241,
+      "source_file": "stack_ep0104_attempt01.hdf5",
+      "frames": 2087,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2087,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36329439215301385
+        },
+        "observation.images.camera2": {
+          "frames": 2087,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35003182728476007
+        }
+      }
+    },
+    {
+      "episode": 242,
+      "source_file": "stack_ep0105_attempt01.hdf5",
+      "frames": 2041,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2041,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3630953335049455
+        },
+        "observation.images.camera2": {
+          "frames": 2041,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3479674222635596
+        }
+      }
+    },
+    {
+      "episode": 243,
+      "source_file": "stack_ep0106_attempt01.hdf5",
+      "frames": 2248,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2248,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36229004073680365
+        },
+        "observation.images.camera2": {
+          "frames": 2248,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3527263209206071
+        }
+      }
+    },
+    {
+      "episode": 244,
+      "source_file": "stack_ep0107_attempt01.hdf5",
+      "frames": 2091,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2091,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3654516169315279
+        },
+        "observation.images.camera2": {
+          "frames": 2091,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34790835144149995
+        }
+      }
+    },
+    {
+      "episode": 245,
+      "source_file": "stack_ep0108_attempt01.hdf5",
+      "frames": 2074,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2074,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36181215441368736
+        },
+        "observation.images.camera2": {
+          "frames": 2074,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3528836703078228
+        }
+      }
+    },
+    {
+      "episode": 246,
+      "source_file": "stack_ep0109_attempt01.hdf5",
+      "frames": 2149,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2149,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36629193073578614
+        },
+        "observation.images.camera2": {
+          "frames": 2149,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3584994615945628
+        }
+      }
+    },
+    {
+      "episode": 247,
+      "source_file": "stack_ep0110_attempt01.hdf5",
+      "frames": 2207,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2207,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3620624717962452
+        },
+        "observation.images.camera2": {
+          "frames": 2207,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34964976032016826
+        }
+      }
+    },
+    {
+      "episode": 248,
+      "source_file": "stack_ep0111_attempt01.hdf5",
+      "frames": 2095,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2095,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36050972828527433
+        },
+        "observation.images.camera2": {
+          "frames": 2095,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3564182885412005
+        }
+      }
+    },
+    {
+      "episode": 249,
+      "source_file": "stack_ep0112_attempt01.hdf5",
+      "frames": 2196,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2196,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36326982038413386
+        },
+        "observation.images.camera2": {
+          "frames": 2196,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35225490577016805
+        }
+      }
+    },
+    {
+      "episode": 250,
+      "source_file": "stack_ep0113_attempt01.hdf5",
+      "frames": 2047,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2047,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35951385721673484
+        },
+        "observation.images.camera2": {
+          "frames": 2047,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35353907659841544
+        }
+      }
+    },
+    {
+      "episode": 251,
+      "source_file": "stack_ep0114_attempt01.hdf5",
+      "frames": 2127,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2127,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36302842960856846
+        },
+        "observation.images.camera2": {
+          "frames": 2127,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3452408125063895
+        }
+      }
+    },
+    {
+      "episode": 252,
+      "source_file": "stack_ep0115_attempt01.hdf5",
+      "frames": 2016,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2016,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3645438523519607
+        },
+        "observation.images.camera2": {
+          "frames": 2016,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3500106637440031
+        }
+      }
+    },
+    {
+      "episode": 253,
+      "source_file": "stack_ep0116_attempt01.hdf5",
+      "frames": 2164,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2164,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36572094163406943
+        },
+        "observation.images.camera2": {
+          "frames": 2164,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35182486620495806
+        }
+      }
+    },
+    {
+      "episode": 254,
+      "source_file": "stack_ep0117_attempt01.hdf5",
+      "frames": 2038,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2038,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3628918364190728
+        },
+        "observation.images.camera2": {
+          "frames": 2038,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3493536236943628
+        }
+      }
+    },
+    {
+      "episode": 255,
+      "source_file": "stack_ep0118_attempt01.hdf5",
+      "frames": 2137,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2137,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3625773612989165
+        },
+        "observation.images.camera2": {
+          "frames": 2137,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3556046694902971
+        }
+      }
+    },
+    {
+      "episode": 256,
+      "source_file": "stack_ep0119_attempt01.hdf5",
+      "frames": 2135,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2135,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3620971739245615
+        },
+        "observation.images.camera2": {
+          "frames": 2135,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3532818040095857
+        }
+      }
+    },
+    {
+      "episode": 257,
+      "source_file": "stack_ep0120_attempt01.hdf5",
+      "frames": 2195,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2195,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36307293508843935
+        },
+        "observation.images.camera2": {
+          "frames": 2195,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35390573384278456
+        }
+      }
+    },
+    {
+      "episode": 258,
+      "source_file": "stack_ep0121_attempt01.hdf5",
+      "frames": 2141,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2141,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36228476056201836
+        },
+        "observation.images.camera2": {
+          "frames": 2141,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35055886461191715
+        }
+      }
+    },
+    {
+      "episode": 259,
+      "source_file": "stack_ep0122_attempt01.hdf5",
+      "frames": 1992,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 1992,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3682615964447798
+        },
+        "observation.images.camera2": {
+          "frames": 1992,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34822617381452076
+        }
+      }
+    },
+    {
+      "episode": 260,
+      "source_file": "stack_ep0123_attempt01.hdf5",
+      "frames": 2206,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2206,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36401731480137034
+        },
+        "observation.images.camera2": {
+          "frames": 2206,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3556431787328873
+        }
+      }
+    },
+    {
+      "episode": 261,
+      "source_file": "stack_ep0124_attempt01.hdf5",
+      "frames": 2292,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2292,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3683059469359499
+        },
+        "observation.images.camera2": {
+          "frames": 2292,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34833982921464973
+        }
+      }
+    },
+    {
+      "episode": 262,
+      "source_file": "stack_ep0125_attempt01.hdf5",
+      "frames": 2113,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2113,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36573471536318913
+        },
+        "observation.images.camera2": {
+          "frames": 2113,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35238434068974983
+        }
+      }
+    },
+    {
+      "episode": 263,
+      "source_file": "stack_ep0126_attempt01.hdf5",
+      "frames": 2116,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2116,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36166219945666017
+        },
+        "observation.images.camera2": {
+          "frames": 2116,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3517852782001267
+        }
+      }
+    },
+    {
+      "episode": 264,
+      "source_file": "stack_ep0127_attempt01.hdf5",
+      "frames": 2098,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2098,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36426613343720365
+        },
+        "observation.images.camera2": {
+          "frames": 2098,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34623903723644917
+        }
+      }
+    },
+    {
+      "episode": 265,
+      "source_file": "stack_ep0128_attempt01.hdf5",
+      "frames": 2040,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2040,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36067896387935466
+        },
+        "observation.images.camera2": {
+          "frames": 2040,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3488341368880926
+        }
+      }
+    },
+    {
+      "episode": 266,
+      "source_file": "stack_ep0129_attempt01.hdf5",
+      "frames": 2110,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2110,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3672832868675485
+        },
+        "observation.images.camera2": {
+          "frames": 2110,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35080496078418894
+        }
+      }
+    },
+    {
+      "episode": 267,
+      "source_file": "stack_ep0130_attempt01.hdf5",
+      "frames": 2130,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2130,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36232988121737153
+        },
+        "observation.images.camera2": {
+          "frames": 2130,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35276157217966
+        }
+      }
+    },
+    {
+      "episode": 268,
+      "source_file": "stack_ep0131_attempt01.hdf5",
+      "frames": 2214,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2214,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36312493758185804
+        },
+        "observation.images.camera2": {
+          "frames": 2214,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3532462649875217
+        }
+      }
+    },
+    {
+      "episode": 269,
+      "source_file": "stack_ep0132_attempt01.hdf5",
+      "frames": 2078,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2078,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3657085227782733
+        },
+        "observation.images.camera2": {
+          "frames": 2078,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34512441572104274
+        }
+      }
+    },
+    {
+      "episode": 270,
+      "source_file": "stack_ep0133_attempt01.hdf5",
+      "frames": 2040,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2040,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36657030940834995
+        },
+        "observation.images.camera2": {
+          "frames": 2040,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.35371787376653135
+        }
+      }
+    },
+    {
+      "episode": 271,
+      "source_file": "stack_ep0134_attempt01.hdf5",
+      "frames": 2091,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2091,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.36617497487176875
+        },
+        "observation.images.camera2": {
+          "frames": 2091,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34913058032378347
+        }
+      }
+    },
+    {
+      "episode": 272,
+      "source_file": "stack_ep0135_attempt01.hdf5",
+      "frames": 1919,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 1919,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.366036342046359
+        },
+        "observation.images.camera2": {
+          "frames": 1919,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34850135221443224
+        }
+      }
+    },
+    {
+      "episode": 273,
+      "source_file": "stack_ep0136_attempt01.hdf5",
+      "frames": 2053,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2053,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.364246326910441
+        },
+        "observation.images.camera2": {
+          "frames": 2053,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3477092030025531
+        }
+      }
+    },
+    {
+      "episode": 274,
+      "source_file": "stack_ep0137_attempt01.hdf5",
+      "frames": 2054,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 2054,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3639759693931968
+        },
+        "observation.images.camera2": {
+          "frames": 2054,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.34796974296037425
+        }
+      }
+    },
+    {
+      "episode": 275,
+      "source_file": "stack_ep0138_attempt01.hdf5",
+      "frames": 1982,
+      "numeric_float32_rounding_max": {
+        "action": 0.0,
+        "observation.state": 0.0
+      },
+      "images": {
+        "observation.images.camera1": {
+          "frames": 1982,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3635138419594301
+        },
+        "observation.images.camera2": {
+          "frames": 1982,
+          "max_pixel_error": 2,
+          "mean_pixel_error": 0.3452152421568285
+        }
+      }
+    }
+  ],
+  "total_frames": 594641,
+  "chunk_size": 50,
+  "checked_loader_samples": 1380,
+  "full_numeric_and_video_check": true,
+  "task_and_boundary_padding_pass": true,
+  "stats_pass": true,
+  "stats_float64_reference_difference": {
+    "action": {
+      "mean": 3.5019997951871162e-09,
+      "std": 4.979116203784884e-07
+    },
+    "observation.state": {
+      "mean": 1.712510004914236e-07,
+      "std": 1.7274392545285622e-06
+    }
+  },
+  "smolvla_preprocessor_pass": true,
+  "processed_shapes": {
+    "action": [
+      2,
+      50,
+      7
+    ],
+    "action_is_pad": [
+      2,
+      50
+    ],
+    "index": [
+      2
+    ],
+    "task_index": [
+      2
+    ],
+    "episode_index": [
+      2
+    ],
+    "timestamp": [
+      2
+    ],
+    "observation.images.camera1": [
+      2,
+      3,
+      512,
+      512
+    ],
+    "observation.images.camera2": [
+      2,
+      3,
+      512,
+      512
+    ],
+    "observation.state": [
+      2,
+      8
+    ],
+    "observation.language.tokens": [
+      2,
+      29
+    ],
+    "observation.language.attention_mask": [
+      2,
+      29
+    ]
+  },
+  "model_training_performed": false,
+  "upload_performed": false
+}

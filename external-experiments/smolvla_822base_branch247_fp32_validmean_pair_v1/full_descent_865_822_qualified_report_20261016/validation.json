@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "qualified_primary_conditions": 102,
+  "models": [
+    "865",
+    "822"
+  ],
+  "qualified_clean_conditions_per_model": 21,
+  "qualified_branch_conditions_per_model": 30,
+  "qualified_small_step_conditions_per_model": 15,
+  "same153_action_expert_tensors_fp32": true,
+  "task1_terminal_net_descent_min_mm": 10,
+  "task1_terminal_slot_radius_mm": 20,
+  "task2_exact_recorded_hover_departure": true,
+  "all_colors_and_three_phase_bins_included": true,
+  "lr_sensitivity_same_contexts_noise_and_baseline_losses": true,
+  "original_checkpoint_file_hashes_unchanged": true,
+  "update_batch_size_per_task": 16,
+  "separate_probe_batch_size": {
+    "clean": 3,
+    "branch": 2
+  },
+  "aggregation": "Equal weights for five colors; within color average the available qualified batch/noise/phase diagnostics. Clean has unequal eligible repeat counts after data-only boundary filtering.",
+  "limitations": [
+    "One-step fresh-AdamW masked FM-loss diagnostic; not generated-action error or robot success.",
+    "Probe episodes disjoint from the update batch, not unseen from historical training.",
+    "Task1 boundaries estimated with a candidate URDF and command opening threshold, not measured contact or manually annotated full collection.",
+    "Exploratory subset with two branch batch/noise draws and variable Clean draw counts; no independent training seeds or efficacy significance claim.",
+    "Preliminary unfiltered boundary-v1 summaries are superseded; use only this qualified report."
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "base_scene": "var/sim/return_wrist_fit_20261111/scene.xml",
+  "fixed_blocks": "var/sim/return_block_pose_20261111/layouts.json",
+  "fit_frames": [
+    [
+      353,
+      326
+    ],
+    [
+      353,
+      356
+    ]
+  ],
+  "objective": "equal wrist red/purple IoU plus0.5 Top robot IoU; same weights both candidates",
+  "fits": {
+    "camera_position": {
+      "delta": [
+        0.5,
+        3.5,
+        5.0
+      ],
+      "initial_loss": 0.3614387784297279,
+      "fit_loss": 0.34076976241354084,
+      "heldout_loss": 0.3587498107004643
+    },
+    "wrist_joints": {
+      "delta": [
+        2.0,
+        4.5
+      ],
+      "initial_loss": 0.3614387784297279,
+      "fit_loss": 0.3308475100727321,
+      "heldout_loss": 0.3402315310865578
+    }
+  },
+  "metrics": [
+    {
+      "condition": "baseline",
+      "episode": 353,
+      "frame": 311,
+      "wrist_red_iou": 0.725554005888734,
+      "wrist_gripper_iou": 0.6348479296445585,
+      "top_robot_iou": 0.40694935217903416,
+      "sim_red_box_wh_px": [
+        336,
+        348
+      ],
+      "real_red_box_wh_px": [
+        356,
+        368
+      ],
+      "camera_block_distance_mm": 100.42864140202613
+    },
+    {
+      "condition": "baseline",
+      "episode": 353,
+      "frame": 326,
+      "wrist_red_iou": 0.6193538268506901,
+      "wrist_gripper_iou": 0.7066720096173111,
+      "top_robot_iou": 0.46090273363000633,
+      "sim_red_box_wh_px": [
+        336,
+        348
+      ],
+      "real_red_box_wh_px": [
+        340,
+        320
+      ],
+      "camera_block_distance_mm": 100.42864140202613
+    },
+    {
+      "condition": "baseline",
+      "episode": 353,
+      "frame": 341,
+      "wrist_red_iou": 0.6192893401015228,
+      "wrist_gripper_iou": 0.7114026236125126,
+      "top_robot_iou": 0.4582798459563543,
+      "sim_red_box_wh_px": [
+        336,
+        356
+      ],
+      "real_red_box_wh_px": [
+        340,
+        320
+      ],
+      "camera_block_distance_mm": 98.73351575459512
+    },
+    {
+      "condition": "baseline",
+      "episode": 353,
+      "frame": 356,
+      "wrist_red_iou": 0.7220302949774117,
+      "wrist_gripper_iou": 0.6952569169960474,
+      "top_robot_iou": 0.43808338518979467,
+      "sim_red_box_wh_px": [
+        268,
+        280
+      ],
+      "real_red_box_wh_px": [
+        276,
+        264
+      ],
+      "camera_block_distance_mm": 127.79657586737595
+    },
+    {
+      "condition": "baseline",
+      "episode": 372,
+      "frame": 339,
+      "wrist_red_iou": 0.5699495981473913,
+      "wrist_gripper_iou": 0.6533023435986829,
+      "top_robot_iou": 0.4912648497554158,
+      "sim_red_box_wh_px": [
+        336,
+        372
+      ],
+      "real_red_box_wh_px": [
+        364,
+        372
+      ],
+      "camera_block_distance_mm": 101.61938603598792
+    },
+    {
+      "condition": "baseline",
+      "episode": 372,
+      "frame": 354,
+      "wrist_red_iou": 0.5638205499276411,
+      "wrist_gripper_iou": 0.7076859332918998,
+      "top_robot_iou": 0.4982698961937716,
+      "sim_red_box_wh_px": [
+        336,
+        372
+      ],
+      "real_red_box_wh_px": [
+        360,
+        344
+      ],
+      "camera_block_distance_mm": 101.61938603598792
+    },
+    {
+      "condition": "baseline",
+      "episode": 372,
+      "frame": 369,
+      "wrist_red_iou": 0.5884580430172675,
+      "wrist_gripper_iou": 0.7111620158267389,
+      "top_robot_iou": 0.5041666666666667,
+      "sim_red_box_wh_px": [
+        336,
+        364
+      ],
+      "real_red_box_wh_px": [
+        360,
+        344
+      ],
+      "camera_block_distance_mm": 99.94329638842518
+    },
+    {
+      "condition": "baseline",
+      "episode": 372,
+      "frame": 384,
+      "wrist_red_iou": 0.6699529464485772,
+      "wrist_gripper_iou": 0.7180752621838371,
+      "top_robot_iou": 0.4860215053763441,
+      "sim_red_box_wh_px": [
+        292,
+        312
+      ],
+      "real_red_box_wh_px": [
+        316,
+        300
+      ],
+      "camera_block_distance_mm": 120.17516370056579
+    },
+    {
+      "condition": "camera_position",
+      "episode": 353,
+      "frame": 311,
+      "wrist_red_iou": 0.7149797570850203,
+      "wrist_gripper_iou": 0.6390225842280637,
+      "top_robot_iou": 0.40694935217903416,
+      "sim_red_box_wh_px": [
+        324,
+        328
+      ],
+      "real_red_box_wh_px": [
+        356,
+        368
+      ],
+      "camera_block_distance_mm": 106.24940285000646
+    },
+    {
+      "condition": "camera_position",
+      "episode": 353,
+      "frame": 326,
+      "wrist_red_iou": 0.6818572656921754,
+      "wrist_gripper_iou": 0.7120567375886525,
+      "top_robot_iou": 0.46090273363000633,
+      "sim_red_box_wh_px": [
+        324,
+        328
+      ],
+      "real_red_box_wh_px": [
+        340,
+        320
+      ],
+      "camera_block_distance_mm": 106.24940285000646
+    },
+    {
+      "condition": "camera_position",
+      "episode": 353,
+      "frame": 341,
+      "wrist_red_iou": 0.6855983772819473,
+      "wrist_gripper_iou": 0.7172892427025923,
+      "top_robot_iou": 0.4582798459563543,
+      "sim_red_box_wh_px": [
+        336,
+        336
+      ],
+      "real_red_box_wh_px": [
+        340,
+        320
+      ],
+      "camera_block_distance_mm": 104.54993527373232
+    },
+    {
+      "condition": "camera_position",
+      "episode": 353,
+      "frame": 356,
+      "wrist_red_iou": 0.7531038374717833,
+      "wrist_gripper_iou": 0.6996402877697842,
+      "top_robot_iou": 0.43808338518979467,
+      "sim_red_box_wh_px": [
+        256,
+        268
+      ],
+      "real_red_box_wh_px": [
+        276,
+        264
+      ],
+      "camera_block_distance_mm": 133.79029821245172
+    },
+    {
+      "condition": "camera_position",
+      "episode": 372,
+      "frame": 339,
+      "wrist_red_iou": 0.616871704745167,
+      "wrist_gripper_iou": 0.6602036819428124,
+      "top_robot_iou": 0.4912648497554158,
+      "sim_red_box_wh_px": [
+        336,
+        352
+      ],
+      "real_red_box_wh_px": [
+        364,
+        372
+      ],
+      "camera_block_distance_mm": 107.33684893355569
+    },
+    {
+      "condition": "camera_position",
+      "episode": 372,
+      "frame": 354,
+      "wrist_red_iou": 0.6240755310778914,
+      "wrist_gripper_iou": 0.7164429530201343,
+      "top_robot_iou": 0.4982698961937716,
+      "sim_red_box_wh_px": [
+        336,
+        352
+      ],
+      "real_red_box_wh_px": [
+        360,
+        344
+      ],
+      "camera_block_distance_mm": 107.33684893355569
+    },
+    {
+      "condition": "camera_position",
+      "episode": 372,
+      "frame": 369,
+      "wrist_red_iou": 0.6577102803738317,
+      "wrist_gripper_iou": 0.7199493884436946,
+      "top_robot_iou": 0.5041666666666667,
+      "sim_red_box_wh_px": [
+        332,
+        344
+      ],
+      "real_red_box_wh_px": [
+        360,
+        344
+      ],
+      "camera_block_distance_mm": 105.71522711945707
+    },
+    {
+      "condition": "camera_position",
+      "episode": 372,
+      "frame": 384,
+      "wrist_red_iou": 0.7032704702793029,
+      "wrist_gripper_iou": 0.7241164241164241,
+      "top_robot_iou": 0.4860215053763441,
+      "sim_red_box_wh_px": [
+        276,
+        296
+      ],
+      "real_red_box_wh_px": [
+        316,
+        300
+      ],
+      "camera_block_distance_mm": 126.1512542002545
+    },
+    {
+      "condition": "wrist_joints",
+      "episode": 353,
+      "frame": 311,
+      "wrist_red_iou": 0.7529935523487872,
+      "wrist_gripper_iou": 0.6422341807385414,
+      "top_robot_iou": 0.4025897586815774,
+      "sim_red_box_wh_px": [
+        328,
+        376
+      ],
+      "real_red_box_wh_px": [
+        356,
+        368
+      ],
+      "camera_block_distance_mm": 96.78191400956635
+    },
+    {
+      "condition": "wrist_joints",
+      "episode": 353,
+      "frame": 326,
+      "wrist_red_iou": 0.7761593838941905,
+      "wrist_gripper_iou": 0.7157659488013003,
+      "top_robot_iou": 0.4577777777777778,
+      "sim_red_box_wh_px": [
+        328,
+        376
+      ],
+      "real_red_box_wh_px": [
+        340,
+        320
+      ],
+      "camera_block_distance_mm": 96.78191400956635
+    },
+    {
+      "condition": "wrist_joints",
+      "episode": 353,
+      "frame": 341,
+      "wrist_red_iou": 0.775343361674297,
+      "wrist_gripper_iou": 0.726878612716763,
+      "top_robot_iou": 0.4539052496798976,
+      "sim_red_box_wh_px": [
+        332,
+        380
+      ],
+      "real_red_box_wh_px": [
+        340,
+        320
+      ],
+      "camera_block_distance_mm": 95.09906416165184
+    },
+    {
+      "condition": "wrist_joints",
+      "episode": 353,
+      "frame": 356,
+      "wrist_red_iou": 0.7134320602753962,
+      "wrist_gripper_iou": 0.6935834155972359,
+      "top_robot_iou": 0.43586550435865506,
+      "sim_red_box_wh_px": [
+        272,
+        280
+      ],
+      "real_red_box_wh_px": [
+        276,
+        264
+      ],
+      "camera_block_distance_mm": 124.19817875056798
+    },
+    {
+      "condition": "wrist_joints",
+      "episode": 372,
+      "frame": 339,
+      "wrist_red_iou": 0.6719676160185052,
+      "wrist_gripper_iou": 0.6540624394027535,
+      "top_robot_iou": 0.489853044086774,
+      "sim_red_box_wh_px": [
+        332,
+        392
+      ],
+      "real_red_box_wh_px": [
+        364,
+        372
+      ],
+      "camera_block_distance_mm": 98.0999591076109
+    },
+    {
+      "condition": "wrist_joints",
+      "episode": 372,
+      "frame": 354,
+      "wrist_red_iou": 0.6784277313525224,
+      "wrist_gripper_iou": 0.7085666874092512,
+      "top_robot_iou": 0.4958563535911602,
+      "sim_red_box_wh_px": [
+        332,
+        392
+      ],
+      "real_red_box_wh_px": [
+        360,
+        344
+      ],
+      "camera_block_distance_mm": 98.0999591076109
+    },
+    {
+      "condition": "wrist_joints",
+      "episode": 372,
+      "frame": 369,
+      "wrist_red_iou": 0.7178947368421053,
+      "wrist_gripper_iou": 0.7175877285143938,
+      "top_robot_iou": 0.5,
+      "sim_red_box_wh_px": [
+        332,
+        392
+      ],
+      "real_red_box_wh_px": [
+        360,
+        344
+      ],
+      "camera_block_distance_mm": 96.22303242173305
+    },
+    {
+      "condition": "wrist_joints",
+      "episode": 372,
+      "frame": 384,
+      "wrist_red_iou": 0.7477435778754918,
+      "wrist_gripper_iou": 0.7166324435318275,
+      "top_robot_iou": 0.4838940586972083,
+      "sim_red_box_wh_px": [
+        296,
+        308
+      ],
+      "real_red_box_wh_px": [
+        316,
+        300
+      ],
+      "camera_block_distance_mm": 116.57379369084398
+    }
+  ],
+  "limitations": "Image fits, not identified physical calibration. Camera-to-block distance is simulation-only; no measured real camera extrinsics/intrinsics. Wrist joint candidate changes rendered pose only, original state will stay fixed at policy input."
+}

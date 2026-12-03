@@ -1,0 +1,24 @@
+{
+  "independent_baseline_common40_50_max_abs_mm": 1.7763568394002505e-15,
+  "metadata_geometry_dependency_hashes_unchanged": 42,
+  "all_color_tail_counts_reconstructed": true,
+  "action_command_changes": {
+    "LORASP_001000": {
+      "arm_command_mean_abs_change": 0.36528176069259644,
+      "arm_command_max_abs_change": 9.117522239685059
+    },
+    "LORASP_005000": {
+      "arm_command_mean_abs_change": 0.28023627400398254,
+      "arm_command_max_abs_change": 8.963851928710938
+    },
+    "LORASP_010000": {
+      "arm_command_mean_abs_change": 0.22367756068706512,
+      "arm_command_max_abs_change": 5.177032470703125
+    }
+  },
+  "geometry_reference": "Audited URDF gripper_frame_link, table-plane projection; no object/contact tracking",
+  "unit_tests_passed": 5,
+  "scoped_ruff_format_compileall_config_json_shell_syntax": "pass",
+  "global_setup": "pre-existing active.env missing; explicit actual checkpoint/processor paths used",
+  "hardware_network_motor_checks": "not applicable and not run"
+}

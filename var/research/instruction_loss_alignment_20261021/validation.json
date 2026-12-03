@@ -1,0 +1,42 @@
+{
+  "BASE575": {
+    "unchanged_weights": true,
+    "native_scalar_max": 0.0,
+    "repeat_max": 0.0,
+    "identical_prompt_control_max": 0.0,
+    "paired_sensor_action_noise_checks": 217,
+    "seconds": 223.18092516704928
+  },
+  "BASE865": {
+    "unchanged_weights": true,
+    "native_scalar_max": 0.0,
+    "repeat_max": 0.0,
+    "identical_prompt_control_max": 0.0,
+    "paired_sensor_action_noise_checks": 217,
+    "seconds": 232.9210062440252
+  },
+  "BASE822": {
+    "unchanged_weights": true,
+    "native_scalar_max": 0.0,
+    "repeat_max": 0.0,
+    "identical_prompt_control_max": 0.0,
+    "paired_sensor_action_noise_checks": 217,
+    "seconds": 230.61931111000013
+  },
+  "OFF10K": {
+    "unchanged_weights": true,
+    "native_scalar_max": 0.0,
+    "repeat_max": 0.0,
+    "identical_prompt_control_max": 0.0,
+    "paired_sensor_action_noise_checks": 217,
+    "seconds": 229.0197287061019
+  },
+  "ON10K": {
+    "unchanged_weights": true,
+    "native_scalar_max": 0.0,
+    "repeat_max": 0.0,
+    "identical_prompt_control_max": 0.0,
+    "paired_sensor_action_noise_checks": 217,
+    "seconds": 226.50333016796503
+  }
+}

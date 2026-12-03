@@ -1,0 +1,191 @@
+[
+  {
+    "seed": 120,
+    "task": "slot",
+    "steps": 1800,
+    "lifted": [
+      "red"
+    ],
+    "placed_order": [],
+    "final_at_goal": [
+      false,
+      false,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 120,
+    "task": "stack",
+    "steps": 1800,
+    "lifted": [
+      "red"
+    ],
+    "placed_order": [],
+    "final_at_goal": [
+      false,
+      false,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 121,
+    "task": "slot",
+    "steps": 1800,
+    "lifted": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "placed_order": [
+      "red"
+    ],
+    "final_at_goal": [
+      true,
+      false,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 121,
+    "task": "stack",
+    "steps": 1800,
+    "lifted": [
+      "red",
+      "yellow"
+    ],
+    "placed_order": [
+      "yellow"
+    ],
+    "final_at_goal": [
+      false,
+      true,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 122,
+    "task": "slot",
+    "steps": 1800,
+    "lifted": [],
+    "placed_order": [],
+    "final_at_goal": [
+      false,
+      false,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 122,
+    "task": "stack",
+    "steps": 1800,
+    "lifted": [],
+    "placed_order": [],
+    "final_at_goal": [
+      false,
+      false,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 123,
+    "task": "slot",
+    "steps": 1800,
+    "lifted": [],
+    "placed_order": [],
+    "final_at_goal": [
+      false,
+      false,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 123,
+    "task": "stack",
+    "steps": 1800,
+    "lifted": [],
+    "placed_order": [],
+    "final_at_goal": [
+      false,
+      false,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 124,
+    "task": "slot",
+    "steps": 1800,
+    "lifted": [
+      "red",
+      "yellow"
+    ],
+    "placed_order": [],
+    "final_at_goal": [
+      false,
+      false,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 124,
+    "task": "stack",
+    "steps": 1800,
+    "lifted": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "placed_order": [
+      "red"
+    ],
+    "final_at_goal": [
+      true,
+      false,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 125,
+    "task": "slot",
+    "steps": 1800,
+    "lifted": [
+      "red"
+    ],
+    "placed_order": [
+      "red"
+    ],
+    "final_at_goal": [
+      false,
+      false,
+      false
+    ],
+    "success": false
+  },
+  {
+    "seed": 125,
+    "task": "stack",
+    "steps": 1800,
+    "lifted": [
+      "red",
+      "yellow"
+    ],
+    "placed_order": [
+      "red"
+    ],
+    "final_at_goal": [
+      true,
+      false,
+      false
+    ],
+    "success": false
+  }
+]

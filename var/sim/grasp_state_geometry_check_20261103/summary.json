@@ -1,0 +1,44 @@
+{
+  "current": {
+    "preclose": {
+      "n": 30,
+      "below_support_gt1mm": 22,
+      "min_clearance_mm": -18.852434187436845,
+      "median_clearance_mm": -4.841051503307641
+    },
+    "closing12": {
+      "n": 30,
+      "below_support_gt1mm": 14,
+      "min_clearance_mm": -13.778732340293857,
+      "median_clearance_mm": -0.6097103236948243
+    },
+    "lift35": {
+      "n": 30,
+      "below_support_gt1mm": 0,
+      "min_clearance_mm": 43.72784808509425,
+      "median_clearance_mm": 64.11869837932713
+    }
+  },
+  "nominal": {
+    "preclose": {
+      "n": 30,
+      "below_support_gt1mm": 0,
+      "min_clearance_mm": 0.5122596648749123,
+      "median_clearance_mm": 21.917004767741965
+    },
+    "closing12": {
+      "n": 30,
+      "below_support_gt1mm": 0,
+      "min_clearance_mm": 3.244025327083005,
+      "median_clearance_mm": 25.934084736892792
+    },
+    "lift35": {
+      "n": 30,
+      "below_support_gt1mm": 0,
+      "min_clearance_mm": 58.28201226778,
+      "median_clearance_mm": 93.77055233512019
+    }
+  },
+  "interpretation": "Static prescribed recorded actual states, not dynamic penetration. Per-vertex height compared with actual collidable support regions, including mount exclusion and floor -25mm. Current angle offsets cause impossible floor intersections. Nominal offsets remove intersections but do not establish correct grasp height. Historical jaw state differences do not uniquely identify calibration error.",
+  "changes": "No canonical configuration, cameras, GUI, training, or source implementation changed."
+}

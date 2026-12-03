@@ -1,0 +1,12 @@
+{
+  "step": 9,
+  "loss": 2.2174553871154785,
+  "lr": 3.0000000000000004e-07,
+  "grad_norm": 11.600150108337402,
+  "elapsed_s": 6.214134092908353,
+  "eta_s": 932064.1867294167,
+  "peak_allocated_gib": 8.939213752746582,
+  "microbatch": 32,
+  "accumulation": 1,
+  "action_output_weight_change": 2.998858690261841e-07
+}

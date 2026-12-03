@@ -1,0 +1,10 @@
+{
+  "delta_deg": 8.952924287290086,
+  "wrist_offset_deg": -77.07595049446466,
+  "fit_corner_mean_px_before": 92.39914559052737,
+  "fit_corner_mean_px_after": 60.292748230588295,
+  "check_corner_mean_px_before": 93.3598842431656,
+  "check_corner_mean_px_after": 54.180590346043736,
+  "scope": "Wrist-roll motor/CAD zero only; camera and all other axes fixed. Fit observe target corners0/353; check20/400. Requires pickup replay; no default adoption.",
+  "numeric_check": "Float64 source states preserve finite-difference steps; initialFloat32 trial yielded falsezero and is superseded."
+}

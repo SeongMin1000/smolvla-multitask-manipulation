@@ -1,0 +1,25 @@
+{
+  "protocol": "Same release-reaching single chunk. Primary near-release window=last15 frames through demo opening; secondary whole window=anchor through demo opening.",
+  "thresholds_mm": [
+    10,
+    20
+  ],
+  "threshold_rule": "At least one frame with modeled planar command error >= threshold; not a robot failure code.",
+  "opening": "First predicted >=35 gripper command; sustained three-frame opening reported separately.",
+  "open_position_reference": "Demonstration release position; signed height relative to calibrated table normal. Also report same-time reference error.",
+  "block_size_mm": [
+    40,
+    40,
+    20
+  ],
+  "block_geometry_used_in_fk": false,
+  "all_prior_planar_rmse_and_open_positions_reproduced": true,
+  "forecasts": 762,
+  "limitations": [
+    "Gripper-frame FK, not measured block motion, contact or robot success.",
+    "Opening-position statistics are conditional; models open on different subsets. Paired both-open comparisons saved separately.",
+    "No opening inside the finite chunk does not prove no later opening.",
+    "In-sample observations, fixed URDF and one noise seed per context."
+  ],
+  "source_sha256": "0bf0a54553562e0de15d07d7d2dd603bf8cad2a811c651a9735ad3ef5a220323"
+}

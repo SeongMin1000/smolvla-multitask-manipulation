@@ -1,0 +1,784 @@
+{
+  "plan_sha256": "accd8f62b938a868d4d6da3b62c55d4dd59d049cd2f303468fdd3d7995fa06cb",
+  "parent_sha256": "b8db29ccdad218723b3e32fc10b17849e75b6312b4634f9e1b9dede5d21bc5cd",
+  "annotations_sha256": "b74870bfb22f3b807ede58d9a58a11a1594c2cb25eacbcbba4f5f7202733d2df",
+  "goal_image_fingerprints": {
+    "625": {
+      "raw_top": "e9f35279a3c05531f4b01698499d8c13",
+      "target_region_only": "6ba06fb8d50325394d22a2849e24524c"
+    },
+    "626": {
+      "raw_top": "f109f10b8342f265b9a88ccd8088d10e",
+      "target_region_only": "c9cb05ea6bce5a627fd8f732056f2353"
+    },
+    "627": {
+      "raw_top": "37a453635bde75855b0a45b4ed40407f",
+      "target_region_only": "368c5a537b1edc74e1a671248b5c4871"
+    },
+    "629": {
+      "raw_top": "a935c28d49569659706225a85ac07513",
+      "target_region_only": "f7e19f324efe4d8746465efb57825310"
+    },
+    "630": {
+      "raw_top": "f62820c1f6210a032329d976271f14b4",
+      "target_region_only": "5d43dec976e1df222dc4198f60ffdb84"
+    },
+    "631": {
+      "raw_top": "8f1243132dfba6d40960e61bbf93066c",
+      "target_region_only": "79d8ed63f0e9f63f030899203338455e"
+    },
+    "632": {
+      "raw_top": "469198daf29a31372d81747df50c999a",
+      "target_region_only": "b77cdc9c99ee9239373e5f8d4002f896"
+    },
+    "633": {
+      "raw_top": "5feccd999fb75bf7eaca3a0a3ecf1c67",
+      "target_region_only": "4f111bf5c4c920d1e126d54ae274a65a"
+    },
+    "634": {
+      "raw_top": "26746db19e3d4c5b844fe8f821454820",
+      "target_region_only": "ceb9367f5b374573d1621bd381e14952"
+    },
+    "635": {
+      "raw_top": "3a8e4e4c1366c9abeed22a1e1e9e8f48",
+      "target_region_only": "855c9fdfbc2c1dd57357ae140c551600"
+    },
+    "636": {
+      "raw_top": "e11c339f512d79ceb4ffe97585e9c531",
+      "target_region_only": "e1d7ffacd8448609dbb27cad48198ea7"
+    },
+    "637": {
+      "raw_top": "f0153b54947051ac3fd810187593f6d6",
+      "target_region_only": "3c750aa5a68392472dff1d4584742c76"
+    },
+    "638": {
+      "raw_top": "685916547a6716a258aeefe8da070fef",
+      "target_region_only": "5cd8f0351ae925fc0b6d0ca30ed65690"
+    },
+    "639": {
+      "raw_top": "c5b533c492ac0a63972782ae96198d22",
+      "target_region_only": "78de68379f9ea3f2b3473ef69020cb37"
+    },
+    "640": {
+      "raw_top": "b08c8b267a1789df8bd0e7800411e4d4",
+      "target_region_only": "08e7aac7196ecb4b1693a21749864dfb"
+    },
+    "641": {
+      "raw_top": "2fbcbe0b8ed60166015bb7b05f58e51e",
+      "target_region_only": "5912eefd5948c34f6f76321b1133dd44"
+    },
+    "643": {
+      "raw_top": "912ef820e5fc5b3d15ae19664cddf42f",
+      "target_region_only": "ed5dc9306d815ecbe595e5acc49cca3c"
+    },
+    "647": {
+      "raw_top": "058cdf1821a4605f1c3390c6bff141e7",
+      "target_region_only": "b471ca2b82ed7212141b14a5126442f3"
+    },
+    "648": {
+      "raw_top": "01f78f15c681f9cc72e0745f90fd50b8",
+      "target_region_only": "ef1d80c641c05a4167af052745a4bf56"
+    },
+    "649": {
+      "raw_top": "eb6249321a752b6a0ed3b3fe0759255b",
+      "target_region_only": "f73f3fb8ba0809e277b011b9a6a469ec"
+    },
+    "650": {
+      "raw_top": "63da8289192fc9f942eee9e39a968b32",
+      "target_region_only": "876e640d107e0a132737c72a9e17ee95"
+    },
+    "651": {
+      "raw_top": "47781e72965ade65a38f5a81ddc325b4",
+      "target_region_only": "4a0bab5e6b6ca26f261f8e8fedc0cce2"
+    },
+    "652": {
+      "raw_top": "9273f34f121c91fc8a66cb4157d9f7e1",
+      "target_region_only": "9d4597332c6a3638471cbfc3a191f511"
+    },
+    "653": {
+      "raw_top": "ef8d6d331d5703d3600ec1be2c483885",
+      "target_region_only": "518241bbad81a95c27f1f37fcba82693"
+    },
+    "656": {
+      "raw_top": "c0e29ee6296c9cc4340c3e97eabce386",
+      "target_region_only": "d34d779b5cf44dbac6a4e91edd9384e2"
+    },
+    "657": {
+      "raw_top": "913330431eb64d3cf484a3b5edd0c378",
+      "target_region_only": "ce5cad37717278a12c267ad2044b00de"
+    },
+    "660": {
+      "raw_top": "e2565bf760f7b1955b0602181a02a86a",
+      "target_region_only": "873827349752863227c510ff2ac9dbbf"
+    },
+    "661": {
+      "raw_top": "a905ca2e12ec8452b7e6cb8e6d6e1e31",
+      "target_region_only": "b0ff9abd2284c6af40a9498d2bc92fd1"
+    },
+    "662": {
+      "raw_top": "4c999e46743a22b0d126637a04005416",
+      "target_region_only": "05ccca7d77bd0f218642bdf8f831fd67"
+    },
+    "663": {
+      "raw_top": "7a7e1e98c73b966de47a708529336394",
+      "target_region_only": "04437a8dd16c1a4409ae4e6ec92508fd"
+    },
+    "664": {
+      "raw_top": "b4b0f981c781a10c87a753caf3c4f108",
+      "target_region_only": "96f1d4fcfd7922b032b51a1958512cc7"
+    },
+    "665": {
+      "raw_top": "34507d8f7d07a3bae4eee17a891584cf",
+      "target_region_only": "2407a2ee84c313303dc089fc5d893205"
+    },
+    "666": {
+      "raw_top": "66b20d9c685485cdbb16b55d9263bbb8",
+      "target_region_only": "2aca4e7143e2ea1931ac5a255dce68c7"
+    },
+    "667": {
+      "raw_top": "d798c1784c020950b2534738ed87aaf3",
+      "target_region_only": "6fdecb0cdda54deae91479e71033e98d"
+    },
+    "668": {
+      "raw_top": "4b157f4bdf3b6062967f7c83089fc847",
+      "target_region_only": "b311c709c6161e54d144a9190d79a667"
+    },
+    "669": {
+      "raw_top": "2840368de681f93c058ad5d5b2385c22",
+      "target_region_only": "72f52e427c1e2cc2aff6a9bb00765a8a"
+    },
+    "670": {
+      "raw_top": "fd9eb5e8858e80657190c4ad2ba92271",
+      "target_region_only": "9ebb445f2edc0519c379981e2696386c"
+    },
+    "671": {
+      "raw_top": "d105de57ef4bf80a882dc38e0eddaa8b",
+      "target_region_only": "77f04afa1176c4ca06d944b918f686e8"
+    },
+    "673": {
+      "raw_top": "5e14d0242b7906848439809559ff7e30",
+      "target_region_only": "20652235f76a084032f3b2a14d27b783"
+    },
+    "674": {
+      "raw_top": "34f58a053d12fb819be9d721e5736a4b",
+      "target_region_only": "e212f6d41992742bda25f9536d1012c2"
+    },
+    "675": {
+      "raw_top": "f542bdf23c5c6b5700430fbe1de3c3b2",
+      "target_region_only": "d6b5eedb81d8b7960fc3503c9b9be58d"
+    },
+    "677": {
+      "raw_top": "d13cafcff0595e38fdb732ba61b05d64",
+      "target_region_only": "389252528390475800ac98ad3cf5c0d4"
+    },
+    "678": {
+      "raw_top": "4fb80c2958bf93a83ad48b7d3efff0da",
+      "target_region_only": "50ee58e795e79674529ffb8bec32a846"
+    },
+    "682": {
+      "raw_top": "0228e3bd57e28c99a274d1861f3d190a",
+      "target_region_only": "a98b062b228f4ee0c223f80ff2b75d5f"
+    },
+    "683": {
+      "raw_top": "f07c4c3af3164da86da825bf82050bcb",
+      "target_region_only": "9ddf90b7cbe7097ee3ab45939e85a755"
+    },
+    "685": {
+      "raw_top": "accb4641de00c36a1b76d309c9a7ed40",
+      "target_region_only": "a33f4e70e81944c803a7466a40129dce"
+    },
+    "686": {
+      "raw_top": "014003c3886c5a0ef0bb634f5059e5cc",
+      "target_region_only": "b0846b84da62526922a630ff4823a2ff"
+    },
+    "687": {
+      "raw_top": "c0d5aa8bc0abba8b53f8cda8f96fe33a",
+      "target_region_only": "0472bd40aad7b69e54f01eacc7e07e17"
+    },
+    "688": {
+      "raw_top": "c6982f087b2817125234136a19ee9693",
+      "target_region_only": "a2bb22e550cf3193cf3a1b06ec65f9f5"
+    },
+    "691": {
+      "raw_top": "92969615a8eb547143c749948a4fe92f",
+      "target_region_only": "b883641c18dac2d25d449eb46c64061d"
+    },
+    "692": {
+      "raw_top": "9cee3f73d5b02a4eef2e10811492cb4a",
+      "target_region_only": "7344a40fddbf7e410c84105e8898a9de"
+    },
+    "693": {
+      "raw_top": "0a947e14652c9dcb8bf117236d3d252d",
+      "target_region_only": "ed717c2849c237bd84ec24fb4ec89d41"
+    },
+    "695": {
+      "raw_top": "7eb12e04708468a44aab016d6e431ae2",
+      "target_region_only": "7b7b8e22165b0134997e657bcd4d8006"
+    },
+    "697": {
+      "raw_top": "a280ee3c1172d5ad1d8fa0b71f3e9a36",
+      "target_region_only": "f63011dc19e507947db5889c6ebdf556"
+    },
+    "698": {
+      "raw_top": "109ffdcde482ab2db91c5b1666bbea6e",
+      "target_region_only": "52d19263781cf02d456529ef22a8163f"
+    },
+    "700": {
+      "raw_top": "37438a1b3a0a3a6ed7bb675c303f023b",
+      "target_region_only": "e3aa69090a9e7eb7fb6021d640bb5cad"
+    },
+    "701": {
+      "raw_top": "b5161997db5d8855a19e52eb5fa6f456",
+      "target_region_only": "7c786c4b4a3b240ac5746bff3f3a36a8"
+    },
+    "702": {
+      "raw_top": "54a5dd3390ec59b5498cf31c85345880",
+      "target_region_only": "ce25f43ef85db0c8172a1e0016662842"
+    },
+    "703": {
+      "raw_top": "35582cc3229fd687721499a5e8081955",
+      "target_region_only": "ba0cd2a3f4a794b1e10f79f27437b522"
+    },
+    "704": {
+      "raw_top": "32f97f72b7317d141ddc991447662091",
+      "target_region_only": "a8cf02bc6e5398112f87ef464b8e5ca6"
+    },
+    "705": {
+      "raw_top": "45f65dff7a0bb9fc7c2802acdff3a1be",
+      "target_region_only": "fc8671e917fb1fb7f498672ee58955d8"
+    },
+    "706": {
+      "raw_top": "dde59f556d330b36996bca902777c5b3",
+      "target_region_only": "1e668db1b6ee509b6ff384c08cabf33f"
+    },
+    "708": {
+      "raw_top": "d15d87b8fb6eade9e513568fc15e1ba5",
+      "target_region_only": "c2ae1c8b6d896f208dde40d197b33963"
+    },
+    "709": {
+      "raw_top": "c2b12386f6ca94093d7d9c33391c116f",
+      "target_region_only": "d5002d2f815af3309a6388524477ab1a"
+    },
+    "710": {
+      "raw_top": "183a5c06196d84b514cfb6d92c916586",
+      "target_region_only": "972572e4c6fa486208cc69c4f010a4ee"
+    },
+    "711": {
+      "raw_top": "c5c7c4d1762712fe3d860481bb01666b",
+      "target_region_only": "b3c1a5e3f1116555b826b18d6f089078"
+    },
+    "712": {
+      "raw_top": "d0a8d6514db20e781836ff42be1c4b51",
+      "target_region_only": "f2edd9ad2416c3d4352d35566d27eafc"
+    },
+    "713": {
+      "raw_top": "7f97f8d85141c11004ab9bfd623dbb9f",
+      "target_region_only": "39015590d0f5341588df3cb046cc7955"
+    },
+    "715": {
+      "raw_top": "169500e052cc57b1e4cde46e5282b868",
+      "target_region_only": "69cf09d80f52f33e3c44d76d6ae9d4da"
+    },
+    "716": {
+      "raw_top": "b893251d0dd9dca2e8782a18b494ec52",
+      "target_region_only": "68c2a59ac47af4e2c9eecae0ea2a0310"
+    },
+    "717": {
+      "raw_top": "9637a6a84f79dfa6d8cb6e29d35bd402",
+      "target_region_only": "338c4472e60aa9152ec7b30ac45e4b6a"
+    },
+    "720": {
+      "raw_top": "95d76b8c38b966ef434ef0bcde322309",
+      "target_region_only": "68872d53731bb0c1a4207c54ada4657b"
+    },
+    "721": {
+      "raw_top": "f9e930f77a2faccfbc100529042011f7",
+      "target_region_only": "117fdf5a614cc9a8a7671a071e343205"
+    },
+    "722": {
+      "raw_top": "a1588ce466966eb43e6f3c00cf8926e5",
+      "target_region_only": "e7deb3dfa39ab2bf3b147ead0e7860a5"
+    },
+    "724": {
+      "raw_top": "7c785dd0e883d6eab1b220c598a2403b",
+      "target_region_only": "9329379e66bc35907646e09238f6cc49"
+    },
+    "726": {
+      "raw_top": "63f79879aab4473caa7fed9297502a9d",
+      "target_region_only": "8603175517a409d6ec4287e19d2d3d17"
+    },
+    "727": {
+      "raw_top": "7af075c757b63f483d7d27c75f3a9dda",
+      "target_region_only": "2c698ada11dc75958b98c92ed1a76478"
+    },
+    "729": {
+      "raw_top": "02868428f35b4b824d86061d61cdd36d",
+      "target_region_only": "8685c5785a895879204c6837e28f6d6b"
+    },
+    "730": {
+      "raw_top": "9111a2899afc33dd0d2a7b9bb09d70e0",
+      "target_region_only": "907773ccb2aa798573c6086c747a2d68"
+    },
+    "731": {
+      "raw_top": "0710836021ea90ace7cfa0b5d86113c9",
+      "target_region_only": "65b463b92e99f86ec4fcd1264fde2942"
+    },
+    "733": {
+      "raw_top": "06339957a339f51ff438c0c6d4d9ac3a",
+      "target_region_only": "104f4a9a0ab731abb918db0929649283"
+    },
+    "734": {
+      "raw_top": "8d3bd1509d368a17d5242e4b1e891928",
+      "target_region_only": "d296b0408ded8c24a15094d84d7383e0"
+    },
+    "735": {
+      "raw_top": "113467d39bd69ba92cbd33905ef49a22",
+      "target_region_only": "539a379fc47bde304c2d95aa3475dbfa"
+    },
+    "736": {
+      "raw_top": "cdd2457e976f4a2b08864944b592dce2",
+      "target_region_only": "339f594333707ce98dc5b41937203caf"
+    },
+    "738": {
+      "raw_top": "d403c95b6c859109c09361580b6357ff",
+      "target_region_only": "8e6ac22e0ac7144a42dabec89ce017f9"
+    },
+    "740": {
+      "raw_top": "a05e883cc8aaffaebb50f4fd446ca7f4",
+      "target_region_only": "a3f12ace4f2a7a2050979e2c48cf10c8"
+    },
+    "741": {
+      "raw_top": "e2e57d1be840a52e05f7b308933b338c",
+      "target_region_only": "f4cd664cc02198e86cf6367727a9a867"
+    },
+    "742": {
+      "raw_top": "2ba0ad2c0b66f2c010ec80c8afc66b10",
+      "target_region_only": "d3024e39eb55062a0f2a972693eff147"
+    },
+    "743": {
+      "raw_top": "9a7f4d2e5b71afc7165bcd03407d8879",
+      "target_region_only": "96a00a4b8adf7114f35be68d6d56cf67"
+    },
+    "744": {
+      "raw_top": "d3901b96dd686d2d2bcf617737e920a0",
+      "target_region_only": "645476c57244bfcad3e8dc9cd5e37642"
+    },
+    "745": {
+      "raw_top": "3578c6435cedf0d3760ae90c1354b228",
+      "target_region_only": "1ea0773c074e704d60e6188b578621f7"
+    },
+    "746": {
+      "raw_top": "9d666c234a04607e116b81c5276b3ad1",
+      "target_region_only": "0232e27a9f49a5c546788d3d04193666"
+    },
+    "747": {
+      "raw_top": "202f560635809cfc9bac755cc586484c",
+      "target_region_only": "56c76af691586205761668632ddd13b4"
+    },
+    "748": {
+      "raw_top": "1a7999d9606d53aeb6661f98d6efd302",
+      "target_region_only": "3891d3b6f66338821b76348b2a6fce55"
+    },
+    "749": {
+      "raw_top": "ce86566aaf1d7cf44860b1d9a17a865d",
+      "target_region_only": "65df01e2939e04110d9aed59f209d0f8"
+    },
+    "750": {
+      "raw_top": "7246ed9ecb5bf606d78e500886855ce2",
+      "target_region_only": "8b8f0b743e47a49de9ca78b97a0d47ff"
+    },
+    "751": {
+      "raw_top": "6f092d1d6440dc22d75ab11b55ccfc9f",
+      "target_region_only": "9e12a0a055e97d679dbcc7370b68ed0c"
+    },
+    "752": {
+      "raw_top": "4af708e645da77e9ceb6f63e6aeb5631",
+      "target_region_only": "e15855dbc4d50a6743c3954187f89c49"
+    },
+    "753": {
+      "raw_top": "bf1dee4a386ffed7fe003c8f609ca122",
+      "target_region_only": "749d7ad854fa4ca9952c687293ab83a6"
+    },
+    "754": {
+      "raw_top": "edf0a6f44963aa1004350212f344efba",
+      "target_region_only": "4e75606ee347c4c4eec5bef62a2871fc"
+    },
+    "755": {
+      "raw_top": "7e6f91d95e772aaa3985176eb13863d6",
+      "target_region_only": "ec462be803a506f42ab33e573d6a1007"
+    },
+    "756": {
+      "raw_top": "b7f98d9ccb81c8966bff20f18f2a0639",
+      "target_region_only": "d3a64c9976bfb5b4f8a28411a4ecc6c6"
+    },
+    "757": {
+      "raw_top": "21c4164bd0ebc39ac49365f27b50bdb3",
+      "target_region_only": "604db87ccdd88eb3a29ce14ebe8fc95c"
+    },
+    "758": {
+      "raw_top": "343f3f56d846e005461de9083a968604",
+      "target_region_only": "3d2cbc46963436a1fec2ad33ebba1a11"
+    },
+    "759": {
+      "raw_top": "3d2d69b7506fdc70ef38bdb2f9febe78",
+      "target_region_only": "a0f17d0b2b345118c9025131fb44084f"
+    },
+    "761": {
+      "raw_top": "302c5ff8dd6fb0222bb00fd24abbf238",
+      "target_region_only": "5e9ead35e71b8b1d1e51a5c309e283c2"
+    },
+    "762": {
+      "raw_top": "8bc54e46f022ca9da5a50c45beff553b",
+      "target_region_only": "dcabc4520200aadfc6da3d0546b0a11d"
+    },
+    "763": {
+      "raw_top": "4fe671a82cc1270279bef0ff5e3135ad",
+      "target_region_only": "c9b1e2d8f8cdad33ba3504db2638a4d5"
+    },
+    "764": {
+      "raw_top": "50b0188bbcb684ea03c4ed7f41e77226",
+      "target_region_only": "96345f989e7f76f9b981ca35b5737b17"
+    },
+    "765": {
+      "raw_top": "59c6e19590d0c28cd3d09c4b3339650d",
+      "target_region_only": "13f0b07e5187acc424c74279f6725452"
+    },
+    "766": {
+      "raw_top": "f128e1e824ea6f9b7e8e432cb390d92f",
+      "target_region_only": "a0a85afdf200ff81af0d316c82003b98"
+    },
+    "767": {
+      "raw_top": "3d66691b342afd2eca052bcd4a705c48",
+      "target_region_only": "102a03bebe789936af118290167ab67e"
+    },
+    "770": {
+      "raw_top": "6bfcb9cb05c56a81d7c4dda63566e48d",
+      "target_region_only": "0123e3e8c17fc5074cdcf5980e92b32c"
+    },
+    "771": {
+      "raw_top": "2e9e1ec4476b35d4f392fde005658d28",
+      "target_region_only": "a21deeeb0d4b6b4a9efdbbe90f11fbb4"
+    },
+    "772": {
+      "raw_top": "913e94fe637a6d8f7c521e4d02104eed",
+      "target_region_only": "42aceb06b63070fedba835222caa0ea1"
+    },
+    "773": {
+      "raw_top": "7bab2f5489db33b2c44639a712647e5a",
+      "target_region_only": "1807f3f05f0208ddfcc976ae275de480"
+    },
+    "774": {
+      "raw_top": "fb140bbf74830ed751c7fab3bfe378e4",
+      "target_region_only": "6fd136f4653512d134617d8a4e6c1630"
+    },
+    "775": {
+      "raw_top": "7a6085829ba8bbe58d9400c91acb190b",
+      "target_region_only": "039b5520d3302ab63909e63304163f30"
+    },
+    "778": {
+      "raw_top": "89ccb23376da4cbfc17104eff4112326",
+      "target_region_only": "71f8c6effce892c8809ac25a6b23e12e"
+    },
+    "779": {
+      "raw_top": "d9856df6c97b96e38886a522b92df1e6",
+      "target_region_only": "8677582f9278a18c1359342a201b8474"
+    },
+    "780": {
+      "raw_top": "3630496e2defbe84501685a0e547bf94",
+      "target_region_only": "1b05125a6c2b2e40609dd4912526aedc"
+    },
+    "781": {
+      "raw_top": "002f1912f33a819b2b6a0283fb3ac935",
+      "target_region_only": "e90ae3a810b84b9a0bee8f5b046bd08d"
+    },
+    "782": {
+      "raw_top": "26ee2e250c6af6ab63b58c33ee733b27",
+      "target_region_only": "d04ad1567da1b168efc4f35ae5346b00"
+    },
+    "783": {
+      "raw_top": "80ba9a4d29b841d3ff7e0e3a30ef971e",
+      "target_region_only": "4abb926804cd92be9bc9190ec360ac62"
+    },
+    "784": {
+      "raw_top": "df0932fa76c9462fef34d0ace3b5178d",
+      "target_region_only": "ad6c6e711d98f01da270d494ccea30e0"
+    },
+    "785": {
+      "raw_top": "f936535dfaf2a91d18b7d090615fcc67",
+      "target_region_only": "b0b8e2f183a84d03b83e4dd1dd96b7f3"
+    },
+    "786": {
+      "raw_top": "02cc38fd6b5a891efb1963037cfc0a5d",
+      "target_region_only": "7be654b3970b2ab4ed27aa3e6168f17e"
+    },
+    "787": {
+      "raw_top": "fef67f465d33b260be20224a81544ba5",
+      "target_region_only": "34daa3e6ec916cff8dfd5de2a9ab9222"
+    },
+    "790": {
+      "raw_top": "fef79baf798d8944968862280368ec4a",
+      "target_region_only": "290868b4d7799d8b8c0ce1e84f59fddc"
+    },
+    "791": {
+      "raw_top": "7d50d0ffa6ce96196b4b72db914448a2",
+      "target_region_only": "5f3336009afc1fc91e15de3475837ed3"
+    },
+    "792": {
+      "raw_top": "15e02dacf7d52f668aa3e14e32126aa8",
+      "target_region_only": "e5acafd637ba755dd0ba5c24475be2fc"
+    },
+    "794": {
+      "raw_top": "58a00e94127a3e4fb371fab657629a18",
+      "target_region_only": "d6ac2216e044fd8afb737765ecd73ef2"
+    },
+    "796": {
+      "raw_top": "9ab85ba7eb587857395a442f4a55b0ff",
+      "target_region_only": "7fd815ba7882242470c2a1d809561b9c"
+    },
+    "797": {
+      "raw_top": "32abacff04305ff3edefa3896f74d00e",
+      "target_region_only": "1428608a1e1d53b9d22e982b43a2ec63"
+    },
+    "798": {
+      "raw_top": "d485f0ed4bab8559aab754d08956029e",
+      "target_region_only": "0d43164ec6aeb5e30fed5ae13920706d"
+    },
+    "800": {
+      "raw_top": "fdd5f4b2ad193de8bd7f167e2175f844",
+      "target_region_only": "a99b807b02284007f4532080f1f089bf"
+    },
+    "801": {
+      "raw_top": "086526881c2e9ffccce08f23c6d27cd9",
+      "target_region_only": "8ade95b13de3bbee63d8f864003aeacc"
+    },
+    "802": {
+      "raw_top": "00d8206c4ea1ff658cddda0dc20b04a4",
+      "target_region_only": "f73dac054a329101a09c7debe3d9cf79"
+    },
+    "803": {
+      "raw_top": "6ac33645f296b24e28693307b2abff5b",
+      "target_region_only": "d2ea2faaa137d52497bf25cf9bc48c67"
+    },
+    "804": {
+      "raw_top": "672187feaf71c89057bdaf9dc9807700",
+      "target_region_only": "33b762dc42a2c86c15aca2355d3089a0"
+    },
+    "805": {
+      "raw_top": "450456ea1d52fa5f31268308665b0fa8",
+      "target_region_only": "a61c166419e0a2601f39b54766a3fc26"
+    },
+    "806": {
+      "raw_top": "d005b35f43d4ec66b65dea02e271bbb9",
+      "target_region_only": "7cacc098cd25609e6e425268794af6c9"
+    },
+    "808": {
+      "raw_top": "30cb5d733a795e53cd0a5573da472a0f",
+      "target_region_only": "76f63f2a2f560528d97ed66c49bb38af"
+    },
+    "809": {
+      "raw_top": "27d2900f08a7996416e311c78fea64eb",
+      "target_region_only": "2d55389fe93395edaf2ada9f94d8a203"
+    },
+    "810": {
+      "raw_top": "5874422c1472eb572e23e774967b2894",
+      "target_region_only": "47b1a027a1e4378dd4ae8aae2be56e34"
+    },
+    "811": {
+      "raw_top": "1bee4bb97b39da20c6383d1296841e4a",
+      "target_region_only": "f2ce83b6ff6e100da220bc27ac26677f"
+    },
+    "812": {
+      "raw_top": "19a22c99e5098268c1de91e0f07ab4d4",
+      "target_region_only": "1509d169b63b38af4891b81edf41a4b5"
+    },
+    "813": {
+      "raw_top": "29da4f10cd10dd19551d7d7dac793a46",
+      "target_region_only": "98b9c85bbcef56b9155f985416ed545f"
+    },
+    "815": {
+      "raw_top": "e4dc18bff292a77dd604813638dc4185",
+      "target_region_only": "023e5b670abc16fd97a90bafa95fc42f"
+    },
+    "816": {
+      "raw_top": "e285984cb389a244021bfcc9ed43a964",
+      "target_region_only": "917a321b14e68d3ae649f2aff9b40709"
+    },
+    "817": {
+      "raw_top": "4f832b57bb58193aec13432d9d059b8d",
+      "target_region_only": "3bb0e4f87d3e88861645aae34bd1284c"
+    },
+    "820": {
+      "raw_top": "6eda0d6a33e92d2ee0245324e5d8e685",
+      "target_region_only": "62e6b1e5103c62a30d111a4710a17249"
+    },
+    "821": {
+      "raw_top": "1d80e3680441047286fae6ad739eb9bb",
+      "target_region_only": "bdf170cdc80b52f2fa280760f5c32eb9"
+    },
+    "822": {
+      "raw_top": "d63ca73b1642be3952ae634e207c9ef2",
+      "target_region_only": "028adc4b31fc8bc0fce210fe3ecc7d79"
+    },
+    "824": {
+      "raw_top": "991692284cb25af41bfae7972d19af92",
+      "target_region_only": "8451313e28e58b7ce9323c59ec70282a"
+    },
+    "826": {
+      "raw_top": "1801aac832ea1db89d628f7f48e29776",
+      "target_region_only": "578a69cce941c5be6ba6bedaef33e550"
+    },
+    "827": {
+      "raw_top": "bfa932d7ac5fc816dcee5bb8363c68bb",
+      "target_region_only": "d5f0afb890f8b7eaa249ec7d2d5c65d3"
+    },
+    "829": {
+      "raw_top": "a5e598b2d85d091636987adcc4d10e33",
+      "target_region_only": "248e34d281be3c4eb0f2370c9cf300f0"
+    },
+    "830": {
+      "raw_top": "72292f70c008749148cf7f07c8b2bfce",
+      "target_region_only": "8fdd1a38d2728f48a46d2955c9865477"
+    },
+    "831": {
+      "raw_top": "7a71c79b074bd9a79786c1c102b92b07",
+      "target_region_only": "247d88afe5d2854b8ee53ff787e56a5b"
+    },
+    "833": {
+      "raw_top": "0959e1380cb9c4d8bceea446ef3863b9",
+      "target_region_only": "631bceeda5eb6622c47832c98c36d644"
+    },
+    "834": {
+      "raw_top": "56fe6433f4eb7cd35faf30922e829f43",
+      "target_region_only": "b10f056c8eb8f61e6d8aea17c2c89fbe"
+    },
+    "835": {
+      "raw_top": "df39aeefebb696b1b261db3fc5a34dc4",
+      "target_region_only": "3c2d41bb287e35144932413b44e6dcad"
+    },
+    "836": {
+      "raw_top": "68d2f1165016642e5121e6d36a330cc7",
+      "target_region_only": "c76da90e4941736e9ae1d677e81fe7f7"
+    },
+    "838": {
+      "raw_top": "e7023ad3eb081086753e63f08749b505",
+      "target_region_only": "84c98ff4b687ea3bd56e31122d3cb84c"
+    },
+    "840": {
+      "raw_top": "fd1a0765cf9db076fe8bd41c91a8b36f",
+      "target_region_only": "41f9769edffba21d49746db57ff9018b"
+    },
+    "841": {
+      "raw_top": "ab95973d39ec104ac7b210d4c4fc6031",
+      "target_region_only": "dac035867a2374cd12c2d33a60495330"
+    },
+    "842": {
+      "raw_top": "23897ecc460dc6ba8401aa5f5f64600d",
+      "target_region_only": "912642393677511fc958d6d2779e54d1"
+    },
+    "843": {
+      "raw_top": "3aab0b30a474c20fdfbc2441ce547ed4",
+      "target_region_only": "504df133f7e03dad0c93a379efd3d920"
+    },
+    "844": {
+      "raw_top": "436ad731847f32598673e107c1382062",
+      "target_region_only": "c55fc4df42823acb3c06e42115223206"
+    },
+    "846": {
+      "raw_top": "31011e6fcf2c2efbc322987aad9ddcaf",
+      "target_region_only": "995a9056e78e8e039a10f4da50d5495f"
+    },
+    "848": {
+      "raw_top": "5f9533b2d615aa94aea68a68fac54364",
+      "target_region_only": "d0565f92bd16ceb8d00e6d630136231f"
+    },
+    "849": {
+      "raw_top": "ac4902ececf6717acc885883153367a2",
+      "target_region_only": "05e797eaab1af4fe20b9ba64a5c08032"
+    },
+    "850": {
+      "raw_top": "e89d32dc88f048ce770a20f03727e547",
+      "target_region_only": "fee01b73e484e801dd1cda6df021f5c1"
+    },
+    "851": {
+      "raw_top": "bff5d73f77ba5ae0e530fdc0f55afe2d",
+      "target_region_only": "36d099136563d8b34a5fcb9d360b5424"
+    },
+    "853": {
+      "raw_top": "f743882d70804fd1e6601331b18d9bad",
+      "target_region_only": "7043af7b936ed0d19fb1d864b90a9051"
+    },
+    "854": {
+      "raw_top": "b9f008430490035681722d2756084d70",
+      "target_region_only": "1443dd976fdd6e24f48621200c3d0989"
+    },
+    "855": {
+      "raw_top": "95fb0cde04c051fce1591d37e865efbe",
+      "target_region_only": "0c2190432c052a7c834ca547a767893c"
+    },
+    "856": {
+      "raw_top": "fb3c709a4b9ec0a272a354d6e1b5cdaf",
+      "target_region_only": "0be37812e6adde5b515d7770db979eca"
+    },
+    "857": {
+      "raw_top": "90fa23502d5356f809851a4eb58685fd",
+      "target_region_only": "f6012ccc95834e8c28aaa9acfa1ae310"
+    },
+    "859": {
+      "raw_top": "a059ccd6bf37b89fda91267f491ea421",
+      "target_region_only": "17a6b50b8d0bf2c3f67fdee96a47f071"
+    },
+    "860": {
+      "raw_top": "1ca86a571f90c505e2d00048020c8c25",
+      "target_region_only": "f950e2892b328b78006ca88cf7b2ca09"
+    },
+    "862": {
+      "raw_top": "7fc860fce0ef239d19d1078c58928468",
+      "target_region_only": "dbf1303e5f0177d7ffc0c762e1250836"
+    },
+    "863": {
+      "raw_top": "073478d1a7620d11ec53a3bc546f5a2c",
+      "target_region_only": "0ce24b62264516346fb8bdfd21efc327"
+    },
+    "864": {
+      "raw_top": "ba4f869be0a586ac6e940684ffa08e33",
+      "target_region_only": "eee402663a8a14e4527504d6baed496d"
+    }
+  },
+  "teacher": "frozen575 Top, fixed target ROI[160,160,460,390] with gray exterior, connector spatial4x4 -> fixed orthogonal256projection",
+  "target_keyframe": "pre-release arrival; NOT completed placement or stable stack",
+  "targets": 185,
+  "train_only": true,
+  "features": [
+    {
+      "color": "Blue",
+      "between_task_cosine": 0.8032000064849854,
+      "within_task_cosine": 0.8950819373130798,
+      "minimum_cross_distance": 0.13675004243850708
+    },
+    {
+      "color": "Green",
+      "between_task_cosine": 0.7906753420829773,
+      "within_task_cosine": 0.8758267164230347,
+      "minimum_cross_distance": 0.1359054446220398
+    },
+    {
+      "color": "Red",
+      "between_task_cosine": 0.80027836561203,
+      "within_task_cosine": 0.8625538945198059,
+      "minimum_cross_distance": 0.11087065935134888
+    },
+    {
+      "color": "Wood",
+      "between_task_cosine": 0.7747281193733215,
+      "within_task_cosine": 0.8616942763328552,
+      "minimum_cross_distance": 0.14995825290679932
+    },
+    {
+      "color": "Yellow",
+      "between_task_cosine": 0.8137156367301941,
+      "within_task_cosine": 0.8464919328689575,
+      "minimum_cross_distance": 0.12129718065261841
+    }
+  ],
+  "limitations": "Target ROI retains gripper/previous blocks; language-swap loss and actual action evaluation remain necessary"
+}

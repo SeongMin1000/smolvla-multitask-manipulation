@@ -1,0 +1,42 @@
+{
+  "steps": 30000,
+  "pcgrad": false,
+  "seed": 42,
+  "base_revision": "d9f33c94a60fb382c90dea2164c96845bd955e28",
+  "dataset": "var/custom_goal_pair/three_slot_25layouts_75ep_20261123/lerobot",
+  "tasks": [
+    "left"
+  ],
+  "effective_batch": 24,
+  "microbatch": 8,
+  "lora_rank": 16,
+  "lora_alpha": 16,
+  "lora_dropout": 0,
+  "vlm_lora_linears": 185,
+  "trainable_params": 107088928,
+  "lr": 0.0001,
+  "min_lr": 1e-05,
+  "warmup": 500,
+  "checkpoints": [
+    2500,
+    5000,
+    10000,
+    15000,
+    20000,
+    25000,
+    30000
+  ],
+  "eval_dev_ids": [
+    0,
+    4
+  ],
+  "eval_final_ids": [
+    5,
+    29
+  ],
+  "action_chunk": 50,
+  "replan": 10,
+  "horizon": 500,
+  "fps": 20,
+  "microbatch_repeats": 3
+}

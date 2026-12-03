@@ -1,0 +1,12 @@
+{
+  "step": 150000,
+  "loss": 0.015507250092923641,
+  "lr": 2.5e-06,
+  "grad_norm": 0.6005505919456482,
+  "elapsed_s": 96940.2605487057,
+  "eta_s": 0.0,
+  "peak_allocated_gib": 8.947239875793457,
+  "microbatch": 32,
+  "accumulation": 1,
+  "action_output_weight_change": 0.08938635885715485
+}

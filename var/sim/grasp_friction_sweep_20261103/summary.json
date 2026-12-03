@@ -1,0 +1,186 @@
+{
+  "summary": [
+    {
+      "case": "current",
+      "replay_lifts": 26,
+      "replay_total": 30,
+      "fixture_lifts": null,
+      "fixture_total": 0,
+      "fixture_close_angle_median_deg": null,
+      "fixture_close_angle_at_20deg_median": null
+    },
+    {
+      "case": "pair2",
+      "replay_lifts": 26,
+      "replay_total": 30,
+      "fixture_lifts": 62,
+      "fixture_total": 63,
+      "fixture_close_angle_median_deg": 16.839806370253783,
+      "fixture_close_angle_at_20deg_median": 18.97871754255337
+    },
+    {
+      "case": "pair1",
+      "replay_lifts": 18,
+      "replay_total": 30,
+      "fixture_lifts": 35,
+      "fixture_total": 63,
+      "fixture_close_angle_median_deg": 11.34725407181908,
+      "fixture_close_angle_at_20deg_median": 18.927105928347288
+    },
+    {
+      "case": "pair0p5",
+      "replay_lifts": 17,
+      "replay_total": 30,
+      "fixture_lifts": 32,
+      "fixture_total": 63,
+      "fixture_close_angle_median_deg": 10.027126267012882,
+      "fixture_close_angle_at_20deg_median": 9.468720613628868
+    },
+    {
+      "case": "pair0p25",
+      "replay_lifts": 17,
+      "replay_total": 30,
+      "fixture_lifts": 34,
+      "fixture_total": 63,
+      "fixture_close_angle_median_deg": 5.631939209417176,
+      "fixture_close_angle_at_20deg_median": 4.352982706581088
+    }
+  ],
+  "explicit_pair_control": [
+    {
+      "episode": 20,
+      "states_equal": true,
+      "blocks_equal": true
+    },
+    {
+      "episode": 48,
+      "states_equal": true,
+      "blocks_equal": true
+    },
+    {
+      "episode": 353,
+      "states_equal": true,
+      "blocks_equal": true
+    },
+    {
+      "episode": 372,
+      "states_equal": true,
+      "blocks_equal": true
+    },
+    {
+      "episode": 380,
+      "states_equal": true,
+      "blocks_equal": true
+    },
+    {
+      "episode": 415,
+      "states_equal": true,
+      "blocks_equal": true
+    }
+  ],
+  "matched_successful_near_flat_segments": [
+    {
+      "episode": 20,
+      "color": "red",
+      "before": 3.2163864392504706,
+      "after": 4.150552061648341
+    },
+    {
+      "episode": 20,
+      "color": "yellow",
+      "before": 0.7005262939715067,
+      "after": 0.9973383307388985
+    },
+    {
+      "episode": 20,
+      "color": "wood",
+      "before": 7.306398174851559,
+      "after": 7.179963935810974
+    },
+    {
+      "episode": 20,
+      "color": "blue",
+      "before": 17.83431544868951,
+      "after": 9.705911699234221
+    },
+    {
+      "episode": 48,
+      "color": "blue",
+      "before": 13.48448476286012,
+      "after": 6.959535620284775
+    },
+    {
+      "episode": 353,
+      "color": "red",
+      "before": 11.810360387744396,
+      "after": 4.34062276404746
+    },
+    {
+      "episode": 353,
+      "color": "wood",
+      "before": 1.6168499831805292,
+      "after": 1.6676505123125551
+    },
+    {
+      "episode": 353,
+      "color": "green",
+      "before": 7.03835557953451,
+      "after": 0.47592829511296486
+    },
+    {
+      "episode": 372,
+      "color": "yellow",
+      "before": 4.57167440705382,
+      "after": 3.7503219543075943
+    },
+    {
+      "episode": 372,
+      "color": "wood",
+      "before": 34.269313188240645,
+      "after": 18.95911037112397
+    },
+    {
+      "episode": 372,
+      "color": "green",
+      "before": 18.150859385343516,
+      "after": 3.0267359768673288
+    },
+    {
+      "episode": 380,
+      "color": "yellow",
+      "before": 26.22321202070792,
+      "after": 7.865722145043549
+    },
+    {
+      "episode": 380,
+      "color": "green",
+      "before": 18.46182522630894,
+      "after": 1.089460991594251
+    },
+    {
+      "episode": 415,
+      "color": "red",
+      "before": 22.7920022501876,
+      "after": 8.70540628997638
+    },
+    {
+      "episode": 415,
+      "color": "yellow",
+      "before": 20.714726892572443,
+      "after": 0.3579516127437863
+    },
+    {
+      "episode": 415,
+      "color": "green",
+      "before": 7.016710554969819,
+      "after": 1.0631315581346144
+    }
+  ],
+  "matched_count": 16,
+  "matched_median_before": 12.647422575302258,
+  "matched_median_after": 3.9504370079779676,
+  "canonical_unchanged_sha256": "420fdf7f744b0d215533e28b80e16583e957e8e593261217e078c09c0748cd58",
+  "decision": "Do not adopt uniform friction reduction; improves alignment in some poses but regresses lift retention; next inspect actual pad geometry/contact depth/force instead of forcing block alignment.",
+  "no_native_policy_rollout": true,
+  "no_real_world_efficacy_claim": true
+}

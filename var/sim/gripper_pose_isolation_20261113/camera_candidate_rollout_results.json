@@ -1,0 +1,20 @@
+[
+  {
+    "condition": "before",
+    "seed": 1030,
+    "stable_release_s": 5.7,
+    "released_xy_error_mm": 11.008980007153175,
+    "return_clearance_s": 11.9,
+    "final_red_xy_error_mm": 10.837255406037418,
+    "requests": 26
+  },
+  {
+    "condition": "shared_camera",
+    "seed": 1030,
+    "stable_release_s": 2.1,
+    "released_xy_error_mm": 268.490307071362,
+    "return_clearance_s": null,
+    "final_red_xy_error_mm": 268.48773164491706,
+    "requests": 25
+  }
+]

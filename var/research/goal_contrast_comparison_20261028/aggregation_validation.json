@@ -1,0 +1,12 @@
+{
+  "models": 13,
+  "contexts_each": 1515,
+  "forecast_shapes_and_finite": true,
+  "episode_threshold_counts_reconstructed": 15600,
+  "independent_primary_rows": 300,
+  "independent_max_abs_difference": 0.0,
+  "all_pinned_training_inputs_sources_unchanged": true,
+  "baseline_forecasts_max_abs_difference": 0,
+  "training_seed_count": 1,
+  "physical_test": false
+}

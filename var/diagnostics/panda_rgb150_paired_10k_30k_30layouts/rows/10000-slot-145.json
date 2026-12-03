@@ -1,0 +1,23 @@
+{
+  "seed": 145,
+  "task": "slot",
+  "steps": 1181,
+  "lifted": [
+    "red",
+    "yellow",
+    "green"
+  ],
+  "placed_order": [
+    "red",
+    "yellow",
+    "green"
+  ],
+  "final_at_goal": [
+    true,
+    true,
+    true
+  ],
+  "success": true,
+  "checkpoint": 10000,
+  "elapsed_s": 51.21
+}

@@ -1,0 +1,867 @@
+{
+  "scope": "two-block scripted sim;3layouts/task;not learned policy or real calibration",
+  "grasp_axis_offset_deg": -90,
+  "observe_unchanged": true,
+  "slot_orientation_alignment": true,
+  "results": [
+    {
+      "task": "slot",
+      "layout_index": 0,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 0.0,
+      "destinations": {
+        "red": [
+          0.27,
+          -0.05,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0.05,
+          0.01
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.20007377953959657,
+            -0.06990815899256933,
+            0.0651813997507159
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004968523161384259,
+            "moving": 0.037338592715243604
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.037242270523409574,
+          "tcp": [
+            0.15495273819804328,
+            -0.012689172013589455,
+            0.2071934648307368
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.19990551103711088,
+            0.07980710536343102,
+            0.06501710075496332
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.004846718806431508,
+            "moving": 0.037383001403446345
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.0372422717209393,
+          "tcp": [
+            0.15495171701232657,
+            -0.012536556168531863,
+            0.20716479961158138
+          ]
+        }
+      ],
+      "sim_seconds": 46.766666666640376,
+      "max_finger_penetration_m": 0.00016053433352840142,
+      "final_positions": {
+        "red": [
+          0.26962647945619567,
+          -0.05024137139617741,
+          0.009938798431985375
+        ],
+        "yellow": [
+          0.2696841575186445,
+          0.04993203607401441,
+          0.00993879843198539
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985385
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985384
+        ]
+      },
+      "min_preclose_clearance_m": 0.004846718806431508,
+      "transport_max_tilt_deg": 0.1480057601294367,
+      "source_folder": "var/so101_native_pilot/roll90_aligned_slot0"
+    },
+    {
+      "task": "slot",
+      "layout_index": 1,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 0.0,
+      "destinations": {
+        "red": [
+          0.27,
+          -0.05,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0.05,
+          0.01
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.21382011855604255,
+            -0.05994922717391349,
+            0.06500556342867335
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004953436364711128,
+            "moving": 0.03735404895625036
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.037242270524809024,
+          "tcp": [
+            0.15495273704708945,
+            -0.012689172007900826,
+            0.20719346295191277
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.2138754048958619,
+            0.08968953003148136,
+            0.06502520902817607
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.004808518169260801,
+            "moving": 0.037415379702683216
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.03724227172696964,
+          "tcp": [
+            0.15495170695336857,
+            -0.012536556131515674,
+            0.20716478319697137
+          ]
+        }
+      ],
+      "sim_seconds": 46.766666666640376,
+      "max_finger_penetration_m": 0.00011222688035482855,
+      "final_positions": {
+        "red": [
+          0.2696291005151065,
+          -0.05020950532343498,
+          0.009938798431985392
+        ],
+        "yellow": [
+          0.2698840616630707,
+          0.049902646654968484,
+          0.009938798431985365
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985384
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985382
+        ]
+      },
+      "min_preclose_clearance_m": 0.004808518169260801,
+      "transport_max_tilt_deg": 0.19284373010214229,
+      "source_folder": "var/so101_native_pilot/roll90_aligned_slot1"
+    },
+    {
+      "task": "slot",
+      "layout_index": 2,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 0.0,
+      "destinations": {
+        "red": [
+          0.27,
+          -0.05,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0.05,
+          0.01
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.1911193666458724,
+            -0.08002426695110605,
+            0.06517917157868786
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004986025726433179,
+            "moving": 0.03732546201104649
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.03724227053110652,
+          "tcp": [
+            0.15495273150297917,
+            -0.012689171980544391,
+            0.2071934539016639
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.19112379538252475,
+            0.06980664921530763,
+            0.06517396670721201
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.004880130540328764,
+            "moving": 0.03735677397696279
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.03724227171225003,
+          "tcp": [
+            0.1549517316989473,
+            -0.01253655622260899,
+            0.2071648235778098
+          ]
+        }
+      ],
+      "sim_seconds": 46.766666666640376,
+      "max_finger_penetration_m": 0.00027945393706185024,
+      "final_positions": {
+        "red": [
+          0.26962102508194247,
+          -0.050620384034514306,
+          0.009938798431985372
+        ],
+        "yellow": [
+          0.2696957584896562,
+          0.04975071872797198,
+          0.009938798431985382
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985384
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985385
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985384
+        ]
+      },
+      "min_preclose_clearance_m": 0.004880130540328764,
+      "transport_max_tilt_deg": 0.13564863515330017,
+      "source_folder": "var/so101_native_pilot/roll90_aligned_slot2"
+    },
+    {
+      "task": "stack",
+      "layout_index": 0,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 4.98608111772956e-10,
+      "destinations": {
+        "red": [
+          0.27,
+          0,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0,
+          0.03
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.20007377953959657,
+            -0.06990815899256933,
+            0.0651813997507159
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004968523161384259,
+            "moving": 0.037338592715243604
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "red",
+          "tcp": [
+            0.2692410693174116,
+            -0.0002054514341687571,
+            0.07504275757714798
+          ],
+          "block_center": [
+            0.26932326513775373,
+            -0.0001872323547627166,
+            0.07374310188639685
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.03724227019316622,
+          "tcp": [
+            0.15496927780845215,
+            -0.012538210835126476,
+            0.2071936978136007
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.1999055110370156,
+            0.07980710536362329,
+            0.06501710075496321
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.004846718806614348,
+            "moving": 0.03738300140335217
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "yellow",
+          "tcp": [
+            0.269446039173222,
+            0.00014789160930055167,
+            0.07504207117393412
+          ],
+          "block_center": [
+            0.26929137774262807,
+            0.00010723730402416368,
+            0.07371659043009614
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.03724227025082332,
+          "tcp": [
+            0.15496927352445558,
+            -0.012538211384588136,
+            0.20719369288981535
+          ]
+        }
+      ],
+      "sim_seconds": 50.299999999970495,
+      "max_finger_penetration_m": 0.00016053433352840142,
+      "final_positions": {
+        "red": [
+          0.26991719025734745,
+          -0.00030574740135512967,
+          0.009879220346391555
+        ],
+        "yellow": [
+          0.2699354886630138,
+          -1.1057793917902475e-05,
+          0.029824751220802432
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985385
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985384
+        ]
+      },
+      "min_preclose_clearance_m": 0.004846718806614348,
+      "transport_max_tilt_deg": 1.4204153973469922,
+      "source_folder": "var/so101_native_pilot/roll90_stack0"
+    },
+    {
+      "task": "stack",
+      "layout_index": 1,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 2.4344213454815288e-09,
+      "destinations": {
+        "red": [
+          0.27,
+          0,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0,
+          0.03
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.21382011855604255,
+            -0.05994922717391349,
+            0.06500556342867335
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004953436364711128,
+            "moving": 0.03735404895625036
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "red",
+          "tcp": [
+            0.2692506144909968,
+            -0.00015607180971222503,
+            0.07511761427648253
+          ],
+          "block_center": [
+            0.2693077773399684,
+            -0.0001889849386328561,
+            0.07372300058480745
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.03724227019735183,
+          "tcp": [
+            0.1549692771495889,
+            -0.012538210831480797,
+            0.2071936967384344
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.21387540489570372,
+            0.08968953003178984,
+            0.06502520902817599
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.004808518169584174,
+            "moving": 0.037415379702530505
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "yellow",
+          "tcp": [
+            0.26936553923899204,
+            0.00014337898353727375,
+            0.07516287368838259
+          ],
+          "block_center": [
+            0.269288070042858,
+            0.00010746398283699918,
+            0.07369750963503122
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.037242270241179876,
+          "tcp": [
+            0.15496927515863856,
+            -0.012538211391134096,
+            0.2071936955571775
+          ]
+        }
+      ],
+      "sim_seconds": 50.299999999970495,
+      "max_finger_penetration_m": 0.00011222688082284116,
+      "final_positions": {
+        "red": [
+          0.2699254575927779,
+          -0.0002750675203755814,
+          0.009879220241196859
+        ],
+        "yellow": [
+          0.26990282367871193,
+          -3.438903921732494e-05,
+          0.029841382274919122
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985384
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985382
+        ]
+      },
+      "min_preclose_clearance_m": 0.004808518169584174,
+      "transport_max_tilt_deg": 1.437738006301771,
+      "source_folder": "var/so101_native_pilot/roll90_stack1"
+    },
+    {
+      "task": "stack",
+      "layout_index": 2,
+      "success": true,
+      "scope": "scripted sim-native pose sequence, not learned model or real calibration",
+      "stable_valid_frames": 150,
+      "stable_required_frames": 150,
+      "drift_m": 1.2134276744766775e-09,
+      "destinations": {
+        "red": [
+          0.27,
+          0,
+          0.01
+        ],
+        "yellow": [
+          0.27,
+          0,
+          0.03
+        ]
+      },
+      "events": [
+        {
+          "stage": "block_hover",
+          "color": "red",
+          "tcp": [
+            0.1911193666458724,
+            -0.08002426695110605,
+            0.06517917157868786
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "red",
+          "clearance_m": {
+            "fixed": 0.004986025726433179,
+            "moving": 0.03732546201104649
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "red",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "red",
+          "tcp": [
+            0.2693066496890851,
+            -0.00030469512840720046,
+            0.07495945889966488
+          ],
+          "block_center": [
+            0.2693340033811492,
+            -0.00018774644080028785,
+            0.07374951657885637
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "red_return_observe",
+          "pose": "observe",
+          "max_joint_error_deg": 0.03724227019891667,
+          "tcp": [
+            0.15496927688409562,
+            -0.012538210834504845,
+            0.2071936963059757
+          ]
+        },
+        {
+          "stage": "block_hover",
+          "color": "yellow",
+          "tcp": [
+            0.19112379536954352,
+            0.06980664920846022,
+            0.06517396669603612
+          ]
+        },
+        {
+          "stage": "pregrasp_clearance",
+          "color": "yellow",
+          "clearance_m": {
+            "fixed": 0.00488013054031811,
+            "moving": 0.037356773976958024
+          },
+          "clearance_measure": "conservative mesh-bound separation in oriented block frame",
+          "descent_contact_frames": 0
+        },
+        {
+          "stage": "lift",
+          "color": "yellow",
+          "success": true
+        },
+        {
+          "stage": "stack_hover",
+          "color": "yellow",
+          "tcp": [
+            0.2693428529290405,
+            9.043529533275634e-05,
+            0.07504027348705757
+          ],
+          "block_center": [
+            0.2692938583713364,
+            0.00011194506243786075,
+            0.0737380973577684
+          ],
+          "target_block_center": [
+            0.27,
+            0,
+            0.075
+          ]
+        },
+        {
+          "stage": "task_complete",
+          "pose": "task_complete",
+          "max_joint_error_deg": 0.037242270236052824,
+          "tcp": [
+            0.15496927598895566,
+            -0.012538211395845442,
+            0.2071936969126755
+          ]
+        }
+      ],
+      "sim_seconds": 50.299999999970495,
+      "max_finger_penetration_m": 0.00027945393706185024,
+      "final_positions": {
+        "red": [
+          0.26992040455233346,
+          -0.0007319263749775904,
+          0.009879221893586504
+        ],
+        "yellow": [
+          0.2699878666697236,
+          -2.1336169913045792e-05,
+          0.029824676473407037
+        ],
+        "wood": [
+          0.4,
+          -0.14999999999999997,
+          0.009938798431985384
+        ],
+        "green": [
+          0.4,
+          -0.08999999999999997,
+          0.009938798431985384
+        ],
+        "blue": [
+          0.4,
+          -0.030000000000000217,
+          0.009938798431985384
+        ]
+      },
+      "min_preclose_clearance_m": 0.00488013054031811,
+      "transport_max_tilt_deg": 1.4026075099425497,
+      "source_folder": "var/so101_native_pilot/roll90_stack2"
+    }
+  ],
+  "video_physics_exact_match": true,
+  "grid_status": "The previous16-zone grid used oldroll. Newroll adaptive screen yielded disconnected candidates; no replacement grid validated yet.",
+  "source_sha256": {
+    "so101_pose_flow.py": "401c886e4c9f88722719822401e0a975370240329746054cf8ce62a99f2a16bf",
+    "so101_grid_zones.py": "596febeb01dd2514c9e3b7f72bd56c2cb33b003341c0fdfd1b140018f73d0b54"
+  },
+  "legacy_zero_offset_exact_replay": true
+}

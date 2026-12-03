@@ -1,0 +1,248 @@
+{
+  "n_conditions": 12,
+  "n_matched_pairs": 6,
+  "duration_seconds": 40,
+  "after_release_test_only": true,
+  "per_condition": {
+    "before": {
+      "clearance_time_s": 3,
+      "yellow_approach_s": 3,
+      "yellow_lift_s": 3,
+      "verified_stack5s_count": 0,
+      "end_stack_no_robot_contact_count": 0
+    },
+    "after": {
+      "clearance_time_s": 3,
+      "yellow_approach_s": 3,
+      "yellow_lift_s": 3,
+      "verified_stack5s_count": 1,
+      "end_stack_no_robot_contact_count": 0
+    }
+  },
+  "per_layout": {
+    "353": {
+      "before": {
+        "yellow_lift_count": 3,
+        "yellow_lift_mean_s": 11.822222222222223,
+        "clearance_mean_s": 1.4666666666666668,
+        "max_tcp_rise_mean_cm": 14.961829384370555
+      },
+      "after": {
+        "yellow_lift_count": 3,
+        "yellow_lift_mean_s": 8.877777777777778,
+        "clearance_mean_s": 1.9666666666666668,
+        "max_tcp_rise_mean_cm": 16.474120621286776
+      }
+    },
+    "372": {
+      "before": {
+        "yellow_lift_count": 0,
+        "yellow_lift_mean_s": null,
+        "clearance_mean_s": null,
+        "max_tcp_rise_mean_cm": 7.440790774897624
+      },
+      "after": {
+        "yellow_lift_count": 0,
+        "yellow_lift_mean_s": null,
+        "clearance_mean_s": null,
+        "max_tcp_rise_mean_cm": 0.8032905157812804
+      }
+    }
+  },
+  "placement_review": [
+    {
+      "episode": 372,
+      "seed": 1030,
+      "condition": "before",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 0.0,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": false,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep372_s1030_before/placement_review.npz"
+    },
+    {
+      "episode": 372,
+      "seed": 1030,
+      "condition": "after",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 0.0,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": false,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep372_s1030_after/placement_review.npz"
+    },
+    {
+      "episode": 372,
+      "seed": 1031,
+      "condition": "before",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 0.0,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": false,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep372_s1031_before/placement_review.npz"
+    },
+    {
+      "episode": 372,
+      "seed": 1031,
+      "condition": "after",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 0.0,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": false,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep372_s1031_after/placement_review.npz"
+    },
+    {
+      "episode": 372,
+      "seed": 1032,
+      "condition": "before",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 0.0,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": false,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep372_s1032_before/placement_review.npz"
+    },
+    {
+      "episode": 372,
+      "seed": 1032,
+      "condition": "after",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 0.0,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": false,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep372_s1032_after/placement_review.npz"
+    },
+    {
+      "episode": 353,
+      "seed": 1030,
+      "condition": "before",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 1.6,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": true,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep353_s1030_before/placement_review.npz"
+    },
+    {
+      "episode": 353,
+      "seed": 1030,
+      "condition": "after",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 0.0,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": false,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep353_s1030_after/placement_review.npz"
+    },
+    {
+      "episode": 353,
+      "seed": 1031,
+      "condition": "before",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 0.0,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": false,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep353_s1031_before/placement_review.npz"
+    },
+    {
+      "episode": 353,
+      "seed": 1031,
+      "condition": "after",
+      "original_stack_proxy_s": 26.566666666666666,
+      "verified_unsupported_by_robot_stack_5s": 26.566666666666666,
+      "longest_verified_stack_seconds": 5.233333333333333,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": true,
+      "end_red_yellow_contact": true,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep353_s1031_after/placement_review.npz"
+    },
+    {
+      "episode": 353,
+      "seed": 1032,
+      "condition": "before",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 0.26666666666666666,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": false,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep353_s1032_before/placement_review.npz"
+    },
+    {
+      "episode": 353,
+      "seed": 1032,
+      "condition": "after",
+      "original_stack_proxy_s": null,
+      "verified_unsupported_by_robot_stack_5s": null,
+      "longest_verified_stack_seconds": 0.0,
+      "end_stack_without_robot_contact": false,
+      "end_any_robot_yellow_contact": false,
+      "end_red_yellow_contact": false,
+      "yellow_support_flags_file": "var/sim/wrist_camera_performance_20261112/ep353_s1032_after/placement_review.npz"
+    }
+  ],
+  "matched_pair_checks": [
+    {
+      "episode": 353,
+      "seed": 1030,
+      "qpos_equal": true,
+      "first_state_equal": true,
+      "first_top_equal": true,
+      "first_wrist_different": true
+    },
+    {
+      "episode": 353,
+      "seed": 1031,
+      "qpos_equal": true,
+      "first_state_equal": true,
+      "first_top_equal": true,
+      "first_wrist_different": true
+    },
+    {
+      "episode": 353,
+      "seed": 1032,
+      "qpos_equal": true,
+      "first_state_equal": true,
+      "first_top_equal": true,
+      "first_wrist_different": true
+    },
+    {
+      "episode": 372,
+      "seed": 1030,
+      "qpos_equal": true,
+      "first_state_equal": true,
+      "first_top_equal": true,
+      "first_wrist_different": true
+    },
+    {
+      "episode": 372,
+      "seed": 1031,
+      "qpos_equal": true,
+      "first_state_equal": true,
+      "first_top_equal": true,
+      "first_wrist_different": true
+    },
+    {
+      "episode": 372,
+      "seed": 1032,
+      "qpos_equal": true,
+      "first_state_equal": true,
+      "first_top_equal": true,
+      "first_wrist_different": true
+    }
+  ]
+}

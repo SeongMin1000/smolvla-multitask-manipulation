@@ -1,0 +1,6 @@
+{
+  "training_seed": 1001,
+  "status": "Per-seed evaluation complete; interpretation deferred to the prelocked three-seed aggregate.",
+  "additional_training_beyond_10k": false,
+  "physical_rollout": false
+}

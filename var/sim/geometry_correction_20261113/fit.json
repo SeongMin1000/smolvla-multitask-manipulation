@@ -1,0 +1,13 @@
+{
+  "delta_deg": [
+    -3.642206176325208,
+    -3.203057667526467,
+    0.09818030047001074,
+    0.991362426742707,
+    1.0264459313764582
+  ],
+  "objective_before": 16.350221954336856,
+  "objective_after": 3.746515265601553,
+  "calls": 217,
+  "optimizer_message": "Optimization terminated successfully."
+}

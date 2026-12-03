@@ -1,0 +1,6 @@
+{
+  "change": "One camera-local delta shared across episodes; retain existing per-session camera differences. Corrected joint mapping, contact, Top, blocks, raw states, appearance fixed.",
+  "fit": "8 poses: initial/pickup/first-last release each;4 middle release poses excluded from objective but historical reused scenes.",
+  "objective": "Fixed-finger silhouette, red silhouette, visible target line, initial target corners. Release weighted2 vs otherstages1. No policy feedback.",
+  "limits": "Image-derived masks/landmarks/block poses not physical ground truth. RGB texture/lens distortions unmodeled."
+}

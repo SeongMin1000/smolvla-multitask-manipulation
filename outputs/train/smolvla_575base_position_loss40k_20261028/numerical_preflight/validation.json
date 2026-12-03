@@ -1,0 +1,104 @@
+{
+  "full_fm_gradient_audit": {
+    "native_fm_loss": 0.22726796753704548,
+    "native_repeat": {
+      "fm_loss": 0.22726796753704548,
+      "gradient_relative_l2": 0.006199127062326303,
+      "gradient_max_abs": 0.00159454345703125
+    },
+    "position_zero": {
+      "fm_loss": 0.22726796753704548,
+      "gradient_relative_l2": 0.00630003331373046,
+      "gradient_max_abs": 0.001495361328125
+    }
+  },
+  "native_fm_scalar_difference": 0.0,
+  "selected_native_gradient_max_difference": 0.0,
+  "inverse_normalization_max_degree_difference": 0.0,
+  "position_only_update_native_action_max_change_normalized": 0.5601320266723633,
+  "native_export_reload_max_action_difference": 0.0,
+  "calibration": [
+    {
+      "step": 1,
+      "fm_gradient": {
+        "vision": 14.550779270165963,
+        "fusion": 1.305371562700952,
+        "action_expert": 4.083865621735411,
+        "state": 2.638248966637085
+      },
+      "position_gradient": {
+        "vision": 315.97939257657976,
+        "fusion": 47.70512648651264,
+        "action_expert": 168.85173607885957,
+        "state": 139.0351250404934
+      },
+      "metrics": {
+        "fm_loss": 0.22726796753704548,
+        "position_loss": 2.7630945444107056,
+        "proxy_planar_rmse_mm": 12.984156131744385,
+        "position_samples": 8,
+        "position_points": 177,
+        "phase_mask_fingerprint": "f776f9f68107cb0c7a03ee789587a24d"
+      },
+      "selected_peak_expert_gradient_ratio": 0.04961526701961574
+    },
+    {
+      "step": 3,
+      "fm_gradient": {
+        "vision": 5.776522660497739,
+        "fusion": 0.7055648489506119,
+        "action_expert": 1.6862951876497871,
+        "state": 1.0914734866631106
+      },
+      "position_gradient": {
+        "vision": 183.18052629801124,
+        "fusion": 49.53359095072371,
+        "action_expert": 152.4412348363537,
+        "state": 217.33762860539255
+      },
+      "metrics": {
+        "fm_loss": 0.09768908051773906,
+        "position_loss": 1.107267439365387,
+        "proxy_planar_rmse_mm": 9.490317344665527,
+        "position_samples": 8,
+        "position_points": 173,
+        "phase_mask_fingerprint": "8db8bd901c63a17c7dffa72220c2f0bb"
+      },
+      "selected_peak_expert_gradient_ratio": 0.10848010665236835
+    },
+    {
+      "step": 5,
+      "fm_gradient": {
+        "vision": 8.940061500678707,
+        "fusion": 1.1820193124170957,
+        "action_expert": 4.299448667013338,
+        "state": 2.696160445777696
+      },
+      "position_gradient": {
+        "vision": 177.73124193753011,
+        "fusion": 31.167539545105917,
+        "action_expert": 113.49025348498586,
+        "state": 117.27441179062538
+      },
+      "metrics": {
+        "fm_loss": 0.2999752275645733,
+        "position_loss": 1.1298633217811584,
+        "proxy_planar_rmse_mm": 9.382949352264404,
+        "position_samples": 8,
+        "position_points": 217,
+        "phase_mask_fingerprint": "b758ed8f1d5a0e0179aa5fc03d7c8d6d"
+      },
+      "selected_peak_expert_gradient_ratio": 0.03167576001706
+    }
+  ],
+  "selected_lambda": 0.0012,
+  "selection": "5% median initial action-expert auxiliary/FM gradient norm, three training batches, no evaluation scenes",
+  "geometry": {
+    "numpy_fk_max_error_m": 1.1102230246251565e-16,
+    "finite_difference_max_gradient_error_m_per_degree": 5.738643067687565e-13,
+    "gripper_has_zero_position_gradient": true
+  },
+  "trainable_core": 355428576,
+  "target": "recorded command gripper frame; NOT measured block position",
+  "proxy": "single-time clean estimate using noisyGT, evaluated separately with native pure-noise10step generation"
+}

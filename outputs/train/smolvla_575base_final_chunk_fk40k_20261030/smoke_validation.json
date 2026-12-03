@@ -1,0 +1,13 @@
+{
+  "steps_checked": 12,
+  "identical_initial_core": true,
+  "identical_batches_augmented_inputs_fm_noise_times_lr": true,
+  "native_first_fm_abs_difference": 0.0,
+  "control": "/home/eslab/lerobot/outputs/train/smolvla_575base_goal_contrast_pair40k_20261026/OFF",
+  "new_model": "/home/eslab/lerobot/outputs/train/smolvla_575base_final_chunk_fk40k_20261030/smoke_micro4/ON",
+  "bitwise_training_reproduction_claim": false,
+  "shadow_off_fm_max_abs_vs_historical": 0.0009332043118774891,
+  "shadow_off_initial_fm_abs_vs_on": 0.0,
+  "shadow_off_postupdate_relative_fm_max_vs_historical": 0.0037615709392350627,
+  "numerical_limit": "Independent BF16 backward/optimizer traces are not bitwise identical; postupdate shadow loss differences are reported, not efficacy. Native full-gradient parity is audited separately."
+}

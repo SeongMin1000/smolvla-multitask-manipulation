@@ -1,0 +1,27 @@
+{
+  "body_pos": true,
+  "body_quat": true,
+  "body_mass": true,
+  "body_inertia": true,
+  "jnt_range": true,
+  "geom_pos": true,
+  "geom_size": true,
+  "geom_friction": true,
+  "pair_friction": true,
+  "pair_solref": true,
+  "pair_solimp": true,
+  "actuator_gainprm": true,
+  "actuator_biasprm": true,
+  "actuator_ctrlrange": true,
+  "paper_RGB_after": [
+    209.0,
+    218.0,
+    222.0
+  ],
+  "robot_RGB_after": [
+    42.0,
+    19.0,
+    110.0
+  ],
+  "same_commands_qpos_maxdiff": 0.0
+}

@@ -1,0 +1,385 @@
+{
+  "secondary_diagnostic": true,
+  "added_after": "Observed side-standing blocks in soft layout6; not a predeclared primary endpoint.",
+  "criterion": "Original placement stability plus cuboid short-axis normal within15degrees of vertical throughout5seconds. No color-slot accuracy claim.",
+  "rows": [
+    {
+      "condition": "current",
+      "layout": 1,
+      "task": 1,
+      "best_flat_stable_separate_count": 3,
+      "final_flat_stable_separate_count": 3,
+      "final_tilt_deg": {
+        "red": 0.0,
+        "yellow": 0.1225510799178924,
+        "wood": 0.25309641996008786,
+        "green": 0.0,
+        "blue": 0.03415564405026264
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "current",
+      "layout": 2,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 0,
+      "final_tilt_deg": {
+        "red": 0.0844250131865575,
+        "yellow": 25.080973268337548,
+        "wood": 3.6222548091772e-06,
+        "green": 0.0,
+        "blue": 8.537736462515939e-07
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "current",
+      "layout": 3,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 0,
+      "final_tilt_deg": {
+        "red": 0.0,
+        "yellow": 8.537736462515939e-07,
+        "wood": 89.99999999999993,
+        "green": 0.0,
+        "blue": 0.03526653000805141
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "current",
+      "layout": 4,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 1,
+      "final_tilt_deg": {
+        "red": 0.12502125314844964,
+        "yellow": 0.9865392733183161,
+        "wood": 0.21703173437938203,
+        "green": 89.99999999999991,
+        "blue": 7.273173161666501
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "current",
+      "layout": 5,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 0,
+      "final_tilt_deg": {
+        "red": 22.709707339477454,
+        "yellow": 0.5133863152400386,
+        "wood": 89.99999999999991,
+        "green": 2.091309789151873e-06,
+        "blue": 89.99999999999996
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "current",
+      "layout": 6,
+      "task": 1,
+      "best_flat_stable_separate_count": 0,
+      "final_flat_stable_separate_count": 0,
+      "final_tilt_deg": {
+        "red": 1.2074182697257333e-06,
+        "yellow": 0.0,
+        "wood": 2.831646840510158e-06,
+        "green": 0.0,
+        "blue": 0.0
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "current",
+      "layout": 7,
+      "task": 1,
+      "best_flat_stable_separate_count": 2,
+      "final_flat_stable_separate_count": 1,
+      "final_tilt_deg": {
+        "red": 0.0,
+        "yellow": 2.561320938754782e-06,
+        "wood": 2.831646840510158e-06,
+        "green": 0.0,
+        "blue": 0.0
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "current",
+      "layout": 8,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 1,
+      "final_tilt_deg": {
+        "red": 0.0,
+        "yellow": 0.03824060608240735,
+        "wood": 49.408545746814035,
+        "green": 0.0,
+        "blue": 3.1945284701301985e-06
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "current",
+      "layout": 9,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 1,
+      "final_tilt_deg": {
+        "red": 3.6222548091772e-06,
+        "yellow": 87.50184778604256,
+        "wood": 0.0,
+        "green": 0.0,
+        "blue": 9.303874044893938
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "current",
+      "layout": 10,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 1,
+      "final_tilt_deg": {
+        "red": 2.561320938754782e-06,
+        "yellow": 0.0,
+        "wood": 0.0,
+        "green": 0.06184509505639418,
+        "blue": 0.0
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "soft",
+      "layout": 1,
+      "task": 1,
+      "best_flat_stable_separate_count": 3,
+      "final_flat_stable_separate_count": 2,
+      "final_tilt_deg": {
+        "red": 4.675685996275056,
+        "yellow": 0.0,
+        "wood": 89.99999999999993,
+        "green": 89.99999999999993,
+        "blue": 2.699869328381916e-06
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "soft",
+      "layout": 2,
+      "task": 1,
+      "best_flat_stable_separate_count": 2,
+      "final_flat_stable_separate_count": 2,
+      "final_tilt_deg": {
+        "red": 0.144838517794572,
+        "yellow": 1.2074182697257333e-06,
+        "wood": 0.42582022645186196,
+        "green": 0.0,
+        "blue": 8.537736462515939e-07
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "soft",
+      "layout": 3,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 1,
+      "final_tilt_deg": {
+        "red": 0.10199784814156115,
+        "yellow": 0.19187563831226764,
+        "wood": 88.73631353718875,
+        "green": 0.0,
+        "blue": 0.03526653000805141
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "soft",
+      "layout": 4,
+      "task": 1,
+      "best_flat_stable_separate_count": 2,
+      "final_flat_stable_separate_count": 0,
+      "final_tilt_deg": {
+        "red": 0.19863938498478542,
+        "yellow": 2.831646840510158e-06,
+        "wood": 39.78241630901303,
+        "green": 31.242549809843304,
+        "blue": 0.0
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "soft",
+      "layout": 5,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 1,
+      "final_tilt_deg": {
+        "red": 0.16613723875241465,
+        "yellow": 35.20206498146646,
+        "wood": 54.86675857570661,
+        "green": 2.699869328381916e-06,
+        "blue": 0.0
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "soft",
+      "layout": 6,
+      "task": 1,
+      "best_flat_stable_separate_count": 2,
+      "final_flat_stable_separate_count": 2,
+      "final_tilt_deg": {
+        "red": 0.043362452304464415,
+        "yellow": 89.99999999999993,
+        "wood": 0.03117803022788768,
+        "green": 47.24093082982894,
+        "blue": 34.01305508086881
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "soft",
+      "layout": 7,
+      "task": 1,
+      "best_flat_stable_separate_count": 2,
+      "final_flat_stable_separate_count": 2,
+      "final_tilt_deg": {
+        "red": 2.831646840510158e-06,
+        "yellow": 0.05527523021859407,
+        "wood": 89.99999999999989,
+        "green": 31.954742660767977,
+        "blue": 31.909043931355995
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "soft",
+      "layout": 9,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 1,
+      "final_tilt_deg": {
+        "red": 0.0,
+        "yellow": 2.4148365394514667e-06,
+        "wood": 89.84405804274996,
+        "green": 0.0,
+        "blue": 0.0
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "soft",
+      "layout": 8,
+      "task": 1,
+      "best_flat_stable_separate_count": 2,
+      "final_flat_stable_separate_count": 2,
+      "final_tilt_deg": {
+        "red": 1.2074182697257333e-06,
+        "yellow": 0.0,
+        "wood": 89.99999999999993,
+        "green": 0.0,
+        "blue": 89.99999999999993
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    },
+    {
+      "condition": "soft",
+      "layout": 10,
+      "task": 1,
+      "best_flat_stable_separate_count": 1,
+      "final_flat_stable_separate_count": 1,
+      "final_tilt_deg": {
+        "red": 2.699869328381916e-06,
+        "yellow": 0.048780877558392444,
+        "wood": 89.99999999999993,
+        "green": 25.64909465441756,
+        "blue": 10.294756196694662
+      },
+      "recorded_state_and_block_positions_reproduced_exactly": true,
+      "replayed_ticks": 2700
+    }
+  ],
+  "current": {
+    "best_counts": [
+      3,
+      1,
+      1,
+      1,
+      1,
+      0,
+      2,
+      1,
+      1,
+      1
+    ],
+    "final_counts": [
+      3,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "mean_best": 1.2,
+    "mean_final": 0.8,
+    "five_flat_runs": 0
+  },
+  "soft": {
+    "best_counts": [
+      3,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "final_counts": [
+      2,
+      2,
+      1,
+      0,
+      1,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "mean_best": 1.7,
+    "mean_final": 1.4,
+    "five_flat_runs": 0
+  }
+}

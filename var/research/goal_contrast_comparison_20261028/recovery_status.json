@@ -1,0 +1,7 @@
+{
+  "state": "complete",
+  "models_evaluated": 13,
+  "all_curves_complete": true,
+  "independent_validation": true,
+  "report": "/home/eslab/lerobot/var/research/goal_contrast_comparison_20261028/result_report.txt"
+}

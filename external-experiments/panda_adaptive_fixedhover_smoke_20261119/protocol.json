@@ -1,0 +1,43 @@
+{
+  "generator": "scripted OSC physics expert; no policy, no post-reset object forcing",
+  "episodes_per_task": 250,
+  "fps": 20,
+  "image_size": 512,
+  "cameras": [
+    "agentview",
+    "robot0_eye_in_hand"
+  ],
+  "image_transform": "vertical flip",
+  "seed": 20261120,
+  "physics_only": false,
+  "physics_gate": true,
+  "orientation_mode": "adaptive",
+  "motion_profile": "smooth_fixed_hover_v1",
+  "retries": "same CSV zone/order/angle/micro direction; offset magnitude 0.5..2mm; first attempt2mm",
+  "action": "relative OSC pose6 + gripper; +1 close",
+  "state": "eef xyz + axisangle + two gripper joints",
+  "acceptance": "five placements and returns;5s stable <=2mm;final retreat>=10cm;RGB physics trace identical",
+  "config_sha256": "3f76d19c44a77bf52f7764c460eccf47c002521107077971581e861798ede7c5",
+  "csv_sha256": [
+    "b097151acf5a8965344c9e181d11c6c2cb59f70660cd518ddd7152fa7bb2b988",
+    "b31822cb51fe1f8ef497fc67a3db89bfc06226c325ae57389dc1fff18b42f8e1"
+  ],
+  "grid_sha256": "590b4b40ab385737b6e8e3d84f72b73937900a21161c209e7402ff8e2f1ba18f",
+  "source_sha256": {
+    "collect_adaptive_scenarios.py": "32e914c4e281c9af5b673e1cafeb38356764577a93cb244cb9a29d20a64021ff",
+    "panda_smooth_pose_flow.py": "83fcf97626b4c95ecf46f7521a6b469c19843f5bc2d3db8e166e7a12c6c55934",
+    "scenario_layout.py": "8de8a6366d1f2c7c95fb2467a96ebf3a79189a909558812133f76bb459fe8d0e",
+    "five_block_goal_pair.py": "c211201f35b277b52ee1d462dbb566e615dc1bed0ec565f0376a726610d753ef",
+    "collect_five_block_demos.py": "5e3e7278918d2f5db9ef233be6cf95304f9e3738095ea033f5ab9f1718790f64",
+    "collect_custom_goal_pair.py": "d36700ec89dd062ac19dc4ea40a001877deaabc4c87b778f052a7a4706971511",
+    "grid_zones.py": "b9595ca9205c64b9059eb14c371e48d626e13a8c2be41624e4d8c2234d18c13e",
+    "grid_zone_overlay.py": "5be0424165832f2a873b5a3f136e5ab89bc15a11cb4609de25d568a4df9f4244",
+    "block_angles.py": "6556512e7b07bcf287cdcca28bec8e7ac943dd96a74093acbe95ac0b3d3d3425",
+    "collect_grid_scenarios.py": "1dccbb42e5fc4450b2a666c9bdc7ffef0832cdcc68c0d5657e90bf6432f9f967"
+  },
+  "versions": {
+    "robosuite": "1.4.0",
+    "mujoco": "3.8.1",
+    "h5py": "3.16.0"
+  }
+}

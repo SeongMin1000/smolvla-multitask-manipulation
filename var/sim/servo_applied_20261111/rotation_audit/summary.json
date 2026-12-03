@@ -1,0 +1,396 @@
+{
+  "baseline": {
+    "max_replay_error": 0.0,
+    "roll_mae": 0.28214764489067923,
+    "roll_max_error": 3.5948543548583984,
+    "samples": [
+      {
+        "step": 59,
+        "time_s": 2.0,
+        "command_roll": -44.940887451171875,
+        "actual_roll": -45.314022064208984,
+        "tracking_error": -0.3731346130371094,
+        "grip_closing_axis_world_xy_deg": -69.24075576646013,
+        "grip_axis_to_nearest_target_axis_deg": 20.759244233539874,
+        "block_axis_world_xy_deg": -157.12018879351984,
+        "block_to_grip_nearest_axis_deg": 2.1205669729402814,
+        "red_xyz": [
+          0.1800192515667959,
+          0.23776682944777625,
+          0.1251154178467078
+        ],
+        "contacts": [
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ]
+        ]
+      },
+      {
+        "step": 149,
+        "time_s": 5.0,
+        "command_roll": -25.971839904785156,
+        "actual_roll": -25.91938591003418,
+        "tracking_error": 0.05245399475097656,
+        "grip_closing_axis_world_xy_deg": -101.14919468040915,
+        "grip_axis_to_nearest_target_axis_deg": -11.149194680409153,
+        "block_axis_world_xy_deg": 170.8426104675039,
+        "block_to_grip_nearest_axis_deg": 1.9918051479130554,
+        "red_xyz": [
+          0.2889763200912726,
+          0.037425438587050296,
+          0.10665577651415667
+        ],
+        "contacts": [
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ]
+        ]
+      },
+      {
+        "step": 209,
+        "time_s": 7.0,
+        "command_roll": -26.532958984375,
+        "actual_roll": -26.62721061706543,
+        "tracking_error": -0.09425163269042969,
+        "grip_closing_axis_world_xy_deg": -107.48186564471506,
+        "grip_axis_to_nearest_target_axis_deg": -17.481865644715057,
+        "block_axis_world_xy_deg": 166.35989113727493,
+        "block_to_grip_nearest_axis_deg": 3.84175678199,
+        "red_xyz": [
+          0.2958959377431419,
+          0.019836665557433325,
+          0.043566451544858865
+        ],
+        "contacts": [
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ]
+        ]
+      },
+      {
+        "step": 299,
+        "time_s": 10.0,
+        "command_roll": -39.980995178222656,
+        "actual_roll": -39.963157653808594,
+        "tracking_error": 0.0178375244140625,
+        "grip_closing_axis_world_xy_deg": -124.28013482672995,
+        "grip_axis_to_nearest_target_axis_deg": -34.28013482672995,
+        "block_axis_world_xy_deg": 153.44098420675238,
+        "block_to_grip_nearest_axis_deg": 7.721119033482296,
+        "red_xyz": [
+          0.29663565825353594,
+          0.014788479757197149,
+          0.009938798431985378
+        ],
+        "contacts": [
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "table_collision",
+            "block_red_geom"
+          ]
+        ]
+      },
+      {
+        "step": 449,
+        "time_s": 15.0,
+        "command_roll": -48.224876403808594,
+        "actual_roll": -48.30529022216797,
+        "tracking_error": -0.080413818359375,
+        "grip_closing_axis_world_xy_deg": -132.30184952780496,
+        "grip_axis_to_nearest_target_axis_deg": -42.30184952780496,
+        "block_axis_world_xy_deg": 146.80543136218049,
+        "block_to_grip_nearest_axis_deg": 9.107280889985418,
+        "red_xyz": [
+          0.29563191122753263,
+          0.010031174208514373,
+          0.009938798431985396
+        ],
+        "contacts": [
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "table_collision",
+            "block_red_geom"
+          ]
+        ]
+      }
+    ]
+  },
+  "candidate": {
+    "max_replay_error": 0.0,
+    "roll_mae": 0.7387733671400282,
+    "roll_max_error": 3.598604202270508,
+    "samples": [
+      {
+        "step": 59,
+        "time_s": 2.0,
+        "command_roll": -45.585758209228516,
+        "actual_roll": -46.75457000732422,
+        "tracking_error": -1.1688117980957031,
+        "grip_closing_axis_world_xy_deg": -68.4832425106271,
+        "grip_axis_to_nearest_target_axis_deg": 21.516757489372907,
+        "block_axis_world_xy_deg": -153.15615106549174,
+        "block_to_grip_nearest_axis_deg": 5.327091445135352,
+        "red_xyz": [
+          0.1614307364587321,
+          0.24258220641704706,
+          0.10335003310258696
+        ],
+        "contacts": [
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ]
+        ]
+      },
+      {
+        "step": 149,
+        "time_s": 5.0,
+        "command_roll": -27.491003036499023,
+        "actual_roll": -27.84129524230957,
+        "tracking_error": -0.3502922058105469,
+        "grip_closing_axis_world_xy_deg": -102.65047013940134,
+        "grip_axis_to_nearest_target_axis_deg": -12.650470139401335,
+        "block_axis_world_xy_deg": 173.68588054320566,
+        "block_to_grip_nearest_axis_deg": 6.336350682606962,
+        "red_xyz": [
+          0.2821937760853395,
+          0.04360191570422002,
+          0.08459839838795015
+        ],
+        "contacts": [
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ]
+        ]
+      },
+      {
+        "step": 209,
+        "time_s": 7.0,
+        "command_roll": -27.599472045898438,
+        "actual_roll": -27.80278205871582,
+        "tracking_error": -0.2033100128173828,
+        "grip_closing_axis_world_xy_deg": -109.20890150704922,
+        "grip_axis_to_nearest_target_axis_deg": -19.20890150704922,
+        "block_axis_world_xy_deg": 167.87665802659782,
+        "block_to_grip_nearest_axis_deg": 7.085559533647029,
+        "red_xyz": [
+          0.27884036712815435,
+          0.01836565713051681,
+          0.02714026558585317
+        ],
+        "contacts": [
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ],
+          [
+            "moving_pad",
+            "block_red_geom"
+          ]
+        ]
+      },
+      {
+        "step": 299,
+        "time_s": 10.0,
+        "command_roll": -34.35878372192383,
+        "actual_roll": -35.2333869934082,
+        "tracking_error": -0.874603271484375,
+        "grip_closing_axis_world_xy_deg": -117.79396117539206,
+        "grip_axis_to_nearest_target_axis_deg": -27.793961175392056,
+        "block_axis_world_xy_deg": 154.22395321014614,
+        "block_to_grip_nearest_axis_deg": 2.0179143855381767,
+        "red_xyz": [
+          0.27085042499084133,
+          0.014061606749780891,
+          0.010078487686138284
+        ],
+        "contacts": [
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "table_collision",
+            "block_red_geom"
+          ]
+        ]
+      },
+      {
+        "step": 449,
+        "time_s": 15.0,
+        "command_roll": -43.39849853515625,
+        "actual_roll": -42.84185028076172,
+        "tracking_error": 0.5566482543945312,
+        "grip_closing_axis_world_xy_deg": -124.7095392634352,
+        "grip_axis_to_nearest_target_axis_deg": -34.709539263435204,
+        "block_axis_world_xy_deg": 153.58008471934224,
+        "block_to_grip_nearest_axis_deg": 8.28962398277747,
+        "red_xyz": [
+          0.26880823531870096,
+          0.010775514439316859,
+          0.0098895426409525
+        ],
+        "contacts": [
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "table_collision",
+            "block_red_geom"
+          ],
+          [
+            "fixed_pad",
+            "block_red_geom"
+          ]
+        ]
+      }
+    ]
+  }
+}

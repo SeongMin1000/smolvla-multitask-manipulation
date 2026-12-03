@@ -1,0 +1,15 @@
+{
+  "seconds": 182.53054627706297,
+  "used_mib": 320,
+  "free_mib": 23931,
+  "utilization": 3,
+  "codes": {
+    "OFF": 0,
+    "LORASP": 0
+  },
+  "process_memory": "",
+  "pids": {
+    "OFF": 3520721,
+    "LORASP": 3520722
+  }
+}

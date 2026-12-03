@@ -1,0 +1,5 @@
+{
+  "steps": 10000,
+  "elapsed_s": 7712.425811029039,
+  "checkpoint": "/home/eslab/lerobot/var/libero90_pair/long_baseline_seed20261116/A/checkpoints/010000/pretrained_model"
+}

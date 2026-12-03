@@ -1,0 +1,20 @@
+{
+  "red": {
+    "median_xy_distance_mm": 81.87197604337982,
+    "median_stack_minus_slot_height_mm": 0.0,
+    "mean_xyz_command_cosine": 0.7648098147659977,
+    "n_windows": 525
+  },
+  "yellow": {
+    "median_xy_distance_mm": 3.047676782443814,
+    "median_stack_minus_slot_height_mm": 19.691120249943907,
+    "mean_xyz_command_cosine": 0.9989033951000234,
+    "n_windows": 525
+  },
+  "green": {
+    "median_xy_distance_mm": 81.70751683788208,
+    "median_stack_minus_slot_height_mm": 39.23858624190102,
+    "mean_xyz_command_cosine": 0.767128415285396,
+    "n_windows": 525
+  }
+}

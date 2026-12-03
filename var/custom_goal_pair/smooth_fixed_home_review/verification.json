@@ -1,0 +1,34 @@
+[
+  {
+    "task": "slot",
+    "matching_physics": {
+      "action": true,
+      "state": true,
+      "physics": true,
+      "phase": true,
+      "color": true
+    },
+    "frames": 2173,
+    "fps": 20.0,
+    "dimensions": [
+      1024,
+      512
+    ]
+  },
+  {
+    "task": "stack",
+    "matching_physics": {
+      "action": true,
+      "state": true,
+      "physics": true,
+      "phase": true,
+      "color": true
+    },
+    "frames": 2189,
+    "fps": 20.0,
+    "dimensions": [
+      1024,
+      512
+    ]
+  }
+]

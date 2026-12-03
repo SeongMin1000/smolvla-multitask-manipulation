@@ -1,0 +1,126 @@
+{
+  "task1": {
+    "runs": 10,
+    "full_geometry_success": 0,
+    "full_success_during_recording": 0,
+    "all_five_lifted": 4,
+    "lifts_total": 37,
+    "per_color_lifts": {
+      "red": 7,
+      "yellow": 7,
+      "wood": 8,
+      "green": 8,
+      "blue": 7
+    },
+    "best_flat_separate_counts": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      2,
+      1,
+      1,
+      0,
+      2
+    ],
+    "best_flat_ordered_tower_counts": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "best_image_reference_slot_counts": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "full_image_reference_slot_success": 0,
+    "final_per_color_geometry_ok": {
+      "red": 7,
+      "yellow": 7,
+      "wood": 6,
+      "green": 4,
+      "blue": 5
+    },
+    "secondary_boundary_20mm_full_runs": 3,
+    "secondary_boundary_20mm_flat_full_runs": 2,
+    "secondary_slot_full_runs": {
+      "10": 0,
+      "15": 0,
+      "20": 0
+    }
+  },
+  "task2": {
+    "runs": 10,
+    "full_geometry_success": 3,
+    "full_success_during_recording": 0,
+    "all_five_lifted": 7,
+    "lifts_total": 44,
+    "per_color_lifts": {
+      "red": 8,
+      "yellow": 10,
+      "wood": 8,
+      "green": 9,
+      "blue": 9
+    },
+    "best_flat_separate_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "best_flat_ordered_tower_counts": [
+      5,
+      0,
+      5,
+      3,
+      5,
+      0,
+      2,
+      4,
+      1,
+      0
+    ],
+    "best_image_reference_slot_counts": null,
+    "full_image_reference_slot_success": null,
+    "final_per_color_geometry_ok": {
+      "red": 7,
+      "yellow": 9,
+      "wood": 7,
+      "green": 7,
+      "blue": 7
+    },
+    "stable_physical_tower_counts": [
+      5,
+      2,
+      5,
+      4,
+      5,
+      4,
+      4,
+      4,
+      4,
+      2
+    ]
+  }
+}

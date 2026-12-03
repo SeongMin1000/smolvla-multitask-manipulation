@@ -1,0 +1,35 @@
+{
+  "generator": "scripted physics-only expert; no learned model; no MimicGen augmentation",
+  "fps": 20,
+  "cameras": [
+    "agentview",
+    "robot0_eye_in_hand"
+  ],
+  "image_size": 256,
+  "image_transform": "vertical flip",
+  "state": "eef xyz + axisangle + two gripper joints",
+  "action": "relative OSC pose6 + gripper; +1 close",
+  "seeds": [
+    0,
+    1
+  ],
+  "tasks": [
+    "slot",
+    "stack"
+  ],
+  "physics_only": true,
+  "acceptance": "all5 ordered placements then5s stable <=2mm and final retreat>=10cm",
+  "source_sha256": {
+    "/home/eslab/lerobot/src/lerobot/grad_project/simulation/collect_five_block_demos.py": "986ad25e6dbaf052e02840a8b2f6355b152944e4a4480291fec9e1b2b6f446b9",
+    "/home/eslab/lerobot/src/lerobot/grad_project/simulation/five_block_goal_pair.py": "3774065479da236ebafa42edca8a342aaadd8b78c475a431e4dd07fa46378e50",
+    "/home/eslab/lerobot/src/lerobot/grad_project/simulation/collect_custom_goal_pair.py": "d36700ec89dd062ac19dc4ea40a001877deaabc4c87b778f052a7a4706971511",
+    "/home/eslab/lerobot/src/lerobot/grad_project/simulation/grid_zones.py": "c3688eabe4bd49c13a59dfaf487765dcf1e21c749b02bc3ccbd90651d56cc089",
+    "/home/eslab/lerobot/src/lerobot/grad_project/simulation/grid_zone_overlay.py": "5f82208de461c44beaed1cd7214e949795785cea51bbc9a87499d87bc50dcf55",
+    "var/custom_goal_pair/grid_collector_probe_v1/scene_config.json": "935a4539f0b28d8ddf7621154aa7e0148b7d6fc8b747a3b2cf60b0c31b0c01ce"
+  },
+  "versions": {
+    "robosuite": "1.4.0",
+    "mujoco": "3.8.1",
+    "h5py": "3.16.0"
+  }
+}

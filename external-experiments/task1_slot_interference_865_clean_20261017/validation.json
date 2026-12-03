@@ -1,0 +1,20 @@
+{
+  "original_checkpoint_file_unchanged": true,
+  "parameters_restored_exactly_after_each_condition": true,
+  "all_candidates_identical_start_and_fresh_optimizer": true,
+  "global_probe_episode_split": true,
+  "no_corrected_placement_examples": true,
+  "expert_tensors": 153,
+  "expert_dtype": "float32",
+  "nonconflicting_PCGrad_forecasts_equal_MIX": true,
+  "conditions": 40,
+  "heldout_from_parent_training": false,
+  "closed_loop": false,
+  "limitations": [
+    "Probe episodes never enter any tested update batch, but were likely seen during parent training.",
+    "Fresh-state single-update local experiment; not historical cause identification or long-run training performance.",
+    "Repeated conditions reuse probe episodes and batches across3 phases; not independent robot trials.",
+    "Recorded observations and URDF commands, no contact, state propagation or physical success claims.",
+    "Two update-batch seeds per color; exploratory follow-up after earlier null results."
+  ]
+}

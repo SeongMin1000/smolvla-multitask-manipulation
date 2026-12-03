@@ -1,0 +1,182 @@
+[
+  {
+    "video": "ep353_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep353_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep365_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep365_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep411_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep411_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep459_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep459_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep507_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep507_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep372_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep372_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep389_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep389_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep435_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep435_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep483_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep483_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep531_initial_current_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  },
+  {
+    "video": "ep531_initial_cumulative_s1030.mp4",
+    "width": 1280,
+    "height": 480,
+    "duration": "90.000000",
+    "nb_frames": "900",
+    "prefix_exact": true,
+    "trace_ticks": 2700
+  }
+]

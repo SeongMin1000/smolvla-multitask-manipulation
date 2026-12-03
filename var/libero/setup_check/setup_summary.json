@@ -1,0 +1,26 @@
+{
+  "assets_repo": "lerobot/libero-assets",
+  "assets_revision": "0b3ea86be5fe169d0fd036ae63d1070ec09e90f6",
+  "dataset_repo": "HuggingFaceVLA/libero",
+  "dataset_revision": "86958911c0f959db2bbbdb107eb3e17c5f9c798e",
+  "environment_report": "report.json",
+  "dataset_report": "dataset_report.json",
+  "policy_report": "policy_report.json",
+  "preview": "http://localhost:8891/",
+  "full_pair_data_ready": false,
+  "full_pair_reason": "Published meta data/file_index does not match physical parquet episode ranges.",
+  "training_started": false,
+  "checks": {
+    "two_environments_two_resets_each": true,
+    "two_camera_render": true,
+    "sim_action_response": true,
+    "two_public_episode_decode": true,
+    "smolvla_inference_and_backward": true
+  },
+  "source_sha256": {
+    "src/lerobot/grad_project/simulation/libero_setup_check.py": "7cc406cd47d49c68f8158ca30ff8a08a838f9cbf56a5f875db64c18124a2a4b7",
+    "src/lerobot/grad_project/simulation/libero_policy_check.py": "c367a141ced7bad70c272b833bc1ca6d8ea04cbaef41ed6b9f236e84774676a8",
+    "project/scripts/tools/check_libero_setup.sh": "eeae0a1d85d74f1c3d747ac334330e903449e32ac32d7ce814a816c13d798a16",
+    "project/scripts/tools/check_libero_policy.sh": "f1fa784f08c809e2f2cb129496986cac66bdb758036383260f247e324df34247"
+  }
+}

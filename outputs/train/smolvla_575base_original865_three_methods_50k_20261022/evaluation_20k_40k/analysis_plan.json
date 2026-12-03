@@ -1,0 +1,35 @@
+{
+  "comparison_steps": [
+    20000,
+    30000,
+    40000,
+    50000
+  ],
+  "methods": [
+    "OFF",
+    "GLOBAL",
+    "LORASP"
+  ],
+  "primary_source_task1": "Task1_branch",
+  "primary_source_task2": "Original865_Task2",
+  "primary_conditions_vs_same_step_OFF": [
+    "Task1 release_last15 planar_rmse_mm <= OFF",
+    "Task2 common50_before_release positive_toward_mm <= OFF",
+    "Task2 release_last15 positive_toward_mm <= OFF",
+    "Task2 common50_before_release toward_ge10_count <= OFF",
+    "Task2 common50_before_release toward_ge20_count <= OFF"
+  ],
+  "joint_improvement_rule": "All five no worse, at least one strictly lower; descriptive reused-scene comparison, not statistical significance",
+  "secondary_checks": [
+    "Task1 centralward bias",
+    "Task2 planar RMSE",
+    "Task2 common40 comparison",
+    "per-color tradeoffs",
+    "Clean retention and later corrected source kept separate"
+  ],
+  "interpretation_limits": [
+    "No checkpoint selected on reused scores can be called unseen validation",
+    "Training trend association is not proof of causal gradient interference",
+    "No new training, robot movement, rollout or queue replay"
+  ]
+}

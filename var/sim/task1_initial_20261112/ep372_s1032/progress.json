@@ -1,0 +1,19 @@
+{
+  "episode": 372,
+  "sim_seconds": 180.0,
+  "lift_times": {
+    "red": 7.533333333333333,
+    "yellow": 21.1,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "stable_center_in_target_1s_first": {
+    "red": 12.3,
+    "yellow": 25.066666666666666,
+    "wood": null,
+    "green": null,
+    "blue": null
+  },
+  "wall_seconds": 174.2
+}
